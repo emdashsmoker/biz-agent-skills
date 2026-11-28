@@ -39,7 +39,7 @@ The rules in the reference files collect common grammar errors. Apply the tests 
 |---|---|---|
 | Restoration | Restore omitted particles, predicates, and subjects, and read whether the result is a complete sentence with the intended meaning | Restore any omission that readers cannot recover, or rebuild the sentence |
 | Pairing | Pair the predicate with the subject, object, and adverbial one at a time and read each pair as a short sentence. For coordinated parts, attach the predicate to each part in turn | Change to a predicate that fits the pair, or give each part its own predicate |
-| Parallelism | Check whether items at the same level, and parts joined by '와/과', '및', 'and', or 'or', share the same grammatical form | Align the rest to the form the original uses most |
+| Parallelism | Check whether items at the same level, and parts joined by '및', '와/과', 'and', or 'or', share the same grammatical form | Align the rest to the convention of the document in progress or to the form the original uses most |
 
 - Use the restoration test on itemized items, English list items, and sentences with omitted subjects. Omission shortens text, but an omission that readers cannot recover erases meaning.
 - Check word forms with the rules in the reference files and your knowledge of language norms. When you are unsure of the normative form, keep the original form and list it under "needs confirmation" in the correction summary. A form corrected by guesswork easily becomes a new error.
