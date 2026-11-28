@@ -30,7 +30,6 @@ This test tells whether the final noun works as the predicate. A noun modified b
 | 다음 달 착수할 예정 | 다음 달 착수할 예정이다 | Pass | No change |
 | 추가 비용이 발생할 가능성 | 추가 비용이 발생할 가능성이 있다 | '있다' omitted | 추가 비용 발생 가능성 있음 |
 | 업무 처리 시간 단축 효과 | 업무 처리 시간 단축 효과가 기대된다 | '기대되다' omitted | 업무 처리 시간 단축 효과 기대 |
-| 사업 기간은 2026년까지 | 사업 기간은 2026년까지이다 | Pass | No change |
 
 ## Range of particle omission
 

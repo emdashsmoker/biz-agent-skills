@@ -22,7 +22,7 @@ When the subject of the later clause differs from that of the earlier clause, st
 
 ### Object and predicate
 
-When several objects are joined with '와/과' or '및', attach the predicate to each object in turn. If the predicate does not fit one of them, give that object its own fitting predicate.
+When several objects are joined with '및' or '와/과', attach the predicate to each object in turn. If the predicate does not fit one of them, give that object its own fitting predicate.
 
 | Original | Revision |
 |---|---|
@@ -63,7 +63,7 @@ When one modifier precedes nouns joined with '와/과', readers can take the mod
 |---|---|---|---|
 | 에, 에게 | '에게' after people and animals, and '에' after institutions, organizations, places, and things | 정부에게 건의한다 | 정부에 건의한다 |
 | 로서, 로써 | '로서' marks capacity or status, and '로써' marks means or instrument. After a nominal form that expresses means, use '-ㅁ으로써' | 신청 기준을 완화함으로서 참여가 늘었다 | 신청 기준을 완화함으로써 참여가 늘었다 |
-| 와/과, 및, 또는 | Join parts of the same grammatical form (noun phrase with noun phrase, clause with clause) | 예산 확보와 인력을 충원한다 | 예산을 확보하고 인력을 충원한다 |
+| 및, 와/과, 또는 | Join parts of the same grammatical form (noun phrase with noun phrase, clause with clause) | 예산 확보와 인력을 충원한다 | 예산을 확보하고 인력을 충원한다 |
 
 Sentence-style sentences keep their case particles. Dropping particles is a convention of itemized items and headings.
 

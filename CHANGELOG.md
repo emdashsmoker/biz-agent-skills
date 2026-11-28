@@ -332,13 +332,25 @@ Changelog rules
 
 ### tidy-grammar
 - Added the tidy-grammar skill that checks and corrects grammar in Korean and English text, including the endings and particle omission of Korean outline-style (gaejosik) items (#110)
+- Removed the '-까지' ending example from the passing cases of the itemized ending restoration test (#114)
+- Changed the fix of the parallelism test to align the rest to the conventions of the document type or to the form the original uses most (#114)
+- Changed the order of the joining words to '및' before '와/과' in the parallelism test, the object and predicate rule, and the particle table (#114)
 
 * 한국어와 영어 글의 문법 교정 스킬 추가 (한국어 개조식 문장의 종결 형태와 조사 생략 범위 포함) (#110)
+* 개조식 종결 복원 테스트의 통과 사례에서 '-까지' 종결 예시 삭제 (#114)
+* 병렬 테스트의 수정 기준을 작업 중인 문서 종류의 관행이나 원문에서 많이 쓰인 형태로 변경 (#114)
+* 병렬 테스트, 목적어와 서술어 규칙, 조사 표의 접속어 순서를 '및', '와/과' 순으로 변경 (#114)
 
 ### tidy-grammar-lite
 - Added the lite edition of tidy-grammar, which holds SKILL.md and the three reference files of the full edition in a single SKILL.md (#110)
+- Removed the '-까지' ending example from the passing cases of the itemized ending restoration test (#114)
+- Changed the fix of the parallelism test to align the rest to the conventions of the document type or to the form the original uses most (#114)
+- Changed the order of the joining words to '및' before '와/과' in the parallelism test, the object and predicate rule, and the particle table (#114)
 
 * 정식판의 SKILL.md와 참조 파일 3개를 SKILL.md 하나에 담은 tidy-grammar 경량판 추가 (#110)
+* 개조식 종결 복원 테스트의 통과 사례에서 '-까지' 종결 예시 삭제 (#114)
+* 병렬 테스트의 수정 기준을 작업 중인 문서 종류의 관행이나 원문에서 많이 쓰인 형태로 변경 (#114)
+* 병렬 테스트, 목적어와 서술어 규칙, 조사 표의 접속어 순서를 '및', '와/과' 순으로 변경 (#114)
 
 ## 2026-11-26
 
