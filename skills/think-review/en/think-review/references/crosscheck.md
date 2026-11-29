@@ -2,7 +2,7 @@
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-Cross-check a document against its criteria, its own other parts, outside facts, and the reader's interpretation to find gaps, inconsistencies, errors, violations, and ambiguous wording. The base check and the other lenses cover whether the thinking in the document holds.
+Cross-check a document against its criteria, its own other parts, outside facts, and the reader's interpretation to find gaps, inconsistencies, errors, violations, and ambiguous wording. The other lenses cover whether the thinking in the document holds.
 
 ## Background
 
@@ -37,7 +37,7 @@ Each item is defined by what it compares against.
 
 ## 3. Record findings
 
-For the fields to record, the severity levels, and the output format, apply "Writing the result" in SKILL.md. Put this lens's findings in the same table as the findings from the base check and the other lenses.
+For the fields to record, the severity levels, and the output format, apply "Writing the result" in SKILL.md. Put this lens's findings in the same table as the findings from the other lenses.
 
 - In the Problem column, state what differs from the criteria or the facts.
 - For long documents, cover high-impact findings first. Reduce minor wording fixes to representative cases and the total count.

@@ -1,6 +1,6 @@
 ---
 name: think-review
-description: "Checks thinking and the documents that carry it from first principles. Runs a base check that questions definitions, criteria, scope, and premises down to their smallest units, then reads the specialized lenses that match what the target contains. Thinking in chat and thinking in a document get the same steps: holes in the plan, argument, or decision first, then gaps, inconsistencies, errors, and compliance by the cross-check lens. Use this skill when the user says 'review this', 'poke holes', 'first principles', 'root cause', '5 whys', 'Heilmeier', 'zero to one', 'user perspective', 'check the logic', 'MECE', 'give me a clear conclusion', 'plain language', 'document review', or 'think-review', or shares a plan or document and asks whether it holds up. Lens files: references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md. Read lens files after the base check, one after another."
+description: "Finds the holes in thinking and in the documents that carry it, and gives a direction for improvement. The checking criteria live in the lens files, so every task picks at least one lens file that matches what the target contains and reads it before checking. Thinking in chat and thinking in a report, proposal, plan document, and so on get the same steps. Use this skill when the user says 'review this', 'poke holes', 'first principles', 'root cause', '5 whys', 'Heilmeier', 'zero to one', 'user perspective', 'check the logic', 'MECE', 'give me a clear conclusion', 'plain language', 'document review', 'think-review', and so on, or shares a plan or document and asks whether it holds up. Lens files: references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/first-principles.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,75 +8,75 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-Check thinking and the documents that carry it from first principles. The base check examines premises, definitions, criteria, and scope. Then the specialized lenses that match what the target contains dig deeper.
+Find the holes in thinking and in the documents that carry it, and give a direction for improvement. The checking criteria live in the lens files. Every task starts by picking the lenses that match what the target contains and reading those lens files.
 
 ## Terms
 
 Inside this skill, each word below has one meaning only.
 
-- Target: the thinking you were asked to check. Plans, arguments, decisions, and ideas belong here.
-- Document: a written form that carries the target. Reports, proposals, and plan documents belong here.
-- Lens: one specialized thinking file in the `references/` folder
-- Finding: one problem found during a check
+- Target: the thinking you were asked to check. Plans, arguments, decisions, ideas, and so on belong here.
+- Document: a written form that carries the target. Reports, proposals, plan documents, and so on belong here.
+- Lens: one file of checking criteria in the `references/` folder
+- Finding: one point to improve that the check confirmed
 
-## Deciding the task
+## Order of work
 
-Decide the scope of the check, the output type, and the lenses to read first. If you cannot tell, ask the user once.
+1. Decide the scope of the check and the output type from the wording of the request.
+2. Pick at least one lens from the lens table that matches what the target contains.
+3. Read the full content of each lens file you picked.
+4. Apply the criteria of the lenses you read to the target, and derive the findings and the direction for improvement.
+5. Write the result in the format under Writing the result.
+
+If you cannot decide the scope, the output type, or the lenses, ask the user once.
+
+## Scope of the check
 
 Take the scope from the wording of the request. Apply the same standard to a target given in chat and a target given as a document. A document is a form that carries thinking, so when you receive a document, check the thinking in it first.
 
 | Request | Examples | What to do |
 |---|---|---|
-| Scope left open | "review this", "review this document", "poke holes", "does this hold up" | Run the base check, then apply the lenses that match the target's central content |
-| Scope set by the user | "only check what is missing", "only check the logic", "only cross-check the numbers" | Apply only the lenses that match the requested scope |
+| Scope left open | "review this", "review this document", "poke holes", "does this hold up", and so on | Pick and apply the lenses that match the target's central content |
+| Scope set by the user | "only check what is missing", "only check the logic", "only cross-check the numbers", and so on | Apply only the lenses that match the requested scope |
 
-Pick the lenses to read from the table under Adding lenses. A signal in that table is something the target contains. You can see it before any checking, so pick the lenses regardless of what the base check finds.
+## Output type
 
-The output types are as follows.
-
-- Diagnosis: the user asks for an evaluation, diagnosis, cause analysis, grade, or improvement plan. Report findings.
-- Apply: the user names a way of thinking and asks you to write, revise, or review with it, as in "write this from the user's perspective" or "revise this using Heilmeier". Produce only the text in the format the user asked for. Use the checks inside your reasoning only.
+- Diagnosis: the user asks for a soundness review, a search for holes, a cause analysis, an improvement plan, and so on. Give the findings and the direction for improvement.
+- Apply: the user names a way of thinking and asks you to write, revise, or review with it, as in "write this from the user's perspective", "revise this using Heilmeier", and so on. Produce only the text in the format the user asked for. Use the lens criteria inside your reasoning only.
 
 When a named way of thinking and a review request come in the same sentence (for example, "review this through the 5 whys"), treat it as Apply.
 
-## Base check
+## Picking lenses
 
-Every task starts here. Finish it before using any lens, so that a lens's framing does not steer the judgment first.
-
-1. Question every premise before you answer. This includes the user's words, your own knowledge, common sense, statements by authorities, famous frameworks, marketing terms, and trends. Questioning means checking the evidence. Accept a premise once its evidence holds.
-2. Ask why it is being done, what is being done, how it is done, what the definition is, what the criterion is, and where the scope ends.
-3. Check whether the definitions, criteria, and scope are set at the smallest unit. If you can restate them as facts or observations that cannot be split further, they have reached the base unit.
-4. Check that each definition, criterion, and scope keeps the same meaning to the end. An argument whose conclusion shifts because a meaning shifted midway is wordplay.
-5. Ask whether the target solves the right problem in the first place. If the real purpose behind the request differs from the problem the target solves, that gap is the first finding.
-6. Trace the problem to its root before proposing a fix. The root is the point where a change stops the same problem from coming back. Stop tracing when asking "why" again yields no new facts, or when the answer moves into an area the target cannot control.
-7. Run the third-party test. A person outside the field should be able to read the conclusion and its evidence and be persuaded. If you cannot persuade that person, rebuild the conclusion.
-
-Do not fill gaps in the target with guesses. Mark anything you cannot confirm as "not confirmed". Search the web only when the user asks for it or allows it.
-
-## Adding lenses
-
-After the base check, read the lenses you picked while deciding the task. When the user names a way of thinking or a scope, read the named lens. Apply the signals the same way to a target given in chat and a target given as a document.
+Pick lenses from the table below. A signal in the table is something the target contains. Apply the same signals to a target given in chat and a target given as a document.
 
 | Lens file | Question it answers | When the target contains | Names users may use |
 |---|---|---|---|
-| `references/cause.md` | Why does the problem happen | An explanation of why a problem, incident, failure, or worsening indicator happened, or a fix for it | 5 whys, root cause |
-| `references/beneficiary.md` | Whose situation changes, and how | A claim that a policy, service, or technology gives value to someone | user perspective, demand side |
-| `references/plan.md` | Does the plan answer every question it must | A proposal to start a project, program, policy, or initiative | Heilmeier |
-| `references/novelty.md` | What is new compared with existing options, and where does it focus | A claim of newness or competitive advantage, a choice of strategic direction | zero to one |
-| `references/argument.md` | Does the conclusion follow from the evidence | A claim backed by evidence, a causal claim | logic check |
-| `references/structure.md` | Are things split and grouped correctly | Items split or grouped, an outline, a structure chart, a definition of a term | MECE, classification check |
-| `references/verdict.md` | Does the conclusion match the weight of evidence | A comparison of options or positions, an answer to a question that calls for a judgment | give me a conclusion, no fence-sitting |
-| `references/reader.md` | Does the reader get what they need in words they know | Text that someone other than the writer will read, jargon | reader perspective, plain language |
-| `references/crosscheck.md` | Does the document agree with its criteria, with its own other parts, and with outside facts | A template or requirements to follow, figures or names that appear in several places, cited facts and statistics | what is missing, requirements check, cross-check the numbers, fact check |
+| `references/cause.md` | Why does the problem happen | An explanation of why a problem, incident, failure, worsening indicator, and so on happened, or a fix for it | 5 whys, root cause, and so on |
+| `references/beneficiary.md` | Whose situation changes, and how | A claim that a policy, service, technology, and so on gives value to someone | user perspective, demand side, and so on |
+| `references/plan.md` | Does the plan answer every question it must | A proposal to start a project, program, policy, initiative, and so on | Heilmeier, and so on |
+| `references/novelty.md` | What is new compared with existing options, and where does it focus | A claim of newness or competitive advantage, a choice of strategic direction, and so on | zero to one, and so on |
+| `references/first-principles.md` | Are the definitions, criteria, scope, and premises confirmed at the base unit and kept consistent | A definition, criterion for judgment, or scope that the conclusion rests on, or a conclusion that rests on common sense, authority, a famous framework, a buzzword, and so on | first principles, question the premises, rethink from the ground up, and so on |
+| `references/argument.md` | Does the conclusion follow from the evidence | A claim backed by evidence, a causal claim, and so on | logic check, and so on |
+| `references/structure.md` | Are things split and grouped correctly | Items split or grouped, an outline, a structure chart, a definition of a term, and so on | MECE, classification check, and so on |
+| `references/verdict.md` | Does the conclusion match the weight of evidence | A comparison of options or positions, an answer to a question that calls for a judgment, and so on | give me a conclusion, no fence-sitting, and so on |
+| `references/reader.md` | Does the reader get what they need in words they know | Text that someone other than the writer will read, jargon, and so on | reader perspective, plain language, and so on |
+| `references/crosscheck.md` | Does the document agree with its criteria, with its own other parts, and with outside facts | A template or requirements to follow, figures or names that appear in several places, cited facts and statistics, and so on | what is missing, requirements check, cross-check the numbers, fact check, and so on |
 
-Use lenses by these rules.
+- Apply the signals to the target's central content. The central content is the conclusion the target wants the reader to accept and the evidence for that conclusion.
+- Pick at least one lens in every task. Set the number of lenses to fit what the target contains and what the request asks.
+- When the target contains nothing that matches a signal, pick the lens whose question is closest to the target's conclusion.
+- If the user names a way of thinking or a scope, pick only the named lenses.
 
-- Apply the signals to the target's central content. The central content is the conclusion the target wants the reader to accept and what supports that conclusion.
-- Read lenses one after another. Wrapping up one lens's findings before reading the next keeps their criteria apart.
-- If the environment allows it and the user agrees, running each lens in a separate unit (a subagent, a new session, and so on) keeps them apart best.
-- When several lenses match, read first the lens most likely to change the overall result.
-- If the user names a way of thinking or a scope, apply only that lens. In that case, shrink the base check to confirming definitions, criteria, and scope.
-- When the target contains nothing listed in the table, finish with the base check.
+## Applying lenses
+
+- Read the full content of each lens file you picked before applying it.
+- Derive the findings and the direction for improvement by applying the criteria of the lenses you read to the target.
+- Apply lenses one at a time. Wrapping up one lens's findings before applying the next keeps the criteria of each lens apart.
+- When you picked several lenses, apply first the lens most likely to change the overall result.
+- If the environment allows it and the user agrees, apply each lens in a separate unit (a subagent, a new session, and so on). Separate units keep the criteria of each lens apart best.
+- Base each finding on what you confirmed in the target. Mark anything you cannot confirm in the target as "not confirmed".
+- Search the web when the user asks for it or allows it.
+- Before writing the result, check that you have read every lens file you picked. If a lens file is still unread, read it and complete the check.
 
 ## Writing the result
 
@@ -84,47 +84,47 @@ Write a diagnosis in the format below. Put findings from the thinking and findin
 
 ```
 ## Overall
-(One sentence on whether the target can be used or submitted as it is, and one or two sentences of reasoning)
-(One sentence naming the weakest piece of evidence that could overturn the conclusion)
+(One sentence on whether the target's conclusion holds on its current evidence, and one or two sentences of reasoning)
+(One sentence naming the first point to improve and the direction for improving it)
+(One sentence naming the weakest piece of evidence that could change this review result)
 
 ## Findings
 | No. | Location | Severity | Problem | Impact | Fix |
 |---|---|---|---|---|---|
 
 ## Items needing confirmation
-- (Items the user must answer or supply material for before they can be judged)
+- (Items the user must answer or supply material for before they can be reviewed)
 ```
 
 Fill each column of the findings table as follows.
 
-- Location: section heading, page, paragraph, or a short quote. For a target given in chat, name the claim or assumption.
-- Problem: what disagrees with the evidence, the criteria, or the facts. You may pose it as a question.
-- Impact: the part of the conclusion that collapses, or what happens to the reader, if it is not fixed
+- Location: section heading, page, paragraph, a short quote, and so on. For a target given in chat, name the claim or assumption.
+- Problem: what differs from the evidence, the criteria, or the facts. You may pose it as a question.
+- Impact: the conclusion that does not hold, or what happens to the reader, if it is left as it is
 - Fix: a rewritten sentence or action that can be applied right away
 
 | Severity | Criterion |
 |---|---|
-| Critical | The target's conclusion does not hold, or the target fails its purpose. This includes a mandatory requirement violated so that the target may be rejected, eliminated, or cause legal trouble |
-| Major | The conclusion and purpose hold, but the reader's judgment is clouded or trust is lowered |
-| Minor | Fixing it helps, but it does not affect judgment |
+| Critical | Until it is improved, the target's conclusion does not hold or the target is unlikely to reach its purpose. This includes cases where the target cannot be used because of an unmet mandatory requirement, a legal problem, and so on |
+| Major | The conclusion and purpose hold, but until it is improved the reader's judgment may change or trust may be lowered |
+| Minor | Improving it raises clarity, but it does not affect the reader's judgment |
 
 - List findings in order of severity (critical, major, minor). Within one severity, list them by impact on the conclusion.
-- Merge problems that come from the same root into one finding. Listing everything buries the important problems.
+- Merge problems that come from the same root point into one finding. The fewer the findings, the easier the important problems are to see.
 - If there are many minor items, give a few representative cases and the total count.
-- Separate confirmed problems from assumptions. Write problems confirmed against the target and the criteria as findings. List items you cannot judge for lack of material under items needing confirmation.
-- Put findings from a lens added by signal in the same table. Add a table that the lens defines below the findings table when a finding needs it as support.
-- In a diagnosis where the user named the lens, that lens file's output format takes priority.
+- Separate confirmed problems from assumptions. Write problems confirmed against the target and the criteria as findings. List items you cannot review for lack of material under items needing confirmation.
+- Put the findings from several lenses together in the one table above. Add a table that a lens defines below that table when a finding needs it as support.
+- In a diagnosis where the user named the lens, give priority to that lens file's output format.
 
-For Apply, follow the format of the text the user asked for.
+Write Apply output in the format of the text the user asked for.
 
-## Output guardrails
+## Output principles
 
-Checking work tends to invite needless counterexamples, contrast phrasing, negative phrasing, and process reports. The rules below block them. Do not spend time polishing sentences.
-
-- Do not mention the skill name, lens names, or the checking process in the result. In a diagnosis, do use the tables or step labels a lens defines.
-- Skip contrasts such as "not X but Y" and state Y directly.
+- Put only the review of the target in the result. Keep the skill name, lens names, and the checking process inside your reasoning. In a diagnosis, do use the tables and step labels a lens defines.
+- State Y directly in place of contrasts such as "not X but Y".
 - Default to affirmative sentences in fixes and in Apply output. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
-- Use counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence. Do not add them for show.
-- Drop any sentence whose removal leaves the judgment unchanged, and any sentence that serves the writer more than the reader (self-assessment, disclaimers, process reports).
+- Give counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence.
+- Spend time on the accuracy of the review before the polish of its sentences.
+- Write every sentence with content the reader needs for a judgment. Delete any sentence whose removal leaves the judgment unchanged, and any sentence that serves the writer (self-assessment, disclaimers, process reports, and so on).
 
-If the user gives separate review criteria, a format, or a reader, those instructions override the defaults in this file.
+If the user sets review criteria, a format, or a reader, give those priority over the defaults in this file.

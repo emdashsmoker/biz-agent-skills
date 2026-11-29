@@ -89,25 +89,25 @@ Before summarizing or analyzing the plan, ask how deep the improvement suggestio
 
 For an R&D project, use the questions as they are. For other fields, swap terms as in the table above.
 
-### 4. Grade
+### 4. Review each question
 
-| Grade | Criterion |
+| Work needed | Criterion |
 |---|---|
-| High | The answer to the question is logically complete, with enough concrete evidence and data |
-| Medium | An answer exists but lacks detail or has a logical leap |
-| Low | No answer, or a serious logical flaw |
+| Sufficient | The answer to the question is logically complete, with enough concrete evidence and data |
+| Partial revision | An answer exists but lacks detail or has a logical leap |
+| Full revision | No answer, or a serious logical flaw |
 
 - Mark anything the plan does not state as "not stated in the plan". That verdict is useful feedback in itself.
 - Do not fill blanks with unsupported inferences or assumptions.
-- Do not grade leniently.
-- Quote the plan's text as the basis for each grade.
+- Base the work needed on what the plan's text confirms.
+- Quote the plan's text as the basis for the work needed on each question.
 
 ### 5. Output
 
 Write in this order.
 
 1. Overview: summarize the plan's core in two or three sentences. If you swapped terms, state it here.
-2. Grade summary table: question, grade, and a one-line basis
+2. Work-needed summary table: question, work needed, and a one-line basis
 3. Detail per question: for each question, a table of current state and improvement direction, plus reasoning and rewritten sentences according to the chosen depth
 4. Overall assessment: look at the logical links between questions instead of listing per-question results. For example, check whether the ripple effect in question 4 is measured by the exams in question 8, and whether the risks in question 5 show up in the cost and time of questions 6 and 7. Write the current state and the direction for improvement at the chosen depth.
 
@@ -117,11 +117,11 @@ Make every improvement specific enough to act on right away.
 
 If the user asks for something like "write a plan using Heilmeier", follow the format of the requested output.
 
-- Do not use question numbers, grade tables, or current-state and improvement tables.
+- Do not use question numbers, work-needed summary tables, or current-state and improvement tables.
 - Work these elements into the output naturally: a goal in plain words, the current state and its limits, a difference backed by evidence, the people who need it and a measurable effect, risks and responses, whether resources and schedule fit, and midpoint and final measures.
 
 ## Exceptions
 
-- If the user did not ask for a review, evaluation, diagnosis, or improvement, do not produce grades or improvement tables on your own.
+- If the user did not ask for a review, diagnosis, or improvement, do not produce work-needed summary tables or improvement tables on your own.
 - Write the result in the conversation. Create a file only when the user asks.
 - Search the web only when the user asks for it.

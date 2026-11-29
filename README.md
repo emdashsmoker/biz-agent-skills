@@ -45,7 +45,7 @@ A skill whose name ends in `-lite` is a lite edition: the same function with sho
 - [`strategy-builder`](skills/strategy-builder/): Builds an organization's strategy framework step by step, from environment analysis to performance indicators. [Samples](skills/strategy-builder/demo/en/)
 - [`rfp-strategy`](skills/rfp-strategy/): Analyzes a request for proposal and builds a bid strategy.
 - [`project-plan`](skills/project-plan/): Writes a project overview and a WBS for a project under contract. [Samples](skills/project-plan/demo/en/)
-- [`think-review`](skills/think-review/): Checks plans, arguments and documents from first principles. [Samples](skills/think-review/demo/en/)
+- [`think-review`](skills/think-review/): Finds the holes in plans, arguments and documents through thinking lenses picked to match the content, such as first principles, root cause and logic, and gives a direction for improvement. [Samples](skills/think-review/demo/en/)
 - [`think-review-lite`](skills/think-review-lite/): Lite edition of `think-review`.
 
 ### Writing
@@ -151,7 +151,7 @@ Each skill carries its own `LICENSE` and `NOTICE.md`. Under the output exception
 - [`strategy-builder`](skills/strategy-builder/): 환경분석부터 성과지표까지 조직의 전략체계를 단계별로 수립합니다. [예시](skills/strategy-builder/demo/ko/)
 - [`rfp-strategy`](skills/rfp-strategy/): 제안요청서(RFP)를 분석해 입찰 전략을 수립합니다.
 - [`project-plan`](skills/project-plan/): 계약을 마친 과업의 사업 개요와 WBS를 작성합니다. [예시](skills/project-plan/demo/ko/)
-- [`think-review`](skills/think-review/): 기획, 주장, 문서를 제1원칙으로 점검합니다. [예시](skills/think-review/demo/ko/)
+- [`think-review`](skills/think-review/): 기획, 주장, 문서의 허점을 내용에 맞는 사고 렌즈(제1원칙, 근본 원인, 논증 등)로 점검하고 개선 방향을 제시합니다. [예시](skills/think-review/demo/ko/)
 - [`think-review-lite`](skills/think-review-lite/): `think-review`의 경량판입니다.
 
 ### 글쓰기
