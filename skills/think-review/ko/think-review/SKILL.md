@@ -53,7 +53,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 | `references/beneficiary.md` | 누구의 무엇이 달라지는가 | 정책, 서비스, 기술 등이 누군가에게 주는 가치에 대한 주장 | 수요자 관점 등 |
 | `references/plan.md` | 기획이 답해야 할 질문에 모두 답하는가 | 사업, 과제, 제도, 프로젝트 등의 신규 제안 | 하일마이어 등 |
 | `references/novelty.md` | 기존 대안보다 무엇이 새롭고 어디에 집중하는가 | 새로움이나 경쟁 우위에 대한 주장, 전략 방향의 선택 등 | 제로투원 등 |
-| `references/first-principles.md` | 정의, 기준, 범위, 전제가 근본 단위에서 확인되고 일관되게 유지되는가 | 전략기획, 사업기획 등 모든 기획 또는 새로 정의한 개념이나 지표, 목표 수치의 산정 기준, 유행어를 사업명이나 근거로 사용한 결론 등 | 제1원칙, 전제 의심, 근본부터 재검토 등 |
+| `references/first-principles.md` | 정의, 기준, 범위, 전제가 근본 단위에서 확인되고 일관되게 유지되는가 | 전략기획, 사업기획 등 모든 기획 또는 아이디어, 설계, 구조, 비전, 목표 등 | 제1원칙, 전제 의심, 근본부터 재검토 등 |
 | `references/argument.md` | 결론이 근거에서 따라 나오는가 | 근거를 든 주장, 인과 주장 등 | 논리 점검 등 |
 | `references/structure.md` | 나누고 묶은 방식이 맞는가 | 항목의 분류, 목차, 체계도, 용어 정의 등 | MECE, 분류 점검 등 |
 | `references/verdict.md` | 근거 비중에 맞게 결론을 냈는가 | 선택지나 입장의 비교, 판단을 요구하는 질문에 대한 답 등 | 결론 내줘, 양비론 금지 등 |

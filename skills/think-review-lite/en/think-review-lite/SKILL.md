@@ -73,7 +73,7 @@ Pick the lenses whose signals the target shows. Apply the same rule to content, 
 | Content | Plan | Proposes starting a project, program, policy, initiative, and so on |
 | Content | Beneficiary | Claims that a policy, service, technology, and so on gives value to someone |
 | Content | Novelty | Claims newness, competitive advantage, or superiority over existing options, or sets a strategic direction |
-| Reasoning | First principles | Presents a plan such as a strategic plan or a business plan, newly defines a concept or an indicator, presents a target figure, uses a buzzword as its name or its evidence, and so on |
+| Reasoning | First principles | Presents a plan such as a strategic plan or a business plan, or presents an idea, a design, a structure, a vision, a goal, and so on |
 | Reasoning | Argument | Makes claims backed by evidence or claims causation |
 | Reasoning | Classification | Splits or groups items, presents an outline or structure chart, or defines terms |
 | Reasoning | Conclusion | Compares options or positions, or answers a question that calls for a judgment |
