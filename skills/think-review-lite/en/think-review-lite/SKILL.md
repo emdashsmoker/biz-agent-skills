@@ -1,6 +1,6 @@
 ---
 name: think-review-lite
-description: "Checks the soundness of thinking (plans, arguments, decisions, cause analyses) and the quality of documents (reports, proposals, project plans). Starts with a first-principles base check and adds the Cause (5 Whys), Plan (Heilmeier questions), Beneficiary, Novelty (Zero to One), Argument, Classification (MECE), Conclusion, Requirements, Consistency, Accuracy, or Reader lens only when needed. When the user names a lens, checks with that lens only. Use this skill when the user says '/think-review-lite', 'review this', 'find the holes', 'push back on this', 'check the logic', 'is this sound', 'review my plan', 'review this document', 'what is missing', 'does it meet the requirements', 'root cause', 'use 5 whys', 'use the Heilmeier questions', 'Zero to One lens', 'from the beneficiary view', 'MECE check', 'give me a conclusion', 'does this fit the reader', or shares a thought or document and asks about its soundness, gaps, or completeness. Do not use it for requests that only polish sentence wording."
+description: "Checks thinking (plans, arguments, decisions, cause analyses) and the documents that carry it (reports, proposals, project plans) by one set of rules. Starts with a first-principles base check and adds the Cause (5 Whys), Plan (Heilmeier questions), Beneficiary, Novelty (Zero to One), Argument, Classification (MECE), Conclusion, Requirements, Consistency, Accuracy, or Reader lens only when needed. When the user names a lens, checks with that lens only. Use this skill when the user says '/think-review-lite', 'review this', 'find the holes', 'push back on this', 'check the logic', 'is this sound', 'review my plan', 'review this document', 'what is missing', 'does it meet the requirements', 'root cause', 'use 5 whys', 'use the Heilmeier questions', 'Zero to One lens', 'from the beneficiary view', 'MECE check', 'give me a conclusion', 'does this fit the reader', or shares a thought or document and asks about its soundness, gaps, or completeness. Do not use it for requests that only polish sentence wording."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,13 +8,14 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version is a translation of the Korean original. It may behave differently from the original intent.
 
-Find the gaps in a thought or a document and give a direction for fixing them. Every check starts with the base check. Add a lens only when the base check reveals a gap it cannot judge on its own.
+Find the gaps in a thought and in the document that carries it, and give a direction for fixing them. Every check starts with the base check. Add a lens only when the base check reveals a gap it cannot judge on its own.
 
 ## Terms
 
 | Term | Meaning |
 |---|---|
-| Target | The thought or document the user hands over for checking |
+| Target | The thinking the user hands over for checking. Plans, arguments, decisions, and cause explanations belong here |
+| Document | A written form that carries the target. Reports, proposals, and project plans belong here |
 | Base check | The first-principles check applied to every request |
 | Lens | A set of check questions that looks deeper at one kind of gap |
 | Finding | A point in the target that needs work, backed by evidence in the target |
@@ -22,11 +23,12 @@ Find the gaps in a thought or a document and give a direction for fixing them. E
 
 ## Scope
 
+Take the scope from the wording of the request. Apply the same rules to a target given in chat and a target given as a document. A document is a form that carries thinking, so when you receive a document, check first whether the thinking in it holds, then check whether the document fits its criteria, the facts, and the reader.
+
 | Request | Signal | Applies |
 |---|---|---|
-| Thinking check | The user gives an idea, plan, argument, decision, or cause explanation and asks whether it holds or where it breaks | Base check, plus content and reasoning lenses as needed |
-| Document review | The user gives a finished document and asks about requirement fit, omissions, consistency, accuracy, or completeness | Base check, plus every document lens whose signal is present |
-| Combined check | The user gives a document and asks for a review without limiting its scope, or asks about both the content logic and the document quality | Both the thinking check and the document review |
+| Scope left open | The user names no lens and no scope, as in "review this", "review this document", or "find the holes" | Base check, plus the lenses whose signals are present |
+| Scope set by the user | The user names a lens or a scope, as in "only check what is missing", "only check the logic", or "use 5 whys" | Base check principles, plus the named lenses |
 
 If the user asks you to write a new text or plan through a specific lens, do not produce a review report. Apply that lens's check questions while writing and deliver only the requested output. Keep question numbers, verdict tables, and lens names out of that output.
 
@@ -58,7 +60,7 @@ The base check applies first-principles thinking in a simple way. Trace the prem
 
 ### Named Lenses
 
-If the user names a lens or method, apply that lens only. If the user names several, apply all of them. The principles of the base check remain the premise when applying a named lens.
+If the user names a lens, a method, or a scope, apply only the matching lens. If the user names several, apply all of them. The principles of the base check remain the premise when applying a named lens.
 
 | Lens | Names users often use |
 |---|---|
@@ -76,9 +78,7 @@ If the user names a lens or method, apply that lens only. If the user names seve
 
 ### No Named Lens
 
-In a thinking check, finish the base check first. Add a content or reasoning lens only when a gap found by the base check belongs to that lens and the target shows that lens's signal. Do not add a lens for a gap the base check has already judged. Add at most three lenses at a time, in order of impact.
-
-In a document review, apply every document lens whose signal is present. The document lenses are the standard set for a document review. In a combined check, apply the document lenses by this rule and add content and reasoning lenses by the thinking check rule.
+Finish the base check first. Then, among the lenses whose signals the target shows, add those whose question the base check cannot settle on its own. Apply the same rule to content, reasoning, and document lenses. Add at most three lenses at a time, starting with the lens most likely to change the overall verdict.
 
 | Group | Lens | Signal |
 |---|---|---|
@@ -288,7 +288,7 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 ```
 
 - List revisions in the order Critical, Major, Minor. Do not pile up trivial points that do not change the verdict, and group Minor items briefly.
-- For location, use whichever is easiest to find: section heading, page, paragraph, or a short quotation. In a thinking check, give the relevant claim or assumption.
+- For location, use whichever is easiest to find: section heading, page, paragraph, or a short quotation. For a target given in chat, give the relevant claim or assumption.
 - In the problem and grounds column, state why the problem affects the verdict.
 - Make the fix direction concrete enough to act on right away. If the user asks, add a rewritten example.
 - If the user names the Cause lens, put a table before the revisions with the starting problem, each "why" and its answer, the root cause, and the fix direction.
