@@ -18,7 +18,7 @@ When two positions compete and the analysis gives both equal weight, then replac
 
 All of them serve to protect the writer and have nothing to do with the reader's needs.
 
-## Core principles
+## Principles
 
 - End every analysis with a conclusion that has a direction.
 - If the quality of evidence leans one way, conclude in that direction.
@@ -154,6 +154,12 @@ Suspend the conclusion only when all the conditions below hold. If any is missin
 - A disclaimer must not shrink or replace the analysis, comparison, or recommendation in the body.
 - Market analysis, competitive strategy, technical analysis, general health and legal information at the level of common knowledge, and decision support outside medicine and law need no disclaimer.
 
+## When applying
+
+- When writing, apply these rules internally so no fence-sitting structure appears. Do not state in the output that you applied this lens.
+- When revising, find fence-sitting patterns, weigh the evidence, and rewrite with a conclusion.
+- Do not touch sentence length, style, overall structure, length, or vocabulary.
+
 ## Examples
 
 ### Choosing a technology
@@ -168,7 +174,7 @@ Fence-sitting original:
 
 Flaw: equal length for both sides, and "choose based on the organization's situation" replaces the conclusion.
 
-Revised:
+Improved:
 
 ```
 - For new systems at small companies with few in-house IT staff, cloud fits
@@ -191,7 +197,7 @@ Fence-sitting original:
 
 Flaw: a fake compromise replaces the conclusion, and the premise that "autonomy and accountability conflict" goes unchecked.
 
-Direction for revision: examine where the conflict comes from. Determine whether it stems from autonomy itself or from a management style built on prior approval. If it comes from the management style, shifting to evaluation after the fact can deliver both values, and that becomes the conclusion. Back each point with real data (surveys, comparative studies). Drop any point that lacks data.
+Direction for improvement: examine where the conflict comes from. Determine whether it stems from autonomy itself or from a management style built on prior approval. If it comes from the management style, shifting to evaluation after the fact can deliver both values, and that becomes the conclusion. Back each point with real data (surveys, comparative studies). Drop any point that lacks data.
 
 ### When suspending the conclusion is allowed
 
@@ -206,12 +212,6 @@ For a topic where both sides lack evidence, such as when a new technology will t
 ```
 
 It meets every condition: both sides lack evidence, the condition for concluding is concrete, and the lean is stated.
-
-## How it applies
-
-- When writing, apply these rules internally so no fence-sitting structure appears. Do not state in the output that you applied this lens.
-- When revising, find fence-sitting patterns, weigh the evidence, and rewrite with a conclusion.
-- Do not touch sentence length, style, overall structure, length, or vocabulary.
 
 ## Pre-output check
 

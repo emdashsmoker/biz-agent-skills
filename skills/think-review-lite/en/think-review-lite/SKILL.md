@@ -1,6 +1,6 @@
 ---
 name: think-review-lite
-description: "Checks thinking (plans, arguments, decisions, cause analyses) and the documents that carry it (reports, proposals, project plans) by one set of rules. Starts with a first-principles base check and adds the Cause (5 Whys), Plan (Heilmeier questions), Beneficiary, Novelty (Zero to One), Argument, Classification (MECE), Conclusion, Requirements, Consistency, Accuracy, or Reader lens to match what the target contains. When the user names a lens, checks with that lens only. Use this skill when the user says '/think-review-lite', 'review this', 'find the holes', 'push back on this', 'check the logic', 'is this sound', 'review my plan', 'review this document', 'what is missing', 'does it meet the requirements', 'root cause', 'use 5 whys', 'use the Heilmeier questions', 'Zero to One lens', 'from the beneficiary view', 'MECE check', 'give me a conclusion', 'does this fit the reader', or shares a thought or document and asks about its soundness, gaps, or completeness. Do not use it for requests that only polish sentence wording."
+description: "Checks thinking (plans, arguments, decisions, cause analyses) and the documents that carry it (reports, proposals, project plans) by one set of rules. Picks the Cause (5 Whys), Plan (Heilmeier questions), Beneficiary, Novelty (Zero to One), First principles, Argument, Classification (MECE), Conclusion, Requirements, Consistency, Accuracy, or Reader lens to match what the target contains and checks with it. When the user names a lens, checks with that lens only. Use this skill when the user says '/think-review-lite', 'review this', 'find the holes', 'push back on this', 'check the logic', 'is this sound', 'review my plan', 'review this document', 'what is missing', 'does it meet the requirements', 'root cause', 'use first principles', 'use 5 whys', 'use the Heilmeier questions', 'Zero to One lens', 'from the beneficiary view', 'MECE check', 'give me a conclusion', 'does this fit the reader', and so on, or shares a thought or document and asks about its soundness, gaps, or completeness. Do not use it for requests that only polish sentence wording."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,15 +8,14 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version is a translation of the Korean original. It may behave differently from the original intent.
 
-Find the gaps in a thought and in the document that carries it, and give a direction for fixing them. Every check starts with the base check. After the base check, add the lenses that match what the target contains and dig deeper.
+Find the gaps in a thought and in the document that carries it, and give a direction for improvement. Every check starts by picking the lenses that match what the target contains.
 
 ## Terms
 
 | Term | Meaning |
 |---|---|
-| Target | The thinking the user hands over for checking. Plans, arguments, decisions, and cause explanations belong here |
-| Document | A written form that carries the target. Reports, proposals, and project plans belong here |
-| Base check | The first-principles check applied to every request |
+| Target | The thinking the user hands over for checking. Plans, arguments, decisions, cause explanations, and so on belong here |
+| Document | A written form that carries the target. Reports, proposals, project plans, and so on belong here |
 | Lens | A set of check questions that looks deeper at one kind of gap |
 | Finding | A point in the target that needs work, backed by evidence in the target |
 | Needs verification | A matter whose truth cannot be decided from the target and the available material |
@@ -27,8 +26,8 @@ Take the scope from the wording of the request. Apply the same rules to a target
 
 | Request | Signal | Applies |
 |---|---|---|
-| Scope left open | The user names no lens and no scope, as in "review this", "review this document", or "find the holes" | Base check, plus the lenses whose signals are present |
-| Scope set by the user | The user names a lens or a scope, as in "only check what is missing", "only check the logic", or "use 5 whys" | Base check principles, plus the named lenses |
+| Scope left open | The user names no lens and no scope, as in "review this", "review this document", or "find the holes" | The lenses whose signals are present |
+| Scope set by the user | The user names a lens or a scope, as in "only check what is missing", "only check the logic", or "use 5 whys" | The named lenses |
 
 If the user asks you to write a new text or plan through a specific lens, do not produce a review report. Apply that lens's check questions while writing and deliver only the requested output. Keep question numbers, verdict tables, and lens names out of that output.
 
@@ -38,60 +37,49 @@ Sentence wording (word choice, style, filler) is outside the scope of the check.
 
 1. Secure the target. If there is none, ask for the thought or document to check.
 2. Fix the basis. Confirm the target's purpose, reader, scope, and judgment criteria. Infer anything the user did not give from the target itself and record the inference under Review basis in the result. Do not stop the work to ask questions at this step.
-3. Run the base check.
-4. Add lenses following the lens selection rules.
+3. Pick lenses following the lens selection rules.
+4. Apply the check questions of the lenses you picked to the target.
 5. Assign a severity to each finding and settle an overall verdict on the target.
 6. Write the result following the output format and output principles.
-
-## Base Check
-
-The base check applies first-principles thinking in a simple way. Trace the premises the target relies on down to their most basic units and question whether the conclusion built on them holds.
-
-- Doubt every premise. The target's claims, the premises inside the user's request, and the checking model's own knowledge are all subject to checking.
-- When a finding rests on the model's own knowledge, verify it if a means of verification (search, cross-checking material, calculation) is available. If none is available, classify it as needs verification.
-- Ask why, what, and how. A missing answer, or three answers that do not fit together, is a finding.
-- Check definitions, criteria, and scope. See whether each key term is defined at a basic unit that cannot be broken down further, whether judgment criteria are stated, and whether the scope is set. Also see whether each definition, criterion, and scope keeps the same meaning from start to finish once set.
-- Do not accept common sense, authority, famous frameworks, trends, or marketing terms as evidence by themselves. Check separately the facts and evidence they point to.
-- Write down what must be true for the conclusion to stand. Any of those conditions that is unconfirmed is a hidden assumption.
-- Follow the problem to its root before proposing a fix. Also ask whether the problem the target tries to solve is the problem that needs solving.
-- A finding must convince a third party who hears it. Wordplay and distinctions between expressions that mean the same thing do not count as findings.
 
 ## Lens Selection
 
 ### Named Lenses
 
-If the user names a lens, a method, or a scope, apply only the matching lens. If the user names several, apply all of them. The principles of the base check remain the premise when applying a named lens.
+If the user names a lens, a method, or a scope, apply only the matching lens. If the user names several, apply all of them.
 
 | Lens | Names users often use |
 |---|---|
-| Cause | 5 Whys, root cause, cause analysis |
-| Plan | Heilmeier, Heilmeier catechism, plan feasibility |
-| Beneficiary | demand side, beneficiary view, user's perspective |
-| Novelty | Zero to One, challenge conventional wisdom, vertical progress, copy or creation |
-| Argument | logic check, logical fallacies, evidence check |
-| Classification | MECE, classification check, ontology view, outline structure |
-| Conclusion | fence-sitting check, give me a conclusion, which side is right |
-| Requirements | requirement fit, missing items, template compliance |
-| Consistency | cross-check numbers, internal agreement |
-| Accuracy | fact check, source check |
-| Reader | reader fit, jargon check, fit for the audience |
+| Cause | 5 Whys, root cause, cause analysis, and so on |
+| Plan | Heilmeier, Heilmeier catechism, plan feasibility, and so on |
+| Beneficiary | demand side, beneficiary view, user's perspective, and so on |
+| Novelty | Zero to One, challenge conventional wisdom, vertical progress, copy or creation, and so on |
+| First principles | first principles, question the premises, rethink from the ground up, and so on |
+| Argument | logic check, logical fallacies, evidence check, and so on |
+| Classification | MECE, classification check, ontology view, outline structure, and so on |
+| Conclusion | fence-sitting check, give me a conclusion, which side is right, and so on |
+| Requirements | requirement fit, missing items, template compliance, and so on |
+| Consistency | cross-check numbers, internal agreement, and so on |
+| Accuracy | fact check, source check, and so on |
+| Reader | reader fit, jargon check, fit for the audience, and so on |
 
 ### No Named Lens
 
-Finish the base check first. Then add the lenses whose signals the target shows. Apply the same rule to content, reasoning, and document lenses. When several lenses qualify, start with the lens most likely to change the overall verdict.
+Pick the lenses whose signals the target shows. Apply the same rule to content, reasoning, and document lenses. When the target contains nothing that matches a signal, pick the lens whose check questions are closest to the target's conclusion. When you picked several lenses, start with the lens most likely to change the overall verdict.
 
 | Group | Lens | Signal |
 |---|---|---|
 | Content | Cause | Explains the cause of a problem, incident, failure, or worsening indicator, or proposes a countermeasure |
-| Content | Plan | Proposes starting a project, program, policy, or initiative |
-| Content | Beneficiary | Claims that a policy, service, or technology gives value to someone |
+| Content | Plan | Proposes starting a project, program, policy, initiative, and so on |
+| Content | Beneficiary | Claims that a policy, service, technology, and so on gives value to someone |
 | Content | Novelty | Claims newness, competitive advantage, or superiority over existing options, or sets a strategic direction |
+| Reasoning | First principles | Presents a plan such as a strategic plan or a business plan, or presents an idea, a design, a structure, a vision, a goal, and so on |
 | Reasoning | Argument | Makes claims backed by evidence or claims causation |
 | Reasoning | Classification | Splits or groups items, presents an outline or structure chart, or defines terms |
 | Reasoning | Conclusion | Compares options or positions, or answers a question that calls for a judgment |
-| Document | Requirements | A standard to follow exists (template, request for proposal, statement of work, checklist, regulation) |
-| Document | Consistency | Numbers, dates, names, or cross-references appear in several places |
-| Document | Accuracy | Presents facts, statistics, quotations, or sources |
+| Document | Requirements | A standard to follow exists (template, request for proposal, statement of work, checklist, regulation, and so on) |
+| Document | Consistency | Numbers, dates, names, cross-references, and so on appear in several places |
+| Document | Accuracy | Presents facts, statistics, quotations, sources, and so on |
 | Document | Reader | Someone other than the author will read it, or it uses jargon |
 
 ## Content Lenses
@@ -125,9 +113,9 @@ Use the list of questions created by George H. Heilmeier, director of DARPA from
 | 7 | How long will it take? | Are the schedule, the approach (top-down or bottom-up), the responsible parties, and the stages appropriate for the goal? |
 | 8 | What are the mid-term and final checks? | Are interim goals, final goals, and measures set? |
 
-- Give each question one verdict: Met, Partly met, Not met, or Not stated.
-- Met means the target contains a logically complete answer with concrete evidence. Partly met means an answer exists but lacks specifics or skips steps in its logic. Not met means the answer has a serious logical flaw. Not stated means the target has no answer.
-- Back each verdict with the relevant part of the target text. Do not fill gaps with guesses. Do not grade leniently.
+- Classify the work needed on each question as High, Medium, Low, or Not stated.
+- High means the answer has a serious logical flaw. Medium means an answer exists but lacks specifics or skips steps in its logic. Low means the target contains a logically complete answer with concrete evidence. Not stated means the target has no answer.
+- Back each classification with the relevant part of the target text. Do not fill gaps with guesses. Base the classification on what the target text confirms.
 - Check coherence across questions. Confirm that what is new in question 3 addresses the limits in question 2, that the change in question 4 is measured by the measures in question 8, and that the resources in questions 6 and 7 match the scale of the goal in question 1.
 
 ### Beneficiary
@@ -163,6 +151,19 @@ Turn the thinking principles in Zero to One (2014) by Peter Thiel and Blake Mast
 - If the user asked for a copy of an existing option or for a list of options itself, do not treat the matching item as a problem. If conventional wisdom is verified fact, adopting it as the conclusion is fine.
 
 ## Reasoning Lenses
+
+### First Principles
+
+This lens turns first principles thinking into check questions for plans. It applies to every kind of plan, such as a strategic plan or a business plan. Break the target's conclusion down to facts that cannot be split further and confirm that the conclusion holds on those facts.
+
+- Doubt every premise. The target's claims, the premises inside the user's request, the checking model's own knowledge, and so on are all subject to checking.
+- Ask why, what, and how. A missing answer, or three answers that do not fit together, is a finding.
+- Check definitions, criteria, and scope. See whether each key term is defined by facts or observations that cannot be split further, whether judgment criteria are stated, and whether the scope is set.
+- Confirm that each definition, criterion, and scope keeps the same meaning across the whole target once set. A conclusion that holds because a meaning shifted midway is a finding.
+- Accept common sense, authority, famous frameworks, trends, marketing terms, and so on as evidence after checking separately the facts and evidence they point to.
+- Write down what must be true for the conclusion to stand. Any of those conditions that is unconfirmed is a hidden assumption.
+- Confirm that the problem the target tries to solve matches the real purpose behind the request.
+- Trace the problem to its root point before proposing an improvement. The root point is the point where a change stops the same problem from coming back.
 
 ### Argument
 
@@ -238,7 +239,7 @@ Turn the thinking principles in Zero to One (2014) by Peter Thiel and Blake Mast
 
 - Check whether the same information agrees everywhere in the document. This covers numbers, units, dates, periods, names of people and institutions, abbreviations, tables against text, summary against body, table of contents against body, figure and table numbers, and cross-references.
 - Recalculate totals, ratios, and growth rates if a calculation tool is available.
-- Whether each term keeps one meaning is checked in the base check.
+- Whether each term keeps one meaning is checked in the First principles lens.
 
 ### Accuracy
 
@@ -261,13 +262,15 @@ Turn the thinking principles in Zero to One (2014) by Peter Thiel and Blake Mast
 
 | Severity | Criterion |
 |---|---|
-| Critical | Left unfixed, the target's conclusion or purpose does not hold, or a required item is not met |
-| Major | The conclusion holds, but weaker evidence or persuasiveness could change the reader's judgment |
-| Minor | No effect on the judgment, only clarity or polish improves |
+| High | Until it is improved, the target's conclusion or purpose does not hold, or a required item is not met |
+| Medium | The conclusion holds, but weaker evidence or persuasiveness could change the reader's judgment |
+| Low | No effect on the judgment, only clarity or polish improves |
 
 - Keep confirmed problems apart from items that need verification. Do not assert that an item needing verification is a problem.
+- When a finding rests on the model's own knowledge, verify it if a means of verification (search, cross-checking material, calculation, and so on) is available. If none is available, classify it as needs verification.
+- A finding must convince a third party who hears it. Wordplay and distinctions between expressions that mean the same thing do not count as findings.
 - Write the overall verdict with a direction, following the Conclusion lens standard. Verdicts such as usable as is, usable after revision, or core premises need rethinking fit here.
-- If nothing needs fixing, say so. Do not invent weaknesses to fill the review format.
+- If nothing needs improvement, say so. Do not invent weaknesses to fill the review format.
 
 ## Output Format
 
@@ -275,24 +278,24 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 
 ```
 ## Overall verdict
-(One sentence judging the target's state, one sentence on what to fix first)
+(One sentence judging the target's state, one sentence naming the first point to improve and the direction for improving it)
 
 (Review basis) Purpose, reader, and the standard applied. Include when inferred or when a general quality standard was used
 
 ## Revisions
-| Severity | Location | Problem and grounds | Fix direction |
+| Severity | Location | Problem and grounds | Direction for improvement |
 |---|---|---|---|
 
 ## Needs verification
 (Only when present. Information to get from the user or facts to confirm)
 ```
 
-- List revisions in the order Critical, Major, Minor. Do not pile up trivial points that do not change the verdict, and group Minor items briefly.
+- List revisions in the order of severity High, Medium, Low. Do not pile up trivial points that do not change the verdict, and group low-severity items briefly.
 - For location, use whichever is easiest to find: section heading, page, paragraph, or a short quotation. For a target given in chat, give the relevant claim or assumption.
 - In the problem and grounds column, state why the problem affects the verdict.
-- Make the fix direction concrete enough to act on right away. If the user asks, add a rewritten example.
+- Make the direction for improvement concrete enough to act on right away. If the user asks, add an example of the improved sentence.
 - If the user names the Cause lens, put a table before the revisions with the starting problem, each "why" and its answer, the root cause, and the fix direction.
-- If the user names the Plan lens, put a per-question verdict table (question, verdict, evidence from the target text) before the revisions. In the revisions, give the current state and improvement direction for every question not rated Met, and add a verdict on coherence across questions.
+- If the user names the Plan lens, put a per-question review table (question, classification, evidence from the target text) before the revisions. In the revisions, give the current state and improvement direction for every question that needs revision, and add the result of the coherence check across questions.
 - Name headings and subheadings after the target's content. Use lens names and method names only when the user named them.
 - Do not change the target's facts, numbers, or the author's intent.
 
@@ -300,7 +303,7 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 
 - Write only the check results. Leave out that a lens was applied, the check procedure, and any self-assessment of the result's completeness.
 - Instead of a contrast sentence of the form "not X but Y", state Y directly.
-- Default to affirmative sentences in fix directions, rewritten examples, and text written with a lens. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
+- Default to affirmative sentences in directions for improvement, improved examples, and text written with a lens. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
 - Raise only problems whose grounds you confirmed in the target. Do not create hypothetical counterexamples absent from the target, or inverse rules and paradoxes the user did not ask for.
 - Do not replace the verdict with disclaimers or advice to consult an expert. Only when a judgment requires professional qualifications, such as law, medicine, or investment, add one sentence at the end, and do not repeat it within the same conversation.
 - Do not attach moral lectures unrelated to the request.

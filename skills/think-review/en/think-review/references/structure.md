@@ -13,7 +13,7 @@ The principles come from these sources and are rewritten as thinking rules.
 - Competency questions: the approach proposed by Grüninger and Fox (1995) of first collecting "questions this structure must answer"
 - Common design flaws: the pitfall catalogue of the ontology checker OOPS! (isolated elements, cycles in hierarchies, one category mixing two concepts, "miscellaneous" categories, and others)
 
-## Principles at a glance
+## Principles
 
 | Principle | Original meaning | As a thinking rule |
 |---|---|---|
@@ -31,13 +31,6 @@ The principles come from these sources and are rewritten as thinking rules.
 | Non-circular definition | A definition does not contain the thing defined | Do not reuse the defined word in its definition |
 | Cumulative connection | New elements link to existing ones when extending | When adding an item, state its relation to existing items |
 | Competency questions | Collect the questions a structure must answer before building it | Before classifying, confirm what judgment the classification will support |
-
-## How it applies
-
-- Apply it internally whenever your reasoning involves classifying, grouping, structuring, or judging.
-- Show only the classification result in the output. Do not mention principle names or that you applied them.
-- Do not write sentences rating your own output as meeting the principles.
-- If the user asks you to review the classification structure of some material, do the review and point out its flaws.
 
 ## Classification rules
 
@@ -113,7 +106,7 @@ Answer these before you start.
 - Systems that are deep by nature, such as biological taxonomy or administrative districts, are not flawed.
 - Check that no cycle exists, where A sits below B while B sits below A.
 
-## Rules on knowing and not knowing
+## Rules on missing information
 
 ### Handling missing information
 
@@ -127,7 +120,9 @@ Answer these before you start.
 - If the enumeration is incomplete or the survey was limited, leave the matter unknown.
 - When asserting "none", state the survey range and why it is complete.
 
-### No classifying for the tool's sake
+## Rules on item composition
+
+### Classifying for the tool's sake
 
 - "It makes the chart easier to draw" is no classification criterion.
 - "We have to split it this way to fit the framework" trims reality to fit.
@@ -159,6 +154,15 @@ Answer these before you start.
 - Type: name the kind of relation. Causation (A happens, so B happens, so check time order and mechanism), correlation (A and B vary together, so do not assert causation), dependency (B cannot exist without A, so check the direction), association (they are related, so state how). Do not lump relations together as "related".
 - Cardinality: check one-to-one, one-to-many, and many-to-many, and whether the relation is required or optional. Look for counterexamples to confirm it matches reality.
 
+## Diagnosis output
+
+If the user asks you to review the classification structure of some material, record the flaws in the structure as findings. For the fields to record, the severity levels, and the output format, apply "Writing the result" in SKILL.md.
+
+## When applying
+
+- Apply the rules above whenever your reasoning involves classifying, grouping, structuring, or judging.
+- Show only the classification result in the output. Keep principle names, the fact that you applied them, and self-ratings against the principles out of the output.
+
 ## Example
 
 Violation:
@@ -176,7 +180,7 @@ Violation:
 
 Flaw: seven items at one level with mixed criteria. Budget is a resource criterion, silos an organizational one, aging systems a technical one. The count also exceeds five.
 
-Revised:
+Improved:
 
 ```
 ## Problems in public-sector IT projects

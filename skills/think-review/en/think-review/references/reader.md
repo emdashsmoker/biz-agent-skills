@@ -8,7 +8,9 @@ Check whether readers can find what they need in a text, understand it, and act 
 
 The checks follow the principles of the plain language standard ISO 24495-1:2023 (relevant, findable, understandable, usable). Putting the conclusion first follows BLUF (bottom line up front), a principle from military writing.
 
-## 1. Is it relevant?
+## Checking questions
+
+### Question 1. Is it relevant?
 
 Identify the reader first. If the user named a reader, use that reader. If not, treat as the reader the person who must actually do something after receiving the text.
 
@@ -34,25 +36,25 @@ When sending the same facts to several readers, follow these rules.
 - Give each version one reader. Each version must make sense without the others.
 - If something one reader must hear clashes with something another reader must not hear, raise that clash with the user.
 
-## 2. Is it findable?
+### Question 2. Is it findable?
 
 - For readers who decide, put the conclusion and the request at the top.
 - Write headings so that the heading alone tells what follows.
 - Keep one topic under each heading.
 - Order content the way the reader looks for it. Deciders read from conclusion to evidence. Builders read from problem to method.
 
-## 3. Is it understandable?
+### Question 3. Is it understandable?
 
 Use words the reader can read without stopping. The goal is to avoid words the reader does not know unless you explain them. Keep the technical terms you need.
 
-### Failures on both sides
+#### Failures on both sides
 
 When adjusting vocabulary, guard against both failures at once. Avoiding one tends to push you into the other.
 
 - Too technical: using terms the reader does not know without explanation. The more familiar the writer is with the field, the less they notice which words are jargon.
 - Too simplified: losing information while trying to be easy. Precise terms get swapped for vague ones until the sentence says nothing (turning "currency swap agreement" into "a money-related deal"). Or the tone drops along with the vocabulary and formality collapses (casual speech, exclamations, talking to the reader directly, metaphors that distort the idea).
 
-### Reference reader
+#### Reference reader
 
 If the user did not name a reader, judge jargon against this person.
 
@@ -62,11 +64,11 @@ If the user did not name a reader, judge jargon against this person.
 
 The reference reader is a yardstick for vocabulary only. Do not lower the tone because the reader is not an expert. If the user names a reader (for example, semiconductor engineers), adjust the yardstick to that reader's background knowledge.
 
-### Test questions
+#### Test questions
 
 Ask these questions of every word.
 
-Question 1 is whether the reader understands it without explanation.
+Test question 1 is whether the reader understands it without explanation.
 
 - If the reference reader understands it without explanation, treat it as an everyday word and use it as is.
 - Judge by how people learn the word: through daily life, or through studying or working in a specific field. The second kind is jargon.
@@ -74,13 +76,13 @@ Question 1 is whether the reader understands it without explanation.
 - Spell out every abbreviation and acronym in full the first time, whether or not the reader knows it.
 - The more familiar a word feels to the writer, the easier it is to skip the test. Suspect familiar words first.
 
-Question 2 is whether the term must be used. Apply it only to words that question 1 flagged as jargon.
+Test question 2 is whether the term must be used. Apply it only to words that test question 1 flagged as jargon.
 
 - If the term does not help deliver the text's purpose and conclusion, remove it entirely. Ask whether it belongs in the text before asking whether an explanation could save it.
 - If a plain word can replace it without losing meaning, replace it.
 - If a plain word would change the meaning or make it impossible to tell the term apart from similar things, the term is essential. Keep it in the body and add an explanation block.
 
-### Order of treatment
+#### Order of treatment
 
 Treat jargon in this order. Do not move down a step if an earlier step works.
 
@@ -111,13 +113,13 @@ Step 2 is the explanation block. Keep terms that would change meaning if replace
 - Spell out an abbreviation in full at its first appearance in the body, and add a block if the full name is itself jargon. Spelling out a full name counts as notation, so it is not a duplicate definition.
 - If the text's purpose is to explain the concept, the explanation in the body is the content itself. In that case, add no block. Either way, define each term once, in one place.
 
-### Keeping precision
+#### Keeping precision
 
 - Check that a reader of the plain version alone can still tell the original term's object apart from similar things. If not, information was lost, so switch to an explanation block.
 - If a term carries figures, conditions, or ranges, keep them when rewriting it. Turning "overnight call rate" into "a bank interest rate" makes it impossible to tell which rate is meant.
 - If the boundary with a neighboring concept is the reason the term exists, keep the boundary. Shortening "supplementary budget" to "extra money" blurs it with an increase in the main budget, so use the formal name and add a block.
 
-### Keeping tone
+#### Keeping tone
 
 - Keep the tone of a formal document for adults even when the vocabulary is simple.
 - Do not use casual speech, informal register, exclamations, emoji, or direct address to the reader ("folks", "you guys").
@@ -125,12 +127,12 @@ Step 2 is the explanation block. Keep terms that would change meaning if replace
 - Use metaphors only when they carry the concept's structure accurately. Do not end an explanation on a metaphor. Describe how the thing actually works as well.
 - Do not chop sentences short to make them look easy. Ease comes from words and logic.
 
-### Term density
+#### Term density
 
 - If new explanation blocks pile up in one paragraph until they outweigh the body, rethink the paragraph. First judge whether each term is needed for the text's purpose.
 - Use one term for one concept across the whole text. Do not mix "migration", "move", and "transition" in one text.
 
-## 4. Is it usable?
+### Question 4. Is it usable?
 
 - Can the reader tell what to do after reading? Give deciders the decision you want and its deadline, builders the completion criteria, and integrators the steps and schedule.
 - If the reader has to find material outside the text before acting, put what they need in the text or state exactly where it is.
@@ -140,7 +142,7 @@ Step 2 is the explanation block. Keep terms that would change meaning if replace
 When asked for a diagnosis, write the following.
 
 - One line naming the reader and what they do with the text
-- Findings: which principle above each falls under, location, problem, and rewritten sentence
+- Findings: which question above each falls under, location, problem, and improved sentence
 - Jargon table: term, treatment (removed, plain word, explanation block), and the new wording
 
 ## When applying
@@ -151,7 +153,7 @@ When asked for a diagnosis, write the following.
 
 ## Examples
 
-Fixing text that is too technical:
+Improving text that is too technical:
 
 ```
 Before: For on-prem legacy workloads, a lift-and-shift cloud migration is second-best from a TCO standpoint
@@ -169,7 +171,7 @@ After: The central bank raised its policy rate by 0.50 percentage points at once
 > (repurchase agreement) a sale of bonds with a promise to buy them back after a set period
 ```
 
-Fixing text that is too simplified:
+Improving text that is too simplified:
 
 ```
 Before: Blockchain is basically a diary everyone writes in together! Once you write something, it can never be erased.

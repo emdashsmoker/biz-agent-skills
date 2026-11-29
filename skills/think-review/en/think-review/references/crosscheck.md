@@ -2,13 +2,21 @@
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-Cross-check a document against its criteria, its own other parts, outside facts, and the reader's interpretation to find gaps, inconsistencies, errors, violations, and ambiguous wording. The base check and the other lenses cover whether the thinking in the document holds.
+Cross-check a document against its criteria, its own other parts, outside facts, and the reader's interpretation to find gaps, inconsistencies, errors, violations, and ambiguous wording. The other lenses cover whether the thinking in the document holds.
 
 ## Background
 
 The check items adapt the quality characteristics widely used for requirements documents (complete, consistent, correct, conforming, unambiguous, as in IEEE 830 and ISO/IEC/IEEE 29148) to documents in general.
 
-## 1. Settle the cross-check criteria
+## Principles
+
+- Keep the author's intent. A review looks for risks and improvements. Do not rewrite the document to the reviewer's taste.
+- Use only the criteria and regulations that the user gave or the document states.
+- Do not fill gaps in the source with guesses.
+
+## Diagnosis steps
+
+### 1. Settle the cross-check criteria
 
 Confirm the following before starting the cross-check. If the input does not tell you, ask the user all at once.
 
@@ -17,9 +25,9 @@ Confirm the following before starting the cross-check. If the input does not tel
 - Which requirements are mandatory and which are recommended
 - Who receives the document and what they do with it
 
-If there are no criteria, do not invent any. Ask the user for criteria, or state at the top of the result "No criteria were given, so this is a general quality review".
+If there are no criteria, ask the user for criteria, or state at the top of the result "No criteria were given, so this is a general quality review".
 
-## 2. Check items
+### 2. Check each item
 
 Each item is defined by what it compares against.
 
@@ -32,18 +40,12 @@ Each item is defined by what it compares against.
 | Clarity | The reader's interpretation | Sentences that can be read two ways, commitments with no owner or deadline, terms used without definition |
 
 - Recalculate figures and totals with code where possible.
-- Judge an outside fact as an error only if you confirmed it through material the user provided or a search the user allowed. If you could not confirm it, mark it "needs confirmation".
+- Judge an outside fact as an error only if you confirmed it through material the user provided, a search, and so on. If you could not confirm it, mark it "needs confirmation".
 - Polishing sentences is outside this lens. Flag a sentence under clarity only when its meaning can split.
 
-## 3. Record findings
+## Diagnosis output
 
-For the fields to record, the severity levels, and the output format, apply "Writing the result" in SKILL.md. Put this lens's findings in the same table as the findings from the base check and the other lenses.
+For the fields to record, the severity levels, and the output format, apply "Writing the result" in SKILL.md. Put this lens's findings in the same table as the findings from the other lenses.
 
 - In the Problem column, state what differs from the criteria or the facts.
-- For long documents, cover high-impact findings first. Reduce minor wording fixes to representative cases and the total count.
-
-## Principles
-
-- Keep the author's intent. A review looks for risks and improvements. Do not rewrite the document to the reviewer's taste.
-- Do not invent criteria or regulations.
-- Do not fill gaps in the source with guesses.
+- For long documents, cover high-impact findings first. Reduce wording-level findings to representative cases and the total count.

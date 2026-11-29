@@ -65,7 +65,7 @@ A plan that names a concrete future state beats a list of options. The definitio
 - Experiments built on a hypothesis are allowed as a way to test a definite design.
 - If a decision must wait, state the conditions for waiting and when the decision will be made.
 
-## Thinking steps
+## Diagnosis steps
 
 | Step | What to do | Output |
 |---|---|---|
@@ -99,8 +99,7 @@ When given an idea, plan, or argument and asked for a diagnosis, use this format
 ## When applying
 
 - Write the requested output in its usual format, and use the principles above only in the reasoning that produces the conclusion.
-- Do not put principle names, author names, or the book title in the output.
-- Do not write sentences that rate the output as meeting the principles.
+- Put only the requested content in the output. Keep principle names, author names, the book title, and self-ratings against the principles out of the output.
 
 ## Pre-output check
 
