@@ -129,6 +129,7 @@ Changelog rules
 - Fixed the novelty lens bar to a difference of 10 times or more over the existing option (correction of Korean wording that read as a single-digit difference) (#120)
 - Changed the English edition rules to state what the Korean edition states (affirmative rules in place of "do not" rules in SKILL.md and the ten lenses, stopping rules that name those who carry out the target, and False compromise in place of Fake compromise) (#120)
 - Changed the Korean name of wishful thinking to 희망적 관측 (#120)
+- Changed the output type of a review request that names a way of thinking from Apply to diagnosis (findings in the format of the named lens, and Apply narrowed to writing and revising requests) (#121)
 
 * 개선안과 반영 결과물의 긍정문 위주 작성 규칙을 출력 가드레일에 추가 (회피할 행동을 나열하는 부정문의 목표 추론 부담과 불필요한 복잡성, 도달 가능한 목표를 독자에게 직접 제시하는 긍정문의 효과) (#116)
 * 사고 검증, 문서 검토, 둘 다의 작업 구분을 요청 문장의 범위 지정 여부에 따른 구분으로 변경 (대화로 받은 대상과 문서로 받은 대상에 같은 기본 점검과 렌즈 선택 적용) (#117)
@@ -145,6 +146,7 @@ Changelog rules
 * 새로움 렌즈의 격차 기준을 기존 대안보다 10배 이상 나은 차이로 수정 (한 자릿수 차이로 읽히던 한국어 표기의 정정) (#120)
 * 영어판 규칙을 한국어판과 같은 내용으로 변경 (SKILL.md와 10개 렌즈의 "do not" 규칙을 긍정형 규칙으로 전환, 추적 종료 기준에 원안의 추진 주체 명시, Fake compromise를 False compromise로 변경) (#120)
 * 희망적 사고의 한국어 명칭을 희망적 관측으로 변경 (#120)
+* 사고방식을 지정한 검토 요청의 결과 형태를 반영에서 진단으로 변경 (지정한 렌즈의 결과 형식에 따른 발견 사항 작성, 반영의 적용 대상을 작성 및 수정 요청으로 축소) (#121)
 
 ### think-review-lite
 - Added an output principle that defaults fix directions, rewritten examples and text written with a lens to affirmative sentences (a negative sentence lists actions to avoid, leaves the goal to the reader's guess and grows needlessly complex, and an affirmative sentence gives the reader an attainable goal directly) (#116)
