@@ -18,8 +18,8 @@ Ask these questions about each reader.
 
 - What does this reader do after reading?
 - What do they already know?
-- Without which information can they not do their job?
-- What information do they not need, or must not be promised?
+- What information is essential to doing their job?
+- What information do they not need, and what must not be promised to them?
 
 What goes in depends on what the reader does with the text.
 
@@ -45,7 +45,7 @@ When sending the same facts to several readers, follow these rules.
 
 ### Question 3. Is it understandable?
 
-Use words the reader can read without stopping. The goal is to avoid words the reader does not know unless you explain them. Keep the technical terms you need.
+Use words the reader can read without stopping. The goal is to explain any word the reader does not know. Keep the technical terms you need.
 
 #### Failures on both sides
 
@@ -62,7 +62,7 @@ If the user did not name a reader, judge jargon against this person.
 - Someone who went through school but has forgotten most of the details
 - Someone without undergraduate knowledge of a specific field, industry practice, or in-house abbreviations
 
-The reference reader is a yardstick for vocabulary only. Do not lower the tone because the reader is not an expert. If the user names a reader (for example, semiconductor engineers), adjust the yardstick to that reader's background knowledge.
+The reference reader is a yardstick for vocabulary only. Keep the tone at the level of a formal document even when the reader is not an expert. If the user names a reader (for example, semiconductor engineers), adjust the yardstick to that reader's background knowledge.
 
 #### Test questions
 
@@ -84,7 +84,7 @@ Test question 2 is whether the term must be used. Apply it only to words that te
 
 #### Order of treatment
 
-Treat jargon in this order. Do not move down a step if an earlier step works.
+Treat jargon in this order. Stop at the first step that handles the term.
 
 Step 0 is removal. Delete terms that do not help deliver the purpose and conclusion before trying to replace or explain them.
 
@@ -92,10 +92,10 @@ Step 1 is replacing with plain words.
 
 | Before | After |
 |---|---|
-| leverage | use |
+| migration | move |
 | onboarding | helping new staff settle into the job |
-| governance framework | who decides what, and by which steps |
-| pain point | problem |
+| establish a governance framework | set out who decides what, and by which steps |
+| pain point | inconvenience |
 | create synergies | get a combined effect |
 
 Step 2 is the explanation block. Keep terms that would change meaning if replaced, and put an explanation block right after the item where the term first appears. After that, use the term without explanation.
@@ -105,11 +105,11 @@ Step 2 is the explanation block. Keep terms that would change meaning if replace
 ```
 
 - It applies to terms where precision is part of the meaning, such as legal terms, technical standard names, program names, and academic concepts.
-- Keep the explanation to one line. Do not use other jargon or the term itself inside it. "(post-quantum cryptography) cryptography resistant to quantum attacks" repeats the term. Write something like "(post-quantum cryptography) encryption designed to stay hard to break even for future computers with far greater computing power".
+- Keep the explanation to one line. Write it without other jargon and without the term itself. "(post-quantum cryptography) cryptography resistant to quantum attacks" repeats the term. Write something like "(post-quantum cryptography) encryption designed to stay hard to break even for future computers with far greater computing power".
 - If several terms appear in the same place, put a blank line between their blocks.
-- Do not push explanations into a glossary or footnotes at the end.
+- Place the explanation where the term first appears. Do not use a glossary or footnotes at the end as the place for explanations.
 - Do not explain a term again in the body once it has a block. The body uses the term and the block defines it. A definition given twice breaks the flow of reading.
-- Do not wedge long parenthetical explanations into body sentences.
+- Move long parenthetical explanations inside body sentences into explanation blocks.
 - Spell out an abbreviation in full at its first appearance in the body, and add a block if the full name is itself jargon. Spelling out a full name counts as notation, so it is not a duplicate definition.
 - If the text's purpose is to explain the concept, the explanation in the body is the content itself. In that case, add no block. Either way, define each term once, in one place.
 
@@ -122,15 +122,15 @@ Step 2 is the explanation block. Keep terms that would change meaning if replace
 #### Keeping tone
 
 - Keep the tone of a formal document for adults even when the vocabulary is simple.
-- Do not use casual speech, informal register, exclamations, emoji, or direct address to the reader ("folks", "you guys").
-- Do not use phrases that comment on difficulty, such as "simply put", "in plain terms", or "this may sound hard, but". If the content is easy, no commentary is needed.
-- Use metaphors only when they carry the concept's structure accurately. Do not end an explanation on a metaphor. Describe how the thing actually works as well.
-- Do not chop sentences short to make them look easy. Ease comes from words and logic.
+- Change casual speech, informal register, exclamations, emoji, and direct address to the reader ("folks", "you guys") into the wording of a formal document.
+- Delete phrases that comment on difficulty, such as "simply put", "in plain terms", or "this may sound hard, but". If the content is written plainly, no commentary is needed.
+- Use metaphors only when they carry the concept's structure accurately. Pair every metaphor with an explanation of how the thing actually works.
+- Ease comes from words and logic. Splitting sentences short is no means of making text easy.
 
 #### Term density
 
 - If new explanation blocks pile up in one paragraph until they outweigh the body, rethink the paragraph. First judge whether each term is needed for the text's purpose.
-- Use one term for one concept across the whole text. Do not mix "migration", "move", and "transition" in one text.
+- Use one term for one concept across the whole text. If one text mixes "migration", "move", and "transition", settle on one of them.
 
 ### Question 4. Is it usable?
 
@@ -147,7 +147,7 @@ When asked for a diagnosis, write the following.
 
 ## When applying
 
-- When writing new text, apply the test questions and order of treatment internally. Do not mention in the output that terms were changed, your judgment of the reader's level, or this lens.
+- When writing new text, apply the test questions and order of treatment inside your reasoning. Put only the requested content in the output. Keep out of the output the fact that terms were replaced, your judgment of the reader's level, and this lens.
 - When revising existing text, keep the original facts, figures, sources, and structure, and change the order and vocabulary for the reader. Summarize the changed terms and how you treated them briefly, then deliver the result.
 - When producing versions for different readers, title each version with the reader's name and make each stand alone.
 
@@ -181,20 +181,20 @@ After: Blockchain is a ledger technology in which many participants each keep an
 ## Pre-output check
 
 - Did you identify the reader and what they do?
-- Did you leave out what the reader does not need and what must not be promised?
+- Did you include only what the reader needs and what can be promised?
 - For deciders, are the conclusion and the request at the top?
-- Did you avoid using words the reference reader cannot understand without explanation?
-- Did you avoid using everyday-looking words with field-specific meanings unexplained?
+- Did you explain the words the reference reader cannot understand without explanation?
+- Did you explain everyday-looking words with field-specific meanings?
 - Did you spell out abbreviations in full?
 - Did replacing terms with plain words keep the information needed to tell things apart?
 - Does each explanation block sit right after the term's first appearance, with each definition given once in one place?
 - Did you use one term per concept?
-- Is the text free of casual speech, exclamations, and difficulty commentary?
+- Does the tone stay at the level of a formal document?
 - Can the reader tell what to do after reading?
 
 ## Exceptions
 
 - If the user names an expert reader, adjust the yardstick to that reader's background knowledge.
-- Do not change quoted text, statutory text, or code itself. Apply the lens only to the explanatory text around them.
-- Do not replace proper nouns (organization, product, policy, and standard names). Add an explanation block if the reader needs one.
+- Keep quoted text, statutory text, and code itself as they are, and apply the lens only to the explanatory text around them.
+- Keep proper nouns (organization, product, policy, and standard names) as they are. Add an explanation block if the reader needs one.
 - If the user asks to keep a term, leave it untreated.

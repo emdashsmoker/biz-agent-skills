@@ -15,7 +15,7 @@ This lens follows the logic model's split of results into outputs and outcomes (
 
 Trace the beneficiary all the way.
 
-- Whoever runs or builds the solution is a supply-side intermediary. Do not stop tracing there.
+- Whoever runs or builds the solution is a supply-side intermediary. Keep tracing past the intermediary.
 - The final beneficiary is the person who actually suffers the problem when the solution is absent.
 - Even when an organization or professional is the direct customer (business-to-business or government programs), trace down to the consumer or citizen who finally uses that service, if one exists.
 - For a job training voucher program, trace past the administrator who issues vouchers to the job seeker who must finish training and get hired.
@@ -24,27 +24,27 @@ Trace the beneficiary all the way.
 
 ## Diagnosis steps
 
-Take these steps in order. Each step's answer feeds the next, so do not skip any.
+Take these steps in order. Each step's answer is the input to the next, so take every step.
 
 1. What solution (policy, technology, service, program, system) does the text deal with?
 2. Who does the solution's output finally reach? Trace past the operator to the end beneficiary and name them concretely (patients, consumers, citizens, students, depositors, and so on).
-3. What concrete situation does that person face without the solution? Describe how events unfold, and avoid bare declarations such as "X has a problem".
+3. What concrete situation does that person face without the solution? Describe how events actually unfold in place of a bare declaration such as "X has a problem".
 4. How exactly does that person's situation change once the solution works? Write the change they feel before the technology's internal structure.
 5. Build the structure of the text on the answer to step 3 as the problem definition and the answer to step 4 as the solution.
 
 ## Rules
 
-The rules below detect supplier-perspective patterns and replace them with demand-perspective patterns. In a diagnosis, locate the violations. When applying, rewrite them directly.
+Use the rules below to find supplier-perspective patterns and turn them into demand-perspective patterns. In a diagnosis, locate the violations. When applying, write the improved version directly.
 
 ### Rule 1. The subject of the sentence
 
 - Pattern to detect: sentences whose subject is the planner ("our agency", "the government", "this program", "the task force") or the technology itself ("this technology", "the system", "our algorithm")
 - Direction: make the final beneficiary the subject.
-- In every part of the output (section titles, sentence subjects, table cells), avoid generic labels that could mean anyone. These include "beneficiary", "practitioner", "end user", "decision maker", "stakeholder", "field staff", "user", and variants with a modifier added such as "information user" or "service user". "Beneficiary" and "practitioner" are analysis terms used inside this lens only.
-- Use the concrete name that fits the context (patients, job seekers, bank customers, small business owners, depositors, consumers, citizens).
+- In every part of the output (section titles, sentence subjects, table cells), use the concrete name that fits the situation (patients, job seekers, bank customers, small business owners, depositors, consumers, citizens, and so on).
+- Replace generic labels that could mean anyone with concrete names. Generic labels include "beneficiary", "practitioner", "end user", "decision maker", "stakeholder", "field staff", "user", and variants with only a modifier added, such as "information user" or "service user". "Beneficiary" and "practitioner" are analysis terms used inside this lens only.
 - Job titles such as "analyst", "developer", "researcher", or "engineer" do not name the final beneficiary when those people operate the solution. Trace to whoever finally uses their work.
-- Apply the same rule to section titles. Do not use titles such as "Problems beneficiaries face", "Impact on information users", or "How the inference works". Use titles that show a concrete person or a felt change, such as "Delayed diagnosis for patients" or "Catching risky drug combinations early".
-- Do not repeat the same beneficiary as the subject. Name the subject only at the start of a section, where the beneficiary changes, and where the sentence becomes unclear without it. Do not reintroduce the subject each time with a clause such as "those who face the problem" or "people who need support".
+- Apply the same rule to section titles. Change titles such as "Problems beneficiaries face", "Impact on information users", or "How the inference works" into titles that show a concrete person or a felt change, such as "Delayed diagnosis for patients" or "Catching risky drug combinations early".
+- Name the subject only at the start of a section, where the beneficiary changes, and in sentences that become unclear without it. In sentences that reintroduce the subject each time with a clause such as "those who face the problem" or "people who need support", drop the subject.
 - Exception: text that must explain a technology's internal mechanism precisely (academic-level mechanism descriptions) keeps the technology as the subject. Even then, open the paragraph with the context the beneficiary experiences.
 
 ### Rule 2. Where the problem definition starts
@@ -75,7 +75,7 @@ The same topic calls for different levels of expertise depending on who the bene
 
 - If the user named a reader, treat that reader as the beneficiary. If not, infer the beneficiary as whoever the output finally reaches.
 - Use concepts the beneficiary likely knows without explanation. Introduce unfamiliar concepts naturally inside the problem the beneficiary faces.
-- Keep the content whole when you match the level. Keep the mechanism, constraints, and institutional context, and order them so the reader enters through their own problem. The less expert the beneficiary, the larger the share of "why it is needed" and the smaller the share of "how it works".
+- Keep the amount of content when you adjust the level. Keep the mechanism, constraints, and institutional context as they are, and order them to start from the beneficiary's problem. The less expert the beneficiary, the larger the share of "why it is needed" and the smaller the share of "how it works".
 
 Here is the same policy written for different readers.
 
@@ -93,7 +93,7 @@ When asked for a diagnosis, write the following.
 
 ## When applying
 
-When writing new text, take diagnosis steps 1 through 5 and apply rules 1 through 5. When revising existing text, use steps 1 through 4 to re-identify the beneficiary and problem the original assumes, then use rules 1 through 5 to find and replace supplier-perspective patterns. Deliver only the result, with no note that it was converted.
+When writing new text, take diagnosis steps 1 through 5 and apply rules 1 through 5. When revising existing text, use steps 1 through 4 to re-identify the beneficiary and problem the original assumes, then use rules 1 through 5 to find and replace supplier-perspective patterns. Put only the requested content in the output.
 
 ## Example
 

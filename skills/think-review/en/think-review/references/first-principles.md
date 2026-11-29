@@ -34,7 +34,7 @@ Question every part you broke out. This covers the user's words, your own knowle
 
 - Is each part confirmed by a fact or an observation?
 - Are the definitions, criteria, and scope set at the base unit?
-- Does the same conclusion remain when the names of authorities, common beliefs, and frameworks, likeness to leading cases and models, and so on are taken away?
+- Does the same conclusion remain when authority, common belief, framework names, likeness to leading cases and models, and so on are taken away?
 
 Mark any part whose evidence you could not confirm as an assumption.
 
@@ -55,7 +55,7 @@ Check whether the problem the target solves matches the real purpose behind the 
 ### 5. Trace to the root point
 
 - For each confirmed problem, ask "why" until you reach the root point.
-- Stop tracing when asking "why" again yields no new facts, or when the answer moves into an area the target cannot control.
+- Stop tracing when asking "why" again yields no new facts, or when the answer moves into an area outside the control of those who carry out the target.
 - Merge problems that come from the same root point into one finding.
 
 ### 6. Derive the direction for improvement

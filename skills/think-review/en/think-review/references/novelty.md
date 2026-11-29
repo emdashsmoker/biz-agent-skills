@@ -2,7 +2,7 @@
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-Check whether a conclusion restates conventional wisdom, copies an existing option, lists factors with equal weight, or puts off the decision. Use it in the reasoning behind analysis, planning, writing, design, and decisions, beyond business planning.
+Check whether a conclusion restates conventional wisdom, copies an existing option, lists factors with equal weight, or puts off the decision. Apply it to the reasoning in business planning, analysis, writing, design, decisions, and so on.
 
 ## Background
 
@@ -18,11 +18,11 @@ Agreement by the majority is no proof of truth. Restating an agreed conclusion c
 |---|---|---|
 | Which part of this conclusion would most people disagree with? | Adopting conventional wisdom as the conclusion without evidence | Demote the conventional view to a hypothesis, then check its evidence |
 | If the conclusion matches conventional wisdom, what is that wisdom's evidence? | Using majority opinion as proof | Remove the majority opinion and keep only factual evidence |
-| What supports the assumption that this field has been fully explored? | Ending the search on the assumption that nothing is left to find | Look for evidence where most people do not look |
+| What supports the assumption that this field has been fully explored? | Ending the search on the assumption that nothing is left to find | Look for evidence in what most people overlook |
 
-- The places most people do not look are unasked questions, facts people avoid saying, and neglected problems.
+- What most people overlook includes unasked questions, facts people find hard to say, neglected problems, and so on.
 - Attach stronger evidence than the conventional view has to any conclusion that departs from it.
-- Do not treat picking the opposite of conventional wisdom as a goal in itself.
+- Choose a conclusion that departs from conventional wisdom by its evidence. The opposite of conventional wisdom is no goal in itself.
 
 ### 2. Vertical progress
 
@@ -35,7 +35,7 @@ Copying an option that works is horizontal progress. Producing a new conclusion 
 | Is there a reason to pick this conclusion when the existing option is available? | Same structure, new name | If the difference is small, label it a copy and give the reason for copying |
 
 - Copying is allowed. The lens asks you to label whether something is a copy or a creation.
-- The book cites a difference of about an order of magnitude (10 times better) over the existing option. If the difference cannot be measured, use whether it can replace the existing option as the qualitative test.
+- The book sets a difference of 10 times or more over the existing option as the bar. If the difference cannot be measured in numbers, use whether it can replace the existing option as the qualitative test.
 
 ### 3. Power law focus
 
@@ -48,7 +48,7 @@ A few variables decide most of the result. Giving factors equal weight distorts 
 | Is the scope narrowed to the smallest unit you can dominate? | Scattering small improvements over a wide area | Narrow the scope, then state the path for expansion |
 
 - Give quantitative or qualitative evidence for the choice of the dominant variable.
-- If several variables really carry equal weight, describing them evenly is fine.
+- If several variables really carry equal weight, describe them with equal weight.
 
 ### 4. Definite design
 
@@ -98,7 +98,7 @@ When given an idea, plan, or argument and asked for a diagnosis, use this format
 
 ## When applying
 
-- Write the requested output in its usual format, and use the principles above only in the reasoning that produces the conclusion.
+- Write the requested output in the requested format, and use the principles above only in the reasoning that produces the conclusion.
 - Put only the requested content in the output. Keep principle names, author names, the book title, and self-ratings against the principles out of the output.
 
 ## Pre-output check
@@ -108,7 +108,7 @@ When given an idea, plan, or argument and asked for a diagnosis, use this format
 - Is the best existing option named?
 - Does the creation or copy label match the size of the gap?
 - Is the single dominant variable in the first sentence?
-- Did you avoid giving factors equal weight?
+- Are the factors weighted to match their real weights?
 - Are definitions, scope, and criteria fixed up front?
 - Does the conclusion say who achieves what, and when?
 - Does the conclusion include reasons for its timing, its durability, and its delivery path?

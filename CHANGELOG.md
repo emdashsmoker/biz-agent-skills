@@ -126,6 +126,9 @@ Changelog rules
 - Changed the findings column from a fix to an improvement (overall line stating whether the conclusion holds on its current evidence and the first point to improve) (#119)
 - Removed the rules that limited web search to a user request (#119)
 - Added an output principle that counterexamples, paradoxes and opposing logic are not tacked onto claims and reasoning as a needless list (#119)
+- Fixed the novelty lens bar to a difference of 10 times or more over the existing option (correction of Korean wording that read as a single-digit difference) (#120)
+- Changed the English edition rules to state what the Korean edition states (affirmative rules in place of "do not" rules in SKILL.md and the ten lenses, stopping rules that name those who carry out the target, and False compromise in place of Fake compromise) (#120)
+- Changed the Korean name of wishful thinking to 희망적 관측 (#120)
 
 * 개선안과 반영 결과물의 긍정문 위주 작성 규칙을 출력 가드레일에 추가 (회피할 행동을 나열하는 부정문의 목표 추론 부담과 불필요한 복잡성, 도달 가능한 목표를 독자에게 직접 제시하는 긍정문의 효과) (#116)
 * 사고 검증, 문서 검토, 둘 다의 작업 구분을 요청 문장의 범위 지정 여부에 따른 구분으로 변경 (대화로 받은 대상과 문서로 받은 대상에 같은 기본 점검과 렌즈 선택 적용) (#117)
@@ -139,6 +142,9 @@ Changelog rules
 * 발견 사항 표의 수정안 열을 개선안 열로 변경 (총평은 현재 근거에 따른 결론의 성립 여부와 가장 먼저 보완할 지점을 서술) (#119)
 * 웹 검색을 사용자 요청 시로 제한하는 규칙 삭제 (#119)
 * 반례, 역설, 반대 논리를 주장과 논리에 불필요하게 덧붙여 나열하지 않는 출력 원칙 추가 (#119)
+* 새로움 렌즈의 격차 기준을 기존 대안보다 10배 이상 나은 차이로 수정 (한 자릿수 차이로 읽히던 한국어 표기의 정정) (#120)
+* 영어판 규칙을 한국어판과 같은 내용으로 변경 (SKILL.md와 10개 렌즈의 "do not" 규칙을 긍정형 규칙으로 전환, 추적 종료 기준에 원안의 추진 주체 명시, Fake compromise를 False compromise로 변경) (#120)
+* 희망적 사고의 한국어 명칭을 희망적 관측으로 변경 (#120)
 
 ### think-review-lite
 - Added an output principle that defaults fix directions, rewritten examples and text written with a lens to affirmative sentences (a negative sentence lists actions to avoid, leaves the goal to the reader's guess and grows needlessly complex, and an affirmative sentence gives the reader an attainable goal directly) (#116)
@@ -148,6 +154,9 @@ Changelog rules
 - Changed the first-principles base check to the First principles lens under the reasoning lenses (picked by signal like the other lenses, applied to a plan and to an idea, design, structure, vision or goal) (#119)
 - Changed the severity labels and the plan lens classification to high, medium, low (severity from critical, major, minor, and the plan lens classification from met, partly met, not met to work needed) (#119)
 - Changed the fix direction column to a direction for improvement (#119)
+- Changed the fallacy and bias names to those of the think-review argument lens (groups matched to its sections, a separate circular reasoning row, and 희망적 관측 for wishful thinking in the Korean edition) (#120)
+- Changed the English edition rules to state what the Korean edition states (affirmative rules in place of "do not" rules) (#120)
+- Fixed the English description length to 1018 characters to pass the 1024-character limit of skill validation (#120)
 
 * 수정 방향, 수정 예시, 관점을 적용한 결과물의 긍정문 위주 작성 규칙을 출력 원칙에 추가 (회피할 행동을 나열하는 부정문의 목표 추론 부담과 불필요한 복잡성, 도달 가능한 목표를 독자에게 직접 제시하는 긍정문의 효과) (#116)
 * 사고 검증, 문서 검토, 통합 점검의 요청 구분을 범위를 정하지 않은 요청과 범위를 정한 요청의 구분으로 변경 (내용 관점, 추론 관점, 문서 관점에 같은 선택 규칙 적용) (#117)
@@ -156,6 +165,9 @@ Changelog rules
 * 제1원칙 기본 점검을 추론 관점의 제1원칙 관점으로 변경 (다른 관점과 같이 적용 신호로 선택, 기획과 아이디어, 설계, 구조, 비전, 목표에 적용) (#119)
 * 심각도 표기와 기획 관점의 분류 표기를 상, 중, 하로 변경 (심각도는 치명, 주요, 경미에서 변경, 기획 관점의 분류는 충족, 부분 충족, 미충족에서 보완 필요도로 변경) (#119)
 * 보완 사항 표의 수정 방향 열을 개선 방향 열로 변경 (#119)
+* 오류와 편향 명칭을 think-review 논증 렌즈의 명칭으로 변경 (논증 렌즈의 절 구성에 맞춘 구분, 순환 논증 행 분리, 한국어판의 희망적 관측 명칭 포함) (#120)
+* 영어판 규칙을 한국어판과 같은 내용으로 변경 ("do not" 규칙을 긍정형 규칙으로 전환) (#120)
+* 영어판 description의 길이를 1018자로 수정 (스킬 검증의 1024자 상한 충족) (#120)
 
 ## 2026-11-28
 

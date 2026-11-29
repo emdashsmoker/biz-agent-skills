@@ -19,16 +19,16 @@ The principles come from these sources and are rewritten as thinking rules.
 |---|---|---|
 | Mutual exclusion | Categories do not overlap | If one case fits two categories at once, redesign the classification criterion |
 | Collective exhaustion | The categories together cover the whole subject | If a case fits no category, the classification is incomplete |
-| Single criterion | One classification uses one criterion | Do not mix categories based on different criteria in one classification |
+| Single criterion | One classification uses one criterion | Put only items with the same criterion in one classification |
 | Is-a relation | A subtype inherits every property of its supertype | Place things as super and sub only if "Is X a kind of Y?" holds |
-| Part-of relation | A part makes up a whole without being a kind of it | Do not mix "is it a kind of" with "is it a part of" |
+| Part-of relation | A part makes up a whole without being a kind of it | Distinguish "is it a kind of" from "is it a part of" |
 | Declared disjointness | Types that cannot co-occur are stated | Find category pairs that cannot both hold, and check for crossover |
-| Open world assumption | An unstated fact is treated as unknown | Do not use missing information as evidence for a negative |
+| Open world assumption | An unstated fact is treated as unknown | Classify a fact with no information as unconfirmed |
 | Condition for closed world | Apply the closed world only to fully enumerated sets | Assert "none" only within a range surveyed completely |
-| Minimal encoding bias | Do not trim reality to fit a tool | Do not bend a classification to fit an analysis method or output format |
+| Minimal encoding bias | Do not trim reality to fit a tool | Set the classification by the structure of reality, and fit the analysis method and output format to the classification |
 | Connected graph | Every element links to at least one other | If an item is isolated, find its relation or recheck where it belongs |
 | Used vocabulary | Every defined concept is used at least once | Remove any category with no cases |
-| Non-circular definition | A definition does not contain the thing defined | Do not reuse the defined word in its definition |
+| Non-circular definition | A definition does not contain the thing defined | Write a definition without the defined word |
 | Cumulative connection | New elements link to existing ones when extending | When adding an item, state its relation to existing items |
 | Competency questions | Collect the questions a structure must answer before building it | Before classifying, confirm what judgment the classification will support |
 
@@ -36,7 +36,7 @@ The principles come from these sources and are rewritten as thinking rules.
 
 ### Questions before classifying
 
-Answer these before you start.
+Answer the questions below before you start classifying.
 
 - What judgment is this classification meant to support?
 - What is the range of things being classified?
@@ -145,13 +145,13 @@ Answer these before you start.
 - State the relation of a new item to existing ones (super, sub, sibling, dependency, sequence).
 - Check whether adding it changes the range or boundaries of existing items.
 - If a new item makes existing items overlap, redesign the criterion.
-- Violation: adding "urgent tasks" to a task list split into "short term, medium term, long term" with no link. It is unclear whether "urgent" belongs to the time criterion or the priority criterion.
+- Violation: adding "urgent tasks" to a task list split into "short term, medium term, long term" with no criterion stated. It is unclear whether "urgent" belongs to the time criterion or the priority criterion.
 - Correct: state that "urgent" is a priority attribute, and either keep it as a separate dimension from the time classification or attach a priority attribute to existing tasks.
 
 ## Relation rules
 
 - Direction: "A affects B" and "B affects A" are different relations. If both hold, give evidence for each direction.
-- Type: name the kind of relation. Causation (A happens, so B happens, so check time order and mechanism), correlation (A and B vary together, so do not assert causation), dependency (B cannot exist without A, so check the direction), association (they are related, so state how). Do not lump relations together as "related".
+- Type: name the kind of relation. Causation (A happens, so B happens; check time order and mechanism), correlation (A and B vary together; check causation separately), dependency (B cannot exist without A; check the direction), association (they are related; state the nature of the relation concretely). Rewrite a statement that things are "related" so that it names the kind of relation.
 - Cardinality: check one-to-one, one-to-many, and many-to-many, and whether the relation is required or optional. Look for counterexamples to confirm it matches reality.
 
 ## Diagnosis output
@@ -200,12 +200,12 @@ The criterion is unified as "where the problem arises", and seven items are grou
 - Is each super-sub relation marked as is-a or part-of?
 - In is-a relations, does the supertype's property hold in the subtype?
 - Is the hierarchy free of cycles?
-- Did you avoid using missing information as evidence for a negative?
-- Did you avoid bending the classification to fit a tool or format?
+- Is each fact with no information classified as unconfirmed?
+- Does the classification follow the structure of reality, with the tool and output format fitted to it?
 - Are there no isolated items or empty categories?
 - Are the direction and type of each relation stated?
 - Is "other" smaller than the main categories?
-- Does each definition avoid reusing the defined word?
+- Is each definition written without the defined word?
 - Is each new item linked to existing items?
 
 ## Exceptions
@@ -213,4 +213,4 @@ The criterion is unified as "where the problem arises", and seven items are grou
 - If the user sets a classification criterion, use it first. Point out any structural flaws you see.
 - The classification structure of code is in scope. Check function boundaries, conditional branches, exception handling, enums, and class inheritance.
 - The recommended category count and hierarchy depth exist for document readers. In code, follow the category count and depth set by the domain specification.
-- Treat requests for rankings or simple lists as different from classification, and do not force this lens on them.
+- Treat requests for rankings or simple lists as distinct from classification, and leave them out of this lens.
