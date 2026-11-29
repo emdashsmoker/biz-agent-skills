@@ -34,7 +34,7 @@ Question every part you broke out. This covers the user's words, your own knowle
 
 - Is each part confirmed by a fact or an observation?
 - Are the definitions, criteria, and scope set at the base unit?
-- Does the same conclusion remain when the names of authorities, common beliefs, and frameworks are taken away?
+- Does the same conclusion remain when the names of authorities, common beliefs, and frameworks, likeness to existing cases, and so on are taken away?
 
 Mark any part whose evidence you could not confirm as an assumption.
 
