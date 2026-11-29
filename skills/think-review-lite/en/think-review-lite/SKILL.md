@@ -78,7 +78,7 @@ If the user names a lens, a method, or a scope, apply only the matching lens. If
 
 ### No Named Lens
 
-Finish the base check first. Then, among the lenses whose signals the target shows, add those whose question the base check cannot settle on its own. Apply the same rule to content, reasoning, and document lenses. Add at most three lenses at a time, starting with the lens most likely to change the overall verdict.
+Finish the base check first. Then, among the lenses whose signals the target shows, add those whose question the base check cannot settle on its own. Apply the same rule to content, reasoning, and document lenses. When several lenses qualify, start with the lens most likely to change the overall verdict.
 
 | Group | Lens | Signal |
 |---|---|---|
