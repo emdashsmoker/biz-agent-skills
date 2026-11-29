@@ -1,6 +1,6 @@
 ---
 name: think-review
-description: "Checks thinking and the documents that carry it from first principles. Runs a base check that questions definitions, criteria, scope, and premises down to their smallest units, then adds one specialized lens at a time only when needed. Thinking in chat and thinking in a document get the same steps: holes in the plan, argument, or decision first, then gaps, inconsistencies, errors, and compliance by the cross-check lens. Use this skill when the user says 'review this', 'poke holes', 'first principles', 'root cause', '5 whys', 'Heilmeier', 'zero to one', 'user perspective', 'check the logic', 'MECE', 'give me a clear conclusion', 'plain language', 'document review', or 'think-review', or shares a plan or document and asks whether it holds up. Lens files: references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md. Read lens files only when needed, one at a time."
+description: "Checks thinking and the documents that carry it from first principles. Runs a base check that questions definitions, criteria, scope, and premises down to their smallest units, then reads the specialized lenses that match what the target contains. Thinking in chat and thinking in a document get the same steps: holes in the plan, argument, or decision first, then gaps, inconsistencies, errors, and compliance by the cross-check lens. Use this skill when the user says 'review this', 'poke holes', 'first principles', 'root cause', '5 whys', 'Heilmeier', 'zero to one', 'user perspective', 'check the logic', 'MECE', 'give me a clear conclusion', 'plain language', 'document review', or 'think-review', or shares a plan or document and asks whether it holds up. Lens files: references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md. Read lens files after the base check, one after another."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,7 +8,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-Check thinking and the documents that carry it from first principles. The base check alone exposes most weak points. Add a specialized lens only when a spot needs deeper digging, and add lenses one at a time.
+Check thinking and the documents that carry it from first principles. The base check examines premises, definitions, criteria, and scope. Then the specialized lenses that match what the target contains dig deeper.
 
 ## Terms
 
@@ -21,14 +21,16 @@ Inside this skill, each word below has one meaning only.
 
 ## Deciding the task
 
-Decide the scope of the check and the output type first. If you cannot tell, ask the user once.
+Decide the scope of the check, the output type, and the lenses to read first. If you cannot tell, ask the user once.
 
 Take the scope from the wording of the request. Apply the same standard to a target given in chat and a target given as a document. A document is a form that carries thinking, so when you receive a document, check the thinking in it first.
 
 | Request | Examples | What to do |
 |---|---|---|
-| Scope left open | "review this", "review this document", "poke holes", "does this hold up" | Run the base check, then add the lenses whose signals show |
+| Scope left open | "review this", "review this document", "poke holes", "does this hold up" | Run the base check, then apply the lenses that match the target's central content |
 | Scope set by the user | "only check what is missing", "only check the logic", "only cross-check the numbers" | Apply only the lenses that match the requested scope |
+
+Pick the lenses to read from the table under Adding lenses. A signal in that table is something the target contains. You can see it before any checking, so pick the lenses regardless of what the base check finds.
 
 The output types are as follows.
 
@@ -53,28 +55,28 @@ Do not fill gaps in the target with guesses. Mark anything you cannot confirm as
 
 ## Adding lenses
 
-Read a lens when the base check shows one of the signals below, or when the user names a way of thinking or a scope. Apply the signals the same way to a target given in chat and a target given as a document.
+After the base check, read the lenses you picked while deciding the task. When the user names a way of thinking or a scope, read the named lens. Apply the signals the same way to a target given in chat and a target given as a document.
 
-| Lens file | Question it answers | Signals | Names users may use |
+| Lens file | Question it answers | When the target contains | Names users may use |
 |---|---|---|---|
-| `references/cause.md` | Why does the problem happen | Fixes that treat only symptoms, causes that end with blaming a person | 5 whys, root cause |
-| `references/beneficiary.md` | Whose situation changes, and how | The subject is an organization or a technology, results are measured by activity counts | user perspective, demand side |
-| `references/plan.md` | Does the plan answer every question it must | A missing goal, risk, cost, duration, or checkpoint | Heilmeier |
-| `references/novelty.md` | What is new compared with existing options, and where does it focus | Copying a leading case, listing factors with equal weight, putting off the decision | zero to one |
-| `references/argument.md` | Does the conclusion follow from the evidence | Conclusions without evidence, logical fallacies, cognitive biases | logic check |
-| `references/structure.md` | Are things split and grouped correctly | Lists that mix criteria, overlaps, gaps, confusion between levels | MECE, classification check |
-| `references/verdict.md` | Does the conclusion match the weight of evidence | Analyses that end with "both sides have a point", excessive disclaimers | give me a conclusion, no fence-sitting |
-| `references/reader.md` | Does the reader get what they need in words they know | Unclear reader, jargon, unclear request | reader perspective, plain language |
-| `references/crosscheck.md` | Does the document agree with its criteria, with its own other parts, and with outside facts | A template or requirements to follow, figures or names that differ between parts, facts and statistics without a source | what is missing, requirements check, cross-check the numbers, fact check |
+| `references/cause.md` | Why does the problem happen | An explanation of why a problem, incident, failure, or worsening indicator happened, or a fix for it | 5 whys, root cause |
+| `references/beneficiary.md` | Whose situation changes, and how | A claim that a policy, service, or technology gives value to someone | user perspective, demand side |
+| `references/plan.md` | Does the plan answer every question it must | A proposal to start a project, program, policy, or initiative | Heilmeier |
+| `references/novelty.md` | What is new compared with existing options, and where does it focus | A claim of newness or competitive advantage, a choice of strategic direction | zero to one |
+| `references/argument.md` | Does the conclusion follow from the evidence | A claim backed by evidence, a causal claim | logic check |
+| `references/structure.md` | Are things split and grouped correctly | Items split or grouped, an outline, a structure chart, a definition of a term | MECE, classification check |
+| `references/verdict.md` | Does the conclusion match the weight of evidence | A comparison of options or positions, an answer to a question that calls for a judgment | give me a conclusion, no fence-sitting |
+| `references/reader.md` | Does the reader get what they need in words they know | Text that someone other than the writer will read, jargon | reader perspective, plain language |
+| `references/crosscheck.md` | Does the document agree with its criteria, with its own other parts, and with outside facts | A template or requirements to follow, figures or names that appear in several places, cited facts and statistics | what is missing, requirements check, cross-check the numbers, fact check |
 
 Use lenses by these rules.
 
-- Read one lens at a time. When several frameworks enter at once, their criteria blend and the judgment blurs.
-- Wrap up one lens's findings before reading the next. Do not carry the previous lens's criteria into the next one.
+- Apply the signals to the target's central content. The central content is the conclusion the target wants the reader to accept and what supports that conclusion.
+- Read lenses one after another. Wrapping up one lens's findings before reading the next keeps their criteria apart.
 - If the environment allows it and the user agrees, running each lens in a separate unit (a subagent, a new session, and so on) keeps them apart best.
-- When several lenses show signals, read first the lens most likely to change the overall result.
+- When several lenses match, read first the lens most likely to change the overall result.
 - If the user names a way of thinking or a scope, apply only that lens. In that case, shrink the base check to confirming definitions, criteria, and scope.
-- If the base check is enough, use no lens.
+- When the target contains nothing listed in the table, finish with the base check.
 
 ## Writing the result
 

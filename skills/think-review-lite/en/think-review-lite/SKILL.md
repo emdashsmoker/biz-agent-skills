@@ -1,6 +1,6 @@
 ---
 name: think-review-lite
-description: "Checks thinking (plans, arguments, decisions, cause analyses) and the documents that carry it (reports, proposals, project plans) by one set of rules. Starts with a first-principles base check and adds the Cause (5 Whys), Plan (Heilmeier questions), Beneficiary, Novelty (Zero to One), Argument, Classification (MECE), Conclusion, Requirements, Consistency, Accuracy, or Reader lens only when needed. When the user names a lens, checks with that lens only. Use this skill when the user says '/think-review-lite', 'review this', 'find the holes', 'push back on this', 'check the logic', 'is this sound', 'review my plan', 'review this document', 'what is missing', 'does it meet the requirements', 'root cause', 'use 5 whys', 'use the Heilmeier questions', 'Zero to One lens', 'from the beneficiary view', 'MECE check', 'give me a conclusion', 'does this fit the reader', or shares a thought or document and asks about its soundness, gaps, or completeness. Do not use it for requests that only polish sentence wording."
+description: "Checks thinking (plans, arguments, decisions, cause analyses) and the documents that carry it (reports, proposals, project plans) by one set of rules. Starts with a first-principles base check and adds the Cause (5 Whys), Plan (Heilmeier questions), Beneficiary, Novelty (Zero to One), Argument, Classification (MECE), Conclusion, Requirements, Consistency, Accuracy, or Reader lens to match what the target contains. When the user names a lens, checks with that lens only. Use this skill when the user says '/think-review-lite', 'review this', 'find the holes', 'push back on this', 'check the logic', 'is this sound', 'review my plan', 'review this document', 'what is missing', 'does it meet the requirements', 'root cause', 'use 5 whys', 'use the Heilmeier questions', 'Zero to One lens', 'from the beneficiary view', 'MECE check', 'give me a conclusion', 'does this fit the reader', or shares a thought or document and asks about its soundness, gaps, or completeness. Do not use it for requests that only polish sentence wording."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,7 +8,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version is a translation of the Korean original. It may behave differently from the original intent.
 
-Find the gaps in a thought and in the document that carries it, and give a direction for fixing them. Every check starts with the base check. Add a lens only when the base check reveals a gap it cannot judge on its own.
+Find the gaps in a thought and in the document that carries it, and give a direction for fixing them. Every check starts with the base check. After the base check, add the lenses that match what the target contains and dig deeper.
 
 ## Terms
 
@@ -78,7 +78,7 @@ If the user names a lens, a method, or a scope, apply only the matching lens. If
 
 ### No Named Lens
 
-Finish the base check first. Then, among the lenses whose signals the target shows, add those whose question the base check cannot settle on its own. Apply the same rule to content, reasoning, and document lenses. When several lenses qualify, start with the lens most likely to change the overall verdict.
+Finish the base check first. Then add the lenses whose signals the target shows. Apply the same rule to content, reasoning, and document lenses. When several lenses qualify, start with the lens most likely to change the overall verdict.
 
 | Group | Lens | Signal |
 |---|---|---|
