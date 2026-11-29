@@ -140,7 +140,7 @@ Step 2 is the explanation block. Keep terms that would change meaning if replace
 When asked for a diagnosis, write the following.
 
 - One line naming the reader and what they do with the text
-- Findings: which principle above each falls under, location, problem, and rewritten sentence
+- Findings: which principle above each falls under, location, problem, and improved sentence
 - Jargon table: term, treatment (removed, plain word, explanation block), and the new wording
 
 ## When applying
@@ -151,7 +151,7 @@ When asked for a diagnosis, write the following.
 
 ## Examples
 
-Fixing text that is too technical:
+Improving text that is too technical:
 
 ```
 Before: For on-prem legacy workloads, a lift-and-shift cloud migration is second-best from a TCO standpoint
@@ -169,7 +169,7 @@ After: The central bank raised its policy rate by 0.50 percentage points at once
 > (repurchase agreement) a sale of bonds with a promise to buy them back after a set period
 ```
 
-Fixing text that is too simplified:
+Improving text that is too simplified:
 
 ```
 Before: Blockchain is basically a diary everyone writes in together! Once you write something, it can never be erased.

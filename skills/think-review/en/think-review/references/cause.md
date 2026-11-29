@@ -101,4 +101,3 @@ The fix direction is a process that logs cross-team confirmation requests in one
 ## Exceptions
 
 - If the user did not ask for analysis, diagnosis, or cause finding, do not produce a cause chain table or diagnosis sections on your own.
-- Search the web only when the user asks for it.

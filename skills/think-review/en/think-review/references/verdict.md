@@ -168,7 +168,7 @@ Fence-sitting original:
 
 Flaw: equal length for both sides, and "choose based on the organization's situation" replaces the conclusion.
 
-Revised:
+Improved:
 
 ```
 - For new systems at small companies with few in-house IT staff, cloud fits
@@ -191,7 +191,7 @@ Fence-sitting original:
 
 Flaw: a fake compromise replaces the conclusion, and the premise that "autonomy and accountability conflict" goes unchecked.
 
-Direction for revision: examine where the conflict comes from. Determine whether it stems from autonomy itself or from a management style built on prior approval. If it comes from the management style, shifting to evaluation after the fact can deliver both values, and that becomes the conclusion. Back each point with real data (surveys, comparative studies). Drop any point that lacks data.
+Direction for improvement: examine where the conflict comes from. Determine whether it stems from autonomy itself or from a management style built on prior approval. If it comes from the management style, shifting to evaluation after the fact can deliver both values, and that becomes the conclusion. Back each point with real data (surveys, comparative studies). Drop any point that lacks data.
 
 ### When suspending the conclusion is allowed
 

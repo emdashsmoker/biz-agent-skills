@@ -32,7 +32,7 @@ Each item is defined by what it compares against.
 | Clarity | The reader's interpretation | Sentences that can be read two ways, commitments with no owner or deadline, terms used without definition |
 
 - Recalculate figures and totals with code where possible.
-- Judge an outside fact as an error only if you confirmed it through material the user provided or a search the user allowed. If you could not confirm it, mark it "needs confirmation".
+- Judge an outside fact as an error only if you confirmed it through material the user provided, a search, and so on. If you could not confirm it, mark it "needs confirmation".
 - Polishing sentences is outside this lens. Flag a sentence under clarity only when its meaning can split.
 
 ## 3. Record findings

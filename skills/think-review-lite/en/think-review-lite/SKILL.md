@@ -163,7 +163,7 @@ This lens turns first principles thinking into check questions for plans. It app
 - Accept common sense, authority, famous frameworks, trends, marketing terms, and so on as evidence after checking separately the facts and evidence they point to.
 - Write down what must be true for the conclusion to stand. Any of those conditions that is unconfirmed is a hidden assumption.
 - Confirm that the problem the target tries to solve matches the real purpose behind the request.
-- Trace the problem to its root point before proposing a fix. The root point is the point where a change stops the same problem from coming back.
+- Trace the problem to its root point before proposing an improvement. The root point is the point where a change stops the same problem from coming back.
 
 ### Argument
 

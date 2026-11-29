@@ -88,7 +88,7 @@ Here is the same policy written for different readers.
 When asked for a diagnosis, write the following.
 
 - Beneficiary trace: the solution, the intermediate operator, and the final beneficiary, one line each
-- Violations: a table with the rule number, location, original text, and rewritten sentence
+- Violations: a table with the rule number, location, original text, and improved sentence
 - The single largest perspective gap: one or two sentences on which loss to the beneficiary the supplier perspective hides
 
 ## When applying
@@ -104,7 +104,7 @@ Original, supplier perspective:
 - Results: target achievement rate, budget execution rate, number of firms supported
 ```
 
-Revised, demand perspective:
+Improved, demand perspective:
 
 ```
 - Many small manufacturers outside major cities manage production by hand and struggle with late deliveries and defect control

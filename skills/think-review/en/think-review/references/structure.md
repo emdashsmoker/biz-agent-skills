@@ -176,7 +176,7 @@ Violation:
 
 Flaw: seven items at one level with mixed criteria. Budget is a resource criterion, silos an organizational one, aging systems a technical one. The count also exceeds five.
 
-Revised:
+Improved:
 
 ```
 ## Problems in public-sector IT projects

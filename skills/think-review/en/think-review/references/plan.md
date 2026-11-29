@@ -124,4 +124,3 @@ If the user asks for something like "write a plan using Heilmeier", follow the f
 
 - If the user did not ask for a review, diagnosis, or improvement, do not produce work-needed summary tables or improvement tables on your own.
 - Write the result in the conversation. Create a file only when the user asks.
-- Search the web only when the user asks for it.
