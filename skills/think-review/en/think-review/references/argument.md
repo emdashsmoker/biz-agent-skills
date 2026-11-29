@@ -190,7 +190,7 @@ When testing a plan, argument, or decision, ask the questions below. With each q
 When the user asks for a logic review of some material, write the following.
 
 - A one or two line summary of the main claim and its evidence
-- Findings in order of impact: location (quote), problem, effect on the conclusion, and direction for improvement
+- Findings in order of impact: location (quote), problem, effect on the conclusion, and improvement
 - Add a fallacy or bias name in parentheses only when it helps the reader understand.
 
 ## Pre-output check
