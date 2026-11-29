@@ -27,6 +27,92 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-11-29
+
+### biz-code-style
+- Changed the grammar check that restores a Korean noun-ending sentence to a three-step grammar check for natural-language sentences of text other than code that runs restoration, agreement and parallelism in order (restoring the omitted particles, predicate and subject, reading the predicate with each sentence part, and giving items at the same level and joined parts the same grammatical form, with '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 평서문 복원 점검을 코드 외 텍스트의 자연어 문장을 대상으로 하는 복원, 호응, 병렬 순서의 3단계 문법 점검으로 변경 (생략된 조사, 서술어, 주어의 복원, 서술어와 각 성분의 호응 확인, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### biz-code-style-lite
+- Changed the grammar check that restores a Korean noun-ending sentence to a three-step grammar check for natural-language sentences of text other than code that runs restoration, agreement and parallelism in order (restoring the omitted particles, predicate and subject, reading the predicate with each sentence part, and giving items at the same level and joined parts the same grammatical form, with '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 평서문 복원 점검을 코드 외 텍스트의 자연어 문장을 대상으로 하는 복원, 호응, 병렬 순서의 3단계 문법 점검으로 변경 (생략된 조사, 서술어, 주어의 복원, 서술어와 각 성분의 호응 확인, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### clear-comm
+- Added a grammar writing rule for polite prose (sentences that stay complete with the intended meaning when an omitted subject or object is added back, predicates that agree with the subject, object and adverbials, and the same grammatical form for list items and parts joined by '와', '과' or '나') (#115)
+
+* 존댓말 산문의 문법 작성 규칙 추가 (생략한 주어나 목적어를 추가했을 때 의도한 의미의 완전한 문장이 되는 문장 작성, 서술어와 주어, 목적어, 부사어의 호응, '와', '과', '나'로 연결한 성분과 목록 항목의 문법 형태 통일) (#115)
+
+### digest
+- Changed the noun-ending restoration rule to a grammar writing rule that covers restoration, agreement and parallelism (restoration with the omitted particles, predicate, subject and ending, agreement of the predicate with the subject, object and adverbials, the same grammatical form for items at the same level and joined parts, and '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 복원 규칙을 복원, 호응, 병렬을 다루는 문법 작성 규칙으로 변경 (생략된 조사, 서술어, 주어, 종결 어미의 복원, 서술어와 주어, 목적어, 부사어의 호응, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### environment-analysis
+- Changed the grammar check that restores a Korean noun-ending sentence to a three-step grammar check that runs restoration, agreement and parallelism in order (restoring the omitted particles, predicate and subject, reading the predicate with each sentence part, and giving items at the same level and joined parts the same grammatical form, with '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 평서문 복원 점검을 복원, 호응, 병렬 순서의 3단계 문법 점검으로 변경 (생략된 조사, 서술어, 주어의 복원, 서술어와 각 성분의 호응 확인, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### environment-analysis-lite
+- Changed the grammar check that restores a Korean noun-ending sentence to a three-step grammar check that runs restoration, agreement and parallelism in order (restoring the omitted particles, predicate and subject, reading the predicate with each sentence part, and giving items at the same level and joined parts the same grammatical form, with '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 평서문 복원 점검을 복원, 호응, 병렬 순서의 3단계 문법 점검으로 변경 (생략된 조사, 서술어, 주어의 복원, 서술어와 각 성분의 호응 확인, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### five-forces
+- Added a grammar writing rule that covers restoration, agreement and parallelism (sentences that restore to natural, complete sentences when the omitted particles, predicate and subject are added, predicates that agree with the subject, object and adverbials, the same grammatical form for items at the same level and joined parts, and '및' preferred by report convention) (#115)
+
+* 복원, 호응, 병렬을 다루는 문법 작성 규칙 추가 (생략된 조사, 서술어, 주어를 추가했을 때 자연스러운 완전한 문장으로 복원되는 문장 작성, 서술어와 주어, 목적어, 부사어의 호응, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### logical-write
+- Changed the grammar check that restores a Korean noun-ending sentence to a three-step grammar check that runs restoration, agreement and parallelism in order (restoring the omitted particles, predicate and subject, reading the predicate with each sentence part, and giving items at the same level and joined parts the same grammatical form, with '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 평서문 복원 점검을 복원, 호응, 병렬 순서의 3단계 문법 점검으로 변경 (생략된 조사, 서술어, 주어의 복원, 서술어와 각 성분의 호응 확인, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### logical-write-lite
+- Changed the grammar check that restores a Korean noun-ending sentence to a three-step grammar check that runs restoration, agreement and parallelism in order (restoring the omitted particles, predicate and subject, reading the predicate with each sentence part, and giving items at the same level and joined parts the same grammatical form, with '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 평서문 복원 점검을 복원, 호응, 병렬 순서의 3단계 문법 점검으로 변경 (생략된 조사, 서술어, 주어의 복원, 서술어와 각 성분의 호응 확인, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### network-analysis
+- Changed the noun-ending restoration rule to a grammar writing rule that covers restoration, agreement and parallelism (restoration with the omitted particles, predicate, subject and ending, agreement of the predicate with the subject, object and adverbials, the same grammatical form for items at the same level and joined parts, and '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 복원 규칙을 복원, 호응, 병렬을 다루는 문법 작성 규칙으로 변경 (생략된 조사, 서술어, 주어, 종결 어미의 복원, 서술어와 주어, 목적어, 부사어의 호응, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### pref-architect
+- Changed the grammar check of the write-standard and code-standard modules that restores a Korean noun-ending sentence to a three-step grammar check that runs restoration, agreement and parallelism in order (restoring the omitted particles, predicate and subject, reading the predicate with each sentence part, and giving items at the same level and joined parts the same grammatical form, with '및' preferred by report convention) (#115)
+- Changed the grammar check of the code-standard module to apply to natural-language sentences of text other than code (#115)
+- Changed the metadata version of the skill from 1.8 to 1.9, with the generator-version of the write-standard and code-standard modules set to 1.9 (#115)
+
+* write-standard와 code-standard 모듈의 명사형 종결 문장의 평서문 복원 점검을 복원, 호응, 병렬 순서의 3단계 문법 점검으로 변경 (생략된 조사, 서술어, 주어의 복원, 서술어와 각 성분의 호응 확인, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+* code-standard 모듈의 문법 점검 대상을 코드 외 텍스트의 자연어 문장으로 변경 (#115)
+* 스킬의 metadata version을 1.8에서 1.9로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.9로 일치) (#115)
+
+### project-plan
+- Changed the noun-ending restoration rule to a grammar writing rule that covers restoration, agreement and parallelism (restoration with the omitted particles, predicate, subject and ending, agreement of the predicate with the subject, object and adverbials, the same grammatical form for items at the same level and joined parts, and '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 복원 규칙을 복원, 호응, 병렬을 다루는 문법 작성 규칙으로 변경 (생략된 조사, 서술어, 주어, 종결 어미의 복원, 서술어와 주어, 목적어, 부사어의 호응, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### rfp-strategy
+- Added a grammar writing rule that covers restoration, agreement and parallelism (sentences that restore to natural, complete sentences when the omitted particles, predicate and subject are added, predicates that agree with the subject, object and adverbials, the same grammatical form for items at the same level and joined parts, and '및' preferred by report convention) (#115)
+
+* 복원, 호응, 병렬을 다루는 문법 작성 규칙 추가 (생략된 조사, 서술어, 주어를 추가했을 때 자연스러운 완전한 문장으로 복원되는 문장 작성, 서술어와 주어, 목적어, 부사어의 호응, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### skill-forge
+- Added a grammar writing rule for skill instruction sentences that covers restoration, agreement and parallelism (sentences that restore to natural, complete sentences when the omitted particles, predicate and subject are added, predicates that agree with the subject, object and adverbials, and the same grammatical form for items at the same level and joined parts) (#115)
+
+* 스킬 지시 문장의 복원, 호응, 병렬을 다루는 문법 작성 규칙 추가 (생략된 조사, 서술어, 주어를 추가했을 때 자연스러운 완전한 문장으로 복원되는 문장 작성, 서술어와 주어, 목적어, 부사어의 호응, 같은 계층 항목과 접속 성분의 문법 형태 통일) (#115)
+
+### slop-proof
+- Changed the grammar check that restores a Korean noun-ending sentence to a three-step grammar check that runs restoration, agreement and parallelism in order (restoring the omitted particles, predicate and subject, reading the predicate with each sentence part, and giving items at the same level and joined parts the same grammatical form, with '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 평서문 복원 점검을 복원, 호응, 병렬 순서의 3단계 문법 점검으로 변경 (생략된 조사, 서술어, 주어의 복원, 서술어와 각 성분의 호응 확인, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
+### strategy-builder
+- Changed the noun-ending restoration rule to a grammar writing rule that covers restoration, agreement and parallelism (restoration with the omitted particles, predicate, subject and ending, agreement of the predicate with the subject, object and adverbials, the same grammatical form for items at the same level and joined parts, and '및' preferred by report convention) (#115)
+
+* 명사형 종결 문장의 복원 규칙을 복원, 호응, 병렬을 다루는 문법 작성 규칙으로 변경 (생략된 조사, 서술어, 주어, 종결 어미의 복원, 서술어와 주어, 목적어, 부사어의 호응, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
+
 ## 2026-11-28
 
 ### biz-code-style
