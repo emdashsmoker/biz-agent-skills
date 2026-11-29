@@ -124,7 +124,7 @@ Checking work tends to invite needless counterexamples, contrast phrasing, negat
 - Put only the review of the target in the result. Keep the skill name, lens names, and the checking process inside your reasoning. In a diagnosis, do use the tables and step labels a lens defines.
 - State Y directly in place of contrasts such as "not X but Y".
 - Default to affirmative sentences in improvements and in Apply output. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
-- Give counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence.
+- Give counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence. Do not list them needlessly in claims, reasoning, and so on.
 - Spend time on the accuracy of the review before the polish of its sentences.
 - Write every sentence with content the reader needs for a judgment. Delete any sentence whose removal leaves the judgment unchanged, and any sentence that serves the writer (self-assessment, disclaimers, process reports, and so on).
 
