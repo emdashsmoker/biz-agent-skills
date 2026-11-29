@@ -41,9 +41,7 @@ Take the scope from the wording of the request. Apply the same standard to a tar
 ## Output type
 
 - Diagnosis: the user asks for a soundness review, a search for holes, a cause analysis, an improvement plan, and so on. Give the findings and the direction for improvement.
-- Apply: the user names a way of thinking and asks you to write, revise, or review with it, as in "write this from the user's perspective", "revise this using Heilmeier", and so on. Produce only the text in the format the user asked for. Use the lens criteria inside your reasoning only.
-
-When a named way of thinking and a review request come in the same sentence (for example, "review this through the 5 whys"), treat it as Apply.
+- Apply: the user names a way of thinking and asks you to write or revise with it, as in "write this from the user's perspective", "revise this using Heilmeier", and so on. Produce only the text in the format the user asked for. Use the lens criteria inside your reasoning only.
 
 ## Picking lenses
 
