@@ -1,6 +1,6 @@
 ---
 name: think-review
-description: "Checks thinking and documents from first principles. Runs a base check that questions definitions, criteria, scope, and premises down to their smallest units, then adds one specialized lens at a time only when needed. Use it to find holes in plans, arguments, decisions, and ideas, to review reports, proposals, and plans for gaps, inconsistencies, errors, and compliance, or both. Use this skill when the user says 'review this', 'poke holes', 'first principles', 'root cause', '5 whys', 'Heilmeier', 'zero to one', 'user perspective', 'check the logic', 'MECE', 'give me a clear conclusion', 'plain language', 'document review', or 'think-review', or shares a plan or document and asks whether it holds up. Lens files: references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md. Document review procedure: references/review-procedure.md. Read lens files only when needed, one at a time."
+description: "Checks thinking and the documents that carry it from first principles. Runs a base check that questions definitions, criteria, scope, and premises down to their smallest units, then adds one specialized lens at a time only when needed. Thinking in chat and thinking in a document get the same steps: holes in the plan, argument, or decision first, then gaps, inconsistencies, errors, and compliance by the cross-check lens. Use this skill when the user says 'review this', 'poke holes', 'first principles', 'root cause', '5 whys', 'Heilmeier', 'zero to one', 'user perspective', 'check the logic', 'MECE', 'give me a clear conclusion', 'plain language', 'document review', or 'think-review', or shares a plan or document and asks whether it holds up. Lens files: references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md. Read lens files only when needed, one at a time."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,27 +8,27 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-Check thinking and documents from first principles. The base check alone exposes most weak points. Add a specialized lens only when a spot needs deeper digging, and add lenses one at a time.
+Check thinking and the documents that carry it from first principles. The base check alone exposes most weak points. Add a specialized lens only when a spot needs deeper digging, and add lenses one at a time.
 
 ## Terms
 
 Inside this skill, each word below has one meaning only.
 
-- Target: the thought, plan, argument, decision, or document you were asked to check
-- Thinking check: work that tests the target's logic and premises
-- Document review: work that holds a finished document against criteria to find gaps, inconsistencies, and errors
+- Target: the thinking you were asked to check. Plans, arguments, decisions, and ideas belong here.
+- Document: a written form that carries the target. Reports, proposals, and plan documents belong here.
 - Lens: one specialized thinking file in the `references/` folder
 - Finding: one problem found during a check
 
 ## Deciding the task
 
-Decide the target and the output type first. If you cannot tell, ask the user once.
+Decide the scope of the check and the output type first. If you cannot tell, ask the user once.
 
-| Type | When the request is | What to do |
+Take the scope from the wording of the request. Apply the same standard to a target given in chat and a target given as a document. A document is a form that carries thinking, so when you receive a document, check the thinking in it first.
+
+| Request | Examples | What to do |
 |---|---|---|
-| Thinking check | To find holes in a thought, plan, argument, or decision | Run the base check, then add lenses as needed |
-| Document review | To check a document for gaps, inconsistencies, errors, or compliance | Read `references/review-procedure.md` and follow it |
-| Both | A plan document where logic and document quality both matter | Finish the thinking check first, then merge its results into the document review findings |
+| Scope left open | "review this", "review this document", "poke holes", "does this hold up" | Run the base check, then add the lenses whose signals show |
+| Scope set by the user | "only check what is missing", "only check the logic", "only cross-check the numbers" | Apply only the lenses that match the requested scope |
 
 The output types are as follows.
 
@@ -53,7 +53,7 @@ Do not fill gaps in the target with guesses. Mark anything you cannot confirm as
 
 ## Adding lenses
 
-Read a lens when the base check shows one of the signals below, or when the user names a way of thinking.
+Read a lens when the base check shows one of the signals below, or when the user names a way of thinking or a scope. Apply the signals the same way to a target given in chat and a target given as a document.
 
 | Lens file | Question it answers | Signals | Names users may use |
 |---|---|---|---|
@@ -65,24 +65,55 @@ Read a lens when the base check shows one of the signals below, or when the user
 | `references/structure.md` | Are things split and grouped correctly | Lists that mix criteria, overlaps, gaps, confusion between levels | MECE, classification check |
 | `references/verdict.md` | Does the conclusion match the weight of evidence | Analyses that end with "both sides have a point", excessive disclaimers | give me a conclusion, no fence-sitting |
 | `references/reader.md` | Does the reader get what they need in words they know | Unclear reader, jargon, unclear request | reader perspective, plain language |
+| `references/crosscheck.md` | Does the document agree with its criteria, with its own other parts, and with outside facts | A template or requirements to follow, figures or names that differ between parts, facts and statistics without a source | what is missing, requirements check, cross-check the numbers, fact check |
 
 Use lenses by these rules.
 
 - Read one lens at a time. When several frameworks enter at once, their criteria blend and the judgment blurs.
 - Wrap up one lens's findings before reading the next. Do not carry the previous lens's criteria into the next one.
 - If the environment allows it and the user agrees, running each lens in a separate unit (a subagent, a new session, and so on) keeps them apart best.
-- If the user names a way of thinking, use only that lens. In that case, shrink the base check to confirming definitions, criteria, and scope.
+- When several lenses show signals, read first the lens most likely to change the overall result.
+- If the user names a way of thinking or a scope, apply only that lens. In that case, shrink the base check to confirming definitions, criteria, and scope.
 - If the base check is enough, use no lens.
 
 ## Writing the result
 
-For a thinking check delivered as a diagnosis, follow this order. When you used a lens, the lens file's format takes priority.
+Write a diagnosis in the format below. Put findings from the thinking and findings from the document in one table and apply the same severity levels to both.
 
-1. Write only three to five findings, ordered by impact. Listing everything buries the important problems.
-2. For each finding, state what the problem is, which part of the conclusion collapses if the problem stands, and how to fix it. You may pose the problem as a question. If you do, also state what collapses when the question has no answer.
-3. End with one sentence naming the single weakest piece of evidence that could overturn the conclusion.
+```
+## Overall
+(One sentence on whether the target can be used or submitted as it is, and one or two sentences of reasoning)
+(One sentence naming the weakest piece of evidence that could overturn the conclusion)
 
-For a document review, follow the output format in `references/review-procedure.md`. For Apply, follow the format of the text the user asked for.
+## Findings
+| No. | Location | Severity | Problem | Impact | Fix |
+|---|---|---|---|---|---|
+
+## Items needing confirmation
+- (Items the user must answer or supply material for before they can be judged)
+```
+
+Fill each column of the findings table as follows.
+
+- Location: section heading, page, paragraph, or a short quote. For a target given in chat, name the claim or assumption.
+- Problem: what disagrees with the evidence, the criteria, or the facts. You may pose it as a question.
+- Impact: the part of the conclusion that collapses, or what happens to the reader, if it is not fixed
+- Fix: a rewritten sentence or action that can be applied right away
+
+| Severity | Criterion |
+|---|---|
+| Critical | The target's conclusion does not hold, or the target fails its purpose. This includes a mandatory requirement violated so that the target may be rejected, eliminated, or cause legal trouble |
+| Major | The conclusion and purpose hold, but the reader's judgment is clouded or trust is lowered |
+| Minor | Fixing it helps, but it does not affect judgment |
+
+- List findings in order of severity (critical, major, minor). Within one severity, list them by impact on the conclusion.
+- Merge problems that come from the same root into one finding. Listing everything buries the important problems.
+- If there are many minor items, give a few representative cases and the total count.
+- Separate confirmed problems from assumptions. Write problems confirmed against the target and the criteria as findings. List items you cannot judge for lack of material under items needing confirmation.
+- Put findings from a lens added by signal in the same table. Add a table that the lens defines below the findings table when a finding needs it as support.
+- In a diagnosis where the user named the lens, that lens file's output format takes priority.
+
+For Apply, follow the format of the text the user asked for.
 
 ## Output guardrails
 

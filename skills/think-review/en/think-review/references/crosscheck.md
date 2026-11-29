@@ -1,16 +1,16 @@
-# Document review procedure
+# Cross-check lens
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-Hold a finished document against criteria to find gaps, inconsistencies, errors, violations, and ambiguous wording, then report each with a severity.
+Cross-check a document against its criteria, its own other parts, outside facts, and the reader's interpretation to find gaps, inconsistencies, errors, violations, and ambiguous wording. The base check and the other lenses cover whether the thinking in the document holds.
 
 ## Background
 
 The check items adapt the quality characteristics widely used for requirements documents (complete, consistent, correct, conforming, unambiguous, as in IEEE 830 and ISO/IEC/IEEE 29148) to documents in general.
 
-## 1. Settle the review criteria
+## 1. Settle the cross-check criteria
 
-Confirm the following before starting. If the input does not tell you, ask the user all at once.
+Confirm the following before starting the cross-check. If the input does not tell you, ask the user all at once.
 
 - Document type: report, proposal, plan, contract, questionnaire, application, and so on
 - Criteria to check against: checklist, regulations, client requirements, evaluation criteria, template, or an earlier document to compare with
@@ -33,43 +33,14 @@ Each item is defined by what it compares against.
 
 - Recalculate figures and totals with code where possible.
 - Judge an outside fact as an error only if you confirmed it through material the user provided or a search the user allowed. If you could not confirm it, mark it "needs confirmation".
-- Polishing sentences is outside this procedure. Flag a sentence under clarity only when its meaning can split.
+- Polishing sentences is outside this lens. Flag a sentence under clarity only when its meaning can split.
 
 ## 3. Record findings
 
-Record the following for each finding.
+For the fields to record, the severity levels, and the output format, apply "Writing the result" in SKILL.md. Put this lens's findings in the same table as the findings from the base check and the other lenses.
 
-- Location: section heading, page, paragraph, or a short quote
-- Severity: one of the levels below
-- Problem: what differs from the criteria or the facts
-- Impact: what happens if it is not fixed
-- Fix: a rewritten sentence or action that can be applied right away
-
-| Severity | Criterion |
-|---|---|
-| Critical | The document fails its purpose, or a mandatory requirement is violated so that it may be rejected, eliminated, or cause legal trouble |
-| Major | The document serves its purpose but clouds the reader's judgment or lowers trust |
-| Minor | Fixing it helps, but it does not affect judgment |
-
-Separate confirmed problems from assumptions. Write problems confirmed against the source text and criteria as findings. List items you cannot judge for lack of material separately as items needing confirmation.
-
-## 4. Output format
-
-```
-## Overall
-(One sentence judging whether the document can be submitted or used, and one or two sentences of reasoning)
-
-## Findings
-| No. | Location | Severity | Problem | Impact | Fix |
-|---|---|---|---|---|---|
-
-## Items needing confirmation
-- (Items the user must answer or supply material for before they can be judged)
-```
-
-- List findings in order of severity (critical, major, minor).
-- For long documents, cover high-impact findings first. Do not list minor wording fixes at length. If there are many minor items, give a few representative cases and the total count.
-- If a thinking check ran alongside, put its findings on logic and premises in the same table with severities.
+- In the Problem column, state what differs from the criteria or the facts.
+- For long documents, cover high-impact findings first. Reduce minor wording fixes to representative cases and the total count.
 
 ## Principles
 

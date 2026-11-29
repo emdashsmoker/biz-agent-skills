@@ -1,2 +1,2 @@
-fad6f128a7936a1856959a9111ae09327b920d1f24a43c4ff21a714569043a8b  think-review-lite-en.skill
-c219e916b3bd49dfe619361bcd5a9a23e08c261dd60d731fde1a869854bff7c4  think-review-lite-ko.skill
+81b540b3e52b3237846ed4deabc1c45b112b808c79f9af79ae1d88ad0de741ee  think-review-lite-en.skill
+868c0ec401c4926671e8caa6e792bb547c93588527999ef5ab3feb41098ab8cd  think-review-lite-ko.skill
