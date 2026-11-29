@@ -93,9 +93,9 @@ For an R&D project, use the questions as they are. For other fields, swap terms 
 
 | Work needed | Criterion |
 |---|---|
-| Sufficient | The answer to the question is logically complete, with enough concrete evidence and data |
-| Partial revision | An answer exists but lacks detail or has a logical leap |
-| Full revision | No answer, or a serious logical flaw |
+| High | No answer, or a serious logical flaw |
+| Medium | An answer exists but lacks detail or has a logical leap |
+| Low | The answer to the question is logically complete, with enough concrete evidence and data |
 
 - Mark anything the plan does not state as "not stated in the plan". That verdict is useful feedback in itself.
 - Do not fill blanks with unsupported inferences or assumptions.

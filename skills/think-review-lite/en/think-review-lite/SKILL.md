@@ -8,7 +8,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version is a translation of the Korean original. It may behave differently from the original intent.
 
-Find the gaps in a thought and in the document that carries it, and give a direction for fixing them. Every check starts by picking the lenses that match what the target contains.
+Find the gaps in a thought and in the document that carries it, and give a direction for improvement. Every check starts by picking the lenses that match what the target contains.
 
 ## Terms
 
@@ -113,8 +113,8 @@ Use the list of questions created by George H. Heilmeier, director of DARPA from
 | 7 | How long will it take? | Are the schedule, the approach (top-down or bottom-up), the responsible parties, and the stages appropriate for the goal? |
 | 8 | What are the mid-term and final checks? | Are interim goals, final goals, and measures set? |
 
-- Classify each question as one of Sufficient, Partial revision, Full revision, or Not stated.
-- Sufficient means the target contains a logically complete answer with concrete evidence. Partial revision means an answer exists but lacks specifics or skips steps in its logic. Full revision means the answer has a serious logical flaw. Not stated means the target has no answer.
+- Classify the work needed on each question as High, Medium, Low, or Not stated.
+- High means the answer has a serious logical flaw. Medium means an answer exists but lacks specifics or skips steps in its logic. Low means the target contains a logically complete answer with concrete evidence. Not stated means the target has no answer.
 - Back each classification with the relevant part of the target text. Do not fill gaps with guesses. Base the classification on what the target text confirms.
 - Check coherence across questions. Confirm that what is new in question 3 addresses the limits in question 2, that the change in question 4 is measured by the measures in question 8, and that the resources in questions 6 and 7 match the scale of the goal in question 1.
 
@@ -154,7 +154,7 @@ Turn the thinking principles in Zero to One (2014) by Peter Thiel and Blake Mast
 
 ### First Principles
 
-This lens turns first principles thinking, which grew out of the concept of a first principle put forward by Aristotle, into check questions for plans. It applies to every kind of plan, such as a strategic plan or a business plan. Break the target's conclusion down to facts that cannot be split further and confirm that the conclusion holds on those facts.
+This lens turns first principles thinking into check questions for plans. It applies to every kind of plan, such as a strategic plan or a business plan. Break the target's conclusion down to facts that cannot be split further and confirm that the conclusion holds on those facts.
 
 - Doubt every premise. The target's claims, the premises inside the user's request, the checking model's own knowledge, and so on are all subject to checking.
 - Ask why, what, and how. A missing answer, or three answers that do not fit together, is a finding.
@@ -262,15 +262,15 @@ This lens turns first principles thinking, which grew out of the concept of a fi
 
 | Severity | Criterion |
 |---|---|
-| Critical | Left unfixed, the target's conclusion or purpose does not hold, or a required item is not met |
-| Major | The conclusion holds, but weaker evidence or persuasiveness could change the reader's judgment |
-| Minor | No effect on the judgment, only clarity or polish improves |
+| High | Until it is improved, the target's conclusion or purpose does not hold, or a required item is not met |
+| Medium | The conclusion holds, but weaker evidence or persuasiveness could change the reader's judgment |
+| Low | No effect on the judgment, only clarity or polish improves |
 
 - Keep confirmed problems apart from items that need verification. Do not assert that an item needing verification is a problem.
 - When a finding rests on the model's own knowledge, verify it if a means of verification (search, cross-checking material, calculation, and so on) is available. If none is available, classify it as needs verification.
 - A finding must convince a third party who hears it. Wordplay and distinctions between expressions that mean the same thing do not count as findings.
 - Write the overall verdict with a direction, following the Conclusion lens standard. Verdicts such as usable as is, usable after revision, or core premises need rethinking fit here.
-- If nothing needs fixing, say so. Do not invent weaknesses to fill the review format.
+- If nothing needs improvement, say so. Do not invent weaknesses to fill the review format.
 
 ## Output Format
 
@@ -278,22 +278,22 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 
 ```
 ## Overall verdict
-(One sentence judging the target's state, one sentence on what to fix first)
+(One sentence judging the target's state, one sentence naming the first point to improve and the direction for improving it)
 
 (Review basis) Purpose, reader, and the standard applied. Include when inferred or when a general quality standard was used
 
 ## Revisions
-| Severity | Location | Problem and grounds | Fix direction |
+| Severity | Location | Problem and grounds | Direction for improvement |
 |---|---|---|---|
 
 ## Needs verification
 (Only when present. Information to get from the user or facts to confirm)
 ```
 
-- List revisions in the order Critical, Major, Minor. Do not pile up trivial points that do not change the verdict, and group Minor items briefly.
+- List revisions in the order of severity High, Medium, Low. Do not pile up trivial points that do not change the verdict, and group low-severity items briefly.
 - For location, use whichever is easiest to find: section heading, page, paragraph, or a short quotation. For a target given in chat, give the relevant claim or assumption.
 - In the problem and grounds column, state why the problem affects the verdict.
-- Make the fix direction concrete enough to act on right away. If the user asks, add a rewritten example.
+- Make the direction for improvement concrete enough to act on right away. If the user asks, add an example of the improved sentence.
 - If the user names the Cause lens, put a table before the revisions with the starting problem, each "why" and its answer, the root cause, and the fix direction.
 - If the user names the Plan lens, put a per-question review table (question, classification, evidence from the target text) before the revisions. In the revisions, give the current state and improvement direction for every question that needs revision, and add the result of the coherence check across questions.
 - Name headings and subheadings after the target's content. Use lens names and method names only when the user named them.
@@ -303,7 +303,7 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 
 - Write only the check results. Leave out that a lens was applied, the check procedure, and any self-assessment of the result's completeness.
 - Instead of a contrast sentence of the form "not X but Y", state Y directly.
-- Default to affirmative sentences in fix directions, rewritten examples, and text written with a lens. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
+- Default to affirmative sentences in directions for improvement, improved examples, and text written with a lens. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
 - Raise only problems whose grounds you confirmed in the target. Do not create hypothetical counterexamples absent from the target, or inverse rules and paradoxes the user did not ask for.
 - Do not replace the verdict with disclaimers or advice to consult an expert. Only when a judgment requires professional qualifications, such as law, medicine, or investment, add one sentence at the end, and do not repeat it within the same conversation.
 - Do not attach moral lectures unrelated to the request.

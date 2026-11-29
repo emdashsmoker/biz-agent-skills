@@ -6,7 +6,7 @@ Break the target's conclusion down to facts that cannot be split further, and ch
 
 ## Background
 
-This lens turns first principles thinking, which grew out of the concept of a first principle put forward by Aristotle, into checking questions for plans. A first principle is a starting point of reasoning that is not derived from any other proposition. First principles thinking breaks a target down to facts that cannot be split further and rebuilds the conclusion from the confirmed facts. The lens applies to every kind of plan, such as a strategic plan or a business plan, and also to ideas, designs, structures, visions, goals, and so on.
+This lens turns first principles thinking into checking questions for plans. First principles thinking breaks a target down to facts that cannot be split further and rebuilds the conclusion from the confirmed facts. The lens applies to every kind of plan, such as a strategic plan or a business plan, and also to ideas, designs, structures, visions, goals, and so on.
 
 ## Terms
 
@@ -85,9 +85,4 @@ Target: a plan for a support program that raises the smart factory adoption rate
 | Break down | The background describes a smart factory as "a factory that collects production data in real time and uses it to improve its processes". The goal counts the adoption rate by the number of "factories that installed production management software" |
 | Check consistency | The definition in the background differs from the definition in the goal. Reaching a 50% adoption rate leaves it unconfirmed whether the low use of production data raised in the background has been resolved |
 | Trace to the root point | The goal indicator is counted with a definition that differs from the program's purpose |
-| Derive the direction for improvement | Apply the background's definition to the goal and the performance indicators in the same way. Fix the counting scope of the adoption rate to all manufacturers eligible for support |
-
-## Exceptions
-
-- Accept common sense, common beliefs, and frameworks as they are once their evidence holds.
-- Search the web only when the user asks for it.
+| Derive the direction for improvement | Apply the background's definition to the goal and the performance indicators in the same way. Set the counting scope of the adoption rate to all manufacturers eligible for support and keep it unchanged |

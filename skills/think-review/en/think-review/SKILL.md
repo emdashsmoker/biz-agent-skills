@@ -75,7 +75,6 @@ Pick lenses from the table below. A signal in the table is something the target 
 - When you picked several lenses, apply first the lens most likely to change the overall result.
 - If the environment allows it and the user agrees, apply each lens in a separate unit (a subagent, a new session, and so on). Separate units keep the criteria of each lens apart best.
 - Base each finding on what you confirmed in the target. Mark anything you cannot confirm in the target as "not confirmed".
-- Search the web when the user asks for it or allows it.
 - Before writing the result, check that you have read every lens file you picked. If a lens file is still unread, read it and complete the check.
 
 ## Writing the result
@@ -89,7 +88,7 @@ Write a diagnosis in the format below. Put findings from the thinking and findin
 (One sentence naming the weakest piece of evidence that could change this review result)
 
 ## Findings
-| No. | Location | Severity | Problem | Impact | Fix |
+| No. | Location | Severity | Problem | Impact | Improvement |
 |---|---|---|---|---|---|
 
 ## Items needing confirmation
@@ -101,17 +100,17 @@ Fill each column of the findings table as follows.
 - Location: section heading, page, paragraph, a short quote, and so on. For a target given in chat, name the claim or assumption.
 - Problem: what differs from the evidence, the criteria, or the facts. You may pose it as a question.
 - Impact: the conclusion that does not hold, or what happens to the reader, if it is left as it is
-- Fix: a rewritten sentence or action that can be applied right away
+- Improvement: a sentence or action that can be applied right away
 
 | Severity | Criterion |
 |---|---|
-| Critical | Until it is improved, the target's conclusion does not hold or the target is unlikely to reach its purpose. This includes cases where the target cannot be used because of an unmet mandatory requirement, a legal problem, and so on |
-| Major | The conclusion and purpose hold, but until it is improved the reader's judgment may change or trust may be lowered |
-| Minor | Improving it raises clarity, but it does not affect the reader's judgment |
+| High | Until it is improved, the target's conclusion does not hold or the target is unlikely to reach its purpose. This includes cases where the target cannot be used because of an unmet mandatory requirement, a legal problem, and so on |
+| Medium | The conclusion and purpose hold, but until it is improved the reader's judgment may change or trust may be lowered |
+| Low | Improving it raises clarity, but it does not affect the reader's judgment |
 
-- List findings in order of severity (critical, major, minor). Within one severity, list them by impact on the conclusion.
+- List findings in order of severity (high, medium, low). Within one severity, list them by impact on the conclusion.
 - Merge problems that come from the same root point into one finding. The fewer the findings, the easier the important problems are to see.
-- If there are many minor items, give a few representative cases and the total count.
+- If there are many low-severity items, give a few representative cases and the total count.
 - Separate confirmed problems from assumptions. Write problems confirmed against the target and the criteria as findings. List items you cannot review for lack of material under items needing confirmation.
 - Put the findings from several lenses together in the one table above. Add a table that a lens defines below that table when a finding needs it as support.
 - In a diagnosis where the user named the lens, give priority to that lens file's output format.
@@ -120,9 +119,11 @@ Write Apply output in the format of the text the user asked for.
 
 ## Output principles
 
+Checking work tends to invite needless counterexamples, contrast phrasing, negative phrasing, and process reports. Write the result by the principles below.
+
 - Put only the review of the target in the result. Keep the skill name, lens names, and the checking process inside your reasoning. In a diagnosis, do use the tables and step labels a lens defines.
 - State Y directly in place of contrasts such as "not X but Y".
-- Default to affirmative sentences in fixes and in Apply output. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
+- Default to affirmative sentences in improvements and in Apply output. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
 - Give counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence.
 - Spend time on the accuracy of the review before the polish of its sentences.
 - Write every sentence with content the reader needs for a judgment. Delete any sentence whose removal leaves the judgment unchanged, and any sentence that serves the writer (self-assessment, disclaimers, process reports, and so on).
