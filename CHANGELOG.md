@@ -122,7 +122,7 @@ Changelog rules
 * 개선안과 반영 결과물의 긍정문 위주 작성 규칙을 출력 가드레일에 추가 (회피할 행동을 나열하는 부정문의 목표 추론 부담과 불필요한 복잡성, 도달 가능한 목표를 독자에게 직접 제시하는 긍정문의 효과) (#116)
 * 사고 검증, 문서 검토, 둘 다의 작업 구분을 요청 문장의 범위 지정 여부에 따른 구분으로 변경 (대화로 받은 대상과 문서로 받은 대상에 같은 기본 점검과 렌즈 선택 적용) (#117)
 * 문서 검토 절차 references/review-procedure.md를 대조 렌즈 references/crosscheck.md로 변경 (다른 렌즈와 같은 신호 규칙으로 선택) (#117)
-* 생각과 문서의 발견 사항을 함께 기록하는 단일 진단 결과 형식으로 변경 (총평, 심각도가 있는 발견 사항 표, 확인이 필요한 사항으로 구성, 발견 사항 3-5개 제한을 심각도 순서, 같은 근본 지점의 병합, 경미 항목 축약으로 대체) (#117)
+* 진단 결과 형식을 생각과 문서의 발견 사항을 함께 기록하는 단일 형식으로 변경 (총평, 심각도가 있는 발견 사항 표, 확인이 필요한 사항으로 구성, 발견 사항 3-5개 제한을 심각도 순서, 같은 근본 지점의 병합, 경미 항목 축약으로 대체) (#117)
 
 ### think-review-lite
 - Added an output principle that defaults fix directions, rewritten examples and text written with a lens to affirmative sentences (a negative sentence lists actions to avoid, leaves the goal to the reader's guess and grows needlessly complex, and an affirmative sentence gives the reader an attainable goal directly) (#116)
