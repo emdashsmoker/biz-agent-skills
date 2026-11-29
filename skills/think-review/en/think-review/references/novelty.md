@@ -65,7 +65,7 @@ A plan that names a concrete future state beats a list of options. The definitio
 - Experiments built on a hypothesis are allowed as a way to test a definite design.
 - If a decision must wait, state the conditions for waiting and when the decision will be made.
 
-## Thinking steps
+## Diagnosis steps
 
 | Step | What to do | Output |
 |---|---|---|

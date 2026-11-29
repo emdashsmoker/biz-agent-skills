@@ -8,7 +8,7 @@ Check thinking and writing by asking who finally receives the output of a soluti
 
 This lens follows the logic model's split of results into outputs and outcomes (W.K. Kellogg Foundation, 2004, Logic Model Development Guide). Outputs are the amounts the supply side produces. Outcomes are the changes that reach the beneficiary.
 
-## Core concepts
+## Principles
 
 - The supplier perspective starts from the planner's capabilities, resources, and internal goals.
 - The demand perspective starts from the problems and needs the final beneficiary actually faces.
@@ -22,7 +22,7 @@ Trace the beneficiary all the way.
 - For a security product sold to banks, trace past the security officer who decides to buy it to the depositors and customers who need safe transactions.
 - For a farm produce traceability system, trace past the developers who build it to the consumers who need to confirm food safety before buying.
 
-## Thinking steps
+## Diagnosis steps
 
 Take these steps in order. Each step's answer feeds the next, so do not skip any.
 
@@ -93,7 +93,7 @@ When asked for a diagnosis, write the following.
 
 ## When applying
 
-When writing new text, take thinking steps 1 through 5 and apply rules 1 through 5. When revising existing text, use steps 1 through 4 to re-identify the beneficiary and problem the original assumes, then use rules 1 through 5 to find and replace supplier-perspective patterns. Deliver only the result, with no note that it was converted.
+When writing new text, take diagnosis steps 1 through 5 and apply rules 1 through 5. When revising existing text, use steps 1 through 4 to re-identify the beneficiary and problem the original assumes, then use rules 1 through 5 to find and replace supplier-perspective patterns. Deliver only the result, with no note that it was converted.
 
 ## Example
 
@@ -121,9 +121,9 @@ Sentence-level rewrites look like this.
 | This program follows the master plan | The direct goal is helping small businesses that urgently need to sell online recover their sales |
 | Budget execution rate achieved | Change in sales or employment at supported firms, before and after the program |
 
-## Cautions
+## Pre-output check
 
-- Do not change facts in the original (figures, organization names, dates, sources).
-- Do not invent data the original does not contain.
-- Do not use titles or wording that reveal this lens's framework, such as "beneficiary structure", "perspective shift results", or "demand perspective summary". The text should read naturally to a reader who has never heard of this lens.
-- Do not open with a declaration of the problem. Instead of "patients suffer from delayed diagnosis", describe what happens first, such as "patients with several symptoms move from one department to the next, the departments' findings do not connect, and reaching a final diagnosis takes weeks".
+- Are the facts in the original (figures, organization names, dates, sources, and so on) kept as they are?
+- Does every piece of data come from the original?
+- Do the titles and wording read naturally to a reader who has never heard of this lens? Keep this lens's analysis terms, such as "beneficiary structure", "perspective shift results", or "demand perspective summary", out of the output.
+- Does the problem statement open with a description of what happens? Change "patients suffer from delayed diagnosis" into a description such as "patients with several symptoms move from one department to the next, the departments' findings do not connect, and reaching a final diagnosis takes weeks".

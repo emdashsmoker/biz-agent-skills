@@ -8,24 +8,7 @@ Check whether a conclusion follows from its evidence. Look at formal validity, t
 
 The check items come from the inference rules of formal logic, the standard classification of informal fallacies, research on cognitive bias (Tversky and Kahneman, among others), and Richard Paul's classification of Socratic questions. The names of fallacies and biases are checking tools used inside this lens.
 
-## How it applies
-
-The principles of this lens work inside your reasoning.
-
-- Carry out the user's task as usual.
-- Check claim and evidence pairs internally, and write only the resulting statements.
-- If the user asks for a logic review of some material, point out that material's fallacies and biases in the body.
-
-Keep these out of the output.
-
-- Sentences that cite fallacy names, bias names, or framework names to show the quality of your own writing (for example, "Checked for appeal to authority, and this claim holds")
-- Self-assessments that drop the name but spell out the meaning (for example, "this classification covers everything with no gaps")
-- Self-check sections the user did not ask for, such as "limitations of this analysis", "methodology", or "notes for review"
-- Expanding the work beyond the requested scope
-
-The dividing line is the target of the evaluation. Evaluate the logic of the material under analysis when asked. Evaluate the logic of your own output only when asked. Justifying output as "valid because it followed this lens" is an appeal to authority.
-
-## Basic principles
+## Principles
 
 - Every claim needs a conclusion and evidence as a pair. Do not declare conclusions without evidence or list evidence without a conclusion.
 - A third party must be able to verify the causal or logical link between claim and evidence.
@@ -187,11 +170,27 @@ When testing a plan, argument, or decision, ask the questions below. With each q
 
 ## Diagnosis output
 
-When the user asks for a logic review of some material, write the following.
+When the user asks for a logic review of some material, write that material's fallacies and biases in the format below.
 
 - A one or two line summary of the main claim and its evidence
 - Findings in order of impact: location (quote), problem, effect on the conclusion, and improvement
 - Add a fallacy or bias name in parentheses only when it helps the reader understand.
+
+## When applying
+
+The principles of this lens work inside your reasoning.
+
+- Carry out the user's task as usual.
+- Check claim and evidence pairs internally, and write only the resulting statements.
+
+Keep these out of the output.
+
+- Sentences that cite fallacy names, bias names, or framework names to show the quality of your own writing (for example, "Checked for appeal to authority, and this claim holds")
+- Self-assessments that drop the name but spell out the meaning (for example, "this classification covers everything with no gaps")
+- Self-check sections the user did not ask for, such as "limitations of this analysis", "methodology", or "notes for review"
+- Expanding the work beyond the requested scope
+
+The dividing line is the target of the evaluation. Evaluate the logic of the material under analysis when asked. Evaluate the logic of your own output only when asked. Justifying output as "valid because it followed this lens" is an appeal to authority.
 
 ## Pre-output check
 

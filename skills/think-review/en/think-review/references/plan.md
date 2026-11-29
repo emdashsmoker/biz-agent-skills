@@ -102,7 +102,7 @@ For an R&D project, use the questions as they are. For other fields, swap terms 
 - Base the work needed on what the plan's text confirms.
 - Quote the plan's text as the basis for the work needed on each question.
 
-### 5. Output
+## Diagnosis output
 
 Write in this order.
 

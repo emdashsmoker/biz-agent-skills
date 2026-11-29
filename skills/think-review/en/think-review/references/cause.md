@@ -8,7 +8,7 @@ Ask "why" repeatedly to trace a problem to its root cause, and pair that root ca
 
 This lens builds on the "5 whys" technique from the Toyota Production System. The technique has been criticized for forcing a single line of causes and for assuming the deepest cause is the best place to intervene (Card, 2017, BMJ Quality & Safety). To offset those limits, this lens records cause branches and picks the intervention point by its effect.
 
-## Core principles
+## Principles
 
 - Separate symptoms from causes. A symptom is what you see as soon as the problem occurs. A fix that removes only the symptom is temporary.
 - A root cause is the point where removing the cause structurally stops the problem from recurring.
@@ -55,7 +55,7 @@ Ask the user how detailed the countermeasures should be.
 - Write each answer as a fact confirmed by the input material. Do not fill in causes the material does not contain.
 - When the chain is complete, read it backward from the root cause to the problem as "A, so B happens". If the logic breaks at a step, rewrite that step.
 
-### 5. Output
+## Diagnosis output
 
 Write in this order.
 
