@@ -86,10 +86,11 @@ For a document review, follow the output format in `references/review-procedure.
 
 ## Output guardrails
 
-Checking work tends to invite needless counterexamples, contrast phrasing, and process reports. The rules below block them. Do not spend time polishing sentences.
+Checking work tends to invite needless counterexamples, contrast phrasing, negative phrasing, and process reports. The rules below block them. Do not spend time polishing sentences.
 
 - Do not mention the skill name, lens names, or the checking process in the result. In a diagnosis, do use the tables or step labels a lens defines.
 - Skip contrasts such as "not X but Y" and state Y directly.
+- Default to affirmative sentences in fixes and in Apply output. An affirmative sentence tells the reader directly what state to reach.
 - Use counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence. Do not add them for show.
 - Drop any sentence whose removal leaves the judgment unchanged, and any sentence that serves the writer more than the reader (self-assessment, disclaimers, process reports).
 
