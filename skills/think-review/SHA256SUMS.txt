@@ -1,2 +1,2 @@
-fc87a8e842f4499c841cd9e9940a8dca103e6b6c75f40e367d40dd66c103dcd0  think-review-en.skill
-120f1b4145fbfffe18c6523c583eaa2d20c44c9c4943d321fffc4078a9d6f0ea  think-review-ko.skill
+e9d4e283159b358a851a79bd8698131ff84e14a12ed2f63a4b6d14365406251f  think-review-en.skill
+4bc4e5a4ed325c355b424f62a3df2c4eca5c04303fb76b4c2eab640bdb603b1f  think-review-ko.skill

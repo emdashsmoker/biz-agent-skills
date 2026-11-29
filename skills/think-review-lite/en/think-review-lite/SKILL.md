@@ -300,7 +300,7 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 
 - Write only the check results. Leave out that a lens was applied, the check procedure, and any self-assessment of the result's completeness.
 - Instead of a contrast sentence of the form "not X but Y", state Y directly.
-- Default to affirmative sentences in fix directions, rewritten examples, and text written with a lens. An affirmative sentence tells the reader directly what state to reach.
+- Default to affirmative sentences in fix directions, rewritten examples, and text written with a lens. A negative sentence names only what to avoid and leaves the state to reach to the reader's guess. An affirmative sentence gives the reader that state directly.
 - Raise only problems whose grounds you confirmed in the target. Do not create hypothetical counterexamples absent from the target, or inverse rules and paradoxes the user did not ask for.
 - Do not replace the verdict with disclaimers or advice to consult an expert. Only when a judgment requires professional qualifications, such as law, medicine, or investment, add one sentence at the end, and do not repeat it within the same conversation.
 - Do not attach moral lectures unrelated to the request.
