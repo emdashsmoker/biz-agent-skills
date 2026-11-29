@@ -91,7 +91,7 @@ Follow the 5 Whys technique used in the Toyota Production System. Sakichi Toyoda
 - Define the starting problem as one observable phenomenon. Keep causes and solutions out of the problem definition. If several problems are tangled together, split them and analyze one at a time.
 - If the user stated a problem, start from it. If the user gave only a plan, draw the starting problem from its background or its description of current problems. Put the starting problem at the top of the result so the user can correct it.
 - Repeat "why" while checking that each answer is the cause of the answer right before it.
-- Stop at the point where removing that cause keeps the problem from returning. Also stop when further questions yield no meaningful answer or reach an area the target cannot control. Use three to seven rounds as needed. Do not stretch or cut the chain to make it exactly five.
+- Stop at the point where removing that cause keeps the problem from returning. Also stop when further questions yield no meaningful answer or reach an area outside the control of those who carry out the target. Use three to seven rounds as needed. Do not stretch or cut the chain to make it exactly five.
 - If a person's mistake comes up as an answer, ask once more what procedure or structure allowed that mistake. Do not end by naming someone to blame.
 - Once the chain is complete, read it back from the root cause to the problem as "A, therefore B" and confirm no step was skipped.
 - If causes branch, finish the chain along the most likely branch and list the other branches as candidates for separate analysis.

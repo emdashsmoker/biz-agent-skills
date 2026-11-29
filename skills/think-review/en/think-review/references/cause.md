@@ -14,9 +14,9 @@ This lens builds on the "5 whys" technique from the Toyota Production System. Th
 - A root cause is the point where removing the cause structurally stops the problem from recurring.
 - Each "why" answer becomes the subject of the next "why". Move one step at a time from surface symptoms to structural causes.
 - "Five" is a rule of thumb. Three rounds are sometimes enough, and seven or more are sometimes needed. Do not add or cut steps to hit five.
-- Stop tracing when either condition below holds. Removing this cause keeps the problem from coming back. Or asking further yields no meaningful answer, or the answer moves into an area the target cannot control.
+- Stop tracing when either condition below holds. Removing this cause keeps the problem from coming back. Or asking further yields no meaningful answer, or the answer moves into an area outside the control of those who carry out the target.
 - If the causes split into branches, record every branch. Trace the most likely branch to the end first. Ask the user whether to trace the remaining branches.
-- Do not choose the intervention point by depth. Choose the point that cuts recurrence the most and that the target can change in practice.
+- Do not choose the intervention point by depth. Choose the point that cuts recurrence the most and that those who carry out the target can change in practice.
 
 ## Diagnosis steps
 
@@ -73,7 +73,7 @@ Write the cause chain as a table. Put the fix direction only in the root cause r
 
 If there were several cause branches, list the untraced branches below the table, one line each.
 
-The root cause diagnosis covers why you consider this the root cause, and how far its effects reach along with what happens if it is left alone.
+The root cause diagnosis covers why you consider this the root cause, how far its effects reach, and what happens if it is left alone.
 
 Write the countermeasures at the depth chosen in step 3 (A or B).
 
