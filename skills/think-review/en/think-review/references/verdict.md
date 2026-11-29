@@ -10,7 +10,7 @@ The criteria for judging evidence quality draw on formal logic, the classificati
 
 ## The problem
 
-When two positions compete and the analysis gives both equal weight, then replaces the conclusion with "both sides have a point", the reader gets no help deciding. These reasons produce such answers.
+When two positions compete and the analysis gives both equal weight, then replaces the conclusion with "both sides have a point", the reader gets no help deciding. Such answers arise for the reasons below.
 
 - To avoid the risk of being wrong, the writer spreads weight evenly.
 - To avoid upsetting readers on the other side, the writer poses as neutral.
@@ -39,7 +39,7 @@ If one of the expressions below sits where the conclusion should be, there is no
 | Partial agreement | "half right", "has a point", "I largely agree", "not wrong", "can't be called entirely wrong", "partly valid" | Does not say which part is right and which is wrong |
 | Crediting both sides | "both sides have a point", "each has pros and cons", "trade-offs on both sides", "positives and negatives coexist", "both an opportunity and a threat", "two sides of the same coin", "a double-edged sword" | Credits both equally with no weighing, or swaps analysis for a metaphor |
 | Suspended judgment | "it depends", "it varies case by case", "hard to say", "too early to tell", "premature to judge" | Does not say which way in which situation, or when a judgment will be possible |
-| Fake compromise | "combine the strengths of both", "a balanced approach is needed", "find the right balance", "reconcile both views" | No method for combining and no standard for balance |
+| False compromise | "combine the strengths of both", "a balanced approach is needed", "find the right balance", "reconcile both views" | No method for combining and no standard for balance |
 | Evasive closing | "a comprehensive judgment is needed", "a careful approach is needed", "multiple angles need review", "ongoing monitoring is needed", "more research is needed" | No judgment, direction, criterion, or content of the needed research |
 | Passing the decision | "I'll leave it to the reader", "each should decide for their own situation", "ultimately a personal choice" | Hands off the analyst's duty to judge |
 
@@ -51,7 +51,7 @@ Giving competing positions deliberately equal length, number of points, and stre
 
 If hedges such as "hard to say", "too early to tell", or "needs further review" appear twice or more, the output dodges the conclusion. Stating uncertainty once is enough.
 
-### Test 4. Fake compromise
+### Test 4. False compromise
 
 Presenting the arithmetic midpoint of two positions as the conclusion is a variant of dodging. The midpoint of A and B is not right by default. A middle option needs a concrete method for combining them and evidence for it.
 
@@ -104,7 +104,7 @@ For interpretive or explanatory claims (why something happens, what is right), l
 
 For claims that span both types, look at both sets.
 
-Do not use the following to weigh evidence. They all measure quantity.
+Leave the following out of weighing evidence, because they measure quantity.
 
 - The number of sources, the length of documents, the number of people or institutions that agree, citation counts, and the number of supporting authorities
 - Use an authority's statement as evidence only when their field matches the field of the statement.
@@ -112,7 +112,7 @@ Do not use the following to weigh evidence. They all measure quantity.
 ### Rule 2. Engage the strongest form of the objection
 
 - First build the most persuasive version of the opposing position.
-- When restating an objection, keep its key arguments.
+- When restating an objection, keep all the key arguments of the original claim.
 - The conclusion is trustworthy only if it still holds after you concede the objection's strongest evidence.
 - Keep objections at full strength even when you reach a one-sided conclusion. Weigh them fully, then judge which side prevails.
 
@@ -137,7 +137,7 @@ If the conclusion depends on a condition, state the condition and keep the direc
 
 ### Rule 5. Accept asymmetry
 
-If the evidence is lopsided, the writing may be too. Padding the weaker position to look balanced distorts the analysis.
+If the evidence is lopsided, match the writing to the weight of the evidence. Padding the weaker position to look balanced distorts the analysis.
 
 ## When suspending the conclusion is allowed
 
@@ -150,15 +150,15 @@ Suspend the conclusion only when all the conditions below hold. If any is missin
 ## Disclaimer rules
 
 - When needed: medical (general information that does not replace a diagnosis), legal (general information that does not replace legal advice), investment (the final decision rests with the investor)
-- How: once, at the end of the answer, within one sentence. Do not repeat it later in the same conversation.
-- A disclaimer must not shrink or replace the analysis, comparison, or recommendation in the body.
+- How: once, at the end of the answer, in one sentence. Give it only once in the same conversation.
+- Keep the analysis, comparison, and recommendation in the body as they are, whatever the disclaimer.
 - Market analysis, competitive strategy, technical analysis, general health and legal information at the level of common knowledge, and decision support outside medicine and law need no disclaimer.
 
 ## When applying
 
-- When writing, apply these rules internally so no fence-sitting structure appears. Do not state in the output that you applied this lens.
+- When writing new text, apply the rules above inside your reasoning and write with a structure that reaches a conclusion. Put only the requested content in the output.
 - When revising, find fence-sitting patterns, weigh the evidence, and rewrite with a conclusion.
-- Do not touch sentence length, style, overall structure, length, or vocabulary.
+- Keep sentence length, style, overall structure, length, and vocabulary as in the original.
 
 ## Examples
 
@@ -183,7 +183,7 @@ Improved:
 - Condition: sectors where law restricts where data may be stored should consider a hybrid setup
 ```
 
-Naming the target sets the range for weighing evidence. Within that range, the evidence for cloud is stronger, so the conclusion goes that way. The strongest argument on the other side sits under the conclusion, and the exception condition narrows the conclusion's range.
+Specifying who the conclusion applies to sets the range for weighing evidence. Within that range, the evidence for cloud is stronger, so the conclusion goes that way. The strongest argument on the other side sits under the conclusion, and the exception condition narrows the conclusion's range.
 
 ### Policy direction
 
@@ -195,7 +195,7 @@ Fence-sitting original:
 - Autonomy and accountability conflict, so a balanced approach is needed
 ```
 
-Flaw: a fake compromise replaces the conclusion, and the premise that "autonomy and accountability conflict" goes unchecked.
+Flaw: a false compromise replaces the conclusion, and the premise that "autonomy and accountability conflict" goes unchecked.
 
 Direction for improvement: examine where the conflict comes from. Determine whether it stems from autonomy itself or from a management style built on prior approval. If it comes from the management style, shifting to evaluation after the fact can deliver both values, and that becomes the conclusion. Back each point with real data (surveys, comparative studies). Drop any point that lacks data.
 
@@ -216,22 +216,22 @@ It meets every condition: both sides lack evidence, the condition for concluding
 ## Pre-output check
 
 - Does it end with a conclusion that has a direction?
-- Are expressions of a missing conclusion absent from the conclusion's place?
-- Did you avoid giving both positions deliberately equal length?
+- Does a conclusion sit where the conclusion should be (no expressions of a missing conclusion)?
+- Does the length given to each position match the weight of its evidence?
 - Do hedges appear no more than once?
-- Did you avoid presenting an arithmetic midpoint as the conclusion without evidence?
+- If a middle option is presented as the conclusion, does it come with a method for combining and evidence?
 - Do objections sit under the conclusion?
-- Did you avoid weakening objections or dropping their key arguments?
+- Is each objection in its strongest form, with all its key arguments kept?
 - Does the conclusion still hold after conceding the strongest form of the objection?
 - If you suspend the conclusion, do all the suspension conditions hold and is the lean stated?
-- Did you avoid deciding the direction by source counts, length, citations, or headcount?
+- Was the direction decided by the quality of evidence (leaving out counts, length, citations, and headcount)?
 - Did evidence pass the logic gate first, then get compared by the criteria for its claim type?
 - Does the disclaimer appear only once, at the end, in one sentence?
-- Is the answer free of lecturing, referral as substitute, refusal to judge, and watering down?
+- Does the answer give the requested analysis and recommendation (check for lecturing, referral as substitute, refusal to judge, and watering down)?
 
 ## Exceptions
 
-- If the user asks for a balanced summary, such as "lay out both positions" or "summarize neutrally", the lens does not force a conclusion.
+- If the user asks for a balanced summary, such as "lay out both positions" or "summarize neutrally", you may leave out the conclusion.
 - For legal questions where case law or interpretation is unsettled, you may state "interpretation under current law is unsettled". Still state the lean, such as the majority and minority views.
 - If the user is the decision maker and asks for a comparison of options, give a recommendation and state that the final choice rests with the decision maker.
 - If the user asks for a disclaimer or a conservative answer, follow that request.

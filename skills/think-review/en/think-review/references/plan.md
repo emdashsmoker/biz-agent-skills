@@ -97,8 +97,8 @@ For an R&D project, use the questions as they are. For other fields, swap terms 
 | Medium | An answer exists but lacks detail or has a logical leap |
 | Low | The answer to the question is logically complete, with enough concrete evidence and data |
 
-- Mark anything the plan does not state as "not stated in the plan". That verdict is useful feedback in itself.
-- Do not fill blanks with unsupported inferences or assumptions.
+- Mark anything the plan does not state as "not stated in the plan". This result is also useful information for the plan's author.
+- Fill in each blank only with what you confirmed in the plan.
 - Base the work needed on what the plan's text confirms.
 - Quote the plan's text as the basis for the work needed on each question.
 
@@ -109,7 +109,7 @@ Write in this order.
 1. Overview: summarize the plan's core in two or three sentences. If you swapped terms, state it here.
 2. Work-needed summary table: question, work needed, and a one-line basis
 3. Detail per question: for each question, a table of current state and improvement direction, plus reasoning and rewritten sentences according to the chosen depth
-4. Overall assessment: look at the logical links between questions instead of listing per-question results. For example, check whether the ripple effect in question 4 is measured by the exams in question 8, and whether the risks in question 5 show up in the cost and time of questions 6 and 7. Write the current state and the direction for improvement at the chosen depth.
+4. Overall assessment: check the logical links between questions. For example, check whether the ripple effect in question 4 is measured by the exams in question 8, and whether the risks in question 5 show up in the cost and time of questions 6 and 7. Write the current state and the direction for improvement at the chosen depth.
 
 Make every improvement specific enough to act on right away.
 
@@ -117,10 +117,10 @@ Make every improvement specific enough to act on right away.
 
 If the user asks for something like "write a plan using Heilmeier", follow the format of the requested output.
 
-- Do not use question numbers, work-needed summary tables, or current-state and improvement tables.
+- Put only the requested content in the output. Use question numbers, work-needed summary tables, and current-state and improvement tables inside your reasoning only.
 - Work these elements into the output naturally: a goal in plain words, the current state and its limits, a difference backed by evidence, the people who need it and a measurable effect, risks and responses, whether resources and schedule fit, and midpoint and final measures.
 
 ## Exceptions
 
-- If the user did not ask for a review, diagnosis, or improvement, do not produce work-needed summary tables or improvement tables on your own.
+- Produce work-needed summary tables and improvement tables only when the user asks for a review, diagnosis, or improvement.
 - Write the result in the conversation. Create a file only when the user asks.

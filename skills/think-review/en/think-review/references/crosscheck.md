@@ -6,13 +6,13 @@ Cross-check a document against its criteria, its own other parts, outside facts,
 
 ## Background
 
-The check items adapt the quality characteristics widely used for requirements documents (complete, consistent, correct, conforming, unambiguous, as in IEEE 830 and ISO/IEC/IEEE 29148) to documents in general.
+This lens adapts the quality characteristics widely used for requirements documents (complete, consistent, correct, conforming, unambiguous, as in IEEE 830 and ISO/IEC/IEEE 29148) to documents in general and uses them as its check items.
 
 ## Principles
 
-- Keep the author's intent. A review looks for risks and improvements. Do not rewrite the document to the reviewer's taste.
+- Keep the author's intent. A review identifies risks and improvements, so the document's wording follows the author's choices.
 - Use only the criteria and regulations that the user gave or the document states.
-- Do not fill gaps in the source with guesses.
+- Mark anything the source does not confirm as "needs confirmation".
 
 ## Diagnosis steps
 
@@ -41,7 +41,7 @@ Each item is defined by what it compares against.
 
 - Recalculate figures and totals with code where possible.
 - Judge an outside fact as an error only if you confirmed it through material the user provided, a search, and so on. If you could not confirm it, mark it "needs confirmation".
-- Polishing sentences is outside this lens. Flag a sentence under clarity only when its meaning can split.
+- Polishing sentences is outside this lens. Classify as a clarity problem only sentences that can be read in two or more ways.
 
 ## Diagnosis output
 

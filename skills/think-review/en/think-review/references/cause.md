@@ -2,7 +2,7 @@
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-Ask "why" repeatedly to trace a problem to its root cause, and pair that root cause with a direction for the fix.
+Trace why a problem happens down to its root cause by asking "why" repeatedly, and give a direction for the fix for each root cause.
 
 ## Background
 
@@ -13,10 +13,10 @@ This lens builds on the "5 whys" technique from the Toyota Production System. Th
 - Separate symptoms from causes. A symptom is what you see as soon as the problem occurs. A fix that removes only the symptom is temporary.
 - A root cause is the point where removing the cause structurally stops the problem from recurring.
 - Each "why" answer becomes the subject of the next "why". Move one step at a time from surface symptoms to structural causes.
-- "Five" is a rule of thumb. Three rounds are sometimes enough, and seven or more are sometimes needed. Do not add or cut steps to hit five.
-- Stop tracing when either condition below holds. Removing this cause keeps the problem from coming back. Or asking further yields no meaningful answer, or the answer moves into an area outside the control of those who carry out the target.
+- "Five" is a rule of thumb. Three rounds are sometimes enough, and seven or more are sometimes needed. Set the number of steps by the criteria for ending the trace.
+- Stop tracing when either of the following criteria holds. Does removing this cause keep the problem from coming back? Does asking further yield no meaningful answer, or move into an area outside the control of those who carry out the target?
 - If the causes split into branches, record every branch. Trace the most likely branch to the end first. Ask the user whether to trace the remaining branches.
-- Do not choose the intervention point by depth. Choose the point that cuts recurrence the most and that those who carry out the target can change in practice.
+- Weigh effect above the depth of the cause when choosing the intervention point. Choose the point where an improvement cuts recurrence the most and that those who carry out the target can actually change.
 
 ## Diagnosis steps
 
@@ -26,16 +26,16 @@ The input is one of these kinds: the user describes the problem directly, the us
 
 ### 2. Define the problem
 
-Set the problem that serves as the starting point. A vague problem sends the whole analysis off course.
+Set the problem that serves as the starting point. A clear problem definition keeps the whole analysis on course.
 
 - If the user described the problem, use that description as the problem definition.
 - If you received only a plan, pull the core problem from its background or its description of current issues.
-- If the user named a separate problem, use that problem first.
+- If the user named a separate problem, analyze that problem first.
 
 A problem definition meets three requirements.
 
 - Describe a concrete, observable phenomenon.
-- Do not build a cause or a solution into it.
+- Describe only the phenomenon, leaving out causes and solutions.
 - Focus on one problem. Split a compound problem and analyze each part.
 
 Show the chosen problem to the user and say that you will trace causes from it, so the user has a chance to correct it.
@@ -49,11 +49,11 @@ Ask the user how detailed the countermeasures should be.
 
 ### 4. Trace the cause chain
 
-- At each step, confirm that the answer causes the question just before it.
-- Do not ask who made the mistake. Ask which process or structure allowed the problem.
+- At each step, confirm that each answer is a cause of what the question just before it asks about.
+- Ask which process or structure allowed the problem. Leave out questions that look for the person at fault.
 - If a person's mistake comes up as an answer, ask once more what condition allowed that mistake.
-- Write each answer as a fact confirmed by the input material. Do not fill in causes the material does not contain.
-- When the chain is complete, read it backward from the root cause to the problem as "A, so B happens". If the logic breaks at a step, rewrite that step.
+- Write each answer as a fact confirmed by the input material. Mark any cause the material cannot confirm as a hypothesis that needs confirmation.
+- When the chain is complete, read it from the root cause to the problem definition as "A, so B happens". Rewrite any step where the logic breaks.
 
 ## Diagnosis output
 
@@ -81,9 +81,9 @@ Write the countermeasures at the depth chosen in step 3 (A or B).
 
 If the user asks for something like "write this with root causes in mind" or "list issues using the 5 whys", write only the requested output.
 
-- Do not use the cause chain table, step labels such as "Why 1", or diagnosis sections.
-- Avoid statements at the symptom level, and define each issue at the root cause level.
-- Avoid wording that pins responsibility on individuals, and describe the problem in terms of processes and structures.
+- Put only the requested content in the output. Use the cause chain table, step labels such as "Why 1", and diagnosis sections inside your reasoning only.
+- Define each issue at the root cause level.
+- Describe problems as problems of processes and structures.
 
 ## Example
 
@@ -100,4 +100,4 @@ The fix direction is a process that logs cross-team confirmation requests in one
 
 ## Exceptions
 
-- If the user did not ask for analysis, diagnosis, or cause finding, do not produce a cause chain table or diagnosis sections on your own.
+- Produce the cause chain table and diagnosis sections only when the user asks for analysis, diagnosis, or cause finding.
