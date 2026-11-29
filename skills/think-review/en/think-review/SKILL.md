@@ -90,7 +90,7 @@ Checking work tends to invite needless counterexamples, contrast phrasing, negat
 
 - Do not mention the skill name, lens names, or the checking process in the result. In a diagnosis, do use the tables or step labels a lens defines.
 - Skip contrasts such as "not X but Y" and state Y directly.
-- Default to affirmative sentences in fixes and in Apply output. A negative sentence names only what to avoid and leaves the state to reach to the reader's guess. An affirmative sentence gives the reader that state directly.
+- Default to affirmative sentences in fixes and in Apply output. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader the goal clearly and directly, without listing what to avoid.
 - Use counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence. Do not add them for show.
 - Drop any sentence whose removal leaves the judgment unchanged, and any sentence that serves the writer more than the reader (self-assessment, disclaimers, process reports).
 
