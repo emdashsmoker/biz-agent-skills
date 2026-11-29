@@ -6,7 +6,7 @@ Break the target's conclusion down to facts that cannot be split further, and ch
 
 ## Background
 
-This lens turns first principles thinking, the planning method put forward by Elon Musk, into checking questions. First principles thinking breaks a target down to facts that cannot be split further and rebuilds the conclusion from the confirmed facts. The lens applies to business plans, analyses, arguments, designs, decisions, and so on.
+This lens turns first principles thinking, which grew out of the concept of a first principle put forward by Aristotle, into checking questions for plans. A first principle is a starting point of reasoning that is not derived from any other proposition. First principles thinking breaks a target down to facts that cannot be split further and rebuilds the conclusion from the confirmed facts. The lens applies to every kind of plan, such as a strategic plan or a business plan, and also to analyses, arguments, designs, decisions, and so on.
 
 ## Terms
 

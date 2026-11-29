@@ -1,6 +1,6 @@
 ---
 name: think-review
-description: "Finds the holes in thinking and in the documents that carry it, and gives a direction for improvement. The checking criteria live in the lens files, so every task picks at least one lens file that matches what the target contains and reads it before checking. Thinking in chat and thinking in a report, proposal, plan document, and so on get the same steps. Use this skill when the user says 'review this', 'poke holes', 'first principles', 'root cause', '5 whys', 'Heilmeier', 'zero to one', 'user perspective', 'check the logic', 'MECE', 'give me a clear conclusion', 'plain language', 'document review', 'think-review', and so on, or shares a plan or document and asks whether it holds up. Lens files: references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/first-principles.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md."
+description: "Finds the holes in thinking and in the documents that carry it, and gives a direction for improvement. The checking criteria live in the lens files, so every task picks the lens files that match what the target contains and reads them before checking. Thinking in chat and thinking in a report, proposal, plan document, and so on get the same steps. Use this skill when the user says 'review this', 'poke holes', 'first principles', 'root cause', '5 whys', 'Heilmeier', 'zero to one', 'user perspective', 'check the logic', 'MECE', 'give me a clear conclusion', 'plain language', 'document review', 'think-review', and so on, or shares a plan or document and asks whether it holds up. Lens files: references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/first-principles.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -22,7 +22,7 @@ Inside this skill, each word below has one meaning only.
 ## Order of work
 
 1. Decide the scope of the check and the output type from the wording of the request.
-2. Pick at least one lens from the lens table that matches what the target contains.
+2. Pick the lenses whose signals the target matches from the lens table.
 3. Read the full content of each lens file you picked.
 4. Apply the criteria of the lenses you read to the target, and derive the findings and the direction for improvement.
 5. Write the result in the format under Writing the result.
@@ -55,7 +55,7 @@ Pick lenses from the table below. A signal in the table is something the target 
 | `references/beneficiary.md` | Whose situation changes, and how | A claim that a policy, service, technology, and so on gives value to someone | user perspective, demand side, and so on |
 | `references/plan.md` | Does the plan answer every question it must | A proposal to start a project, program, policy, initiative, and so on | Heilmeier, and so on |
 | `references/novelty.md` | What is new compared with existing options, and where does it focus | A claim of newness or competitive advantage, a choice of strategic direction, and so on | zero to one, and so on |
-| `references/first-principles.md` | Are the definitions, criteria, scope, and premises confirmed at the base unit and kept consistent | A definition, criterion for judgment, or scope that the conclusion rests on, or a conclusion that rests on common sense, authority, a famous framework, a buzzword, and so on | first principles, question the premises, rethink from the ground up, and so on |
+| `references/first-principles.md` | Are the definitions, criteria, scope, and premises confirmed at the base unit and kept consistent | Any plan, such as a strategic plan or a business plan, or a newly defined concept or indicator, the basis for a target figure, a conclusion that uses a buzzword as its name or its evidence, and so on | first principles, question the premises, rethink from the ground up, and so on |
 | `references/argument.md` | Does the conclusion follow from the evidence | A claim backed by evidence, a causal claim, and so on | logic check, and so on |
 | `references/structure.md` | Are things split and grouped correctly | Items split or grouped, an outline, a structure chart, a definition of a term, and so on | MECE, classification check, and so on |
 | `references/verdict.md` | Does the conclusion match the weight of evidence | A comparison of options or positions, an answer to a question that calls for a judgment, and so on | give me a conclusion, no fence-sitting, and so on |
@@ -63,7 +63,7 @@ Pick lenses from the table below. A signal in the table is something the target 
 | `references/crosscheck.md` | Does the document agree with its criteria, with its own other parts, and with outside facts | A template or requirements to follow, figures or names that appear in several places, cited facts and statistics, and so on | what is missing, requirements check, cross-check the numbers, fact check, and so on |
 
 - Apply the signals to the target's central content. The central content is the conclusion the target wants the reader to accept and the evidence for that conclusion.
-- Pick at least one lens in every task. Set the number of lenses to fit what the target contains and what the request asks.
+- Pick the lenses whose signals the target matches.
 - When the target contains nothing that matches a signal, pick the lens whose question is closest to the target's conclusion.
 - If the user names a way of thinking or a scope, pick only the named lenses.
 

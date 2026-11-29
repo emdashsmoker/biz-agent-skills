@@ -1,6 +1,6 @@
 ---
 name: think-review
-description: "생각과 그 생각을 담은 문서의 허점을 찾고 개선 방향을 제시하는 스킬. 점검 기준은 렌즈 파일에 있으므로 모든 작업에서 대상의 내용에 맞는 렌즈 파일을 하나 이상 골라 읽은 뒤 점검한다. 대화로 받은 생각과 보고서, 제안서, 기획서 등에 담긴 생각에 같은 절차를 적용한다. 사용자가 '검토해줘', '허점 찾아줘', '반박해줘', '제1원칙으로 봐줘', '근본 원인', '5 WHY', '하일마이어', '제로투원', '수요자 관점', '논리 점검', 'MECE', '양비론 없이 결론 내줘', '독자 관점', '쉬운 말로', '문서 검토', '누락 확인', 'think-review' 등을 말하거나 기획안이나 문서를 주며 타당성을 물으면 이 스킬을 사용한다. 렌즈 파일은 references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/first-principles.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md이다."
+description: "생각과 그 생각을 담은 문서의 허점을 찾고 개선 방향을 제시하는 스킬. 점검 기준은 렌즈 파일에 있으므로 모든 작업에서 대상의 내용에 맞는 렌즈 파일을 골라 읽은 뒤 점검한다. 대화로 받은 생각과 보고서, 제안서, 기획서 등에 담긴 생각에 같은 절차를 적용한다. 사용자가 '검토해줘', '허점 찾아줘', '반박해줘', '제1원칙으로 봐줘', '근본 원인', '5 WHY', '하일마이어', '제로투원', '수요자 관점', '논리 점검', 'MECE', '양비론 없이 결론 내줘', '독자 관점', '쉬운 말로', '문서 검토', '누락 확인', 'think-review' 등을 말하거나 기획안이나 문서를 주며 타당성을 물으면 이 스킬을 사용한다. 렌즈 파일은 references/cause.md, references/beneficiary.md, references/plan.md, references/novelty.md, references/first-principles.md, references/argument.md, references/structure.md, references/verdict.md, references/reader.md, references/crosscheck.md이다."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -20,7 +20,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 ## 작업 순서
 
 1. 요청 문장에서 점검 범위와 결과 형태를 정한다.
-2. 렌즈 선택 표에서 대상의 내용에 맞는 렌즈를 하나 이상 고른다.
+2. 렌즈 선택 표에서 신호에 해당하는 렌즈를 고른다.
 3. 고른 렌즈 파일의 전체 내용을 읽는다.
 4. 읽은 렌즈의 기준을 대상에 적용하여 발견 사항과 개선 방향을 도출한다.
 5. 결과 작성의 형식에 따라 결과를 작성한다.
@@ -53,7 +53,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 | `references/beneficiary.md` | 누구의 무엇이 달라지는가 | 정책, 서비스, 기술 등이 누군가에게 주는 가치에 대한 주장 | 수요자 관점 등 |
 | `references/plan.md` | 기획이 답해야 할 질문에 모두 답하는가 | 사업, 과제, 제도, 프로젝트 등의 신규 제안 | 하일마이어 등 |
 | `references/novelty.md` | 기존 대안보다 무엇이 새롭고 어디에 집중하는가 | 새로움이나 경쟁 우위에 대한 주장, 전략 방향의 선택 등 | 제로투원 등 |
-| `references/first-principles.md` | 정의, 기준, 범위, 전제가 근본 단위에서 확인되고 일관되게 유지되는가 | 결론의 근거가 되는 정의, 판단 기준, 적용 범위 또는 상식, 권위, 유명한 프레임워크, 유행어 등에 근거한 결론 | 제1원칙, 전제 의심, 근본부터 재검토 등 |
+| `references/first-principles.md` | 정의, 기준, 범위, 전제가 근본 단위에서 확인되고 일관되게 유지되는가 | 전략기획, 사업기획 등 모든 기획 또는 새로 정의한 개념이나 지표, 목표 수치의 산정 기준, 유행어를 사업명이나 근거로 사용한 결론 등 | 제1원칙, 전제 의심, 근본부터 재검토 등 |
 | `references/argument.md` | 결론이 근거에서 따라 나오는가 | 근거를 든 주장, 인과 주장 등 | 논리 점검 등 |
 | `references/structure.md` | 나누고 묶은 방식이 맞는가 | 항목의 분류, 목차, 체계도, 용어 정의 등 | MECE, 분류 점검 등 |
 | `references/verdict.md` | 근거 비중에 맞게 결론을 냈는가 | 선택지나 입장의 비교, 판단을 요구하는 질문에 대한 답 등 | 결론 내줘, 양비론 금지 등 |
@@ -61,7 +61,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 | `references/crosscheck.md` | 문서가 기준, 문서 안의 다른 내용, 문서 밖의 사실과 일치하는가 | 준수할 양식이나 요구사항, 여러 곳에 나오는 수치와 이름, 인용한 사실과 통계 등 | 누락 확인, 요건 충족, 수치 대조, 사실 확인 등 |
 
 - 신호는 대상의 중심 내용에 적용한다. 중심 내용은 대상이 독자에게 전달하려는 결론과 그 결론의 근거이다.
-- 모든 작업에서 렌즈를 하나 이상 고른다. 렌즈의 수는 대상의 내용과 요청에 맞게 정한다.
+- 신호에 해당하는 렌즈를 고른다.
 - 신호와 일치하는 내용이 대상에 없으면 답하는 질문이 대상의 결론과 가장 가까운 렌즈를 고른다.
 - 사용자가 사고방식이나 범위를 지정하면 지정한 렌즈만 고른다.
 

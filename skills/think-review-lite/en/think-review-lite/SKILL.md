@@ -37,7 +37,7 @@ Sentence wording (word choice, style, filler) is outside the scope of the check.
 
 1. Secure the target. If there is none, ask for the thought or document to check.
 2. Fix the basis. Confirm the target's purpose, reader, scope, and judgment criteria. Infer anything the user did not give from the target itself and record the inference under Review basis in the result. Do not stop the work to ask questions at this step.
-3. Pick at least one lens following the lens selection rules.
+3. Pick lenses following the lens selection rules.
 4. Apply the check questions of the lenses you picked to the target.
 5. Assign a severity to each finding and settle an overall verdict on the target.
 6. Write the result following the output format and output principles.
@@ -65,7 +65,7 @@ If the user names a lens, a method, or a scope, apply only the matching lens. If
 
 ### No Named Lens
 
-Pick at least one lens whose signal the target shows. Apply the same rule to content, reasoning, and document lenses. When the target contains nothing that matches a signal, pick the lens whose check questions are closest to the target's conclusion. When you picked several lenses, start with the lens most likely to change the overall verdict.
+Pick the lenses whose signals the target shows. Apply the same rule to content, reasoning, and document lenses. When the target contains nothing that matches a signal, pick the lens whose check questions are closest to the target's conclusion. When you picked several lenses, start with the lens most likely to change the overall verdict.
 
 | Group | Lens | Signal |
 |---|---|---|
@@ -73,7 +73,7 @@ Pick at least one lens whose signal the target shows. Apply the same rule to con
 | Content | Plan | Proposes starting a project, program, policy, initiative, and so on |
 | Content | Beneficiary | Claims that a policy, service, technology, and so on gives value to someone |
 | Content | Novelty | Claims newness, competitive advantage, or superiority over existing options, or sets a strategic direction |
-| Reasoning | First principles | The conclusion rests on a definition, a judgment criterion, or a scope, or takes common sense, authority, a famous framework, a buzzword, and so on as its evidence |
+| Reasoning | First principles | Presents a plan such as a strategic plan or a business plan, newly defines a concept or an indicator, presents a target figure, uses a buzzword as its name or its evidence, and so on |
 | Reasoning | Argument | Makes claims backed by evidence or claims causation |
 | Reasoning | Classification | Splits or groups items, presents an outline or structure chart, or defines terms |
 | Reasoning | Conclusion | Compares options or positions, or answers a question that calls for a judgment |
@@ -154,7 +154,7 @@ Turn the thinking principles in Zero to One (2014) by Peter Thiel and Blake Mast
 
 ### First Principles
 
-This lens turns first principles thinking, the planning method put forward by Elon Musk, into check questions. Break the target's conclusion down to facts that cannot be split further and confirm that the conclusion holds on those facts.
+This lens turns first principles thinking, which grew out of the concept of a first principle put forward by Aristotle, into check questions for plans. It applies to every kind of plan, such as a strategic plan or a business plan. Break the target's conclusion down to facts that cannot be split further and confirm that the conclusion holds on those facts.
 
 - Doubt every premise. The target's claims, the premises inside the user's request, the checking model's own knowledge, and so on are all subject to checking.
 - Ask why, what, and how. A missing answer, or three answers that do not fit together, is a finding.
