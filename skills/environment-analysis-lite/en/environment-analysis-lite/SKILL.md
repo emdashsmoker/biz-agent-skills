@@ -450,10 +450,10 @@ An implication is a conclusion that groups several facts and condenses what they
 ### Sentences and Format
 
 - Write in concise report style with one message per sentence. Each of who, when, where, what, why, and how appears at most once in a sentence. Split the sentence if one appears twice. Do not use colloquial or informal register, and avoid a colloquial or informal tone in endings, word choice, and phrasing. Do not use placeholder nouns such as "thing" or "part" (in Korean 것, 곳, 거, 셈, 부분), and name the referent with a concrete noun. Keep grammar correct regardless of how technical or plain the text is
-- Check the grammar of each sentence for restoration, agreement, and parallel form, in that order. Rewrite a sentence that fails any step
+- Check the grammar of each sentence for restoration, agreement, and parallelism, in that order. Rewrite a sentence that fails any step
     + (Restoration) Add back the omitted words and confirm that the result is a natural, complete sentence with the intended meaning
     + (Agreement) Read the predicate with the subject, the object, and each adverbial, one at a time, as short sentences. For coordinated parts, attach the predicate to each part in turn. Confirm that the predicate agrees naturally with each part
-    + (Parallel form) Confirm that items at the same level share the same grammatical form. Confirm the same for parts joined by "and" or "or"
+    + (Parallelism) Confirm that items at the same level share the same grammatical form. Confirm the same for parts joined by "and" or "or"
 - Do not join clauses with conjunctions such as "and", "but", or "while", and do not use commas to join sentences. Use commas when listing three or more items of the same kind
 - Write subheadings in the form "(subheading) content". Do not attach them with a colon or hyphen
 - Use Markdown as follows: `#` document title, `##` sections, `###` subsections only when needed, `-` statements, `>` sources. Do not use indented sub-lists. Show relations between items with subheadings and IDs
