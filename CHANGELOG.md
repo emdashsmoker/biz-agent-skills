@@ -113,6 +113,16 @@ Changelog rules
 
 * 명사형 종결 문장의 복원 규칙을 복원, 호응, 병렬을 다루는 문법 작성 규칙으로 변경 (생략된 조사, 서술어, 주어, 종결 어미의 복원, 서술어와 주어, 목적어, 부사어의 호응, 같은 계층 항목과 접속 성분의 문법 형태 통일, 보고서 관행에 따른 '및' 우선 사용) (#115)
 
+### think-review
+- Added an output guardrail rule that defaults fixes and Apply output to affirmative sentences (a negative sentence lists actions to avoid, leaves the goal to the reader's guess and grows needlessly complex, and an affirmative sentence gives the reader an attainable goal directly) (#116)
+
+* 개선안과 반영 결과물의 긍정문 위주 작성 규칙을 출력 가드레일에 추가 (회피할 행동을 나열하는 부정문의 목표 추론 부담과 불필요한 복잡성, 도달 가능한 목표를 독자에게 직접 제시하는 긍정문의 효과) (#116)
+
+### think-review-lite
+- Added an output principle that defaults fix directions, rewritten examples and text written with a lens to affirmative sentences (a negative sentence lists actions to avoid, leaves the goal to the reader's guess and grows needlessly complex, and an affirmative sentence gives the reader an attainable goal directly) (#116)
+
+* 수정 방향, 수정 예시, 관점을 적용한 결과물의 긍정문 위주 작성 규칙을 출력 원칙에 추가 (회피할 행동을 나열하는 부정문의 목표 추론 부담과 불필요한 복잡성, 도달 가능한 목표를 독자에게 직접 제시하는 긍정문의 효과) (#116)
+
 ## 2026-11-28
 
 ### biz-code-style
