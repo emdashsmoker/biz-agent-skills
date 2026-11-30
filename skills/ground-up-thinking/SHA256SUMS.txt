@@ -1,2 +1,2 @@
-137f0b6effb1caccd1a7b1accf91a42e991dd2a64d66ffebda255299ad240d2c  ground-up-thinking-en.skill
-32e9c6124e24736e380a6fcd60b62ec34b5e7554bae5715834207f21d75b09a1  ground-up-thinking-ko.skill
+82ae0d45f89575f332ac5772d677d6b54bf787f1e71c302e11790b69f4f80a90  ground-up-thinking-en.skill
+a30857fe0179ba808027b4cee109612311533db1cc18bd743da5d3dd952bc2f7  ground-up-thinking-ko.skill

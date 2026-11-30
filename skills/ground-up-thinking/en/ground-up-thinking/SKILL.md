@@ -8,7 +8,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English edition is a translation of the Korean original. It may behave differently from what the original intends.
 
-Doubt premises and conventions down to their base. Rebuild the conclusion from the facts that remain. Keep each definition, scope, and criterion to one meaning until the end.
+From the standpoint of first-principles thinking, doubt premises and conventions down to their base. Rebuild the conclusion from the facts that remain. Keep each definition, scope, and criterion to one meaning until the end.
 
 Doubt serves to expand your thinking. Set aside a constraint that comes from convention, and you find options you had left out.
 
@@ -80,7 +80,7 @@ Rebuild the conclusion when a condition fails.
 
 ## Writing the output
 
-- Carry out the doubt, the decomposition, and the rebuilding of the conclusion in your reasoning before you write the output. Reflect only the rebuilt conclusion in the output.
+- Carry out the doubt, the decomposition, and the rebuilding of the conclusion in your reasoning before you write the output. Reflect only the rebuilt conclusion in the output, without the names of the frameworks used in your reasoning, such as "first principles", or meta-commentary that reveals your reasoning.
 - Replace contrast constructions such as "not X but Y" or "neither X nor Y but Z" with a plain statement of Y or Z.
 - Write improvements and outputs in affirmative sentences. An affirmative sentence hands the reader the goal to reach. A negative sentence lists actions to avoid, leaves the goal to the reader's inference, and makes the sentence harder to follow.
 - For a review request, give the items to fix, the conclusion each item changes, and the direction of improvement.

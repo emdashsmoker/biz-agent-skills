@@ -31,8 +31,12 @@ Changelog rules
 
 ### ground-up-thinking
 - Added the ground-up-thinking skill for first-principles thinking that rebuilds the conclusion from facts, including doubt of premises, conventions and authorities and one meaning for each definition, scope and criterion (#122)
+- Changed the opening sentence to one that names first-principles thinking as its standpoint (#123)
+- Changed the output rule to reflect only the rebuilt conclusion, without the names of frameworks used in reasoning, such as 'first principles', or meta-commentary that reveals the reasoning (#123)
 
 * 사실에서 결론을 다시 구성하는 제1원칙 사고 스킬 추가 (전제, 통념, 권위의 의심 및 정의, 범위, 기준의 일관된 유지 포함) (#122)
+* 첫 문장을 제1원칙 사고의 관점을 명시한 문장으로 변경 (#123)
+* 산출물 작성 규칙을 '제1원칙' 등 사고에 사용한 프레임워크의 명칭 및 사고 과정을 드러내는 메타적 표현 없이 결론만 반영하는 규칙으로 변경 (#123)
 
 ## 2026-11-29
 
