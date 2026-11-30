@@ -47,6 +47,7 @@ A skill whose name ends in `-lite` is a lite edition: the same function with sho
 - [`project-plan`](skills/project-plan/): Writes a project overview and a WBS for a project under contract. [Samples](skills/project-plan/demo/en/)
 - [`think-review`](skills/think-review/): Finds the holes in plans, arguments and documents through thinking lenses picked to match the content, such as first principles, root cause and logic, and gives a direction for improvement. [Samples](skills/think-review/demo/en/)
 - [`think-review-lite`](skills/think-review-lite/): Lite edition of `think-review`.
+- [`ground-up-thinking`](skills/ground-up-thinking/): Doubts premises, conventions and authorities down to their base and rebuilds the conclusion from facts. Keeps each definition, scope and criterion to one meaning throughout the output.
 
 ### Writing
 
@@ -153,6 +154,7 @@ Each skill carries its own `LICENSE` and `NOTICE.md`. Under the output exception
 - [`project-plan`](skills/project-plan/): 계약을 마친 과업의 사업 개요와 WBS를 작성합니다. [예시](skills/project-plan/demo/ko/)
 - [`think-review`](skills/think-review/): 기획, 주장, 문서의 허점을 내용에 맞는 사고 렌즈(제1원칙, 근본 원인, 논증 등)로 점검하고 개선 방향을 제시합니다. [예시](skills/think-review/demo/ko/)
 - [`think-review-lite`](skills/think-review-lite/): `think-review`의 경량판입니다.
+- [`ground-up-thinking`](skills/ground-up-thinking/): 전제, 통념, 권위를 근본부터 의심하고 사실에서 결론을 다시 구성합니다. 정의, 범위, 기준은 산출물 전체에서 같은 의미로 유지합니다.
 
 ### 글쓰기
 

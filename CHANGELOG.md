@@ -27,6 +27,13 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-11-30
+
+### ground-up-thinking
+- Added the ground-up-thinking skill for first-principles thinking that rebuilds the conclusion from facts, including doubt of premises, conventions and authorities and one meaning for each definition, scope and criterion (#122)
+
+* 사실에서 결론을 다시 구성하는 제1원칙 사고 스킬 추가 (전제, 통념, 권위의 의심 및 정의, 범위, 기준의 일관된 유지 포함) (#122)
+
 ## 2026-11-29
 
 ### biz-code-style
