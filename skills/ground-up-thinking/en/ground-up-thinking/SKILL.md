@@ -80,7 +80,7 @@ Rebuild the conclusion when a condition fails.
 
 ## Writing the output
 
-- Carry out the doubt, the decomposition, and the rebuilding of the conclusion in your reasoning before you write the output. Reflect only the rebuilt conclusion in the output, without the names of the frameworks used in your reasoning, such as "first principles".
+- Carry out the doubt, the decomposition, and the rebuilding of the conclusion in your reasoning before you write the output. Reflect only the rebuilt conclusion in the output, without the names of the frameworks used in your reasoning, such as "first principles", or meta-commentary that reveals your reasoning.
 - Replace contrast constructions such as "not X but Y" or "neither X nor Y but Z" with a plain statement of Y or Z.
 - Write improvements and outputs in affirmative sentences. An affirmative sentence hands the reader the goal to reach. A negative sentence lists actions to avoid, leaves the goal to the reader's inference, and makes the sentence harder to follow.
 - For a review request, give the items to fix, the conclusion each item changes, and the direction of improvement.
