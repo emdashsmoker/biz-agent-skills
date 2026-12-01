@@ -1,2 +1,2 @@
 f363faa6026df365f4bbb89bed8bb3e51eca71895d3d414685de6aab616a7212  tidy-grammar-en.skill
-8587daeda833c492192966a1e3dad186706b9120cc2cf1beac02527d0eec759b  tidy-grammar-ko.skill
+a6c1ea7dfb3b8bb47e26a4a0ae571cb4f7ea6bcd3f0257c439e900caa815042d  tidy-grammar-ko.skill
