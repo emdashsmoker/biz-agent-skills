@@ -27,6 +27,22 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-01
+
+### tidy-grammar
+- Changed the instruction wording of the Korean edition to formal words of the same meaning, replacing colloquial verbs, figurative wording, placeholder nouns and neutral native verbs, with the rules and the examples unchanged (#124)
+- Changed the sample reason in the correction summary format of the Korean edition to "주어 '목적은'과 호응하는 서술어로 교체" (#124)
+
+* 한국어판 지침 문장의 구어 어휘, 비유 표현, 빈자리 명사, 중립 고유어 동사를 같은 의미의 격식 어휘로 변경 (규칙 및 예시는 유지) (#124)
+* 한국어판 교정 요약 형식의 근거 예시를 "주어 '목적은'과 호응하는 서술어로 교체"로 변경 (#124)
+
+### tidy-grammar-lite
+- Changed the instruction wording of the Korean edition to formal words of the same meaning, replacing colloquial verbs, figurative wording, placeholder nouns and neutral native verbs, with the rules and the examples unchanged (#124)
+- Changed the sample reason in the correction summary format of the Korean edition to "주어 '목적은'과 호응하는 서술어로 교체" (#124)
+
+* 한국어판 지침 문장의 구어 어휘, 비유 표현, 빈자리 명사, 중립 고유어 동사를 같은 의미의 격식 어휘로 변경 (규칙 및 예시는 유지) (#124)
+* 한국어판 교정 요약 형식의 근거 예시를 "주어 '목적은'과 호응하는 서술어로 교체"로 변경 (#124)
+
 ## 2026-11-30
 
 ### ground-up-thinking
