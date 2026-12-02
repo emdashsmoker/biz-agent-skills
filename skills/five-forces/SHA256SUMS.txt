@@ -1,2 +1,2 @@
 64d1bed23ee0243e0c1817e09466c90267ba5a16c4e377af17c51ec40a00a3a0  five-forces-en.skill
-0740ff4d01bc55b8cbf85857fc65a4b18fe03daefd12e0b8a4c45a39d1b6ffb7  five-forces-ko.skill
+ddfb70fda41de09066794ab920af7de958bcfe23aa435e8d6203cb8b21e24b2b  five-forces-ko.skill
