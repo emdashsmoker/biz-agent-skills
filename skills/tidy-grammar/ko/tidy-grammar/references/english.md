@@ -31,6 +31,7 @@
 
 ## 동사 형태
 
+- (사건 시점과 시제) 동사의 시제는 서술하는 사건의 시점과 일치시킨다. 완료된 사건은 과거 시제로, 진행 중인 사건은 현재 시제나 현재진행형으로, 예정된 사건은 will, be going to, be scheduled to 등의 미래 표현으로 작성한다.
 - (현재완료와 과거) 종료된 시점을 지칭하는 표현(yesterday, last year, in 2020)과 함께는 단순 과거를 사용한다. 현재완료는 현재까지 계속되는 기간을 지칭하는 표현(this year, so far, since 2020)과 함께 사용한다.
 - (시제 일관성) 한 문단 안에서 서술하는 시점이 같으면 시제를 유지한다.
 - (명령적 가정법) recommend, require, suggest, insist, propose 뒤의 that절과 essential, important, necessary 뒤의 that절은 주어의 인칭과 관계없이 동사원형을 사용한다. 부정은 not을 동사원형 앞에 배치한다. 영국 영어는 같은 위치에 should와 동사원형을 흔히 사용하므로 대상 독자에 적합한 한 형태로 통일한다.
@@ -38,6 +39,8 @@
 
 | 원문 | 수정 | 수정 이유 |
 |---|---|---|
+| The system was launched next year. | The system will be launched next year. | 예정된 사건의 시점 next year |
+| The team will complete the survey last month. | The team completed the survey last month. | 완료된 사건의 시점 last month |
 | We have completed the pilot in 2024. | We completed the pilot in 2024. | 종료된 시점 in 2024 |
 | We recommend that the agency adopts the plan. | We recommend that the agency adopt the plan. | recommend 뒤 that절의 동사원형 |
 | It is essential that the data is not shared. | It is essential that the data not be shared. | 부정은 not과 동사원형 |
@@ -68,4 +71,5 @@
 | 제목, 항목 이름(명사구) | 명사구 | Project background |
 
 - 한 목록 안에서는 표의 한 형태로 통일한다.
+- 과거형 동사로 시작하는 구는 완료된 사건을 서술하는 항목에 사용한다. 진행 중인 사건과 예정된 사건을 서술하는 항목은 완전한 문장으로 변환한다.
 - 영어 항목의 관사와 전치사는 완전한 문장과 같은 규칙으로 사용한다. 개조식의 조사 생략을 그대로 적용하면 영어에서는 관사와 전치사가 누락된 오류가 된다.

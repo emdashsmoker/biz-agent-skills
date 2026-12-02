@@ -40,22 +40,33 @@ The adverbs below pair with set predicate forms.
 | 만약, 만일 | '-면', '-ㄴ다면', '-더라도' | 만약 신청자가 늘어나서 기간을 연장한다 | 만약 신청자가 늘어나면 기간을 연장한다 |
 | 왜냐하면 | '-기 때문이다' | 왜냐하면 신청자가 늘었다 | 왜냐하면 신청자가 늘었기 때문이다 |
 
-### Time expressions and tense
-
-Match tense to time adverbials. Use '-었-' for a past point, and the present form, '-ㄹ 예정이다', or '-겠-' for a future point.
-
-| Original | Revision |
-|---|---|
-| 지난해 시범 사업을 실시한다 | 지난해 시범 사업을 실시했다 |
-| 내년에 조사를 완료했다 | 내년에 조사를 완료할 예정이다 |
-
 ### Scope of modification
 
-When one modifier precedes nouns joined with '와/과', readers can take the modifier to describe only the first noun or both nouns. If it describes both, attach the modifier to each noun. If it describes only the first, move that noun to the end. If the original does not show the intent, list the sentence under "needs confirmation" in the correction summary.
+When one modifier precedes nouns joined with '와/과', readers can take the modifier to describe only the first noun or both nouns. If it describes both, attach the modifier to each noun. If it describes only the first, move that noun to the end.
 
 | Original | When it modifies both nouns | When it modifies only the first noun |
 |---|---|---|
 | 새로운 정책과 제도를 검토한다 | 새로운 정책과 새로운 제도를 검토한다 | 제도와 새로운 정책을 검토한다 |
+
+## Tense
+
+Match the tense of each predicate to the time of the event it describes. Classify the time of an event as past, present, or future relative to the time the output was written.
+
+| Time of the event | Sentence-final predicate | Adnominal ending of a verb |
+|---|---|---|
+| Past (completed event) | '-었-' | '-(으)ㄴ' |
+| Present (event in progress, continuing state) | Present form, '-고 있다' | '-는' |
+| Future (scheduled event) | Present form, '-ㄹ 예정이다', '-겠-' | '-(으)ㄹ' |
+
+Classify the event of an adnominal clause relative to the time of the event that the sentence-final predicate describes. In '지난해 회의에서 올해 추진할 과제를 선정했다', '추진' comes later than '선정', so the form is '추진할'.
+
+| Evidence for the time | Original | Revision |
+|---|---|---|
+| '지난해' in the same sentence | 지난해 시범 사업을 실시한다 | 지난해 시범 사업을 실시했다 |
+| '내년에' in the same sentence | 내년에 조사를 완료했다 | 내년에 조사를 완료할 예정이다 |
+| The heading '향후 추진 계획' | 전담 조직을 신설하였다 | 전담 조직을 신설할 예정이다 |
+| '2027년', later than the time the output was written (2026) | 2027년에 통합 시스템을 구축하였다 | 2027년에 통합 시스템을 구축할 예정이다 |
+| '내년에' in the adnominal clause | 내년에 도입한 시스템의 운영 인력을 선발한다 | 내년에 도입할 시스템의 운영 인력을 선발한다 |
 
 ## Particles
 

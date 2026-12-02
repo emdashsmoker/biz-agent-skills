@@ -265,7 +265,7 @@ If you split the value chain, add a whole-industry summary table after the per-m
 
 Write the output in an objective, report-style voice. Use the real names of the industry and markets in headings and subheadings, and let the content show the structure on its own.
 
-Write each sentence so that adding back the omitted words restores it to a natural, complete sentence with the same meaning. Make the predicate agree naturally with its subject, object, and adverbials. Give items at the same level the same grammatical form, and do the same for parts joined by "and" or "or".
+Write each sentence so that adding back the omitted words restores it to a natural, complete sentence with the same meaning. Make the predicate agree naturally with its subject, object, and adverbials. Match the tense of each predicate to the time of the event it describes. Give items at the same level the same grammatical form, and do the same for parts joined by "and" or "or".
 
 Keep the following out of the output.
 
