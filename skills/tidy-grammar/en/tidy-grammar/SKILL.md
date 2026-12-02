@@ -1,6 +1,6 @@
 ---
 name: tidy-grammar
-description: "Polishing guidelines for grammar in Korean and English text. Checks agreement between sentence parts, particles, passives and causatives, honorifics, spelling, and spacing, and covers Korean itemized-style (gaejosik) endings, particle omission, and parallel items. For English, covers number agreement, countability and articles, tense and the subjunctive, and list grammar. Supports writing and correcting, and corrects only the grammar within the user's chosen style. When asked for strict mode, it checks each word against dictionaries and language norms. Rules are in references/korean-sentence.md (Korean), references/korean-itemized.md (itemized style), and references/english.md (English). Use this skill when the user asks for '/tidy-grammar', 'check the grammar', 'check spelling', 'itemized-style grammar', 'check nominal endings', 'check agreement', 'polish this text', 'grammar check', 'proofread', 'fix the grammar', or 'strict mode', or asks for a grammar check of a report, proposal, or official document."
+description: "Polishing guidelines for grammar in Korean and English text. Checks agreement between sentence parts, tense, particles, passives and causatives, honorifics, spelling, and spacing, and covers Korean itemized-style (gaejosik) endings, particle omission, and parallel items. For English, covers number agreement, countability and articles, the subjunctive, and list grammar. Supports writing and correcting, and corrects only the grammar within the user's chosen style. When asked for strict mode, it checks each word against dictionaries and language norms. Rules are in references/korean-sentence.md (Korean), references/korean-itemized.md (itemized style), and references/english.md (English). Use this skill when the user asks for '/tidy-grammar', 'check the grammar', 'check spelling', 'itemized-style grammar', 'check nominal endings', 'check agreement', 'polish this text', 'grammar check', 'proofread', 'fix the grammar', or 'strict mode', or asks for a grammar check of a report, proposal, or official document."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,13 +8,13 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > Translation notice: This English edition was translated from the Korean original and may behave differently from what the original intends. The Korean edition holds the authoritative wording.
 
-These guidelines correct grammar in Korean and English writing. They check whether sentence parts fit each other, whether word forms follow language norms, and whether items at the same level share the same grammatical form. No separate norm governs the endings and dropped particles of Korean itemized-style (gaejosik) items, so writers follow convention. A separate reference file states that convention as explicit criteria.
+These guidelines correct grammar in Korean and English writing. They check whether sentence parts fit each other, whether the tense of each predicate matches the time of its event, whether word forms follow language norms, and whether items at the same level share the same grammatical form. No separate norm governs the endings and dropped particles of Korean itemized-style (gaejosik) items, so writers follow convention. A separate reference file states that convention as explicit criteria.
 
 ## Terms
 
 | Term | Meaning |
 |---|---|
-| Grammar error | A form that differs from language norms or dictionaries, or a combination of sentence parts whose meaning or form does not fit together |
+| Grammar error | A form that differs from language norms or dictionaries, a combination of sentence parts whose meaning or form does not fit together, or a tense that does not match the time of the event it describes |
 | Sentence style | Sentences closed with finite endings such as '-다' or '-습니다' |
 | Itemized style (gaejosik) | Items that state a point after a list marker and close with a nominal form or a noun |
 | Item | A sentence or phrase introduced by one list marker |
@@ -39,10 +39,13 @@ The rules in the reference files collect common grammar errors. Apply the tests 
 |---|---|---|
 | Restoration | Restore omitted particles, predicates, and subjects, and read whether the result is a complete sentence with the intended meaning | Restore any omission that readers cannot recover, or rebuild the sentence |
 | Pairing | Pair the predicate with the subject, object, and adverbial one at a time and read each pair as a short sentence. For coordinated parts, attach the predicate to each part in turn | Change to a predicate that fits the pair, or give each part its own predicate |
+| Tense | Identify the time of the event that each predicate describes, and check whether the tense of the predicate matches that time | Change the predicate to the tense form that matches the identified time |
 | Parallelism | Check whether items at the same level, and parts joined by '및', '와/과', 'and', or 'or', share the same grammatical form | Align the rest to the conventions of the document type or to the form the original uses most |
 
 - Use the restoration test on itemized items, English list items, and sentences with omitted subjects. Omission shortens text, but an omission that readers cannot recover erases meaning.
 - Check word forms with the rules in the reference files and your knowledge of language norms. When you are unsure of the normative form, keep the original form and list it under "needs confirmation" in the correction summary. A form corrected by guesswork easily becomes a new error.
+- For the tense test, identify the time of an event from time expressions in the same sentence, time expressions in the surrounding sentences, and headings (such as 'Progress to date' or 'Future plans'). Compare a time written as a year or a date with the time the document was written to tell past from future.
+- When the time of an event cannot be identified, or the evidence points to different times, keep the original and list it under "needs confirmation" in the correction summary. Changing a tense changes whether the event has happened.
 - Also list under "needs confirmation" any sentence whose fix depends on the author's intent, such as the scope of a modifier.
 
 ## How to revise
@@ -54,7 +57,7 @@ The rules in the reference files collect common grammar errors. Apply the tests 
 
 ### Step 1. Identify the conditions of the text
 
-Identify the language, the style (sentence style, itemized style, or mixed), the document type (report, official document, notice, English report, and so on), and any style instructions from the user. When there are no style instructions, take the style used in most of the original as the baseline.
+Identify the language, the style (sentence style, itemized style, or mixed), the document type (report, official document, notice, English report, and so on), the time the document was written, and any style instructions from the user. When there are no style instructions, take the style used in most of the original as the baseline.
 
 ### Step 2. Read the reference files
 
@@ -67,7 +70,7 @@ Identify the language, the style (sentence style, itemized style, or mixed), the
 
 Check from larger units to smaller units. Rebuilding a sentence changes the word forms inside it, so the word-level check comes last.
 
-- Apply the pairing test and the restoration test to each sentence.
+- Apply the pairing test, the restoration test, and the tense test to each sentence.
 - Apply the parallelism test to lists and coordinated parts.
 - Check the spelling, spacing, inflected forms, English spelling, and plurals of each word.
 
@@ -102,6 +105,7 @@ When there are no grammar errors to fix, a single line "No grammar errors" repla
 
 - Does every predicate agree with its subject, object, and adverbials?
 - When the omitted particles and predicates are restored, does each sentence carry the intended meaning?
+- Does the tense of every predicate match the time of the event it describes?
 - Do items at the same level and coordinated parts share the same grammatical form?
 - Do word forms follow the rules in the reference files, with each allowed variant used consistently throughout the document?
 - (Strict mode) Do spelling, spacing, and inflected forms match the norms?

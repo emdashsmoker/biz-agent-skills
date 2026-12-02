@@ -59,10 +59,17 @@ After the object particle '을/를', use the active form ('-함' or an active pr
 - '-(으)ㅁ' marks tense when it follows '-었-' or '-겠-' (완료하였음, 협조하겠음).
 - A predicative-noun ending does not mark tense. When the time changes the meaning, add a time expression (2026년, 상반기) or a noun that marks aspect (완료, 중, 예정).
 - Items at the same level that describe the same time use the same way of marking tense.
+- Match tense markers ('-었-', '-겠-') and nouns that mark aspect to the time of the event. Classify the time of the event by the tense rules in korean-sentence.md.
 
 | Original | Revision that states the time |
 |---|---|
 | 시범 운영 | 2025년 시범 운영 완료, 시범 운영 중, 2026년 시범 운영 예정 |
+
+| Evidence for the time | Original | Revision |
+|---|---|---|
+| '내년 상반기' in the same item | 내년 상반기 실태 조사를 완료하였음 | 내년 상반기 실태 조사를 완료할 예정임 |
+| '지난해' in the same item | 지난해 시범 운영을 실시하겠음 | 지난해 시범 운영을 실시하였음 |
+| '2027년', later than the time the document was written (2026) | 2027년 통합 시스템 구축 완료 | 2027년 통합 시스템 구축 완료 예정 |
 
 ## Item composition
 

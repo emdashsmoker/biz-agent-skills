@@ -31,6 +31,7 @@ Grammar for English sentences and English lists. When American and British Engli
 
 ## Verb forms
 
+- (Event time and tense) Match the tense of each verb to the time of the event it describes. Write a completed event in the past tense, an event in progress in the present tense or the present progressive, and a scheduled event with a future expression such as will, be going to, or be scheduled to.
 - (Present perfect and past) With expressions that point to a finished time (yesterday, last year, in 2020), use the simple past. Use the present perfect with expressions of a period that continues to now (this year, so far, since 2020).
 - (Tense consistency) Within a paragraph, keep the tense unless the time being described changes.
 - (Mandative subjunctive) In that-clauses after recommend, require, suggest, insist, or propose, and after essential, important, or necessary, use the base form of the verb regardless of the subject's person. For the negative, put not before the base form. British English often uses should plus the base form in the same position, so choose one form for the audience and use it throughout.
@@ -38,6 +39,8 @@ Grammar for English sentences and English lists. When American and British Engli
 
 | Original | Revision | Reason |
 |---|---|---|
+| The system was launched next year. | The system will be launched next year. | Time of a scheduled event: next year |
+| The team will complete the survey last month. | The team completed the survey last month. | Time of a completed event: last month |
 | We have completed the pilot in 2024. | We completed the pilot in 2024. | Finished time: in 2024 |
 | We recommend that the agency adopts the plan. | We recommend that the agency adopt the plan. | Base form in the that-clause after recommend |
 | It is essential that the data is not shared. | It is essential that the data not be shared. | Negative: not plus the base form |
@@ -68,4 +71,5 @@ When converting itemized items into an English list, or an English list into ite
 | Title, item name (noun phrase) | Noun phrase | Project background |
 
 - Use one form from the table within a list.
+- Use a phrase that starts with a past-tense verb for an item that describes a completed event. Convert an item that describes an event in progress or a scheduled event into a complete sentence.
 - Write articles and prepositions in English items by the same rules as complete sentences. Carrying the particle omission of itemized style into English produces errors with missing articles and prepositions.

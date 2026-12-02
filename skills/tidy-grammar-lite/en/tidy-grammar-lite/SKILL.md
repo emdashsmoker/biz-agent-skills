@@ -1,6 +1,6 @@
 ---
 name: tidy-grammar-lite
-description: "Polishing guidelines for grammar in Korean and English text. Checks agreement between sentence parts, particles, passives and causatives, honorifics, spelling, and spacing, and covers Korean itemized-style (gaejosik) endings, particle omission, and parallel items. For English, covers number agreement, countability and articles, tense and the subjunctive, and list grammar. Supports writing and correcting, and corrects only the grammar within the user's chosen style. When asked for strict mode, it checks each word against dictionaries and language norms. Use this skill when the user asks for '/tidy-grammar-lite', 'check the grammar', 'fix ungrammatical sentences', 'check spelling', 'itemized-style grammar', 'check nominal endings', 'check agreement', 'polish this text', 'grammar check', 'proofread', 'fix the grammar', or 'strict mode', or asks for a grammar check of a report, proposal, official document, or English report."
+description: "Polishing guidelines for grammar in Korean and English text. Checks agreement between sentence parts, tense, particles, passives and causatives, honorifics, spelling, and spacing, and covers Korean itemized-style (gaejosik) endings, particle omission, and parallel items. For English, covers number agreement, countability and articles, the subjunctive, and list grammar. Supports writing and correcting, and corrects only the grammar within the user's chosen style. When asked for strict mode, it checks each word against dictionaries and language norms. Use this skill when the user asks for '/tidy-grammar-lite', 'check the grammar', 'fix ungrammatical sentences', 'check spelling', 'itemized-style grammar', 'check nominal endings', 'check agreement', 'polish this text', 'grammar check', 'proofread', 'fix the grammar', or 'strict mode', or asks for a grammar check of a report, proposal, official document, or English report."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,13 +8,13 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > Translation notice: This English edition was translated from the Korean original and may behave differently from what the original intends. The Korean edition holds the authoritative wording.
 
-These guidelines correct grammar in Korean and English writing. They check whether sentence parts fit each other, whether word forms follow language norms, and whether items at the same level share the same grammatical form. No separate norm governs the endings and dropped particles of Korean itemized-style (gaejosik) items, so writers follow convention. The Korean itemized-style grammar section states that convention as explicit criteria.
+These guidelines correct grammar in Korean and English writing. They check whether sentence parts fit each other, whether the tense of each predicate matches the time of its event, whether word forms follow language norms, and whether items at the same level share the same grammatical form. No separate norm governs the endings and dropped particles of Korean itemized-style (gaejosik) items, so writers follow convention. The Korean itemized-style grammar section states that convention as explicit criteria.
 
 ## Terms
 
 | Term | Meaning |
 |---|---|
-| Grammar error | A form that differs from language norms or dictionaries, or a combination of sentence parts whose meaning or form does not fit together |
+| Grammar error | A form that differs from language norms or dictionaries, a combination of sentence parts whose meaning or form does not fit together, or a tense that does not match the time of the event it describes |
 | Sentence style | Sentences closed with finite endings such as '-다' or '-습니다' |
 | Itemized style (gaejosik) | Items that state a point after a list marker and close with a nominal form or a noun |
 | Item | A sentence or phrase introduced by one list marker |
@@ -39,10 +39,13 @@ The rules in Korean sentence grammar, Korean itemized-style grammar, and English
 |---|---|---|
 | Restoration | Restore omitted particles, predicates, and subjects, and read whether the result is a complete sentence with the intended meaning | Restore any omission that readers cannot recover, or rebuild the sentence |
 | Pairing | Pair the predicate with the subject, object, and adverbial one at a time and read each pair as a short sentence. For coordinated parts, attach the predicate to each part in turn | Change to a predicate that fits the pair, or give each part its own predicate |
+| Tense | Identify the time of the event that each predicate describes, and check whether the tense of the predicate matches that time | Change the predicate to the tense form that matches the identified time |
 | Parallelism | Check whether items at the same level, and parts joined by '및', '와/과', 'and', or 'or', share the same grammatical form | Align the rest to the conventions of the document type or to the form the original uses most |
 
 - Use the restoration test on itemized items, English list items, and sentences with omitted subjects. Omission shortens text, but an omission that readers cannot recover erases meaning.
 - Check word forms with the grammar rules in these guidelines and your knowledge of language norms. When you are unsure of the normative form, keep the original form and list it under "needs confirmation" in the correction summary. A form corrected by guesswork easily becomes a new error.
+- For the tense test, identify the time of an event from time expressions in the same sentence, time expressions in the surrounding sentences, and headings (such as 'Progress to date' or 'Future plans'). Compare a time written as a year or a date with the time the document was written to tell past from future.
+- When the time of an event cannot be identified, or the evidence points to different times, keep the original and list it under "needs confirmation" in the correction summary. Changing a tense changes whether the event has happened.
 - Also list under "needs confirmation" any sentence whose fix depends on the author's intent, such as the scope of a modifier.
 
 ## How to revise
@@ -54,7 +57,7 @@ The rules in Korean sentence grammar, Korean itemized-style grammar, and English
 
 ### Step 1. Identify the conditions of the text
 
-Identify the language, the style (sentence style, itemized style, or mixed), the document type (report, official document, notice, English report, and so on), and any style instructions from the user. When there are no style instructions, take the style used in most of the original as the baseline.
+Identify the language, the style (sentence style, itemized style, or mixed), the document type (report, official document, notice, English report, and so on), the time the document was written, and any style instructions from the user. When there are no style instructions, take the style used in most of the original as the baseline.
 
 ### Step 2. Select the grammar rules
 
@@ -67,7 +70,7 @@ Identify the language, the style (sentence style, itemized style, or mixed), the
 
 Check from larger units to smaller units. Rebuilding a sentence changes the word forms inside it, so the word-level check comes last.
 
-- Apply the pairing test and the restoration test to each sentence.
+- Apply the pairing test, the restoration test, and the tense test to each sentence.
 - Apply the parallelism test to lists and coordinated parts.
 - Check the spelling, spacing, inflected forms, English spelling, and plurals of each word.
 
@@ -125,15 +128,6 @@ The adverbs below pair with set predicate forms.
 | 만약, 만일 | '-면', '-ㄴ다면', '-더라도' | 만약 신청자가 늘어나서 기간을 연장한다 | 만약 신청자가 늘어나면 기간을 연장한다 |
 | 왜냐하면 | '-기 때문이다' | 왜냐하면 신청자가 늘었다 | 왜냐하면 신청자가 늘었기 때문이다 |
 
-#### Time expressions and tense
-
-Match tense to time adverbials. Use '-었-' for a past point, and the present form, '-ㄹ 예정이다', or '-겠-' for a future point.
-
-| Original | Revision |
-|---|---|
-| 지난해 시범 사업을 실시한다 | 지난해 시범 사업을 실시했다 |
-| 내년에 조사를 완료했다 | 내년에 조사를 완료할 예정이다 |
-
 #### Scope of modification
 
 When one modifier precedes nouns joined with '와/과', readers can take the modifier to describe only the first noun or both nouns. If it describes both, attach the modifier to each noun. If it describes only the first, move that noun to the end. If the original does not show the intent, list the sentence under "needs confirmation" in the correction summary.
@@ -141,6 +135,26 @@ When one modifier precedes nouns joined with '와/과', readers can take the mod
 | Original | When it modifies both nouns | When it modifies only the first noun |
 |---|---|---|
 | 새로운 정책과 제도를 검토한다 | 새로운 정책과 새로운 제도를 검토한다 | 제도와 새로운 정책을 검토한다 |
+
+### Tense
+
+Match the tense of each predicate to the time of the event it describes. Classify the time of an event as past, present, or future relative to the time the document was written.
+
+| Time of the event | Sentence-final predicate | Adnominal ending of a verb |
+|---|---|---|
+| Past (completed event) | '-었-' | '-(으)ㄴ' |
+| Present (event in progress, continuing state) | Present form, '-고 있다' | '-는' |
+| Future (scheduled event) | Present form, '-ㄹ 예정이다', '-겠-' | '-(으)ㄹ' |
+
+Classify the event of an adnominal clause relative to the time of the event that the sentence-final predicate describes. In '지난해 회의에서 올해 추진할 과제를 선정했다', '추진' comes later than '선정', so the form is '추진할'.
+
+| Evidence for the time | Original | Revision |
+|---|---|---|
+| '지난해' in the same sentence | 지난해 시범 사업을 실시한다 | 지난해 시범 사업을 실시했다 |
+| '내년에' in the same sentence | 내년에 조사를 완료했다 | 내년에 조사를 완료할 예정이다 |
+| The heading '향후 추진 계획' | 전담 조직을 신설하였다 | 전담 조직을 신설할 예정이다 |
+| '2027년', later than the time the document was written (2026) | 2027년에 통합 시스템을 구축하였다 | 2027년에 통합 시스템을 구축할 예정이다 |
+| '내년에' in the adnominal clause | 내년에 도입한 시스템의 운영 인력을 선발한다 | 내년에 도입할 시스템의 운영 인력을 선발한다 |
 
 ### Particles
 
@@ -305,10 +319,17 @@ After the object particle '을/를', use the active form ('-함' or an active pr
 - '-(으)ㅁ' marks tense when it follows '-었-' or '-겠-' (완료하였음, 협조하겠음).
 - A predicative-noun ending does not mark tense. When the time changes the meaning, add a time expression (2026년, 상반기) or a noun that marks aspect (완료, 중, 예정).
 - Items at the same level that describe the same time use the same way of marking tense.
+- Match tense markers ('-었-', '-겠-') and nouns that mark aspect to the time of the event. Classify the time of the event by the tense rules in Korean sentence grammar.
 
 | Original | Revision that states the time |
 |---|---|
 | 시범 운영 | 2025년 시범 운영 완료, 시범 운영 중, 2026년 시범 운영 예정 |
+
+| Evidence for the time | Original | Revision |
+|---|---|---|
+| '내년 상반기' in the same item | 내년 상반기 실태 조사를 완료하였음 | 내년 상반기 실태 조사를 완료할 예정임 |
+| '지난해' in the same item | 지난해 시범 운영을 실시하겠음 | 지난해 시범 운영을 실시하였음 |
+| '2027년', later than the time the document was written (2026) | 2027년 통합 시스템 구축 완료 | 2027년 통합 시스템 구축 완료 예정 |
 
 ### Item composition
 
@@ -353,6 +374,7 @@ Grammar for English sentences and English lists. When American and British Engli
 
 ### Verb forms
 
+- (Event time and tense) Match the tense of each verb to the time of the event it describes. Write a completed event in the past tense, an event in progress in the present tense or the present progressive, and a scheduled event with a future expression such as will, be going to, or be scheduled to.
 - (Present perfect and past) With expressions that point to a finished time (yesterday, last year, in 2020), use the simple past. Use the present perfect with expressions of a period that continues to now (this year, so far, since 2020).
 - (Tense consistency) Within a paragraph, keep the tense unless the time being described changes.
 - (Mandative subjunctive) In that-clauses after recommend, require, suggest, insist, or propose, and after essential, important, or necessary, use the base form of the verb regardless of the subject's person. For the negative, put not before the base form. British English often uses should plus the base form in the same position, so choose one form for the audience and use it throughout.
@@ -360,6 +382,8 @@ Grammar for English sentences and English lists. When American and British Engli
 
 | Original | Revision | Reason |
 |---|---|---|
+| The system was launched next year. | The system will be launched next year. | Time of a scheduled event: next year |
+| The team will complete the survey last month. | The team completed the survey last month. | Time of a completed event: last month |
 | We have completed the pilot in 2024. | We completed the pilot in 2024. | Finished time: in 2024 |
 | We recommend that the agency adopts the plan. | We recommend that the agency adopt the plan. | Base form in the that-clause after recommend |
 | It is essential that the data is not shared. | It is essential that the data not be shared. | Negative: not plus the base form |
@@ -390,6 +414,7 @@ When converting itemized items into an English list, or an English list into ite
 | Title, item name (noun phrase) | Noun phrase | Project background |
 
 - Use one form from the table within a list.
+- Use a phrase that starts with a past-tense verb for an item that describes a completed event. Convert an item that describes an event in progress or a scheduled event into a complete sentence.
 - Write articles and prepositions in English items by the same rules as complete sentences. Carrying the particle omission of itemized style into English produces errors with missing articles and prepositions.
 
 ## Correction summary format
@@ -411,6 +436,7 @@ When there are no grammar errors to fix, a single line "No grammar errors" repla
 
 - Does every predicate agree with its subject, object, and adverbials?
 - When the omitted particles and predicates are restored, does each sentence carry the intended meaning?
+- Does the tense of every predicate match the time of the event it describes?
 - Do items at the same level and coordinated parts share the same grammatical form?
 - Do word forms follow the grammar rules in these guidelines, with each allowed variant used consistently throughout the document?
 - (Strict mode) Do spelling, spacing, and inflected forms match the norms?
