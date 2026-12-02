@@ -23,8 +23,8 @@ These guidelines correct grammar in Korean and English writing. They check wheth
 
 ## How it works
 
-- (Writing mode) Apply these guidelines from the start when writing new text. Put only the body content in the output. The "needs confirmation" list belongs to the correction summary, so write it in correction mode.
-- (Correction mode) Find and fix grammar errors in the given text. Present the correction summary first, then the corrected text.
+- (Writing mode) Apply these guidelines from the start when writing new text. Put only the body content in the output.
+- (Correction mode) Find and fix grammar errors in the given text. Present the correction summary first, then the corrected text. When a location stays as in the original because the basis for a fix (the normative form, the time of the event, or the author's intent) could not be confirmed, list it under "needs confirmation" in the correction summary.
 - (Strict mode) When the user asks for strict mode or a norm check, add the checks in the Strict mode section to writing mode and correction mode.
 - (Style neutrality) The choice between sentence style and itemized style, sentence length, and vocabulary follow the user's instructions and the document's conventions. These guidelines cover whether the grammar is correct within the chosen style.
 - (Minimal change) Fix only forms that contain grammar errors, and keep vocabulary, word order, style, facts, and figures as in the original. The corrected text should still read as the original author's writing.
@@ -43,10 +43,10 @@ The rules in the reference files collect common grammar errors. Apply the tests 
 | Parallelism | Check whether items at the same level, and parts joined by '및', '와/과', 'and', or 'or', share the same grammatical form | Align the rest to the conventions of the document type or to the form the original uses most |
 
 - Use the restoration test on itemized items, English list items, and sentences with omitted subjects. Omission shortens text, but an omission that readers cannot recover erases meaning.
-- Check word forms with the rules in the reference files and your knowledge of language norms. When you are unsure of the normative form, keep the original form and list it under "needs confirmation" in the correction summary. A form corrected by guesswork easily becomes a new error.
+- Check word forms with the rules in the reference files and your knowledge of language norms. When you are unsure of the normative form, keep the original form. A form corrected by guesswork easily becomes a new error.
 - For the tense test, identify the time of an event from time expressions in the same sentence, time expressions in the surrounding sentences, and headings (such as 'Progress to date' or 'Future plans'). Compare a time written as a year or a date with the time the output was written to tell past from future.
-- When the time of an event cannot be identified, or the evidence points to different times, keep the original and list it under "needs confirmation" in the correction summary. Changing a tense changes whether the event has happened.
-- Also list under "needs confirmation" any sentence whose fix depends on the author's intent, such as the scope of a modifier.
+- When the time of an event cannot be identified, or the evidence points to different times, keep the original. Changing a tense changes whether the event has happened.
+- Also keep the original when the fix depends on the author's intent, such as the scope of a modifier, and the intent cannot be confirmed.
 
 ## How to revise
 
@@ -84,7 +84,7 @@ Apply strict mode when the user asks for strict mode or a norm check. Strict mod
 
 - (Norm check test) Compare spelling, spacing, inflected forms, English spelling, and plurals against the norms. Correct a form that differs from the norms to the normative form. When the norms allow two forms, use one form throughout the document.
 - (Sources) If a search tool is available, check the Standard Korean Language Dictionary, Hangeul Orthography, or an English dictionary.
-- (Scope of correction) Correct only forms whose norm you have confirmed. Leave unconfirmed forms as in the original and list them under "needs confirmation" in the correction summary.
+- (Scope of correction) Correct only forms whose norm you have confirmed. Leave unconfirmed forms as in the original.
 
 ## Correction summary format
 
