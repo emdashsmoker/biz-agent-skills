@@ -27,6 +27,124 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-02
+
+### biz-code-style
+- Changed the three-step grammar check for natural-language sentences of text other than code to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+
+* 코드 외 텍스트의 자연어 문장을 대상으로 하는 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+
+### biz-code-style-lite
+- Changed the three-step grammar check for natural-language sentences of text other than code to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+
+* 코드 외 텍스트의 자연어 문장을 대상으로 하는 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+
+### clear-comm
+- Added a tense rule to the grammar writing rule for polite prose (the tense of each predicate matches the time of the event it describes) (#125)
+
+* 존댓말 산문의 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+
+### digest
+- Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+
+* 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+
+### environment-analysis
+- Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+
+* 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+
+### environment-analysis-lite
+- Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+
+* 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+
+### five-forces
+- Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+
+* 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+
+### logical-write
+- Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+
+* 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+
+### logical-write-lite
+- Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+
+* 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+
+### network-analysis
+- Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+
+* 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+
+### pref-architect
+- Changed the three-step grammar check of the write-standard and code-standard modules to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+- Changed the metadata version of the skill from 1.9 to 1.10, with the generator-version of the write-standard and code-standard modules set to 1.10 (#125)
+
+* write-standard와 code-standard 모듈의 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+* 스킬의 metadata version을 1.9에서 1.10으로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.10으로 일치) (#125)
+
+### project-plan
+- Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+
+* 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+
+### rfp-strategy
+- Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+
+* 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+
+### skill-forge
+- Added a tense rule to the grammar writing rule for skill instruction sentences (the tense of each predicate matches the time of the event it describes) (#125)
+
+* 스킬 지시 문장의 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+
+### slop-proof
+- Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+
+* 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+
+### strategy-builder
+- Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+
+* 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+
+### tidy-grammar
+- Added tense errors to the correction targets (a tense that does not match the time of the event it describes is a grammar error, a tense test joins the restoration, pairing and parallelism tests, and the frontmatter description lists tense among the common checks) (#125)
+- Added the evidence for the time of an event to the tense test (time expressions in the same sentence, time expressions in the surrounding sentences, headings, and a year or a date compared with the time the output was written) (#125)
+- Changed the Korean rule on time expressions and tense to a tense section (forms of the sentence-final predicate and the adnominal ending for past, present and future events, the reference point for the event of an adnominal clause, and five examples) (#125)
+- Added a rule to Korean itemized-style grammar that matches tense markers and nouns of aspect to the time of the event (three examples) (#125)
+- Added an event time and tense rule to English grammar (the past tense for a completed event, the present tense for an event in progress, a future expression for a scheduled event, and two examples) (#125)
+- Changed the English list phrase that starts with a past-tense verb to apply to completed events (items for events in progress and scheduled events become complete sentences) (#125)
+- Removed the instructions to keep the original and to list the location under "needs confirmation" from the word form rule, the modifier scope rules and the strict mode scope of correction (#125)
+
+* 교정 대상에 시제 오류 추가 (서술하는 사건의 시점과 일치하지 않는 시제를 문법 오류로 정의, 복원, 호응, 병렬 테스트에 시제 테스트 추가, frontmatter description의 공통 점검 목록에 시제 추가) (#125)
+* 시제 테스트에 사건 시점의 확인 근거 추가 (같은 문장의 시간 표현, 앞뒤 문장의 시간 표현, 표제, 산출물 작성 시점과 비교한 연도 및 날짜) (#125)
+* 한국어 문장 문법의 시간 표현과 시제 규칙을 시제 섹션으로 변경 (과거, 현재, 미래 사건별 종결 서술어와 관형사형 어미, 관형절 사건의 시점 구분 기준, 예시 5건) (#125)
+* 한국어 개조식 문법에 시제 표시 및 상을 나타내는 명사의 사건 시점 일치 규칙 추가 (예시 3건) (#125)
+* 영어 문법에 사건 시점과 시제 규칙 추가 (완료된 사건의 과거 시제, 진행 중인 사건의 현재 시제, 예정된 사건의 미래 표현, 예시 2건) (#125)
+* 영어 목록에서 과거형 동사로 시작하는 구의 적용 대상을 완료된 사건으로 변경 (진행 중인 사건과 예정된 사건의 항목은 완전한 문장으로 변환) (#125)
+* 단어 형태 규칙, 수식 범위 규칙, 엄격 모드 수정 범위의 원문 유지 및 확인 필요 기재 지시 삭제 (#125)
+
+### tidy-grammar-lite
+- Added tense errors to the correction targets (a tense that does not match the time of the event it describes is a grammar error, a tense test joins the restoration, pairing and parallelism tests, and the frontmatter description lists tense among the common checks) (#125)
+- Added the evidence for the time of an event to the tense test (time expressions in the same sentence, time expressions in the surrounding sentences, headings, and a year or a date compared with the time the output was written) (#125)
+- Changed the Korean rule on time expressions and tense to a tense section (forms of the sentence-final predicate and the adnominal ending for past, present and future events, the reference point for the event of an adnominal clause, and five examples) (#125)
+- Added a rule to Korean itemized-style grammar that matches tense markers and nouns of aspect to the time of the event (three examples) (#125)
+- Added an event time and tense rule to English grammar (the past tense for a completed event, the present tense for an event in progress, a future expression for a scheduled event, and two examples) (#125)
+- Changed the English list phrase that starts with a past-tense verb to apply to completed events (items for events in progress and scheduled events become complete sentences) (#125)
+- Removed the instructions to keep the original and to list the location under "needs confirmation" from the word form rule, the modifier scope rules and the strict mode scope of correction (#125)
+
+* 교정 대상에 시제 오류 추가 (서술하는 사건의 시점과 일치하지 않는 시제를 문법 오류로 정의, 복원, 호응, 병렬 테스트에 시제 테스트 추가, frontmatter description의 공통 점검 목록에 시제 추가) (#125)
+* 시제 테스트에 사건 시점의 확인 근거 추가 (같은 문장의 시간 표현, 앞뒤 문장의 시간 표현, 표제, 산출물 작성 시점과 비교한 연도 및 날짜) (#125)
+* 한국어 문장 문법의 시간 표현과 시제 규칙을 시제 섹션으로 변경 (과거, 현재, 미래 사건별 종결 서술어와 관형사형 어미, 관형절 사건의 시점 구분 기준, 예시 5건) (#125)
+* 한국어 개조식 문법에 시제 표시 및 상을 나타내는 명사의 사건 시점 일치 규칙 추가 (예시 3건) (#125)
+* 영어 문법에 사건 시점과 시제 규칙 추가 (완료된 사건의 과거 시제, 진행 중인 사건의 현재 시제, 예정된 사건의 미래 표현, 예시 2건) (#125)
+* 영어 목록에서 과거형 동사로 시작하는 구의 적용 대상을 완료된 사건으로 변경 (진행 중인 사건과 예정된 사건의 항목은 완전한 문장으로 변환) (#125)
+* 단어 형태 규칙, 수식 범위 규칙, 엄격 모드 수정 범위의 원문 유지 및 확인 필요 기재 지시 삭제 (#125)
+
 ## 2026-12-01
 
 ### tidy-grammar
