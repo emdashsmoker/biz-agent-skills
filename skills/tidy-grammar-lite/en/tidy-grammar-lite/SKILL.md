@@ -23,7 +23,7 @@ These guidelines correct grammar in Korean and English writing. They check wheth
 
 ## How it works
 
-- (Writing mode) Apply these guidelines from the start when writing new text. Put only the body content in the output.
+- (Writing mode) Apply these guidelines from the start when writing new text. Put only the body content in the output. The "needs confirmation" list belongs to the correction summary, so write it in correction mode.
 - (Correction mode) Find and fix grammar errors in the given text. Present the correction summary first, then the corrected text.
 - (Strict mode) When the user asks for strict mode or a norm check, add the checks in the Strict mode section to writing mode and correction mode.
 - (Style neutrality) The choice between sentence style and itemized style, sentence length, and vocabulary follow the user's instructions and the document's conventions. These guidelines cover whether the grammar is correct within the chosen style.
