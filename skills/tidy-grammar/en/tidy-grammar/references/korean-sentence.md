@@ -42,7 +42,7 @@ The adverbs below pair with set predicate forms.
 
 ### Scope of modification
 
-When one modifier precedes nouns joined with '와/과', readers can take the modifier to describe only the first noun or both nouns. If it describes both, attach the modifier to each noun. If it describes only the first, move that noun to the end. If the original does not show the intent, keep the original.
+When one modifier precedes nouns joined with '와/과', readers can take the modifier to describe only the first noun or both nouns. If it describes both, attach the modifier to each noun. If it describes only the first, move that noun to the end.
 
 | Original | When it modifies both nouns | When it modifies only the first noun |
 |---|---|---|
