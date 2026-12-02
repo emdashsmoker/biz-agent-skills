@@ -44,7 +44,7 @@ The rules in Korean sentence grammar, Korean itemized-style grammar, and English
 
 - Use the restoration test on itemized items, English list items, and sentences with omitted subjects. Omission shortens text, but an omission that readers cannot recover erases meaning.
 - Check word forms with the grammar rules in these guidelines and your knowledge of language norms. When you are unsure of the normative form, keep the original form and list it under "needs confirmation" in the correction summary. A form corrected by guesswork easily becomes a new error.
-- For the tense test, identify the time of an event from time expressions in the same sentence, time expressions in the surrounding sentences, and headings (such as 'Progress to date' or 'Future plans'). Compare a time written as a year or a date with the time the document was written to tell past from future.
+- For the tense test, identify the time of an event from time expressions in the same sentence, time expressions in the surrounding sentences, and headings (such as 'Progress to date' or 'Future plans'). Compare a time written as a year or a date with the time the output was written to tell past from future.
 - When the time of an event cannot be identified, or the evidence points to different times, keep the original and list it under "needs confirmation" in the correction summary. Changing a tense changes whether the event has happened.
 - Also list under "needs confirmation" any sentence whose fix depends on the author's intent, such as the scope of a modifier.
 
@@ -57,7 +57,7 @@ The rules in Korean sentence grammar, Korean itemized-style grammar, and English
 
 ### Step 1. Identify the conditions of the text
 
-Identify the language, the style (sentence style, itemized style, or mixed), the document type (report, official document, notice, English report, and so on), the time the document was written, and any style instructions from the user. When there are no style instructions, take the style used in most of the original as the baseline.
+Identify the language, the style (sentence style, itemized style, or mixed), the document type (report, official document, notice, English report, and so on), the time the output was written, and any style instructions from the user. When there are no style instructions, take the style used in most of the original as the baseline.
 
 ### Step 2. Select the grammar rules
 
@@ -138,7 +138,7 @@ When one modifier precedes nouns joined with '와/과', readers can take the mod
 
 ### Tense
 
-Match the tense of each predicate to the time of the event it describes. Classify the time of an event as past, present, or future relative to the time the document was written.
+Match the tense of each predicate to the time of the event it describes. Classify the time of an event as past, present, or future relative to the time the output was written.
 
 | Time of the event | Sentence-final predicate | Adnominal ending of a verb |
 |---|---|---|
@@ -153,7 +153,7 @@ Classify the event of an adnominal clause relative to the time of the event that
 | '지난해' in the same sentence | 지난해 시범 사업을 실시한다 | 지난해 시범 사업을 실시했다 |
 | '내년에' in the same sentence | 내년에 조사를 완료했다 | 내년에 조사를 완료할 예정이다 |
 | The heading '향후 추진 계획' | 전담 조직을 신설하였다 | 전담 조직을 신설할 예정이다 |
-| '2027년', later than the time the document was written (2026) | 2027년에 통합 시스템을 구축하였다 | 2027년에 통합 시스템을 구축할 예정이다 |
+| '2027년', later than the time the output was written (2026) | 2027년에 통합 시스템을 구축하였다 | 2027년에 통합 시스템을 구축할 예정이다 |
 | '내년에' in the adnominal clause | 내년에 도입한 시스템의 운영 인력을 선발한다 | 내년에 도입할 시스템의 운영 인력을 선발한다 |
 
 ### Particles
@@ -329,7 +329,7 @@ After the object particle '을/를', use the active form ('-함' or an active pr
 |---|---|---|
 | '내년 상반기' in the same item | 내년 상반기 실태 조사를 완료하였음 | 내년 상반기 실태 조사를 완료할 예정임 |
 | '지난해' in the same item | 지난해 시범 운영을 실시하겠음 | 지난해 시범 운영을 실시하였음 |
-| '2027년', later than the time the document was written (2026) | 2027년 통합 시스템 구축 완료 | 2027년 통합 시스템 구축 완료 예정 |
+| '2027년', later than the time the output was written (2026) | 2027년 통합 시스템 구축 완료 | 2027년 통합 시스템 구축 완료 예정 |
 
 ### Item composition
 

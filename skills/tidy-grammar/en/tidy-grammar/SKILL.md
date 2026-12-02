@@ -44,7 +44,7 @@ The rules in the reference files collect common grammar errors. Apply the tests 
 
 - Use the restoration test on itemized items, English list items, and sentences with omitted subjects. Omission shortens text, but an omission that readers cannot recover erases meaning.
 - Check word forms with the rules in the reference files and your knowledge of language norms. When you are unsure of the normative form, keep the original form and list it under "needs confirmation" in the correction summary. A form corrected by guesswork easily becomes a new error.
-- For the tense test, identify the time of an event from time expressions in the same sentence, time expressions in the surrounding sentences, and headings (such as 'Progress to date' or 'Future plans'). Compare a time written as a year or a date with the time the document was written to tell past from future.
+- For the tense test, identify the time of an event from time expressions in the same sentence, time expressions in the surrounding sentences, and headings (such as 'Progress to date' or 'Future plans'). Compare a time written as a year or a date with the time the output was written to tell past from future.
 - When the time of an event cannot be identified, or the evidence points to different times, keep the original and list it under "needs confirmation" in the correction summary. Changing a tense changes whether the event has happened.
 - Also list under "needs confirmation" any sentence whose fix depends on the author's intent, such as the scope of a modifier.
 
@@ -57,7 +57,7 @@ The rules in the reference files collect common grammar errors. Apply the tests 
 
 ### Step 1. Identify the conditions of the text
 
-Identify the language, the style (sentence style, itemized style, or mixed), the document type (report, official document, notice, English report, and so on), the time the document was written, and any style instructions from the user. When there are no style instructions, take the style used in most of the original as the baseline.
+Identify the language, the style (sentence style, itemized style, or mixed), the document type (report, official document, notice, English report, and so on), the time the output was written, and any style instructions from the user. When there are no style instructions, take the style used in most of the original as the baseline.
 
 ### Step 2. Read the reference files
 

@@ -69,7 +69,7 @@ After the object particle '을/를', use the active form ('-함' or an active pr
 |---|---|---|
 | '내년 상반기' in the same item | 내년 상반기 실태 조사를 완료하였음 | 내년 상반기 실태 조사를 완료할 예정임 |
 | '지난해' in the same item | 지난해 시범 운영을 실시하겠음 | 지난해 시범 운영을 실시하였음 |
-| '2027년', later than the time the document was written (2026) | 2027년 통합 시스템 구축 완료 | 2027년 통합 시스템 구축 완료 예정 |
+| '2027년', later than the time the output was written (2026) | 2027년 통합 시스템 구축 완료 | 2027년 통합 시스템 구축 완료 예정 |
 
 ## Item composition
 

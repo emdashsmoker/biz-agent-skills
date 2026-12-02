@@ -50,7 +50,7 @@ When one modifier precedes nouns joined with '와/과', readers can take the mod
 
 ## Tense
 
-Match the tense of each predicate to the time of the event it describes. Classify the time of an event as past, present, or future relative to the time the document was written.
+Match the tense of each predicate to the time of the event it describes. Classify the time of an event as past, present, or future relative to the time the output was written.
 
 | Time of the event | Sentence-final predicate | Adnominal ending of a verb |
 |---|---|---|
@@ -65,7 +65,7 @@ Classify the event of an adnominal clause relative to the time of the event that
 | '지난해' in the same sentence | 지난해 시범 사업을 실시한다 | 지난해 시범 사업을 실시했다 |
 | '내년에' in the same sentence | 내년에 조사를 완료했다 | 내년에 조사를 완료할 예정이다 |
 | The heading '향후 추진 계획' | 전담 조직을 신설하였다 | 전담 조직을 신설할 예정이다 |
-| '2027년', later than the time the document was written (2026) | 2027년에 통합 시스템을 구축하였다 | 2027년에 통합 시스템을 구축할 예정이다 |
+| '2027년', later than the time the output was written (2026) | 2027년에 통합 시스템을 구축하였다 | 2027년에 통합 시스템을 구축할 예정이다 |
 | '내년에' in the adnominal clause | 내년에 도입한 시스템의 운영 인력을 선발한다 | 내년에 도입할 시스템의 운영 인력을 선발한다 |
 
 ## Particles
