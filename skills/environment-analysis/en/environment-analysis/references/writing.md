@@ -60,9 +60,10 @@ Each analysis section describes the current state first and recent changes after
 - Keep formality through word choice and sentence endings. Do not overuse jargon beyond the reader's level or engineering and software-design phrasing (input value, output, mapping, pipeline, and so on). Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). Plain writing must not underestimate the reader's level or compromise the accuracy of the content through oversimplification
 - State specialized and technical content accurately, plainly, and clearly, without distorting its meaning
 - Keep grammar correct regardless of how technical or plain the text is
-- Check the grammar of each sentence for restoration, agreement, and parallelism, in that order. Rewrite a sentence that fails any step
+- Check the grammar of each sentence for restoration, agreement, tense, and parallelism, in that order. Rewrite a sentence that fails any step
     + (Restoration) Add back the omitted words and confirm that the result is a natural, complete sentence with the intended meaning
     + (Agreement) Read the predicate with the subject, the object, and each adverbial, one at a time, as short sentences. For coordinated parts, attach the predicate to each part in turn. Confirm that the predicate agrees naturally with each part
+    + (Tense) Confirm that the tense of each predicate matches the time of the event it describes. Write a completed event in the past tense, an event in progress in the present tense, and a scheduled event with a future expression
     + (Parallelism) Confirm that items at the same level share the same grammatical form. Confirm the same for parts joined by "and" or "or"
 - Close statements with specific nouns. Do not use vague placeholders such as "thing", "aspect", or "part" (in Korean 것, 곳, 거, 셈, 부분), and name the referent with a specific noun
 - Do not chain several facts in one sentence with "and", "but", "while", or "which". Split them into separate sentences

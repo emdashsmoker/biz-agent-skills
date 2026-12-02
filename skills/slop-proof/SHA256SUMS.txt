@@ -1,2 +1,2 @@
-0df89dc7c0cc0760ed98a19279f1eb9c523da26addb9b504860cbaa5ff37f61d  slop-proof-en.skill
-e04d269bd251d8bd216a40febda66ed76f085394068d3c260852b5e2f558ffa1  slop-proof-ko.skill
+4ecd5d683e451cd32a4ca7ef76a163ef16fd8947092dd767f4e40ebd681c0c53  slop-proof-en.skill
+0239a2f95d017f9a24d15cfa2de488bbdedfd4d99b788d210899ddf7485e0ecb  slop-proof-ko.skill

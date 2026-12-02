@@ -104,7 +104,7 @@ Punctuation marks and symbols are part of the message the reader reads. Use a ma
 - When you point to an earlier email, a page of an attachment, a meeting agenda number, and so on, include the needed content so the reader does not have to check it again. Do not replace content with numbers, abbreviations, or summary labels, and so on.
 - Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on).
 - Keep grammar correct regardless of how technical or plain the text is.
-- Write a sentence that omits its subject or object so that adding the omitted part back gives a complete sentence with the intended meaning. Make the predicate agree naturally with its subject, object, and adverbials. Give parts joined by "and" or "or", and the items of a list, the same grammatical form.
+- Write a sentence that omits its subject or object so that adding the omitted part back gives a complete sentence with the intended meaning. Make the predicate agree naturally with its subject, object, and adverbials. Match the tense of each predicate to the time of the event it describes. Give parts joined by "and" or "or", and the items of a list, the same grammatical form.
 
 ### Terminology
 
