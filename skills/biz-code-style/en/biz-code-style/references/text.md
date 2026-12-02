@@ -80,6 +80,7 @@ Structure with bullets unless there is a good reason not to. Do not use indented
 - (Wrong example) "The AI application market is projected to grow N%"
 - Prefer time series of 3-5 years or more, and add the compound annual growth rate and the share of the total. (recommended)
 - Use three or fewer key quantitative figures in a whole document. Beyond three, every number becomes noise that clouds judgment. (recommended)
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the document conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole document and that deleting it would weaken the message. Write only numbers that meet these conditions.
 - Write sources in a blockquote in the form "Organization or author (year), document title (link)". Write the full address that reaches the document directly. A bare domain is not enough.
 - When citing a document, information, another page or slide, and so on, include what is needed so readers do not have to consult the original or that location themselves. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on.
 - Run web searches only when the user allowed it. When searching, cover both Korean-language and English-language sources. (recommended)
@@ -239,6 +240,7 @@ The praise word, dramatic fragment, and contrast emphasis are gone, replaced wit
 - Are translationese and AI-favored vocabulary absent?
 - Do no three adjacent sentences share the same structure?
 - Does every conclusion and claim have evidence, and every number a source?
+- Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?
 - Are no unneeded adnominal forms or particles left in noun endings?
 - Do placeholder nouns hide no object that could be named with a specific noun?
 - Did you avoid swapping a placeholder noun for another placeholder or a colloquial contraction?

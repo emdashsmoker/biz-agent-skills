@@ -307,6 +307,7 @@ End an analysis with a conclusion that has a direction. Text that lays out both 
 
 - Run calculations such as sums, ratios, and compound annual growth rates with code or a calculator, and recalculate figures from the source to check them. Do not use numbers the model computed in its head.
 - Use at most three key quantitative data points in the whole text. With more numbers, it becomes unclear which number matters for the decision.
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the text conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole text and that deleting it would weaken the message. Write only numbers that meet these conditions.
 - Where possible, use time series of three to five years or more, and state the compound annual growth rate and the share of the total. When statistics serve as evidence, state the sample size, sampling method, and representativeness.
 - Write sources as `> Institution or author (year), title (link)`. With multiple sources, put a blank line between `>` blocks.
 - Put the source once, right below the sentence with quantitative data or right after the data block. Sources for qualitative citations may go at the end of the paragraph or section.
@@ -444,6 +445,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 - Were the mode rules kept (connectives and commas in short-sentence mode; clause roles and frame in flow mode)?
 - Does each conclusion pair with evidence, stay within its scope, and have a direction?
 - Are there at most three key data points, each with source, calculation basis, full link, and official name, calculated with a tool?
+- Does every number support a specific part of the message, fit the content of the whole text, and remain necessary for delivering the message?
 - Were jargon, design phrasing, avoided words, translationese, empty-slot nouns, Chapter 14 patterns, and banned symbols handled?
 - Is the text free of meta commentary, unrequested reverse statements, and framework names, with body content in the first and last sentences?
 - Is it plain and clear enough for a third party to accept its reasoning, and does it sound natural read aloud?

@@ -94,6 +94,7 @@ Do not use the expressions below.
 - Write every figure so that who measured what, when, and by which method can be answered. Example: "A 2024 survey by OO Research projects the domestic market to grow from about KRW 1.2 trillion in 2023 to about KRW 2.0 trillion in 2028, a compound annual growth rate of about 10.8% (survey-based estimate, base scenario)"
 - Prefer time series of 3 to 5 years or more, and report the compound annual growth rate and the share of the total alongside
 - Keep the key figures in section bullets to a few per section, and move the rest into tables
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the text conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole text and that deleting it would weaken the message. Write only numbers that meet these conditions
 - Use thousands separators and units
 
 ## Tables
@@ -219,6 +220,7 @@ Gathering implications at the end of the report is the default. If the user want
 - Statements are compact and formal
 - Subtitles use parentheses and describe their content
 - Every figure has a source, a reference date, and a method
+- Every number supports a specific part of the message, fits the content of the whole text, and is necessary for delivering the message
 - Each table is preceded by a summary bullet
 - Source links point to the full page address
 - No banned expressions or procedure terms appear

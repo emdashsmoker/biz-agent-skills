@@ -31,48 +31,66 @@ Changelog rules
 
 ### biz-code-style
 - Changed the three-step grammar check for natural-language sentences of text other than code to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole document and that deleting it would weaken the message) (#126)
 
 * 코드 외 텍스트의 자연어 문장을 대상으로 하는 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 글 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### biz-code-style-lite
 - Changed the three-step grammar check for natural-language sentences of text other than code to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole report and that deleting it would weaken the message) (#126)
 
 * 코드 외 텍스트의 자연어 문장을 대상으로 하는 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 보고서 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### clear-comm
 - Added a tense rule to the grammar writing rule for polite prose (the tense of each predicate matches the time of the event it describes) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole text and that deleting it would weaken the message) (#126)
 
 * 존댓말 산문의 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 글 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### digest
 - Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole output and that deleting it would weaken the message) (#126)
 
 * 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 산출물 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### environment-analysis
 - Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole text and that deleting it would weaken the message) (#126)
 
 * 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 글 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### environment-analysis-lite
 - Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole output and that deleting it would weaken the message) (#126)
 
 * 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 결과물 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### five-forces
 - Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole output and that deleting it would weaken the message) (#126)
 
 * 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 산출물 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### logical-write
 - Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole text and that deleting it would weaken the message) (#126)
 
 * 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 글 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### logical-write-lite
 - Changed the three-step grammar check to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole text and that deleting it would weaken the message) (#126)
 
 * 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 글 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### network-analysis
 - Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
@@ -82,14 +100,20 @@ Changelog rules
 ### pref-architect
 - Changed the three-step grammar check of the write-standard and code-standard modules to a four-step grammar check that runs restoration, agreement, tense and parallelism in order (the added tense step confirms that the tense of each predicate matches the time of the event it describes, with the past tense for a completed event, the present tense for an event in progress and a future expression for a scheduled event) (#125)
 - Changed the metadata version of the skill from 1.9 to 1.10, with the generator-version of the write-standard and code-standard modules set to 1.10 (#125)
+- Added a number rule to the write-standard and code-standard modules and a matching item to their checklists (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole text and that deleting it would weaken the message) (#126)
+- Changed the metadata version of the skill from 1.10 to 1.11, with the generator-version of the write-standard and code-standard modules set to 1.11 (#126)
 
 * write-standard와 code-standard 모듈의 3단계 문법 점검을 복원, 호응, 시제, 병렬 순서의 4단계 문법 점검으로 변경 (추가한 시제 단계는 서술어의 시제와 사건 시점의 일치 확인, 완료된 사건의 과거 시제 작성, 진행 중인 사건의 현재 시제 작성, 예정된 사건의 미래 표현 작성) (#125)
 * 스킬의 metadata version을 1.9에서 1.10으로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.10으로 일치) (#125)
+* write-standard와 code-standard 모듈의 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 글 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
+* 스킬의 metadata version을 1.10에서 1.11로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.11로 일치) (#126)
 
 ### project-plan
 - Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+- Added a number rule to the writing rules and a matching item to the checklist (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole overview and that deleting it would weaken the message) (#126)
 
 * 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+* 작성 규칙과 점검 목록에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 오버뷰 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인) (#126)
 
 ### rfp-strategy
 - Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
@@ -108,8 +132,10 @@ Changelog rules
 
 ### strategy-builder
 - Added a tense rule to the grammar writing rule (the tense of each predicate matches the time of the event it describes) (#125)
+- Added a number rule to the writing rules (before using a number, the writer identifies which part of the message it supports and confirms that it fits the content of the whole deliverable and that deleting it would weaken the message, then checks every number against the same conditions again after writing) (#126)
 
 * 문법 작성 규칙에 시제 규칙 추가 (서술어의 시제와 서술하는 사건 시점의 일치) (#125)
+* 작성 원칙에 숫자의 메시지 규칙 추가 (숫자 사용 전 메시지 지지 부분, 산출물 전체 내용과의 부합, 삭제 시 메시지 전달의 약화 여부 확인 및 작성 후 재점검) (#126)
 
 ### tidy-grammar
 - Added tense errors to the correction targets (a tense that does not match the time of the event it describes is a grammar error, a tense test joins the restoration, pairing and parallelism tests, and the frontmatter description lists tense among the common checks) (#125)

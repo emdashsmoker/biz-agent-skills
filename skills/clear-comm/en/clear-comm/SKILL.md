@@ -135,6 +135,7 @@ An acknowledgment of a problem, opinion, or proposal takes up a fact the reader 
 
 - Make only claims you can give grounds for. Give each claim its grounds, as a reason in the same sentence or in one or two sentences after it.
 - Take the facts, dates, and figures about the case at hand from the information the user gave and the received message. If you need more facts from the writer's side, ask the user. If the reader's task needs a submission address, link, or date that the given information lacks, mark the spot with a placeholder such as [link] and tell the user what to fill in.
+- A number draws the reader's eye first in a sentence and carries a stronger message than wording without numbers, so one minor number can shift the direction of the ideas the text conveys. Before writing a number, identify which idea it supports, and confirm that it fits the content of the whole text and that deleting it would weaken that idea. Write only numbers that meet these conditions.
 - Write opinions as the writer's judgment, such as "I think X" or "I propose X." State the source of each fact. For what happened on the writer's side, cite a source only when the reader can look it up in a document.
 - When you ask the reader to decide, state for each option how its cost, schedule, and result differ. If the writer recommends an option, name it and give the reason. If the decision has a deadline, state it.
 
@@ -302,6 +303,7 @@ Thank you,
 - Apart from greetings, acknowledgments, thanks, and apologies, is there no sentence whose deletion leaves the reader with the same information?
 - Is the reader's task written as an action, with a weekday, date, or time when it has a deadline?
 - Does every claim have grounds, and does every fact about the case come from the information you were given?
+- Does every number support a specific idea, fit the content of the whole text, and remain necessary for delivering that idea?
 - Does each sentence hold one idea?
 - Do thanks and apology each appear at most once, with their object stated?
 - In a reply, can the reader decide their next step from the main point alone?
