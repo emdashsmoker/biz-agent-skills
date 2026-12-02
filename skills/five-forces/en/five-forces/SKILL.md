@@ -267,7 +267,7 @@ Write the output in an objective, report-style voice. Use the real names of the 
 
 Write each sentence so that adding back the omitted words restores it to a natural, complete sentence with the same meaning. Make the predicate agree naturally with its subject, object, and adverbials. Match the tense of each predicate to the time of the event it describes. Give items at the same level the same grammatical form, and do the same for parts joined by "and" or "or".
 
-A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the output. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole output and that deleting it would weaken the message. Write only numbers that meet these conditions.
+A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the output conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole output and that deleting it would weaken the message. Write only numbers that meet these conditions.
 
 Keep the following out of the output.
 

@@ -200,7 +200,7 @@ If write-standard is also loaded, follow write-standard for response text. If it
 - Do not use tautology or circular definitions. Do not shorten or alter proper nouns.
 - Do not repeat summaries of content already delivered.
 - Use no more than three key quantitative data points in one response.
-- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the response. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole response and that deleting it would weaken the message. Write only numbers that meet these conditions.
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the response conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole response and that deleting it would weaken the message. Write only numbers that meet these conditions.
 - If there are many answer items, narrow them to the key three or four. If items at the same level exceed five, consider grouping them.
 - In code and visualization too, the quality of a single line of text affects the quality of the whole output.
 

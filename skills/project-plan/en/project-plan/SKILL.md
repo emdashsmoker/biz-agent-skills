@@ -160,7 +160,7 @@ Only when the user asks, set `options.raci` to true and write each person's role
 - Keep grammar correct regardless of how technical or plain the text is
 - When the overview refers to a WBS task, another section, a source, and so on, write the task name and the needed content in the sentence itself so the reader does not have to consult it. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on
 - Dates and numbers in the overview must match plan.json, so take any number added to a sentence from plan.json
-- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the overview. Before writing a number in an overview sentence, identify which part of the message it supports, and confirm that it fits the content of the whole overview and that deleting it would weaken the message. Write only numbers that meet these conditions
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the overview conveys. Before writing a number in an overview sentence, identify which part of the message it supports, and confirm that it fits the content of the whole overview and that deleting it would weaken the message. Write only numbers that meet these conditions
 
 ## Export commands
 

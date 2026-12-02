@@ -163,7 +163,7 @@ An analysis is trustworthy when its calculation can be retraced. Compute every n
 
 - Use quantitative data only when its derivation or survey source exists. When a third party asks for the basis, you must be able to answer who produced it, when, where, what, and how
 - Use at most three key figures in one report. Beyond three, every figure loses impact
-- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the report. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole report and that deleting it would weaken the message. Write only numbers that meet these conditions
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the report conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole report and that deleting it would weaken the message. Write only numbers that meet these conditions
 - Prefer time series of 3-5 years or more and state the compound annual growth rate (CAGR) and the share of the total alongside
 - Every claim that supports a conclusion needs a source actually read or code actually run. Mark inferences as inferences
 

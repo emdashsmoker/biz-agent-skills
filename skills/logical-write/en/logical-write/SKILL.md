@@ -165,7 +165,7 @@ Work from large units to small units.
 ```
 
 - Three key quantitative data points or fewer per text are recommended. The more figures, the harder it becomes to see which one matters.
-- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the text. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole text and that deleting it would weaken the message. Write only numbers that meet these conditions.
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the text conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole text and that deleting it would weaken the message. Write only numbers that meet these conditions.
 - For time series, three to five years or more is recommended, with the compound annual growth rate or the share of the total alongside.
 - Do numerical calculations with code, never by the model directly.
 - Cite sources as "Organization or author (year), title (URL)". Place the citation in a `>` block right below the sentence that holds the quantitative data. When consecutive data share a source, cite it once at the end of the data group. Sources for qualitative quotations may go at the end of the section.

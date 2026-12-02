@@ -345,7 +345,7 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - Write in bullet style and end lines with noun phrases (for example "Budget cut agreed", "Further review needed", "Recovery expected in H2", and so on). Keep a formal written register, and do not use a polite or honorific register. Do not use a colloquial or informal tone in endings, word choice, or phrasing, including colloquial words and slang (for example "kinda", "pretty much", "a bunch of", and so on).
 - Write each sentence so that adding back the omitted words restores it to a natural, complete sentence with the same meaning. Make the predicate agree naturally with its subject, object, and adverbials. Match the tense of each predicate to the time of the event it describes. Give items at the same level the same grammatical form, and do the same for parts joined by "and" or "or".
 - Put one message in each sentence. If an actor, an object, or a method appears twice in one sentence, split the sentence.
-- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the write-up. Before carrying a number from the input into the write-up, identify which part of the message it supports, and confirm that it fits the content of the whole write-up and that deleting it would weaken the message. Carry over only numbers that meet these conditions.
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the output conveys. Before carrying a number from the input into the output, identify which part of the message it supports, and confirm that it fits the content of the whole output and that deleting it would weaken the message. Carry over only numbers that meet these conditions.
 - Do not join sentences with connectors such as "and", "but", "while", and so on. Use commas only to list three or more items of the same kind.
 - Put a label in parentheses before a sentence when needed (for example "(Sales division) Q2 marketing budget cut agreed"). Do not attach labels with a colon or hyphen. Name labels after their content, and do not use empty names such as "Explanation", "Evidence", and so on.
 - A label is a marker that lets the reader find and compare items before reading the sentences. When the items under one parent divide by one criterion (for example actor, period, option, and so on), label every item with its category name. On other items, attach a label only when it carries information that the heading and the sentence do not.
@@ -372,7 +372,7 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - Did the model guidance include the explanation of the model and the reason for the recommendation?
 - Is every topic in the input reflected?
 - Are there no claims, judgments, figures, or plans that the input lacks?
-- Does every number in the write-up support a specific part of the message, fit the content of the whole write-up, and remain necessary for delivering the message?
+- Does every number support a specific part of the message, fit the content of the whole output, and remain necessary for delivering the message?
 - Does every correction meet the correction test?
 - Does the overview contain only confirmed fields?
 - If any input was truncated, was the user told?
