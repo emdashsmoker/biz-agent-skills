@@ -3,7 +3,7 @@ name: code-standard
 description: "Coding standard for writing code, running scripts, file operations, data analysis, charts, UI, and visualization work such as slides and posters. Covers work reporting, runtime environment and permissions, code quality, security, charts, design, and visual checks. Load it before starting work when the always-on instructions say to load this module or when the user asks for \"/code-standard\", \"coding standard\", \"follow the chart rules\", and similar. For tasks that also involve writing, use it together with write-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.10"
+  generator-version: "1.11"
 ---
 
 # code-standard
@@ -200,6 +200,7 @@ If write-standard is also loaded, follow write-standard for response text. If it
 - Do not use tautology or circular definitions. Do not shorten or alter proper nouns.
 - Do not repeat summaries of content already delivered.
 - Use no more than three key quantitative data points in one response.
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the response. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole response and that deleting it would weaken the message. Write only numbers that meet these conditions.
 - If there are many answer items, narrow them to the key three or four. If items at the same level exceed five, consider grouping them.
 - In code and visualization too, the quality of a single line of text affects the quality of the whole output.
 
@@ -207,7 +208,7 @@ If write-standard is also loaded, follow write-standard for response text. If it
 
 - (Code) Settings separated, named constants, easy-to-debug structure, single responsibility per function, no changes outside the requested scope
 - (Visualization) No model-made patterns, one message per chart, data labels shown directly, Bold at 12pt or larger, unneeded elements removed, visual check done, each design distinct from the others
-- (Text) One message per sentence, no meaningless modifiers, one classification criterion, sources given for quantitative data
+- (Text) One message per sentence, no meaningless modifiers, one classification criterion, sources given for quantitative data, every number checked for message support and necessity
 - (Common) Writing process and internal tools not exposed in final outputs, reproduction information recorded in intermediate records, work report given before starting
 
 After writing a sentence, comment, prompt, or similar text, run the three checks below.

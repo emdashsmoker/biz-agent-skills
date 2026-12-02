@@ -461,6 +461,7 @@ An implication is a conclusion that groups several facts and condenses what they
 - Place a source block right under the statement it supports. Separate multiple sources into blocks with blank lines
 - Put list-type data (policies, companies, institutions, facilities, programs, researchers, statistics) in tables and interpretive facts in statements. Describe what a table shows before or after it, do not place tables back to back, and do not put tables inside quote or code blocks
 - Pick at most three figures for the main messages and move the rest to tables. Use time series of three to five years or more, with CAGR and share
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the output. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole output and that deleting it would weaken the message. Write only numbers that meet these conditions
 - Replace tildes with hyphens. Do not use em dashes, contrast constructions that negate one thing to assert another, unsupported count announcements ("three pillars" and similar), inflated modifiers, literal predicates ("serves as", "defensible", "strengthens" and similar), or unrequested caveats ("that said, not everyone does" and similar)
 - Do not write sentences about the output or the writing process ("This report", "Our research found", "The table below summarizes")
 - Keep working terms (module, stage, evidence register, verification level, quality grade, unit of analysis, rating) out of the output. Framework names such as PEST, Five Forces, and VRIO, and the names of the five forces, may appear as section names
@@ -493,6 +494,7 @@ Confirm each item below by code or by comparison with source text. If any item f
 - The work performed matches the requested scope, with no unrequested modules
 - Every fact has a fact ID and a source, every public source URL is a full path, and database extracts have their conditions and extraction date in the evidence register
 - Every figure in the body matches the value recalculated in code
+- Every number in the body supports a specific part of the message, fits the content of the whole output, and is necessary for delivering the message
 - Every implication cites fact IDs, and every fact is used by at least one implication (checked by code that matches IDs)
 - Each fact's module and item placement follows the module sorting rule, and industry and organizational value chains are not mixed
 - Analysis sections and implications contain no prescriptions, target states, or recommendations

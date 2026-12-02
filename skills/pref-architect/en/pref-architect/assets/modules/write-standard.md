@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.10"
+  generator-version: "1.11"
 ---
 
 # write-standard
@@ -110,6 +110,7 @@ The rules below apply regardless of output language.
 - Divide categories and paragraphs so they do not overlap and leave nothing out. Use one criterion per categorization. Three or four items at the same level are recommended.
 - Give sentences enough information so they are not too short, and keep the number of paragraphs to the minimum within a non-overlapping categorization.
 - Avoid information overload. Use no more than (Quantitative data limit) key quantitative data points. When there are many numbers, every number becomes noise.
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the document. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole document and that deleting it would weaken the message. Write only numbers that meet these conditions.
 - Summarize the key points in tables when a document is long. Use no more than (Table limit) tables. Place a table right after its claim. Do not place two tables back to back. Do not put tables inside blockquotes (>) or code blocks.
 - Design table rows, columns, and cell contents so they do not overlap either, and find a short combination that communicates well.
 - Write in modules. Each part should make sense on its own and be easy to join with or detach from other parts. That makes edits and deletions easy after feedback.
@@ -180,6 +181,7 @@ Text that explains AI technology itself may need some avoided words such as "맥
 - Can a reader tell what follows from the header names alone?
 - Does each sentence carry one message, with who, when, where, what, why, and how appearing once at most?
 - Does every quantitative data point have a basis and source?
+- Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?
 - Are contrast constructions, em dashes, meta commentary, and avoided words gone?
 - Are there no sentences or categories that mix facts and judgments?
 

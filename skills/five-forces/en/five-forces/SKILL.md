@@ -267,6 +267,8 @@ Write the output in an objective, report-style voice. Use the real names of the 
 
 Write each sentence so that adding back the omitted words restores it to a natural, complete sentence with the same meaning. Make the predicate agree naturally with its subject, object, and adverbials. Match the tense of each predicate to the time of the event it describes. Give items at the same level the same grammatical form, and do the same for parts joined by "and" or "or".
 
+A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the output. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole output and that deleting it would weaken the message. Write only numbers that meet these conditions.
+
 Keep the following out of the output.
 
 | Type | Examples |
@@ -292,6 +294,7 @@ General framework names such as "competitive environment analysis", "industry st
 - Do buyer power and supplier power ratings avoid contradiction between adjacent markets?
 - Are only three strengths used: High, Medium, Low?
 - Does every figure have a source?
+- Does every number support a specific part of the message, fit the content of the whole output, and remain necessary for delivering the message?
 - Does every table cell match the body analysis?
 - Does every table have a summary row, with "-" in its strength cells?
 - If you split the value chain, does each market have its own prose and table, and is there a whole-industry summary table?

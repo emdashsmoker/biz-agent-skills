@@ -163,6 +163,7 @@ An analysis is trustworthy when its calculation can be retraced. Compute every n
 
 - Use quantitative data only when its derivation or survey source exists. When a third party asks for the basis, you must be able to answer who produced it, when, where, what, and how
 - Use at most three key figures in one report. Beyond three, every figure loses impact
+- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the report. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole report and that deleting it would weaken the message. Write only numbers that meet these conditions
 - Prefer time series of 3-5 years or more and state the compound annual growth rate (CAGR) and the share of the total alongside
 - Every claim that supports a conclusion needs a source actually read or code actually run. Mark inferences as inferences
 
@@ -465,7 +466,7 @@ Before delivering, run checks that can fail. A judgment that something looks rig
 - (Code) configuration separated, named constants, easy-to-debug structure, single responsibility per function, no changes outside the requested scope, tests run with error paths exercised
 - (Data) data quality `assert` statements pass, every number computed by code, reasons for missing value handling recorded, random seeds and versions recorded
 - (Visuals) one message, direct data labels, 12pt or more in bold, one accent point, white text contrast, unnecessary elements removed, rendering inspected, distinct structures across multiple visuals
-- (Text) one message per sentence, no connectors, no empty modifiers, single criterion and full coverage in classifications, sources for quantitative data
+- (Text) one message per sentence, no connectors, no empty modifiers, single criterion and full coverage in classifications, sources for quantitative data, every number checked for message support and necessity
 - (Common) process and tools hidden in final deliverables, reproduction details in intermediate records, kickoff report done
 
 After writing a sentence, comment, prompt, or similar text, run the three checks below.
