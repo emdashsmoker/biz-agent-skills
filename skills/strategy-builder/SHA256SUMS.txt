@@ -1,2 +1,2 @@
 f3a291d154e4b6372cb066eab9b2d8b0952bc8e0aa49861d83f60ea1853c6e8d  strategy-builder-en.skill
-a46f3ac774468070af4670d5809fa434520bbfb4ca44a88156e76c7cb753ab93  strategy-builder-ko.skill
+59bfcd265c92b01ab51ccec8a6b43f987ab919f2fd44db4f47362b6f6a264505  strategy-builder-ko.skill

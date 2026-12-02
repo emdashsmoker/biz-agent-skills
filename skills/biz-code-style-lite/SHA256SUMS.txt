@@ -1,2 +1,2 @@
 3527b3885c4da0bd4cba570caf30c3fa0eed50a3151f3bcbd30994543054a60e  biz-code-style-lite-en.skill
-4b26ab7b6a32b708382335b73270200a869b0a0927edae7e423842f1dc53cea9  biz-code-style-lite-ko.skill
+82442cee8c77ab21d6c29ff09c30a72c4ffee876a6e17dda28caa529e35b4cbf  biz-code-style-lite-ko.skill
