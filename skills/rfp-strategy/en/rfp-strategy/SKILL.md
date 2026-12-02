@@ -117,7 +117,6 @@ Pure software development projects are outside the scope of the module skeletons
 - Separate facts from hypotheses. Facts from the RFP carry their source location (page or clause number). Hypotheses are labeled "hypothesis" and carry supporting sources.
 - Leave a cell as [CONFIRM] when there is no evidence to fill it. Do not write estimates as facts.
 - Compute totals, ratios, amount conversions, and scores in code. Do not use mentally calculated numbers.
-- A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can change the message of the output document. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole output document and that deleting it would weaken the message. Write only numbers that meet these conditions.
 - Keep project names, organization names, deliverable names, and task names exactly as written in the RFP. Evaluators read the proposal against the RFP's wording.
 - Split items at the same level by a single criterion. Items should not overlap and together should leave nothing out. Do not name the classification criterion in the output.
 - Write output documents in the user's language, in concise bullet style, one point per sentence. Do not use colloquial or informal register, and avoid a colloquial or informal tone in endings, word choice, and phrasing. Do not use placeholder nouns such as "thing" or "part" (in Korean 것, 곳, 거, 셈, 부분), and name the referent with a concrete noun.
@@ -151,7 +150,6 @@ Pure software development projects are outside the scope of the module skeletons
 - Was the score total computed in code and matched to the RFP total?
 - Are eligibility conditions that could block participation in bold?
 - Do the figures and wording in the outputs match the source?
-- Does every number support a specific part of the message, fit the content of the whole output document, and remain necessary for delivering the message?
 - (Strategy mode) Is every requirement assigned to at least one task?
 - (Strategy mode) Does every underlying-need hypothesis have a module or task that answers it?
 - (Strategy mode) Does every differentiator have at least one piece of evidence from track record, data, or people?
