@@ -444,7 +444,7 @@ An implication is a conclusion that groups several facts and condenses what they
 - Put each section's conclusion in its first sentence
 - Name headings so the content below is clear from the heading alone, and give each heading one topic. Do not combine two topics as in "Policy Trends and Technology Trends"
 - Use either keyword headings or sentence headings throughout the document (Five Forces headings follow their set format). Name sibling headings in parallel (e.g., "Overseas Policy Trends", "Domestic Policy Trends"). Avoid repeating generic labels such as "Overview", "Background", or "Status"
-- Aim to keep commas and other symbols in a heading to a minimum. Use the symbols that convention or grammar requires (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces headings)
+- Aim to keep commas and other symbols in a heading to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces headings)
 - Put in a heading the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
 - Start the subheading or sentence right under a heading with content the heading does not hold. Under a sentence heading, do not repeat the content of the heading. Under a keyword heading, do not repeat the keyword of the heading as the subject
 - Keep three or four items at the same level where possible. With five or more, add a grouping level, and use one classification criterion
