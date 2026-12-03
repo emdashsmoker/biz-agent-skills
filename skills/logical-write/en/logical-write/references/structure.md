@@ -120,7 +120,7 @@ List only
 - Name sibling headings in the same pattern. Put "## Regional market trends" next to "## Global market trends" rather than "## Regional market analysis" next to "## Global trends". Also keep sibling sections similar in length and density.
 - Do not repeat generic labels unrelated to the content, such as "Overview", "Background", "Current status", "Conclusion", "Key recommendations", or "Key diagnosis". Carry content, as in "Shift to a multi-site distributed model needed" or "Limits of the single-site model".
 - Do not put framework names such as SCQA or MECE, the names of their parts (situation, complication, question, answer), or the names of analysis stages such as "macro environment", "micro environment", or "internal status" into headings as they are. Replace them with keywords or sentences that fit the content.
-- Use commas and other symbols in a heading only when convention or grammar requires them.
+- Use commas and other symbols in a heading only when convention or grammar requires them (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
 - Put in a heading the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - Start the subheading or sentence right under a heading with content the heading does not hold. Under a sentence heading, do not repeat the content of the heading. Under a keyword heading, do not repeat the keyword of the heading as the subject.
 

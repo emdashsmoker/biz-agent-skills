@@ -106,7 +106,7 @@ The rules below apply regardless of output language.
 - When structuring, name the headers first and set the storyline between them. The header name alone should tell the reader what follows. Check the header names once more just before output.
 - Put one topic under one header. Do not bundle two or more topics in a header name, as in "X and Y" or "X/Y."
 - Choose either keyword-style or sentence-style header names and use one style throughout a document.
-- Use commas and other symbols in a header only when convention or grammar requires them.
+- Use commas and other symbols in a header only when convention or grammar requires them (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
 - Put in a header the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - Start the subheader or sentence right under a header with content the header does not hold. Under a sentence-style header, do not repeat the content of the header. Under a keyword-style header, do not repeat the keyword of the header as the subject.
 - Use WWH (why, what, how) or SCQA (situation, complication, question, answer) according to (Document structure). Do not use the framework's name as a heading. Use a title that fits the content.

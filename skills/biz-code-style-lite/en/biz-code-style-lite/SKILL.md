@@ -426,7 +426,7 @@ Apply to code comments, commit messages, logs, chart and diagram labels, slide c
 - Tildes can render as strikethrough in Markdown, so write ranges with a hyphen as in `3-5`
 - Write subheads in parenthesized form: `(Subhead) content`. Do not use the colon form or the hyphen form. Avoid meaningless subheads such as "(Explanation)" or "(Reason)" and repeated subheads
 - Put one topic under one header. Do not bundle two topics, as in "Policy trends and technology trends". Within one document, use either keyword-style or sentence-style headers throughout
-- Use commas and other symbols in a header only when convention or grammar requires them
+- Use commas and other symbols in a header only when convention or grammar requires them (a parenthesized title that marks a level, a year in parentheses, or quotation marks)
 - Put in a header the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
 - Start the subheader or sentence right under a header with content the header does not hold. Under a sentence-style header, do not repeat the content of the header. Under a keyword-style header, do not repeat the keyword of the header as the subject
 - Structure document deliverables with `#` for major titles, `##` for section titles, and `-` for bullets, and put supporting data and sources in `>` blocks
