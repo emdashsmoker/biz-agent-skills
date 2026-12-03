@@ -123,8 +123,8 @@ Order the sections from the external environment inward to the organization, the
 - Do not repeat generic labels unrelated to content, such as "Overview", "Background", "Status", "Conclusion". If the user specifies a template, follow it.
 - Name sibling headers with the same pattern and keep their length and information density similar. Example: "Global market trends" and "Regional market trends"
 - A keyword header announces the subject and the first sentence carries the judgment. A sentence header carries the message and the first sentence starts the evidence. If the header and the first sentence point at different subjects, rename the header or move the content.
-- Use a symbol in a header only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks). When a header holds a comma, check whether it can be written without one.
-- Put in a header the higher concept or direction that covers all the items under it. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?". Rewrite a header that lists its items, such as "Hiring staff, securing budget, revising rules", as "Securing the conditions for execution".
+- Use commas and other symbols in a header only when convention or grammar requires them.
+- Put in a header the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - Start the subheader or sentence right under a header with content the header does not hold. Under a sentence header, do not repeat the content of the header. Under a keyword header, do not repeat the keyword of the header as the subject.
 
 ### One message per unit

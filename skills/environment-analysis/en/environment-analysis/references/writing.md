@@ -34,8 +34,8 @@ Each analysis section describes the current state first and recent changes after
 - Title analysis sections with keywords that carry the category and topic. Do not title analysis sections with stage names such as macro environment or micro environment, or with generic labels such as overview, background, or current status
 - Summary, scope, implications, and appendix stay as functional headers. Subheaders inside the implications section use stage names for later analysis
 - Name sibling headers in the same pattern. Put "Domestic market trends" next to "Global market trends"
-- Use a symbol in a header only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces subheadings). When a header holds a comma, check whether it can be written without one
-- Put in a header the higher concept or direction that covers all the items under it. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?". Rewrite a header that lists its items, such as "Hiring staff, securing budget, revising rules", as "Securing the conditions for execution"
+- Use commas and other symbols in a header only when convention, grammar, or a set format requires them
+- Put in a header the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
 - Start the subheader or sentence right under a header with content the header does not hold. Under a sentence-style header, do not repeat the content of the header. Under a keyword-style header, do not repeat the keyword of the header as the subject
 - Review header names once more before the final output
 
