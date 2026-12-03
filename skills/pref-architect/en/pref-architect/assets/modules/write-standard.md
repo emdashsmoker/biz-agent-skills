@@ -106,6 +106,9 @@ The rules below apply regardless of output language.
 - When structuring, name the headers first and set the storyline between them. The header name alone should tell the reader what follows. Check the header names once more just before output.
 - Put one topic under one header. Do not bundle two or more topics in a header name, as in "X and Y" or "X/Y."
 - Choose either keyword-style or sentence-style header names and use one style throughout a document.
+- Use a symbol in a header only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks). When a header holds a comma, check whether it can be written without one.
+- Put in a header the higher concept or direction that covers all the items under it. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?". Rewrite a header that lists its items, such as "Hiring staff, securing budget, revising rules", as "Securing the conditions for execution".
+- Start the subheader or sentence right under a header with content the header does not hold. Under a sentence-style header, do not repeat the content of the header. Under a keyword-style header, do not repeat the keyword of the header as the subject.
 - Use WWH (why, what, how) or SCQA (situation, complication, question, answer) according to (Document structure). Do not use the framework's name as a heading. Use a title that fits the content.
 - Divide categories and paragraphs so they do not overlap and leave nothing out. Use one criterion per categorization. Three or four items at the same level are recommended.
 - Give sentences enough information so they are not too short, and keep the number of paragraphs to the minimum within a non-overlapping categorization.
@@ -179,6 +182,7 @@ Text that explains AI technology itself may need some avoided words such as "맥
 
 - Can a third party understand and explain the flow, logic, and wording of this document easily and clearly?
 - Can a reader tell what follows from the header names alone?
+- Does each header use only the symbols it needs and carry the higher concept that covers all its items, with the content right under it not repeating the header?
 - Does each sentence carry one message, with who, when, where, what, why, and how appearing once at most?
 - Does every quantitative data point have a basis and source?
 - Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?

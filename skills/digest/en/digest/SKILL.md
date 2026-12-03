@@ -351,6 +351,9 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - A label is a marker that lets the reader find and compare items before reading the sentences. When the items under one parent divide by one criterion (for example actor, period, option, and so on), label every item with its category name. On other items, attach a label only when it carries information that the heading and the sentence do not.
 - Do not repeat the information in a label in its heading or its sentence. When the same label appears in several places, check whether the classification overlaps. Merge overlapping content into one place.
 - Give each heading one topic. Do not combine two topics as in "A and B". Within one text, keep headings either all keyword style or all sentence style.
+- Use a symbol in a heading only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks). When a heading holds a comma, check whether it can be written without one.
+- Put in a heading the higher concept or direction that covers all the items under it. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?". Rewrite a heading that lists its items, such as "Hiring staff, securing budget, revising rules", as "Securing the conditions for execution".
+- Start the subheading or sentence right under a heading with content the heading does not hold. Under a sentence-style heading, do not repeat the content of the heading. Under a keyword-style heading, do not repeat the keyword of the heading as the subject.
 - Use sub-bullets (+) only when there are two or more items at the same level. Merge a single item into the line above.
 - Classify headings, labels, and bullets by one criterion. Write items at the same level so that they do not overlap. Lower-level items must collectively cover the full scope of their higher-level item without omission.
 - Do not use contrasts such as "not A but B" or "less A than B", the em dash character, the tilde (write ranges with "-"), or expressions that announce a count in advance such as "three key tasks".
@@ -382,5 +385,6 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - Is each next-step line a sentence with the deadline, the deliverable's recipient, and the deliverable mentioned in the transcript?
 - Is no paragraph missing from the translation?
 - Are headings, labels, and bullets classified by one criterion without overlap or omission?
+- Does each heading use only the symbols it needs and carry the higher concept that covers all its items, with the content right under it not repeating the heading?
 - Reading only the labels, is there no label whose content duplicates another and no label that repeats its heading or sentence?
 - Were the writing style rules followed?

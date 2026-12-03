@@ -426,6 +426,9 @@ Apply to code comments, commit messages, logs, chart and diagram labels, slide c
 - Tildes can render as strikethrough in Markdown, so write ranges with a hyphen as in `3-5`
 - Write subheads in parenthesized form: `(Subhead) content`. Do not use the colon form or the hyphen form. Avoid meaningless subheads such as "(Explanation)" or "(Reason)" and repeated subheads
 - Put one topic under one header. Do not bundle two topics, as in "Policy trends and technology trends". Within one document, use either keyword-style or sentence-style headers throughout
+- Use a symbol in a header only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks). When a header holds a comma, check whether it can be written without one
+- Put in a header the higher concept or direction that covers all the items under it. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?". Rewrite a header that lists its items, such as "Hiring staff, securing budget, revising rules", as "Securing the conditions for execution"
+- Start the subheader or sentence right under a header with content the header does not hold. Under a sentence-style header, do not repeat the content of the header. Under a keyword-style header, do not repeat the keyword of the header as the subject
 - Structure document deliverables with `#` for major titles, `##` for section titles, and `-` for bullets, and put supporting data and sources in `>` blocks
 - Do not place tables inside code blocks or `>` blocks. Use three tables or fewer per document and place each after the claim it supports. Do not place tables back to back
 - Output only what was requested
@@ -466,7 +469,7 @@ Before delivering, run checks that can fail. A judgment that something looks rig
 - (Code) configuration separated, named constants, easy-to-debug structure, single responsibility per function, no changes outside the requested scope, tests run with error paths exercised
 - (Data) data quality `assert` statements pass, every number computed by code, reasons for missing value handling recorded, random seeds and versions recorded
 - (Visuals) one message, direct data labels, 12pt or more in bold, one accent point, white text contrast, unnecessary elements removed, rendering inspected, distinct structures across multiple visuals
-- (Text) one message per sentence, no connectors, no empty modifiers, single criterion and full coverage in classifications, sources for quantitative data, every number checked for message support and necessity
+- (Text) one message per sentence, no connectors, no empty modifiers, single criterion and full coverage in classifications, sources for quantitative data, every number checked for message support and necessity, only needed symbols in headers, a higher concept in each header, no repeat of the header right under it
 - (Common) process and tools hidden in final deliverables, reproduction details in intermediate records, kickoff report done
 
 After writing a sentence, comment, prompt, or similar text, run the three checks below.

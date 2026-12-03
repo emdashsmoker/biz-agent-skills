@@ -444,6 +444,9 @@ An implication is a conclusion that groups several facts and condenses what they
 - Put each section's conclusion in its first sentence
 - Name headings so the content below is clear from the heading alone, and give each heading one topic. Do not combine two topics as in "Policy Trends and Technology Trends"
 - Use either keyword headings or sentence headings throughout the document (Five Forces headings follow their set format). Name sibling headings in parallel (e.g., "Overseas Policy Trends", "Domestic Policy Trends"). Avoid repeating generic labels such as "Overview", "Background", or "Status"
+- Use a symbol in a heading only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces headings). When a heading holds a comma, check whether it can be written without one
+- Put in a heading the higher concept or direction that covers all the items under it. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?". Rewrite a heading that lists its items, such as "Hiring staff, securing budget, revising rules", as "Securing the conditions for execution"
+- Start the subheading or sentence right under a heading with content the heading does not hold. Under a sentence heading, do not repeat the content of the heading. Under a keyword heading, do not repeat the keyword of the heading as the subject
 - Keep three or four items at the same level where possible. With five or more, add a grouping level, and use one classification criterion
 - Keep fact IDs and implication IDs in the output. If the user asks for a clean copy without IDs, make a separate version with the IDs removed. Add IDs only as tracing tags. Write the key facts of the supporting evidence in each implication sentence so the reader can follow it without consulting the appendix. When referring to another section, a source, data, and so on, also write the needed content in the sentence itself. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on
 
@@ -502,6 +505,7 @@ Confirm each item below by code or by comparison with source text. If any item f
 - At verification level 2 or 3, no unapproved citation appears in the body
 - No statement rests only on Exclude-grade sources, and no figure rests only on informal internal records
 - Personal information and data marked confidential are used only within the rules
+- Each heading uses only the symbols it needs and carries the higher concept that covers all its items, and the content right under it does not repeat the heading
 - No banned expressions or working terms remain (checked by string search)
 
 Finally, reread the output as a critical reviewer. Fix or report only weaknesses that are confirmed, and do not invent weaknesses that are not.
