@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.11"
+  generator-version: "1.12"
 ---
 
 # write-standard
@@ -106,6 +106,9 @@ The rules below apply regardless of output language.
 - When structuring, name the headers first and set the storyline between them. The header name alone should tell the reader what follows. Check the header names once more just before output.
 - Put one topic under one header. Do not bundle two or more topics in a header name, as in "X and Y" or "X/Y."
 - Choose either keyword-style or sentence-style header names and use one style throughout a document.
+- Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
+- State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
+- At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
 - Use WWH (why, what, how) or SCQA (situation, complication, question, answer) according to (Document structure). Do not use the framework's name as a heading. Use a title that fits the content.
 - Divide categories and paragraphs so they do not overlap and leave nothing out. Use one criterion per categorization. Three or four items at the same level are recommended.
 - Give sentences enough information so they are not too short, and keep the number of paragraphs to the minimum within a non-overlapping categorization.
@@ -179,6 +182,7 @@ Text that explains AI technology itself may need some avoided words such as "맥
 
 - Can a third party understand and explain the flow, logic, and wording of this document easily and clearly?
 - Can a reader tell what follows from the header names alone?
+- Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Does each sentence carry one message, with who, when, where, what, why, and how appearing once at most?
 - Does every quantitative data point have a basis and source?
 - Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?

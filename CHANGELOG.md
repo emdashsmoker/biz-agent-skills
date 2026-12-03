@@ -27,6 +27,50 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-03
+
+### biz-code-style
+- Added header rules to the writing rules and a matching item to the checklist (a header uses a symbol only when convention or grammar requires it, states the higher concept that covers all its sub-items, and is not repeated at the level below) (#127)
+
+* 작성 규칙과 점검 목록에 헤더 규칙 추가 (관행이나 문법이 요구하는 기호만 사용, 하위 항목 전체를 포괄하는 상위 개념 제시, 하위 계위에서 헤더 내용의 반복 지양) (#127)
+
+### biz-code-style-lite
+- Added header rules to the writing rules and a matching item to the checklist (a header uses a symbol only when convention or grammar requires it, states the higher concept that covers all its sub-items, and is not repeated at the level below) (#127)
+
+* 작성 규칙과 점검 목록에 헤더 규칙 추가 (관행이나 문법이 요구하는 기호만 사용, 하위 항목 전체를 포괄하는 상위 개념 제시, 하위 계위에서 헤더 내용의 반복 지양) (#127)
+
+### digest
+- Added heading rules to the writing rules and a matching item to the checklist (a heading uses a symbol only when convention or grammar requires it, states the higher concept that covers all its sub-items, and is not repeated at the level below) (#127)
+
+* 작성 규칙과 점검 목록에 헤더 규칙 추가 (관행이나 문법이 요구하는 기호만 사용, 하위 항목 전체를 포괄하는 상위 개념 제시, 하위 계위에서 헤더 내용의 반복 지양) (#127)
+
+### environment-analysis
+- Added header rules to the writing rules and a matching item to the checklist (a header uses a symbol only when convention or grammar requires it, states the higher concept that covers all its sub-items, and is not repeated at the level below) (#127)
+
+* 작성 규칙과 점검 목록에 헤더 규칙 추가 (관행이나 문법이 요구하는 기호만 사용, 하위 항목 전체를 포괄하는 상위 개념 제시, 하위 계위에서 헤더 내용의 반복 지양) (#127)
+
+### environment-analysis-lite
+- Added heading rules to the writing rules and a matching item to the checklist (a heading uses a symbol only when convention or grammar requires it, states the higher concept that covers all its sub-items, and is not repeated at the level below) (#127)
+
+* 작성 규칙과 점검 목록에 헤더 규칙 추가 (관행이나 문법이 요구하는 기호만 사용, 하위 항목 전체를 포괄하는 상위 개념 제시, 하위 계위에서 헤더 내용의 반복 지양) (#127)
+
+### logical-write
+- Added heading rules to the writing rules and a matching item to the checklist (a heading uses a symbol only when convention or grammar requires it, states the higher concept that covers all its sub-items, and is not repeated at the level below) (#127)
+
+* 작성 규칙과 점검 목록에 헤더 규칙 추가 (관행이나 문법이 요구하는 기호만 사용, 하위 항목 전체를 포괄하는 상위 개념 제시, 하위 계위에서 헤더 내용의 반복 지양) (#127)
+
+### logical-write-lite
+- Added header rules to the writing rules and a matching item to the checklist (a header uses a symbol only when convention or grammar requires it, states the higher concept that covers all its sub-items, and is not repeated at the level below) (#127)
+
+* 작성 규칙과 점검 목록에 헤더 규칙 추가 (관행이나 문법이 요구하는 기호만 사용, 하위 항목 전체를 포괄하는 상위 개념 제시, 하위 계위에서 헤더 내용의 반복 지양) (#127)
+
+### pref-architect
+- Added header rules to the write-standard module and a matching item to its checklist (a header uses a symbol only when convention or grammar requires it, states the higher concept that covers all its sub-items, and is not repeated at the level below) (#127)
+- Changed the metadata version of the skill from 1.11 to 1.12, with the generator-version of the write-standard and code-standard modules set to 1.12 (#127)
+
+* write-standard 모듈의 작성 규칙과 점검 목록에 헤더 규칙 추가 (관행이나 문법이 요구하는 기호만 사용, 하위 항목 전체를 포괄하는 상위 개념 제시, 하위 계위에서 헤더 내용의 반복 지양) (#127)
+* 스킬의 metadata version을 1.11에서 1.12로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.12로 일치) (#127)
+
 ## 2026-12-02
 
 ### biz-code-style
