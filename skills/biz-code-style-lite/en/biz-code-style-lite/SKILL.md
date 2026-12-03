@@ -428,7 +428,7 @@ Apply to code comments, commit messages, logs, chart and diagram labels, slide c
 - Put one topic under one header. Do not bundle two topics, as in "Policy trends and technology trends". Within one document, use either keyword-style or sentence-style headers throughout
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks)
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
-- Start the level directly below a header with information the header does not contain. At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject
+- At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject
 - Structure document deliverables with `#` for major titles, `##` for section titles, and `-` for bullets, and put supporting data and sources in `>` blocks
 - Do not place tables inside code blocks or `>` blocks. Use three tables or fewer per document and place each after the claim it supports. Do not place tables back to back
 - Output only what was requested

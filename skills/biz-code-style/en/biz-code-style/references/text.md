@@ -66,7 +66,7 @@ Structure with bullets unless there is a good reason not to. Do not use indented
 - When structuring, name the headers first and with care, and set the storyline between them. Check the header names again just before final output. The header name alone should tell what is underneath.
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
-- Start the level directly below a header with information the header does not contain. At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
+- At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
 - Wrap a subtitle placed before a sentence in parentheses. Write "(SO WHAT) Define the purpose of the project", and do not use "SO WHAT : ..." or "SO WHAT - ...".
 - Do not use meaningless subtitles such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)", "(Section 1)", or repeat the same subtitle. Name subtitles by content, such as "(Adoption driven by field demand)".
 - Summarize long text in tables, with no more than three tables overall. (recommended)

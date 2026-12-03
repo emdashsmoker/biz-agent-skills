@@ -125,7 +125,7 @@ Order the sections from the external environment inward to the organization, the
 - A keyword header announces the subject and the first sentence carries the judgment. A sentence header carries the message and the first sentence starts the evidence. If the header and the first sentence point at different subjects, rename the header or move the content.
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
-- Start the level directly below a header with information the header does not contain. At the levels below a sentence header, do not repeat the content of the header. At the level directly below a keyword header, do not use the keyword of the header as the subject.
+- At the levels below a sentence header, do not repeat the content of the header. At the level directly below a keyword header, do not use the keyword of the header as the subject.
 
 ### One message per unit
 - Each unit has one message. If a unit has two or more messages, split it.

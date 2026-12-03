@@ -108,7 +108,7 @@ The rules below apply regardless of output language.
 - Choose either keyword-style or sentence-style header names and use one style throughout a document.
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
-- Start the level directly below a header with information the header does not contain. At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
+- At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
 - Use WWH (why, what, how) or SCQA (situation, complication, question, answer) according to (Document structure). Do not use the framework's name as a heading. Use a title that fits the content.
 - Divide categories and paragraphs so they do not overlap and leave nothing out. Use one criterion per categorization. Three or four items at the same level are recommended.
 - Give sentences enough information so they are not too short, and keep the number of paragraphs to the minimum within a non-overlapping categorization.

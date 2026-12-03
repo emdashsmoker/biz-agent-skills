@@ -122,7 +122,7 @@ List only
 - Do not put framework names such as SCQA or MECE, the names of their parts (situation, complication, question, answer), or the names of analysis stages such as "macro environment", "micro environment", or "internal status" into headings as they are. Replace them with keywords or sentences that fit the content.
 - Aim to keep commas and other symbols in a heading to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
 - State in a heading the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
-- Start the level directly below a heading with information the heading does not contain. At the levels below a sentence heading, do not repeat the content of the heading. At the level directly below a keyword heading, do not use the keyword of the heading as the subject.
+- At the levels below a sentence heading, do not repeat the content of the heading. At the level directly below a keyword heading, do not use the keyword of the heading as the subject.
 
 ## One message per unit
 

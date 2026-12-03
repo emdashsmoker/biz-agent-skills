@@ -36,7 +36,7 @@ Each analysis section describes the current state first and recent changes after
 - Name sibling headers in the same pattern. Put "Domestic market trends" next to "Global market trends"
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces subheadings)
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
-- Start the level directly below a header with information the header does not contain. At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject
+- At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject
 - Review header names once more before the final output
 
 ## Bullet structure
