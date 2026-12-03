@@ -65,8 +65,8 @@ Structure with bullets unless there is a good reason not to. Do not use indented
 - Put one topic under one header. Do not bundle two topics in a header name, as in "X and Y", "X or Y", or "X/Y".
 - When structuring, name the headers first and with care, and set the storyline between them. Check the header names again just before final output. The header name alone should tell what is underneath.
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
-- Put in a header the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
-- Start the subheader or sentence right under a header with content the header does not hold. Under a sentence-style header, do not repeat the content of the header. Under a keyword-style header, do not repeat the keyword of the header as the subject.
+- State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
+- Start the level directly below a header with information the header does not contain. At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
 - Wrap a subtitle placed before a sentence in parentheses. Write "(SO WHAT) Define the purpose of the project", and do not use "SO WHAT : ..." or "SO WHAT - ...".
 - Do not use meaningless subtitles such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)", "(Section 1)", or repeat the same subtitle. Name subtitles by content, such as "(Adoption driven by field demand)".
 - Summarize long text in tables, with no more than three tables overall. (recommended)
@@ -249,5 +249,5 @@ The praise word, dramatic fragment, and contrast emphasis are gone, replaced wit
 - Did you avoid swapping a placeholder noun for another placeholder or a colloquial contraction?
 - Did you avoid wrongly fixing expressions that meet the allowed conditions?
 - Does each header hold one topic, and are subtitles wrapped in parentheses?
-- Does each header use only the symbols it needs and carry the higher concept that covers all its items, with the content right under it not repeating the header?
+- Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Does the rhythm sound natural when read aloud?

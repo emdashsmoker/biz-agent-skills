@@ -124,8 +124,8 @@ Order the sections from the external environment inward to the organization, the
 - Name sibling headers with the same pattern and keep their length and information density similar. Example: "Global market trends" and "Regional market trends"
 - A keyword header announces the subject and the first sentence carries the judgment. A sentence header carries the message and the first sentence starts the evidence. If the header and the first sentence point at different subjects, rename the header or move the content.
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
-- Put in a header the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
-- Start the subheader or sentence right under a header with content the header does not hold. Under a sentence header, do not repeat the content of the header. Under a keyword header, do not repeat the keyword of the header as the subject.
+- State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
+- Start the level directly below a header with information the header does not contain. At the levels below a sentence header, do not repeat the content of the header. At the level directly below a keyword header, do not use the keyword of the header as the subject.
 
 ### One message per unit
 - Each unit has one message. If a unit has two or more messages, split it.
@@ -440,7 +440,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 
 ## 17. Pre-output checklist
 - Is the flow visible from the headers alone, with one topic per header?
-- Does each header use only the symbols it needs and carry the higher concept that covers all its items, with the content right under it not repeating the header?
+- Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Is the conclusion in the title or first section, and is each section's first sentence its conclusion?
 - Is there one skeleton, and does a text covering environment analysis and strategy keep the outside-in order?
 - Does each unit have one message in judgment form, compressed by choosing at most 3-4 elements?

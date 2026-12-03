@@ -205,7 +205,7 @@ Work from large units to small units.
 
 - Does the document title or first section hold the conclusion, and does each section open with its own conclusion?
 - Can the reader follow the flow and the content from the headings alone?
-- Does each heading use only the symbols it needs and carry the higher concept that covers all its items, with the content right under it not repeating the heading?
+- Does each heading use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the heading?
 - Does each section and item group deliver one message?
 - Is there one classification criterion, with no overlaps or gaps between items?
 - Does every claim have evidence, and does each conclusion stay within the scope of its evidence?

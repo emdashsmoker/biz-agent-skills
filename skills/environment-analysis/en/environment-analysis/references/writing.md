@@ -35,8 +35,8 @@ Each analysis section describes the current state first and recent changes after
 - Summary, scope, implications, and appendix stay as functional headers. Subheaders inside the implications section use stage names for later analysis
 - Name sibling headers in the same pattern. Put "Domestic market trends" next to "Global market trends"
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces subheadings)
-- Put in a header the higher concept or direction that covers all the items under it, and avoid listing the items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
-- Start the subheader or sentence right under a header with content the header does not hold. Under a sentence-style header, do not repeat the content of the header. Under a keyword-style header, do not repeat the keyword of the header as the subject
+- State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
+- Start the level directly below a header with information the header does not contain. At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject
 - Review header names once more before the final output
 
 ## Bullet structure
@@ -218,7 +218,7 @@ Gathering implications at the end of the report is the default. If the user want
 
 - The title carries the topic and scope
 - Analysis section titles are content keywords, and each header holds one topic
-- Each header uses only the symbols it needs and carries the higher concept that covers all its items, and the content right under it does not repeat the header
+- Each header uses only the symbols it needs and states the higher concept that covers all its sub-items, and the level directly below does not repeat the content of the header
 - The first bullet of each section is a summary, and child bullets are evidence
 - Each sentence carries one message
 - Statements are compact and formal
