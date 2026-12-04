@@ -392,7 +392,7 @@ The patterns below either keep the same meaning when deleted or make text look A
 
 ### Symbols
 - Do not use the em dash. Split the sentence or rebuild it with parentheses or commas. Inside sentences, do not use `/`, `|`, `·`, arrows, `vs`, `+`, semicolons, or hyphens that join words (cost-benefit, short-mid term). Write them out as sentences.
-- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so state the relation between the concepts with a predicate. Real formulas such as numeric calculations and estimation formulas stay as they are.
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - Do not use colons for labels such as "Conclusion:" or "Key point:". Use the parenthesis format for subtitles.
 - Use ellipses only to mark omitted parts of quotations. Reduce colons, semicolons, and ellipses when they exceed one per 150 words (in Korean, one per 150 space-separated units).
 - Do not scatter bold for emphasis. Use bold only for items the reader looks up, such as defined terms or identifiers.

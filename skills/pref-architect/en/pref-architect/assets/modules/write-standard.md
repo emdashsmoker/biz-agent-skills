@@ -70,7 +70,7 @@ The rules below apply regardless of output language.
 - Use polite wording that is not aggressive. For example, write "needs strengthening" instead of "capability is severely lacking." Point out clearly wrong content plainly. Too much softening blurs meaning, so soften only as much as needed.
 - Avoid assertive and aggressive words (absolutely, block, only, sole, unconditionally, top priority, and so on).
 - Do not use em dashes (—) or tildes (~). Write ranges with a hyphen (-).
-- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution." It does not read as a sentence written by a person, so state the relation between the concepts with a predicate. Real formulas such as numeric calculations and estimation formulas stay as they are.
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution." It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - Use simple words and simple logic. Simplicity applies to logic and explanations. Keep the tone at the level of formal documents for adult professionals.
 - Do not write meta commentary that describes the writing process, the user's request, or the instructions applied, unless the user asks for it.
 - Do not shorten or alter proper nouns such as names of people, documents, policies, organizations, and products. Use the full official name.

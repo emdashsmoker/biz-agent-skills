@@ -359,7 +359,7 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - Use sub-bullets (+) only when there are two or more items at the same level. Merge a single item into the line above.
 - Classify headings, labels, and bullets by one criterion. Write items at the same level so that they do not overlap. Lower-level items must collectively cover the full scope of their higher-level item without omission.
 - Do not use contrasts such as "not A but B" or "less A than B", the em dash character, the tilde (write ranges with "-"), or expressions that announce a count in advance such as "three key tasks" or "one principle".
-- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so state the relation between the concepts with a predicate. Real formulas such as numeric calculations and estimation formulas stay as they are.
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - Do not use intensifying adverbs such as "very", "highly", and so on, or inflated judgments such as "groundbreaking", "innovative", and so on.
 - Do not write sentences about the text itself or the writing process, such as "This report...", "As you requested", "In summary", and so on.
 - Avoid stiff, translated-sounding phrasing such as "in the case of", "it is necessary to", and so on.

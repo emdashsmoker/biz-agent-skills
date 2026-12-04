@@ -186,7 +186,7 @@ These criteria fix the habit of handing sentence-structure decisions to a symbol
 | Bold inside sentences | Scatters emphasis over keywords | Terms being defined, technical identifiers, things readers scan for | Remove emphasis bold |
 | Slash | Skips writing the relation ("cost/benefit") | Never | Write the relation out |
 | Joining hyphen | Links separate words to skip the relation ("short-mid term") | Never | Write the relation out |
-| Operator symbols (+, =, x and so on) | Joins concepts in the form of a formula ("security + operations = trust", "planning x analysis x execution"), which does not read as a sentence written by a person | Real formulas such as numeric calculations and estimation formulas | Remove the formula-style notation and state the relation between the concepts with a predicate |
+| Operator symbols (+, =, x and so on) | Joins concepts in the form of a formula ("security + operations = trust", "planning x analysis x execution"), which does not read as a sentence written by a person | Real formulas such as numeric calculations and estimation formulas | Remove the formula-style notation and describe the relation between the concepts in words |
 
 When colons, semicolons, and ellipses together exceed one per 150 words on average, treat it as overuse and cut back. For Korean text, count eojeol (space-separated units) as words.
 

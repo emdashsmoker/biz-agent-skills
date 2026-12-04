@@ -424,7 +424,7 @@ Apply to code comments, commit messages, logs, chart and diagram labels, slide c
 ### Formatting
 
 - Do not use em dashes, ellipses for dramatic effect, or bold for emphasis. Do not join words with slashes or connecting hyphens
-- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so state the relation between the concepts with a predicate. Real formulas such as numeric calculations and estimation formulas stay as they are
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are
 - Tildes can render as strikethrough in Markdown, so write ranges with a hyphen as in `3-5`
 - Write subheads in parenthesized form: `(Subhead) content`. Do not use the colon form or the hyphen form. Avoid meaningless subheads such as "(Explanation)" or "(Reason)" and repeated subheads
 - Put one topic under one header. Do not bundle two topics, as in "Policy trends and technology trends". Within one document, use either keyword-style or sentence-style headers throughout

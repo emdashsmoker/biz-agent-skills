@@ -132,7 +132,7 @@ Expressions whose removal leaves the meaning unchanged.
 - Use semicolons only to join closely related independent clauses. Split everything else with periods.
 - Use ellipses only to mark omissions in quotations.
 - Use bold only for items readers scan for, such as term definitions and technical identifiers, and never for emphasis.
-- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so state the relation between the concepts with a predicate. Real formulas such as numeric calculations and estimation formulas stay as they are.
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - If colons, semicolons, and ellipses exceed one per 150 words on average, reduce them.
 
 ### Tautology and circularity
