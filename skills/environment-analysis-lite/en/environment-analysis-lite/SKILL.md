@@ -12,7 +12,7 @@ Before a strategy or program is planned, this skill researches the external envi
 
 ## Scope
 
-Most environment analysis requests need one part of the work. Do only the scope the user asked for and do not create modules the user did not request.
+Most environment analysis requests need one part of the work. Do only the scope the user asked for and do not create modules the user did not request. Set the scope and method of the research to fit the limits of the available sources and time. Do not boil the ocean.
 
 | Request type | Example request | Work performed |
 |---|---|---|

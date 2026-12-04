@@ -43,6 +43,7 @@ Every extra step adds work for the user and cost for the task. Run a step only w
 
 Apply the conditions as follows.
 
+- Set the scope and method of modeling to fit the limits of the resources the user has (data, time, tools and so on). Do not boil the ocean
 - Do not ask again about a problem, direction, path or competency question the user already set. Do not reopen what was already agreed in the same conversation
 - Do not split work that one action finishes into several steps
 - Put all questions for the user into one message

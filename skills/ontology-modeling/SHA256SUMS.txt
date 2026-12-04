@@ -1,2 +1,2 @@
-a7ea89dd49b330c6f395ef00693296881dcbaf033d0d52e2261c8de415da293e  ontology-modeling-en.skill
-e5380b1be9f130073d581017009ab56042a5b9fa67aa77efc6a3d43c5048c8e6  ontology-modeling-ko.skill
+5b32b470f5bc3de446e220266d4a7d544456c0500889160a0b0d3810ad8c6253  ontology-modeling-en.skill
+51e90a4afca1fefa085a5e0efdf474ef440e4c8ff9acf1acdf9fc215b4392e4f  ontology-modeling-ko.skill

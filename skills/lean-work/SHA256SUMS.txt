@@ -1,2 +1,2 @@
-647644d85e28610a1b34666d77499a86788ae31998472d4888f8587d017b4224  lean-work-en.skill
-5d18cfe3fef4916103701daffe2ac06133725d3de3a627af26bbdeaf4464fcbe  lean-work-ko.skill
+7b1cabc6fde3f837bba2620520eeae514741280bff37061c380da601ee358e8c  lean-work-en.skill
+7ac2ef1d4ec416e4ba0b3f6938b4cb39e37b68ec9bcd81f88755c17aa8be93fe  lean-work-ko.skill

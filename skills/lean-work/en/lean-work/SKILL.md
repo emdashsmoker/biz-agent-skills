@@ -90,7 +90,7 @@ Apply the questions below to each judged element in the order of the table. When
 
 ## Work Design Procedure
 
-The work design mode presents only the minimum steps needed to reach the goal. A model tends to propose processes with added steps that ignore the user's time, cost, and resources.
+The work design mode presents only the minimum steps needed to reach the goal. A model tends to propose processes with added steps that ignore the user's time, cost, and resources. Do not boil the ocean.
 
 1. Confirm the final output, the input materials the user has, and the constraints
 2. List the steps that lead to the final output, and set the input and output of each step
