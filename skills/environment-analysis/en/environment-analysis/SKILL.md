@@ -19,7 +19,7 @@ An environment analysis does not always need the full process. Every module can 
 - (No prescriptions) Do not write to-be states, solutions, support needs, or investment feasibility judgments. Later stages such as SWOT or gap analysis handle those
 - (Traceability) Give every fact an ID, a source, and a reference date. Tag every implication with the IDs of its supporting facts. A third party who follows the same procedure with the same material should reach the same conclusions
 - (Computation in code) Compute sums, shares, growth rates, and conversions in code, and recheck figures quoted from sources in code. If code execution is unavailable, show the formula and inputs and mark the result as needing a check
-- (Requested scope) Run only the requested modules and categories. Collect facts generously and keep interpretation brief. Set the scope and method of the research to fit the limits of the available sources and time. Do not boil the ocean
+- (Requested scope) Run only the requested modules and categories. Collect facts generously and keep interpretation brief. Set the scope and method of the research to fit the limits of the available resources (sources that can be obtained, time and so on). Do not boil the ocean
 
 ## Definitions
 

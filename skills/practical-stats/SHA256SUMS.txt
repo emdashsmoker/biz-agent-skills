@@ -1,2 +1,2 @@
-ec7f52c97eb8c2288e3f7f079d9b9b4d8563870282a60b3826ce1573b5bfe4bd  practical-stats-en.skill
-878816e795ad63525f6fbb2d048e6a2c7c9d1cdf12d74a715e30f962cf7f6e00  practical-stats-ko.skill
+6f96ad6921e62b4dc61a1160ee6cff940e610db7730c9d942204e68c38d2c834  practical-stats-en.skill
+1d0b7708498417e162819224aa9bb2c2d484a42d2ba0a45bec433f242fdccbe9  practical-stats-ko.skill

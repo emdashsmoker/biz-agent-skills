@@ -15,7 +15,7 @@ This skill produces one overview and one task schedule for a project that is alr
 A plan with too many things to manage tends to get written once and never used, so the plan stays light under these principles.
 
 - (One table) The number of rows follows the size of the work. A one-month project gets a short table close to a to-do list, a one-year project gets a long one, and the rules stay the same
-- (Plan fitted to resources) Set the scope and method of the work to fit the limits of the contract period, staff, and M/M. Do not boil the ocean
+- (Plan fitted to resources) Set the scope and method of the work to fit the limits of the available resources (contract period, staff, M/M and so on). Do not boil the ocean
 - (Defaults) M/M is on by default and RACI is off by default. Either can be switched when the user asks
 - (Division of labor) The model reads documents, drafts and replans. Code computes dates, ratios and totals. Progress tracking continues in the spreadsheet or PM tool the user already uses
 - (Unknown values) Mark any number missing from the documents as `[To confirm: item]`. Date fields cannot be empty, so enter an assumed date and write `[To confirm: date]` in the notes. A table filled with plausible guesses becomes the basis for a wrong schedule and budget

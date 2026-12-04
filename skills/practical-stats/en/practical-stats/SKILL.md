@@ -30,7 +30,7 @@ Use these terms with the same definitions in all outputs, and keep the same name
 - (Start from the decision) Link every question and every analysis to a decision question. Delete questions that link to no decision question. The decision question sets the sample size and the scope of analysis.
 - (Reproducible computation) Compute every number, including shares, means, sample sizes, and test results, with code. The model and the user make the judgments needed to read and tidy irregular tables. Write each judgment as a rule in the processing log and apply it with code. Anyone with the same raw data and the same processing log must be able to reproduce the same results.
 - (Simplest design) When several methods answer a decision question, choose the one with the fewest questions, the smallest sample, and the fewest analysis steps. Prefer question formats whose results move directly into one table or one bar chart.
-- (Scope fitted to resources) Set the scope and method of the survey and analysis to fit the limits of the budget, time, and staff. Do not boil the ocean.
+- (Scope fitted to resources) Set the scope and method of the survey and analysis to fit the limits of the available resources (budget, time, staff and so on). Do not boil the ocean.
 - (Conclusions within the evidence) Keep conclusions within the population the sample represents. Describe results from non-probability samples as results for the respondents.
 
 ## Workflow
