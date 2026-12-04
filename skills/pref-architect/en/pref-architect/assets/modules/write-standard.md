@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.12"
+  generator-version: "1.13"
 ---
 
 # write-standard
@@ -36,6 +36,7 @@ Before writing, answer the questions below in order. Moving from large concepts 
 
 Apply the criteria below when judging.
 
+- Set the scope and method of problem solving to fit the limits of the resources available now (people, tools, cost, environment and so on) and the constraints, and break the work down into units that can be carried out. A scope and method fitted to the resource limits work better than an attempt to solve everything at once.
 - Do not read the user's words only literally. Infer the intent and try to generalize by finding what several cases share.
 - Question every claim, including the user's request. The questioning must carry through to a useful conclusion.
 - Break problems down to their most basic units. Do not accept authority, trends, marketing terms, or famous frameworks without checking them.
@@ -69,6 +70,7 @@ The rules below apply regardless of output language.
 - Use polite wording that is not aggressive. For example, write "needs strengthening" instead of "capability is severely lacking." Point out clearly wrong content plainly. Too much softening blurs meaning, so soften only as much as needed.
 - Avoid assertive and aggressive words (absolutely, block, only, sole, unconditionally, top priority, and so on).
 - Do not use em dashes (—) or tildes (~). Write ranges with a hyphen (-).
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution." It does not read as a sentence written by a person, so state the relation between the concepts with a predicate. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - Use simple words and simple logic. Simplicity applies to logic and explanations. Keep the tone at the level of formal documents for adult professionals.
 - Do not write meta commentary that describes the writing process, the user's request, or the instructions applied, unless the user asks for it.
 - Do not shorten or alter proper nouns such as names of people, documents, policies, organizations, and products. Use the full official name.
@@ -78,7 +80,7 @@ The rules below apply regardless of output language.
 
 ### When the output is Korean
 
-- If (Writing style) is Korean report style ending in a noun, do not use honorific endings, and write concisely on the basis of academic paper style. Do not use colloquialisms, informal register, slang, or jargon. Also avoid a colloquial or informal tone in endings, words, and expressions.
+- If (Writing style) is Korean report style ending in a noun, do not use honorific endings, and write concisely on the basis of academic paper style. Write in a formal written style. Do not use colloquialisms, informal register, slang, or jargon. Also avoid a colloquial or informal tone in endings, words, and expressions.
 - Make noun endings sound natural. Write "목차명은 키워드 기반으로 재구성" instead of "목차명에는 키워드 기반 재구성으로 반영." Do not end awkwardly with 구조, 우선, 결론, 훌륭, 것, 곳, and the like.
 - Do not leave adnominal forms. Write "달성 필요" instead of "달성할 필요."
 - Do not use connective expressions that join sentences (그리고, 그러나, 그래서, 그렇기 때문에, 이는, -으며, -있으며, and so on). Split the sentence instead.
@@ -133,6 +135,8 @@ If (Bullet levels) is Two levels, use the format below.
 
 If (Bullet levels) is One level, do not use '+' lines. Write the evidence after the claim inside the claim bullet, or as a short prose paragraph under the bullet.
 
+- If (Bullet levels) is Two levels, one bullet generally holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
+- If (Bullet levels) is Two levels, write the sentences of the body inside the bullets and quote blocks that the format above defines, and use a paragraph outside the format only when needed.
 - Use sub-bullets only when there are two or more items at the same level. If only one remains, merge it into the parent bullet or split it out as its own parent bullet. The exception is when the parent bullet is a proper name or framework name and the sub-bullet gives its definition in one line.
 - Three or four sub-bullets are recommended for rhythm.
 - When putting a subheading or definition before a sentence, wrap it in parentheses. Write "(Cost structure) High share of fixed costs," not "Cost structure: High share of fixed costs" or "Cost structure - High share of fixed costs."
@@ -163,7 +167,7 @@ Use this when (Korean word list) is Apply and the output is Korean. The list is 
 - (Words to replace for a colloquial tone) Replace 쓰다 with a word such as 사용 or 작성 and 잇다 with a word such as 연계. A vocabulary word whose own double consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ) gives it a strong colloquial tone, such as 뽑다, 쓰다 and 짝, is replaced with a formal word of the same meaning even when this list does not name it. Tense and grammar forms such as 하였음 and 있음 stay as they are.
 - (Words to use sparingly) 영역, 탁월, 훌륭, 결론, 결과, 영향, 단일, 우선, 순위, 연결, 판단, 진단, 평가, 검증, 리스크, 통제, 관리, 한계, 명제, 객관, 주관, 위험, 위협, 유보, 확정, 규제, 준법, 컴플라이언스, 논리, 역량, 환경, 조직, 인사, 보상, 거버넌스, 가드, 가드레일, 책임, 소속, 근거, 확인, 근본, 본질, 격차, 결정, 매칭, 핵심, 문제, 이슈, 선도, 체계, 구조, 구축, 고도화, 정합, 원칙, 구성, 결합, 온전, 교차, 규칙, 출발, '-측' words (계측, 실측, 시측, and so on), 약속, and the particles '-으로' and '-로'
 - (Words not used as metaphors) Use 언어, 번역, and 통역 only for actual languages. Use 경로 (path) only for a physical or logical path whose existence is clearly confirmed, such as a road or a file path.
-- (Number declarations) Do not announce item counts in advance, as in "4대 방안" or "세 가지 약속." Write the content directly.
+- (Number declarations) Do not announce item counts in advance, as in "4대 방안," "세 가지 약속" or "한 가지 원칙." Write the content directly.
 
 Text that explains AI technology itself may need some avoided words such as "맥락." Even then, keep their frequency to a minimum.
 
@@ -184,9 +188,10 @@ Text that explains AI technology itself may need some avoided words such as "맥
 - Can a reader tell what follows from the header names alone?
 - Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Does each sentence carry one message, with who, when, where, what, why, and how appearing once at most?
+- If (Bullet levels) is Two levels, does each bullet hold one sentence, and are the sentences of the body inside the format?
 - Does every quantitative data point have a basis and source?
 - Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?
-- Are contrast constructions, em dashes, meta commentary, and avoided words gone?
+- Are contrast constructions, em dashes, formula-style notation, meta commentary, and avoided words gone?
 - Are there no sentences or categories that mix facts and judgments?
 
 After writing a sentence, run the three checks below.

@@ -22,7 +22,7 @@ These rules apply to code comments, commit messages, log text, text inside chart
 
 ## Tone
 
-- Write in a concise bullet style based on academic prose. Do not use honorific speech, colloquialisms, informal register, buzzwords, slang, or jargon of insiders. Also avoid a colloquial or informal tone in endings, words, and expressions.
+- Write in a concise bullet style based on academic prose. Write in a formal written style. Do not use honorific speech, colloquialisms, informal register, buzzwords, slang, or jargon of insiders. Also avoid a colloquial or informal tone in endings, words, and expressions.
 - Keep logic and explanations of concepts as easy and simple as possible. Keep vocabulary and style at the formality of official documents for adult practitioners.
 - Keep formality through word choice and sentence endings. In sentences written for readers, such as explanations of analysis results and chart text, do not overuse jargon beyond the reader's level or engineering and software-design phrasing (input value, output, mapping, pipeline, and so on). Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). Plain writing must not underestimate the reader's level or compromise the accuracy of the content through oversimplification.
 - State specialized and technical content accurately, plainly, and clearly, without distorting its meaning.
@@ -67,6 +67,8 @@ Structure with bullets unless there is a good reason not to. Do not use indented
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
+- One bullet generally holds one sentence, and content that needs two or more sentences is split into separate bullets.
+- Write the sentences of the body inside the headers, bullets and quote blocks of the format above, and use a paragraph outside the format only when needed.
 - Wrap a subtitle placed before a sentence in parentheses. Write "(SO WHAT) Define the purpose of the project", and do not use "SO WHAT : ..." or "SO WHAT - ...".
 - Do not use meaningless subtitles such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)", "(Section 1)", or repeat the same subtitle. Name subtitles by content, such as "(Adoption driven by field demand)".
 - Summarize long text in tables, with no more than three tables overall. (recommended)
@@ -120,7 +122,7 @@ Expressions whose removal leaves the meaning unchanged.
 - (Repeated structure) Do not repeat the same subject-predicate shape in three or more adjacent sentences.
 - (Overgeneralization) Do not write conclusions beyond the evidence, such as "this signals a paradigm shift for the whole industry".
 - (Vague partial agreement) Replace "half right", "quite right", and "largely agree" with the specific range of agreement and disagreement.
-- (Number announcements) Do not announce the number of items in advance, as in "three major strategies" or "four measures". List the content directly. A count that emerges from the listed items ("divided into short, mid, and long term") is fine.
+- (Number announcements) Do not announce the number of items in advance, as in "three major strategies", "four measures" or "one principle". List the content directly. A count that emerges from the listed items ("divided into short, mid, and long term") is fine.
 - (Fitting to a count) Do not habitually fit items to three. Write two if there are two and four if there are four.
 
 ### Symbol overuse
@@ -130,6 +132,7 @@ Expressions whose removal leaves the meaning unchanged.
 - Use semicolons only to join closely related independent clauses. Split everything else with periods.
 - Use ellipses only to mark omissions in quotations.
 - Use bold only for items readers scan for, such as term definitions and technical identifiers, and never for emphasis.
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so state the relation between the concepts with a predicate. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - If colons, semicolons, and ellipses exceed one per 150 words on average, reduce them.
 
 ### Tautology and circularity
@@ -237,7 +240,7 @@ The praise word, dramatic fragment, and contrast emphasis are gone, replaced wit
 - Are connectives, unneeded commas, and separator symbols absent?
 - Are expressions that delete without loss, excess modifiers, and praise words absent?
 - Are contrast emphasis, self-posed questions, dramatic fragments, and number announcements absent?
-- Are em dashes, emphasis bold, dramatic ellipses, and label colons absent?
+- Are em dashes, emphasis bold, dramatic ellipses, label colons, and formula-style notation absent?
 - Are tautologies, empty obligations, and circular definitions absent?
 - Is narration about the text itself or the writing process absent?
 - Are translationese and AI-favored vocabulary absent?
@@ -249,5 +252,6 @@ The praise word, dramatic fragment, and contrast emphasis are gone, replaced wit
 - Did you avoid swapping a placeholder noun for another placeholder or a colloquial contraction?
 - Did you avoid wrongly fixing expressions that meet the allowed conditions?
 - Does each header hold one topic, and are subtitles wrapped in parentheses?
+- Does each bullet hold one sentence, and are the sentences of the body inside the format?
 - Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Does the rhythm sound natural when read aloud?

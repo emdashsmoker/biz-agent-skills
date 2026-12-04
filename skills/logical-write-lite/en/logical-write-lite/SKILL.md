@@ -150,6 +150,8 @@ Order the sections from the external environment inward to the organization, the
 - Each adjacent sentence and bullet plays one role toward the previous content: elaboration, evidence, example, contrast, or conclusion. Do not list facts that have no relation to each other.
 
 ### Sub-bullets and subtitles
+- One bullet generally holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
+- Write the sentences of the body inside the bullets and quote blocks of the Markdown hierarchy, and use a paragraph outside the hierarchy only when needed.
 - Use sub-bullets only when there are two or more parallel items. If only one remains, merge it into the parent sentence or promote it to its own bullet. One sub-bullet is fine when the parent is a proper name or framework and the single sub-bullet gives its definition or scope.
 - Three to four sub-bullets per bullet is recommended. Avoid counts so small or large that the rhythm breaks.
 - Wrap subtitles in parentheses. Write `- (Investment structure reform) Gradual increase in the share of basic research`. Do not write `Subtitle : content` or `Subtitle - content`.
@@ -381,7 +383,7 @@ The patterns below either keep the same meaning when deleted or make text look A
 | Dramatic fragments | Innovation. That is it. Fast. Accurate. | Merge into complete sentences |
 | Overgeneralization | This signals a paradigm shift for the whole industry | Narrow the conclusion to the scope of the evidence |
 | Vague partial agreement | half right, quite right, largely agree | State what is agreed and what is not |
-| Number announcements | three major strategies, four plans, five key tasks | List the content without announcing the count first. Counts that emerge from the list itself (divided into short, mid, and long term) are fine |
+| Number announcements | three major strategies, four plans, five key tasks, one principle and so on | List the content without announcing the count first. Counts that emerge from the list itself (divided into short, mid, and long term) are fine |
 | Habit of threes | Forcing items into three regardless of content | Use the real number of items |
 | Praise and excuses | you hit the nail on the head, that's a deep question, that wasn't my intent | Delete and keep only the content or the corrected result |
 | Conclusion reversal | "but even better is" or "still, if I were you" after the conclusion, bringing in a new criterion | Keep one conclusion under the criteria the user set |
@@ -390,6 +392,7 @@ The patterns below either keep the same meaning when deleted or make text look A
 
 ### Symbols
 - Do not use the em dash. Split the sentence or rebuild it with parentheses or commas. Inside sentences, do not use `/`, `|`, `·`, arrows, `vs`, `+`, semicolons, or hyphens that join words (cost-benefit, short-mid term). Write them out as sentences.
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so state the relation between the concepts with a predicate. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - Do not use colons for labels such as "Conclusion:" or "Key point:". Use the parenthesis format for subtitles.
 - Use ellipses only to mark omitted parts of quotations. Reduce colons, semicolons, and ellipses when they exceed one per 150 words (in Korean, one per 150 space-separated units).
 - Do not scatter bold for emphasis. Use bold only for items the reader looks up, such as defined terms or identifiers.
@@ -431,7 +434,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 - Include purpose, limitations, or methodology when the user asks, when the genre requires it (such as the methods section of an academic paper), when a major uncertainty affects the reliability of the result, or when a non-obvious assumption changes the result (such as the exchange rate applied). A diagnosis report that assesses the structure or logic of another text is not meta commentary.
 
 ## 16. Tone
-- Use a formal academic report style. Do not use colloquial speech, informal register, buzzwords, slang, jargon of in-groups, or honorific endings. Also avoid a colloquial or informal tone in endings, words, and expressions.
+- Write in a formal written style at the level of an academic report. Do not use colloquial speech, informal register, buzzwords, slang, jargon of in-groups, or honorific endings. Also avoid a colloquial or informal tone in endings, words, and expressions.
 - Keep reasoning and concept explanations plain and simple. Keep the formality of vocabulary and style at the level of an official document for adult professionals. Keep formality through word choice and sentence endings. Do not overuse engineering and software-design phrasing (input value, output, mapping, interface, pipeline, and so on) as a substitute for formality. Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). State specialized and technical content accurately, plainly, and clearly, without distorting its meaning.
 - Keep the tone warm while staying objective. Write the direction for improvement in place of blaming expressions. Aim for the finish of a professional consulting report.
 - Avoid absolute and aggressive words (absolutely, block, only, unconditionally, final) and use tactful wording the reader can accept. Write "capability severely lacking" as "capability needs strengthening" and "absolutely impossible" as "requires X to achieve Y". State clear errors clearly. Too much tact blurs the meaning, so adjust the degree.
@@ -446,6 +449,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 - Does each unit have one message in judgment form, compressed by choosing at most 3-4 elements?
 - Is the classification criterion one-dimensional with no overlap or omission, and are levels linked as conclusion and evidence?
 - Does each sentence carry one message with each 5W1H element once, with natural nominal endings and no ungrammatical sentences?
+- Does each bullet hold one sentence, and are the sentences of the body inside the hierarchy?
 - Were the mode rules kept (connectives and commas in short-sentence mode; clause roles and frame in flow mode)?
 - Does each conclusion pair with evidence, stay within its scope, and have a direction?
 - Are there at most three key data points, each with source, calculation basis, full link, and official name, calculated with a tool?

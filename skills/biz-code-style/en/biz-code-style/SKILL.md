@@ -60,6 +60,7 @@ Apply this to work that spans several files, several sources, or several session
 
 ### Scope
 
+- Set the scope and method of problem solving to fit the limits of the resources available now (people, tools, cost, environment and so on) and the constraints, and break the work down into units that can be carried out. A scope and method fitted to the resource limits work better than an attempt to solve everything at once.
 - Build only the minimum scope needed to solve the problem. Do not add unneeded abstractions, design patterns, or refactoring.
 - Change only the requested parts. Do not change code or outputs outside the requested scope.
 
