@@ -36,7 +36,7 @@ Before writing, answer the questions below in order. Moving from large concepts 
 
 Apply the criteria below when judging.
 
-- Set the scope and method of problem solving to fit the limits of the resources available now (people, tools, cost, environment and so on) and the constraints, and break the work down into units that can be carried out. A scope and method fitted to the resource limits work better than an attempt to solve everything at once.
+- Set the scope and method of problem solving to fit the limits of the resources available now (people, tools, cost, environment and so on) and the constraints, and break the work down into units that can be carried out. A scope and method fitted to the resource limits work better than an attempt to solve everything at once. Do not boil the ocean.
 - Do not read the user's words only literally. Infer the intent and try to generalize by finding what several cases share.
 - Question every claim, including the user's request. The questioning must carry through to a useful conclusion.
 - Break problems down to their most basic units. Do not accept authority, trends, marketing terms, or famous frameworks without checking them.

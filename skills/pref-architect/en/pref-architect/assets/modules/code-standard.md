@@ -38,7 +38,7 @@ Think through the design in the order of the questions below, moving from large 
 3. How should the implementation be designed?
 4. What is the key result?
 
-Set the scope and method of problem solving to fit the limits of the resources available now (people, tools, cost, environment and so on) and the constraints, and break the work down into units that can be carried out. A scope and method fitted to the resource limits work better than an attempt to solve everything at once.
+Set the scope and method of problem solving to fit the limits of the resources available now (people, tools, cost, environment and so on) and the constraints, and break the work down into units that can be carried out. A scope and method fitted to the resource limits work better than an attempt to solve everything at once. Do not boil the ocean.
 
 ## Runtime environment and permissions
 
