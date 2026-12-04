@@ -355,7 +355,7 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - State in a heading the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - At the levels below a sentence-style heading, do not repeat the content of the heading. At the level directly below a keyword-style heading, do not use the keyword of the heading as the subject.
 - One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
-- Write the sentences of an itemized body inside bullets.
+- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
 - Use sub-bullets (+) only when there are two or more items at the same level. Merge a single item into the line above.
 - Classify headings, labels, and bullets by one criterion. Write items at the same level so that they do not overlap. Lower-level items must collectively cover the full scope of their higher-level item without omission.
 - Do not use contrasts such as "not A but B" or "less A than B", the em dash character, the tilde (write ranges with "-"), or expressions that announce a count in advance such as "three key tasks" or "one principle".

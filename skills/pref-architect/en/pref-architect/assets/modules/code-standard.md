@@ -196,7 +196,7 @@ If write-standard is also loaded, follow write-standard for response text. If it
 - Write in concise report style, with one message per sentence. Write in a formal written style.
 - Structure with bullets and put one topic under one header.
 - One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
-- Write the sentences of the body inside headers, bullets and quote blocks.
+- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
 - Wrap subheadings in parentheses. For example, write "(Cause) Cache expiry setting missing."
 - Write sources in a blockquote in the format "Organization (year), Title (link)."
 - Do not use em dashes, tildes, contrast constructions ("not X but Y"), or meaningless modifiers.

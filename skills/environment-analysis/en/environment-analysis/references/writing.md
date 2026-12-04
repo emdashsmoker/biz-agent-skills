@@ -53,7 +53,7 @@ Each analysis section describes the current state first and recent changes after
 - `-` bullets have no indentation and carry a summary or claim
 - `+` bullets are indented one level and carry supporting facts
 - One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below
-- Write the sentences of the body inside the bullets and `>` blocks of the structure above
+- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels
 - Use child bullets only when two or more parallel items exist. A single child merges into the parent sentence or becomes a separate top-level bullet. A single child is fine when the parent is a proper name or framework and the child gives its one-line definition
 - Three or four child bullets is the recommended size
 - `>` blocks hold sources and data notes only
