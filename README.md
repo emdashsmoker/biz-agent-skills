@@ -95,7 +95,7 @@ Changes are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## Limitations
 
-- Testing used Claude Opus 5.5 and Claude Fable 5.1. Results may differ with other models and environments.
+- Testing used the latest versions of Claude Opus and Claude Fable. Results may differ with other models and environments.
 - Testing did not cover every edge case, and some skills have had limited testing.
 - Some skills may duplicate functions of other skills.
 - Skills that run code need a code execution environment and network access.
@@ -202,7 +202,7 @@ skills/think-review/
 
 ## 한계
 
-- 테스트는 Claude Opus 5.5와 Claude Fable 5.1에서 진행했습니다. 다른 모델과 실행 환경에서는 결과가 달라질 수 있습니다.
+- 테스트는 Claude Opus와 Claude Fable의 최신 버전에서 진행했습니다. 다른 모델과 실행 환경에서는 결과가 달라질 수 있습니다.
 - 모든 예외 상황에 대한 테스트는 완료되지 않았습니다. 일부 스킬은 테스트 범위가 제한적입니다.
 - 일부 스킬은 기능이 중복될 수 있습니다.
 - 코드를 실행하는 스킬은 코드 실행 환경과 네트워크 연결이 필요합니다.
