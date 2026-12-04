@@ -68,7 +68,7 @@ Structure with bullets unless there is a good reason not to. Do not use indented
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
 - One bullet holds one sentence, and content that needs two or more sentences is split into separate bullets.
-- Write the sentences of the body inside the headers, bullets and quote blocks of the format above, and use a paragraph outside the format only when needed.
+- Write the sentences of the body inside the headers, bullets and quote blocks of the format above.
 - Wrap a subtitle placed before a sentence in parentheses. Write "(SO WHAT) Define the purpose of the project", and do not use "SO WHAT : ..." or "SO WHAT - ...".
 - Do not use meaningless subtitles such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)", "(Section 1)", or repeat the same subtitle. Name subtitles by content, such as "(Adoption driven by field demand)".
 - Summarize long text in tables, with no more than three tables overall. (recommended)

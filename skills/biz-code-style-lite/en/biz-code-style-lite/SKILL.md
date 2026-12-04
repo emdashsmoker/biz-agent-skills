@@ -433,7 +433,7 @@ Apply to code comments, commit messages, logs, chart and diagram labels, slide c
 - At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject
 - Structure document deliverables with `#` for major titles, `##` for section titles, and `-` for bullets, and put supporting data and sources in `>` blocks
 - One bullet holds one sentence, and content that needs two or more sentences is split into separate bullets
-- Write the sentences of a document deliverable inside headers, bullets and `>` blocks, and use a paragraph outside them only when needed
+- Write the sentences of a document deliverable inside headers, bullets and `>` blocks
 - Do not place tables inside code blocks or `>` blocks. Use three tables or fewer per document and place each after the claim it supports. Do not place tables back to back
 - Output only what was requested
 - Write sources as `> Institution or author (year), title (link)`. Use the full address that reaches the material directly. With multiple sources, separate the `>` blocks with line breaks
