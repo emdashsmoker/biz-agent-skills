@@ -150,7 +150,7 @@ Order the sections from the external environment inward to the organization, the
 - Each adjacent sentence and bullet plays one role toward the previous content: elaboration, evidence, example, contrast, or conclusion. Do not list facts that have no relation to each other.
 
 ### Sub-bullets and subtitles
-- One bullet generally holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
+- One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
 - Write the sentences of the body inside the bullets and quote blocks of the Markdown hierarchy, and use a paragraph outside the hierarchy only when needed.
 - Use sub-bullets only when there are two or more parallel items. If only one remains, merge it into the parent sentence or promote it to its own bullet. One sub-bullet is fine when the parent is a proper name or framework and the single sub-bullet gives its definition or scope.
 - Three to four sub-bullets per bullet is recommended. Avoid counts so small or large that the rhythm breaks.

@@ -135,7 +135,7 @@ If (Bullet levels) is Two levels, use the format below.
 
 If (Bullet levels) is One level, do not use '+' lines. Write the evidence after the claim inside the claim bullet, or as a short prose paragraph under the bullet.
 
-- If (Bullet levels) is Two levels, one bullet generally holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
+- If (Bullet levels) is Two levels, one bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
 - If (Bullet levels) is Two levels, write the sentences of the body inside the bullets and quote blocks that the format above defines, and use a paragraph outside the format only when needed.
 - Use sub-bullets only when there are two or more items at the same level. If only one remains, merge it into the parent bullet or split it out as its own parent bullet. The exception is when the parent bullet is a proper name or framework name and the sub-bullet gives its definition in one line.
 - Three or four sub-bullets are recommended for rhythm.

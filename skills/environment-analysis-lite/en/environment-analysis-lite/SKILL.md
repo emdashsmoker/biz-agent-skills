@@ -461,7 +461,7 @@ An implication is a conclusion that groups several facts and condenses what they
 - Do not join clauses with conjunctions such as "and", "but", or "while", and do not use commas to join sentences. Use commas when listing three or more items of the same kind
 - Write subheadings in the form "(subheading) content". Do not attach them with a colon or hyphen
 - Use Markdown as follows: `#` document title, `##` sections, `###` subsections only when needed, `-` statements, `>` sources. Do not use indented sub-lists. Show relations between items with subheadings and IDs
-- One statement item generally holds one sentence, and content that needs two or more sentences is split into separate statement items
+- One statement item holds one sentence, and content that needs two or more sentences is split into separate statement items
 - Write the sentences of the body inside statement items and `>` blocks, and use a paragraph outside them only when needed
 - Place a source block right under the statement it supports. Separate multiple sources into blocks with blank lines
 - Put list-type data (policies, companies, institutions, facilities, programs, researchers, statistics) in tables and interpretive facts in statements. Describe what a table shows before or after it, do not place tables back to back, and do not put tables inside quote or code blocks

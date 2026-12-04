@@ -100,7 +100,7 @@ Work from large units to small units.
 ```
 
 - Write a claim in a `-` item and its evidence or elaboration in `+` items.
-- One item generally holds one sentence, and content that needs two or more sentences is split into items at the same level or the level below.
+- One item holds one sentence, and content that needs two or more sentences is split into items at the same level or the level below.
 - Write the sentences of the body inside the items and `>` blocks of the format above, and use a paragraph outside the format only when needed.
 - Use `+` items only when two or more parallel items exist. When only one remains, merge it into the parent sentence or lift it to its own `-` item. One `+` item is allowed when the parent is a proper name or a framework and the child gives its definition or scope in one line.
 - Three or four `+` items per parent are recommended.
