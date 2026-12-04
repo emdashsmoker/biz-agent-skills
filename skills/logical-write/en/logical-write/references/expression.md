@@ -107,7 +107,7 @@ Drawing a conclusion from itself without grounds.
 
 ## Count announcements and tier modifiers
 
-- Do not announce a count before the content. This covers "three major strategies", "four measures", "five key tasks", "seven directions", "three promises", and "two axes". List the content directly without announcing the count.
+- Do not announce a count before the content. This covers "three major strategies", "four measures", "five key tasks", "seven directions", "three promises", "one principle", "two axes" and similar expressions. List the content directly without announcing the count.
 - A count that emerges naturally from the listed items is fine ("split into short, medium, and long term").
 - Rewrite needless tier modifiers such as "triple structure", "four-tier architecture", or "six-layer module stack" as concrete content.
 

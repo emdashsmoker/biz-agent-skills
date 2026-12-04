@@ -3,7 +3,7 @@ name: code-standard
 description: "Coding standard for writing code, running scripts, file operations, data analysis, charts, UI, and visualization work such as slides and posters. Covers work reporting, runtime environment and permissions, code quality, security, charts, design, and visual checks. Load it before starting work when the always-on instructions say to load this module or when the user asks for \"/code-standard\", \"coding standard\", \"follow the chart rules\", and similar. For tasks that also involve writing, use it together with write-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.12"
+  generator-version: "1.13"
 ---
 
 # code-standard
@@ -37,6 +37,8 @@ Think through the design in the order of the questions below, moving from large 
 2. What are the smallest scope and criteria needed to solve it?
 3. How should the implementation be designed?
 4. What is the key result?
+
+Set the scope and method of problem solving to fit the limits of the resources available now (people, tools, cost, environment and so on) and the constraints, and break the work down into units that can be carried out. A scope and method fitted to the resource limits work better than an attempt to solve everything at once. Do not boil the ocean.
 
 ## Runtime environment and permissions
 
@@ -191,11 +193,14 @@ Check the items below.
 
 If write-standard is also loaded, follow write-standard for response text. If it is not, follow the rules below.
 
-- Write in concise report style, with one message per sentence.
+- Write in concise report style, with one message per sentence. Write in a formal written style.
 - Structure with bullets and put one topic under one header.
+- One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
+- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
 - Wrap subheadings in parentheses. For example, write "(Cause) Cache expiry setting missing."
 - Write sources in a blockquote in the format "Organization (year), Title (link)."
 - Do not use em dashes, tildes, contrast constructions ("not X but Y"), or meaningless modifiers.
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution." It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - If the output is Korean, do not use connective expressions that join sentences (그리고, 그러나, -으며, and so on). Use commas only when listing three or more items of the same category. Write two parallel nouns as "A 및 B" instead of joining them with 와 or 과, for example "예산 및 인력 확보" instead of "예산과 인력 확보." Keep 와 or 과 when it marks a relation between two nouns (사이, 간, 격차, 차이, 일치, 불일치, 연계, 연동, 정렬, 비교, 구분, 분리, 협력, as in "현행과 기준의 격차") or the partner of an action (as in "유관기관과 공유"), or when it belongs to an established term, such as "학습과 성장" in the BSC. End sentences in noun form.
 - Do not use tautology or circular definitions. Do not shorten or alter proper nouns.
 - Do not repeat summaries of content already delivered.
@@ -208,7 +213,7 @@ If write-standard is also loaded, follow write-standard for response text. If it
 
 - (Code) Settings separated, named constants, easy-to-debug structure, single responsibility per function, no changes outside the requested scope
 - (Visualization) No model-made patterns, one message per chart, data labels shown directly, Bold at 12pt or larger, unneeded elements removed, visual check done, each design distinct from the others
-- (Text) One message per sentence, no meaningless modifiers, one classification criterion, sources given for quantitative data, every number checked for message support and necessity
+- (Text) One message per sentence, one sentence per bullet, no meaningless modifiers, no formula-style notation, one classification criterion, sources given for quantitative data, every number checked for message support and necessity
 - (Common) Writing process and internal tools not exposed in final outputs, reproduction information recorded in intermediate records, work report given before starting
 
 After writing a sentence, comment, prompt, or similar text, run the three checks below.

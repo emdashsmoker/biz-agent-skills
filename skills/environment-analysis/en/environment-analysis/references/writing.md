@@ -52,6 +52,8 @@ Each analysis section describes the current state first and recent changes after
 
 - `-` bullets have no indentation and carry a summary or claim
 - `+` bullets are indented one level and carry supporting facts
+- One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below
+- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels
 - Use child bullets only when two or more parallel items exist. A single child merges into the parent sentence or becomes a separate top-level bullet. A single child is fine when the parent is a proper name or framework and the child gives its one-line definition
 - Three or four child bullets is the recommended size
 - `>` blocks hold sources and data notes only
@@ -59,7 +61,7 @@ Each analysis section describes the current state first and recent changes after
 ## Sentences
 
 - One sentence carries one message. If who, when, where, what, why, or how appears twice in one sentence, split it
-- Write bullets as compact statements. Drop filler words and keep a clear subject and verb where the statement needs them. Use a formal tone with no colloquial, informal, or chatty phrasing in endings, word choice, or expressions
+- Write bullets as compact statements. Drop filler words and keep a clear subject and verb where the statement needs them. Use a formal written style with no colloquial, informal, or chatty phrasing in endings, word choice, or expressions
 - Keep formality through word choice and sentence endings. Do not overuse jargon beyond the reader's level or engineering and software-design phrasing (input value, output, mapping, pipeline, and so on). Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). Plain writing must not underestimate the reader's level or compromise the accuracy of the content through oversimplification
 - State specialized and technical content accurately, plainly, and clearly, without distorting its meaning
 - Keep grammar correct regardless of how technical or plain the text is
@@ -76,6 +78,7 @@ Each analysis section describes the current state first and recent changes after
 - Use the official full names of organizations, policies, programs, and products. Spell out abbreviations at first use
 - When referring to another section, a source, data, and so on, write the needed content in the sentence itself so the reader does not have to consult it. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on
 - Some markdown renderers turn the tilde into strikethrough, so write ranges with a hyphen (for example, 2021-2025)
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are
 - Report outlooks published by sources with who made them, the publication year, and the outlook period
 
 Do not use the expressions below.
@@ -84,7 +87,7 @@ Do not use the expressions below.
 |---|---|
 | Comments on the text or the writing process | "This report", "Let's look at", "To summarize", "Search results show", "As requested" |
 | Contrast framing | "Not just A but B", "Less A than B", "Beyond A to B" |
-| Number declarations | "Three pillars", "Four directions" |
+| Number declarations | "Three pillars", "Four directions", "One principle" |
 | Empty connectors | "In this context", "This has significant implications" |
 | Exaggeration | "Groundbreaking", "explosive", "unprecedented", "game-changer", "incredibly" |
 | Literal predicates | "Serves as", "plays a crucial role", "defensible", "strengthens", "weakens" (in Korean text, -로 기능한다, 중요한 역할을 한다, 방어 가능하다, 강해진다, 약해진다) |
@@ -221,6 +224,7 @@ Gathering implications at the end of the report is the default. If the user want
 - Each header uses only the symbols it needs and states the higher concept that covers all its sub-items, and the level directly below does not repeat the content of the header
 - The first bullet of each section is a summary, and child bullets are evidence
 - Each sentence carries one message
+- Each bullet holds one sentence, and the sentences of the body are inside the bullet structure
 - Statements are compact and formal
 - Subtitles use parentheses and describe their content
 - Every figure has a source, a reference date, and a method

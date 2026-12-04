@@ -112,7 +112,7 @@ Treat these as non-preferred: delve, landscape, tapestry, realm, leverage, navig
 | Staccato rhythm | "Fast. Accurate. Efficient." | Merge into sentences built on content |
 | Self Q&A | "Why did this happen? Because..." | Delete the question and state the answer |
 | Rule-of-three habit | Forcing items into lists of three regardless of content | Match the count to the content. Keep real lists of three |
-| Number declarations | "3 key strategies", "4 measures", "5 core tasks", "7 directions", "N ways", "two pillars" | List the content without announcing the count. Allowed when the count shows in the list itself ("split into short, mid, and long term") |
+| Number declarations | "3 key strategies", "4 measures", "5 core tasks", "7 directions", "N ways", "one principle", "two pillars" and so on | List the content without announcing the count. Allowed when the count shows in the list itself ("split into short, mid, and long term") |
 | Machine-operation depiction | "takes the demand survey results and passes on only the projects that went through the eligibility review as final candidates", "takes interview results as input and processes them in three steps", and so on | Write a sentence that depicts organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on) through the actor and the actual action |
 
 ### Abstract repackaging
@@ -186,6 +186,7 @@ These criteria fix the habit of handing sentence-structure decisions to a symbol
 | Bold inside sentences | Scatters emphasis over keywords | Terms being defined, technical identifiers, things readers scan for | Remove emphasis bold |
 | Slash | Skips writing the relation ("cost/benefit") | Never | Write the relation out |
 | Joining hyphen | Links separate words to skip the relation ("short-mid term") | Never | Write the relation out |
+| Operator symbols (+, =, x and so on) | Joins concepts in the form of a formula ("security + operations = trust", "planning x analysis x execution"), which does not read as a sentence written by a person | Real formulas such as numeric calculations and estimation formulas | Remove the formula-style notation and describe the relation between the concepts in words |
 
 When colons, semicolons, and ellipses together exceed one per 150 words on average, treat it as overuse and cut back. For Korean text, count eojeol (space-separated units) as words.
 
@@ -437,7 +438,7 @@ Check the items below before delivering. Fix anything that fails, then deliver.
 - No empty noun swapped for a sibling empty noun or a contraction while fixing
 - No fix touched fixed expressions, grammatical uses, real places, directive-genre endings, or forecasts with their basis
 - No noun stacks
-- No em dashes, dramatic ellipses, emphasis bold, label colons, sentence-joining semicolons, slashes, or joining hyphens
+- No em dashes, dramatic ellipses, emphasis bold, label colons, sentence-joining semicolons, slashes, joining hyphens, or operator symbols that join concepts
 - For Korean text, no middle dot appears outside official names, and no established Korean spelling of a proper noun was switched to English
 - No three or more neighboring sentences with the same structure, and no headings or subheadings repeated as empty labels
 - The text reads with natural rhythm out loud

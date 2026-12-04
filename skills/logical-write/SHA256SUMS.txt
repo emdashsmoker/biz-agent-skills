@@ -1,2 +1,2 @@
-48820c3b2ad4018996f8c9e8a5840c2611e8b7b5f01fd357ac9241c408dfd797  logical-write-en.skill
-a34a1c2d96cee5c58c3eb4c21ae0b790c36e15e7d81dd60a4dd5cd0749c81d41  logical-write-ko.skill
+2d818a3a154c64b81e26b6189a5f2bfdcba852ddc1b16717c17f043b8f0f5257  logical-write-en.skill
+162d6ca851c9b34dabc223ea1873eb206123d9eb4b87df6146d9e185b4c235a1  logical-write-ko.skill

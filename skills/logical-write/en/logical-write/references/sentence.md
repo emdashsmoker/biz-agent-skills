@@ -46,6 +46,7 @@ These apply in both sentence modes.
 | Joining commas | Commas that join clauses, insert phrases, or add asides | Split the sentence or rebuild it as a noun phrase |
 | Listing commas | Lists of three or more items of the same category | Keep the commas (semiconductors, displays, secondary batteries). Write two items as "A and B". In Korean output, join two parallel nouns with 및 in place of 와 or 과 ("예산과 인력 확보" becomes "예산 및 인력 확보"). Keep 와 or 과 when it marks a relation between two nouns (사이, 간, 격차, 차이, 일치, 불일치, 연계, 연동, 정렬, 비교, 구분, 분리, 협력, as in "현행과 기준의 격차") or the partner of an action (as in "유관기관과 공유"), or when it belongs to an established term, such as "학습과 성장" in the BSC |
 | `+` inside a sentence | "budget + staffing" | `+` is reserved for indenting child items. Inside a sentence, use "and" or rebuild the sentence |
+| Formula-style notation | Notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution" | Not used, because it does not read as a sentence written by a person. Describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are |
 | Periods | Periods mid-sentence or at the end of an item | Delete them. A mid-sentence period marks the place to split the item |
 | Semicolons | Semicolons that join sentences | Delete and split the item |
 | Separator symbols | /, \|, ·, →, ←, ↑, ↓, vs ("cost/benefit") | Delete or write out as a sentence |

@@ -100,6 +100,8 @@ Work from large units to small units.
 ```
 
 - Write a claim in a `-` item and its evidence or elaboration in `+` items.
+- One item holds one sentence, and content that needs two or more sentences is split into items at the same level or the level below.
+- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
 - Use `+` items only when two or more parallel items exist. When only one remains, merge it into the parent sentence or lift it to its own `-` item. One `+` item is allowed when the parent is a proper name or a framework and the child gives its definition or scope in one line.
 - Three or four `+` items per parent are recommended.
 - The `+` mark is for indentation only. Do not use it inside a sentence to list or join things.
@@ -117,7 +119,7 @@ Work from large units to small units.
 ### Sentences
 
 - Put one message in one sentence. Who, when, where, what, why, and how each appear once per sentence. Including why, what, and how in each sentence is recommended.
-- End sentences with noun forms (Korean -함, -임, -필요, -전망, -예정; in English a noun phrase such as "Budget expansion needed"). Do not use honorific endings, colloquialisms, informal register, trendy words, slang, or jargon of closed groups. Also avoid a colloquial or informal tone in endings, words, and expressions. Keep the formality of academic writing.
+- End sentences with noun forms (Korean -함, -임, -필요, -전망, -예정; in English a noun phrase such as "Budget expansion needed"). Do not use honorific endings, colloquialisms, informal register, trendy words, slang, or jargon of closed groups. Also avoid a colloquial or informal tone in endings, words, and expressions. Write in a formal written style at the level of academic writing.
 - Make noun-form endings read naturally. Revise "목차명에는 키워드 기반 재구성으로 반영" ("reflected in table-of-contents names as keyword-based restructuring") to "목차명은 키워드 기반으로 재구성" ("table-of-contents names restructured by keyword").
 - Check the grammar of each sentence for restoration, agreement, tense, and parallelism, in that order. Rewrite a sentence that fails any step.
     + (Restoration) Add back the omitted particles, predicate, and subject, and confirm that the result is a natural, complete sentence with the intended meaning. Restore a Korean sentence that ends in a noun or a nominalizing ending (-함, -임, -음 and similar) to a plain declarative sentence by adding an ending such as "-이다", "-한다", or "-다", or by changing the ending to such a form (e.g., "목적 달성 필요" restores to "목적 달성이 필요하다", and so on).
@@ -128,6 +130,7 @@ Work from large units to small units.
 - Keep grammar correct regardless of sentence mode, technicality, or plainness.
 - Use commas only for lists of three or more items of the same category. Write two items as "A and B". In Korean output, join two parallel nouns with 및 in place of 와 or 과 ("예산과 인력 확보" becomes "예산 및 인력 확보"). Keep 와 or 과 when it marks a relation between two nouns (사이, 간, 격차, 차이, 일치, 불일치, 연계, 연동, 정렬, 비교, 구분, 분리, 협력, as in "현행과 기준의 격차") or the partner of an action (as in "유관기관과 공유"), or when it belongs to an established term, such as "학습과 성장" in the BSC. Do not just delete a joining comma. Split the sentence or rebuild it as a noun phrase.
 - Do not use sentence-final periods, semicolons, separator symbols (/, |, ·, →, vs), joining hyphens ("short-mid term"), excessive abbreviations, or unnecessary loanwords and Sino-Korean words.
+- Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - Do not hide the referent behind empty nouns such as the bound noun 것 ("thing") or 곳 ("place"), 부분 ("part"), 셈 ("amount to").
 - Do not use negate-then-assert contrasts such as "not A but B" or "not merely A but B". Write B directly.
 - Prefer the positive form when the meaning is the same. "Cloud migration possible once structured data is secured" beats "Data readiness for cloud migration insufficient". A positive sentence states the target state directly, so it is clear and easy to revise and combine sentence by sentence. A negative sentence describes problems case by case, so it is complex and the reader has to infer the target state.
@@ -216,9 +219,10 @@ Work from large units to small units.
 - Do noun-form endings read naturally, with no honorific, colloquial, or informal wording?
 - Is the text free of grammar errors, design phrasing, and oversimplification, and of passages that make the reader look up another location or the original?
 - Are `+` items used only when two or more exist?
+- Does each item hold one sentence, and are the sentences of the body inside the format?
 - Does every quantitative data point have a basis and a source?
 - Does every number support a specific part of the message, fit the content of the whole text, and remain necessary for delivering the message?
-- Are meta commentary, empty modifiers, count announcements, and negate-then-assert contrasts absent?
+- Are meta commentary, empty modifiers, count announcements, formula-style notation, and negate-then-assert contrasts absent?
 - Are the skill name, rule names, and framework names absent from the output?
 - Are counterexamples and reverse rules that the user did not request absent?
 - Are em dashes, tildes, and sentence-final periods absent?

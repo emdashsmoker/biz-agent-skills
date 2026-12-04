@@ -27,6 +27,136 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-04
+
+### biz-code-style
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added itemized sentence rules to the writing rules and a matching item to the checklist (one bullet holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a rule that describes the relation between concepts in words in place of formula-style notation joined with operator symbols ("security + operations = trust" and so on), with real formulas such as numeric calculations kept as they are (#128)
+- Added a scope rule that fits the scope and method of problem solving to the limits of the available resources and breaks them down into units that can be carried out (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 작성 규칙과 점검 목록에 개조식 문장 규칙 추가 (불릿 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등)를 풀어서 서술하는 규칙 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+* 문제 해결의 범위와 방법을 가용 가능한 자원의 한계에 맞추어 설정하는 규칙 추가 (#128)
+
+### biz-code-style-lite
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added itemized sentence rules to the writing rules and a matching item to the checklist (one bullet holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a rule that describes the relation between concepts in words in place of formula-style notation joined with operator symbols ("security + operations = trust" and so on), with real formulas such as numeric calculations kept as they are (#128)
+- Added a scope rule that fits the scope and method of problem solving to the limits of the available resources and breaks them down into units that can be carried out (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 작성 규칙과 점검 목록에 개조식 문장 규칙 추가 (불릿 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등)를 풀어서 서술하는 규칙 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+* 문제 해결의 범위와 방법을 가용 가능한 자원의 한계에 맞추어 설정하는 규칙 추가 (#128)
+
+### digest
+- Added itemized sentence rules to the writing rules (one bullet holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a rule that describes the relation between concepts in words in place of formula-style notation joined with operator symbols ("security + operations = trust" and so on), with real formulas such as numeric calculations kept as they are (#128)
+
+* 작성 규칙에 개조식 문장 규칙 추가 (불릿 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등)를 풀어서 서술하는 규칙 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+
+### environment-analysis
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added itemized sentence rules to the writing rules and a matching item to the checklist (one bullet holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a rule that describes the relation between concepts in words in place of formula-style notation joined with operator symbols ("security + operations = trust" and so on), with real formulas such as numeric calculations kept as they are (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 작성 규칙과 점검 목록에 개조식 문장 규칙 추가 (불릿 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등)를 풀어서 서술하는 규칙 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+
+### environment-analysis-lite
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added itemized sentence rules to the writing rules and a matching item to the checklist (one statement item holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a rule that describes the relation between concepts in words in place of formula-style notation joined with operator symbols ("security + operations = trust" and so on), with real formulas such as numeric calculations kept as they are (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 작성 규칙과 점검 목록에 개조식 문장 규칙 추가 (서술 항목 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등)를 풀어서 서술하는 규칙 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+
+### lean-work
+- Added a scope rule to the work design mode that fits the scope and method of the work to the limits of the available resources (#128)
+
+* 작업 설계 모드에 작업의 범위 및 방법을 가용 가능한 자원의 한계에 맞추어 설정하는 규칙 추가 (#128)
+
+### logical-write
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added itemized sentence rules to the writing rules and a matching item to the checklist (one item holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a rule that describes the relation between concepts in words in place of formula-style notation joined with operator symbols ("security + operations = trust" and so on), with real formulas such as numeric calculations kept as they are (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 작성 규칙과 점검 목록에 개조식 문장 규칙 추가 (항목 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등)를 풀어서 서술하는 규칙 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+
+### logical-write-lite
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added itemized sentence rules to the writing rules and a matching item to the checklist (one bullet holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a rule that describes the relation between concepts in words in place of formula-style notation joined with operator symbols ("security + operations = trust" and so on), with real formulas such as numeric calculations kept as they are (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 작성 규칙과 점검 목록에 개조식 문장 규칙 추가 (불릿 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등)를 풀어서 서술하는 규칙 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+
+### network-analysis
+- Added a rule that asks for a formal written style to the writing rules of the report template (#128)
+- Added itemized sentence rules to the writing rules of the report template (one item holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+
+* 보고서 양식의 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 보고서 양식의 작성 규칙에 개조식 문장 규칙 추가 (항목 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+
+### ontology-modeling
+- Added a scope rule that fits the scope and method of modeling to the purpose of the work (the competency questions to answer, the judgment to make and so on) (#128)
+
+* 모델링의 범위 및 방법을 작업 목적(답해야 하는 역량 질문, 내려야 하는 판단 등)에 맞추어 설정하는 규칙 추가 (#128)
+
+### practical-stats
+- Added a scope rule that fits the scope and method of the survey and analysis to the limits of the available resources (#128)
+
+* 조사와 분석의 범위 및 방법을 가용 가능한 자원의 한계에 맞추어 설정하는 규칙 추가 (#128)
+
+### pref-architect
+- Added a rule that asks for a formal written style to the write-standard and code-standard modules (#128)
+- Added itemized sentence rules and a matching checklist item to the write-standard and code-standard modules (one bullet holds one sentence, and sentences stay within the set hierarchy of levels; the write-standard module applies them when the bullet levels are two) (#128)
+- Added a rule to the write-standard and code-standard modules that describes the relation between concepts in words in place of formula-style notation joined with operator symbols ("security + operations = trust" and so on), with real formulas such as numeric calculations kept as they are (#128)
+- Added a scope rule to the write-standard and code-standard modules that fits the scope and method of problem solving to the limits of the available resources and breaks them down into units that can be carried out (#128)
+
+* write-standard 및 code-standard 모듈에 격식 있는 문어체 작성 규칙 추가 (#128)
+* write-standard 및 code-standard 모듈에 개조식 문장 규칙과 점검 항목 추가 (불릿 하나에 문장 하나 작성, 정해진 계위 체계 준수, write-standard 모듈은 불릿 단계가 2단인 경우에 적용) (#128)
+* write-standard 및 code-standard 모듈에 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등)를 풀어서 서술하는 규칙 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+* write-standard 및 code-standard 모듈에 문제 해결의 범위와 방법을 가용 가능한 자원의 한계에 맞추어 설정하는 규칙 추가 (#128)
+
+### project-plan
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added a scope rule to the design principles that fits the scope and method of the work to the limits of the available resources (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 설계 원칙에 작업의 범위 및 방법을 가용 가능한 자원의 한계에 맞추어 설정하는 규칙 추가 (#128)
+
+### rfp-strategy
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added itemized sentence rules to the writing rules (one item holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a scope rule to the modules reference that fits the scope and method of modules and Tasks to the limits of the available resources (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 작성 규칙에 개조식 문장 규칙 추가 (항목 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 모듈 참조 문서에 모듈과 Task의 범위 및 방법을 가용 가능한 자원의 한계에 맞추어 설정하는 규칙 추가 (#128)
+
+### slop-proof
+- Added formula-style notation that joins concepts with operator symbols ("security + operations = trust" and so on) to the symbol patterns and the checklist, with real formulas such as numeric calculations kept as they are (#128)
+
+* 기호 패턴과 점검 목록에 연산 기호로 개념을 연결한 산식형 표기("보안 + 운영 = 신뢰" 등) 추가 (수치 계산식 등 실제 수식은 그대로 사용) (#128)
+
+### strategy-builder
+- Added a rule that asks for a formal written style to the writing rules (#128)
+- Added itemized sentence rules to the writing rules (one item holds one sentence, and sentences stay within the set hierarchy of levels) (#128)
+- Added a scope rule that optimizes the scope and method of strategic tasks and implementation tasks to suit the strategy owner, considering their feasibility with the available resources (#128)
+
+* 작성 규칙에 격식 있는 문어체 작성 규칙 추가 (#128)
+* 작성 규칙에 개조식 문장 규칙 추가 (항목 하나에 문장 하나 작성, 정해진 계위 체계 준수) (#128)
+* 전략과제와 이행과제의 범위 및 방법을 전략 주체에 적합하게 최적화하는 규칙 추가 (가용 가능한 자원에 따른 실행 가능성 고려) (#128)
+
 ## 2026-12-03
 
 ### biz-code-style

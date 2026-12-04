@@ -10,6 +10,7 @@ Rules for designing section 7 (work structure) of 02_proposal_strategy.md. Use t
 - Structures that differ from the skeleton are allowed. Only avoid reversed order (environment analysis after strategy formulation).
 - For mixed projects, mix types module by module.
 - Stages the RFP does not ask for may be omitted.
+- Set the scope and method of modules and Tasks to fit the limits of the available resources (project period, budget, staff and so on). Do not boil the ocean.
 - Scale the analysis effort to the size of the project. Presenting a large public-investment-grade analysis for a project worth a few hundred million won reads as unworkable.
 - Name only the techniques the RFP asks for (SWOT, AHP (analytic hierarchy process), Delphi, logic model, and so on). Describe other techniques by what is done, without naming them.
 - Strategies and tasks inherit their parent number (1. strategy, 1-1. strategic task, 1-1-1. implementation task).
