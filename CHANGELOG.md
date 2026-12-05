@@ -27,6 +27,13 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-05
+
+### pre-delivery-check
+- Added the pre-delivery-check skill that checks and fixes a draft before delivery in the order of structure, logic, evidence, expression and disclosure suitability, including a review mode that reports a defect list (#130)
+
+* 제출을 앞둔 원고를 구성, 논리, 근거, 표현, 공개 적합성 순서로 점검하여 수정하는 탈고 스킬 추가 (결함 목록을 보고하는 검토 모드 포함) (#130)
+
 ## 2026-12-04
 
 ### biz-code-style
