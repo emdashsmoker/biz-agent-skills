@@ -31,8 +31,10 @@ Changelog rules
 
 ### pre-delivery-check
 - Added the pre-delivery-check skill that checks and fixes a draft before delivery in the order of structure, logic, evidence, expression and disclosure suitability, including a review mode that reports a defect list (#130)
+- Added a checking stance that runs every check as a cynical reader who sees the draft for the first time, with the reader's attitudes, the challenge raised in each area and a matching item in the final checklist (#131)
 
 * 제출을 앞둔 원고를 구성, 논리, 근거, 표현, 공개 적합성 순서로 점검하여 수정하는 탈고 스킬 추가 (결함 목록을 보고하는 검토 모드 포함) (#130)
+* 원고를 처음 읽는 냉소적인 독자의 관점으로 모든 분야를 점검하는 점검 관점 추가 (독자의 태도, 분야별 반문, 산출 전 점검 항목 포함) (#131)
 
 ## 2026-12-04
 
