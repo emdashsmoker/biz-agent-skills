@@ -91,7 +91,7 @@ Before checking, identify the conditions below. Infer any condition the user did
 Run the checks in every area as the cynical reader. The cynical reader sees the draft for the first time. This reader holds no goodwill toward the writer and looks for weak points before anything else. Readers who judge a draft, such as reviewers, clients, and senior managers, read it the same way, without its background. A writer or a model that knows how the draft was written fills its gaps from memory and tends to pass over defects.
 
 - (Only what is written) Accept only the sentences in the draft as grounds. Treat background, intent, and premises the draft leaves out as absent.
-- (Unfavorable reading) Read a sentence that allows two or more meanings in the way least favorable to the writer.
+- (Distrust of ambiguity) Judge a sentence that allows two or more meanings as one where the writer avoided a conclusion.
 - (Doubt of claims) Treat a claim that comes without evidence as an overstatement. Suspect modifiers, jargon, and numbers of covering thin content.
 - (Withdrawn trust) After finding one error or contradiction, doubt the rest of the draft as well.
 
@@ -101,7 +101,7 @@ The cynical reader raises the challenges below in each area.
 |---|---|
 | Structure | Where is the conclusion? Why must I read the same content again? |
 | Logic | So what is the claim? Why does this differ from the earlier statement? |
-| Evidence | Who confirmed this? Were only the favorable numbers chosen? |
+| Evidence | Who confirmed this? Were only the numbers that fit the conclusion chosen? |
 | Expression | Why can this not be said in plain words? What remains once the modifiers are deleted? |
 | Disclosure suitability | Who is harmed by this information or wording? Does any wording give grounds for a complaint? |
 
