@@ -1,6 +1,6 @@
 ---
 name: pre-delivery-check
-description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH order, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including engineering phrasing, positive phrasing, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content and hides the checking process. Review mode reports a defect list when the user asks for review results. Use this skill when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
+description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH order, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including engineering phrasing, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content and hides the checking process. Review mode reports a defect list when the user asks for review results. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -74,7 +74,7 @@ Before checking, identify the conditions below. Infer any condition the user did
 
 | Condition | Applies to | Default when it cannot be inferred |
 |---|---|---|
-| Document type and purpose | Scope of the flow check | General business document |
+| Document type and purpose | Scope of the flow check, standard for the formality check | General business document |
 | Target reader | The cynical reader's level of knowledge, reader acceptance, and jargon handling | Adult professional without a degree in the field |
 | Disclosure scope | Disclosure suitability checks | Public release |
 | Style | Whether the Korean itemized ending check applies | The style used most in the draft |
@@ -113,10 +113,10 @@ Run the checks in the order below. Edits at a larger level change the content at
 
 | Order | Area | Unit | Question |
 |---|---|---|---|
-| 1 | Structure | Whole draft, section | Do the stages move forward in order without stepping back, with items split by one criterion and placed in a consistent hierarchy? |
+| 1 | Structure | Whole draft, section | Do the stages run in order without earlier and later stages mixed, with items split by one criterion and placed in a consistent hierarchy? |
 | 2 | Logic | Section, paragraph, sentence | Is each unit's conclusion clear, does every sentence support it, and do terms and statements agree with each other? |
 | 3 | Evidence | Sentence, number, table | Is all content certain, every number correct, and every claim as strong as its evidence? |
-| 4 | Expression | Sentence, word | Is the grammar correct, does the text describe draft content with positive form as the default, and can the target reader understand and accept it? |
+| 4 | Expression | Sentence, word | Is the grammar correct, does the text describe draft content in the required register with positive form as the default, and can the target reader understand and accept it? |
 | 5 | Disclosure suitability | Whole draft | Can readers within the disclosure scope receive the text without problems for people, organizations, or legal standing? |
 
 When an edit at a later step changes the result of an earlier step, check that earlier step again. For example, after deleting a paragraph, check the flow and the logical links again.
@@ -142,8 +142,8 @@ In the SCQA flow, the variant that skips the question and moves through situatio
 | Content (What) | The actions, scope, and deliverables to carry out |
 | Method (How) | The way of working, procedure, schedule, and resources |
 
-- (How to check) Mark which stage each section and paragraph belongs to, and find the points where the stages step backward. For example, a draft that moves from situation to answer and then back to complication, or that returns to the need after the method, steps backward.
-- (Fix) Move the content that stepped backward to the position of its stage.
+- (How to check) Mark which stage each section and paragraph belongs to, and find the points where earlier and later stages are mixed. For example, a draft that presents the answer after the situation and the complication after the answer, or that splits the need before and after the method, has its stages mixed.
+- (Fix) Gather the content of each stage in one place and arrange the stages in the order of the tables.
 - Write current states and facts in the situation and complication, and put solutions and target states in the answer.
 - Write in the need why the work or action is needed, and put the actions and way of working in the content and method.
 - Confirm the evidence for every item of the answer in the situation or complication, and for every item of the content and method in the need. When the evidence sits elsewhere in the draft, move it to the earlier stage or add a linking sentence.
@@ -332,14 +332,27 @@ When you can state the same content in positive form, state it in positive form.
 - Turn a condition stated in negative form into a requirement. For example, revise "you cannot migrate unless you clean up the data" to "migration requires a data cleanup".
 - Turn a double negative into one positive form. For example, revise "spending cannot proceed without approval" to "spending can proceed after approval".
 
+### Formality
+
+Write the draft in the written register that the document type requires. The cynical reader takes wording below that register as a sign that the draft was not reviewed enough.
+
+| Type | What to check | Original | Fix |
+|---|---|---|---|
+| Colloquial wording | Words, contractions, and slang that belong to conversation (in Korean, also spoken particles and shortened forms) | The team will figure out the cause | The team will identify the cause |
+| Informal wording | Wording below the register the document type requires: casual sentence endings (in Korean, endings such as '-어요' and '-네요'), exclamations, and emoji | Sadly, the budget falls short! | The budget falls short |
+| Placeholder nouns | Nouns that stand in for the name of what they point to ("thing", "stuff", "aspect", "area"; in Korean '것', '점', '부분', '곳', '바', '셈', '편' and short forms such as '거', '건', '걸') | The thing that delays the schedule is the fact that approval steps overlap | Overlapping approval steps delay the schedule |
+
+- (Colloquial wording) Replace it with written wording of the same meaning that the target reader understands.
+- (Informal wording) Change the sentence ending to the form that fits the draft's style, and delete exclamations and emoji.
+- (Placeholder nouns) Replace the noun with the name of what it points to. When it points to an action or a state, rewrite with the noun or verb that names that action or state. Take the name from information in the draft. For example, in a paragraph about duplicate data entry, revise "improve the problem area" to "improve the duplicate data entry steps".
+
 ### Reader acceptance
 
 The target reader must understand and accept the draft on first reading.
 
-- (Vocabulary) Replace jargon the target reader would struggle to understand without a definition with plain words. Keep a term whose meaning changes when replaced, and explain it once where it first appears.
+- (Vocabulary) Replace jargon the target reader would struggle to understand without a definition with plain words. Choose the plain words from the written register that fits the document. Keep a term whose meaning changes when replaced, and explain it once where it first appears.
 - (Level of explanation) Delete explanations of what the target reader already knows.
 - (Tone) Replace wording that blames or belittles people or organizations, commanding wording, and threatening wording with wording that carries facts and a direction for improvement. Keep the facts and swap only the evaluative words. For example, revise "the schedule slipped because of the department's careless response" to "the schedule slipped because of the department's delayed response".
-- (Formality) Write business documents in the written register that fits the document type. Revise colloquial wording, informal wording, exclamations, and emoji into the written register, or delete them.
 
 ## 5. Disclosure suitability
 
@@ -400,7 +413,7 @@ The response starts at the first line of the revised draft and ends at its last 
 | Severity | Standard |
 |---|---|
 | High | Defects that make the draft wrong or cause harm (errors in facts and numbers, contradictions, uncertain or ambiguous factual statements, remaining unfinished markers, disclosure suitability violations) |
-| Medium | Defects that weaken understanding and persuasion (flow, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, engineering phrasing, positive phrasing, reader acceptance) |
+| Medium | Defects that weaken understanding and persuasion (flow, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, engineering phrasing, positive phrasing, formality, reader acceptance) |
 | Low | Defects that leave the meaning unchanged (grammar, Korean itemized endings, notation, format consistency) |
 
 - List defects from high to low severity, and within the same severity in draft order.
