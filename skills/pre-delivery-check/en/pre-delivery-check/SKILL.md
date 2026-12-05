@@ -378,8 +378,8 @@ The response starts at the first line of the revised draft and ends at its last 
 | Severity | Standard |
 |---|---|
 | High | Defects that make the draft wrong or cause harm (errors in facts and numbers, contradictions, uncertain or ambiguous factual statements, remaining unfinished markers, disclosure suitability violations) |
-| Medium | Defects that weaken understanding and persuasion (flow, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, claim strength, numbers unrelated to the message, count announcements, meta statements, engineering phrasing, positive phrasing, reader acceptance) |
-| Low | Defects that leave the meaning unchanged (grammar, notation, format consistency) |
+| Medium | Defects that weaken understanding and persuasion (flow, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, engineering phrasing, positive phrasing, reader acceptance) |
+| Low | Defects that leave the meaning unchanged (grammar, Korean itemized endings, notation, format consistency) |
 
 - List defects from high to low severity, and within the same severity in draft order.
 - When many low-severity defects share one type, list two representative examples and the total count.
