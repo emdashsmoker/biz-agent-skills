@@ -1,6 +1,6 @@
 ---
 name: pre-delivery-check
-description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH order, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including engineering phrasing, positive phrasing, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content and hides the checking process. Review mode reports a defect list when the user asks for review results. Use this skill when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
+description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including framework and tool names and engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -24,6 +24,7 @@ The terms below keep one meaning throughout this file.
 | Paragraph | In prose, all sentences between two blank lines. In itemized text, one top-level item with all its sub-items |
 | Sentence | In prose, a unit that ends with a sentence-final ending or a period. In itemized text, one item |
 | Level | All items at the same heading step or the same indentation step |
+| Storyline | The order in which the draft's sections and paragraphs move through stages, such as SCQA, SCR, or WWH |
 | Keyword style | A heading or item written as a noun phrase that names only the topic, with no judgment, such as "Background" or "Market trends" |
 | Sentence style | A heading or item that carries a judgment or fact as one sentence, such as "Rising demand calls for more supply" |
 | Point | The one conclusion a unit delivers to the reader |
@@ -45,7 +46,7 @@ The terms below keep one meaning throughout this file.
 
 Finalize mode works like a system instruction. When the model writes new text, it applies the checks from the first sentence. When it revises a draft from the user, it runs the full check procedure and presents the result.
 
-- Make the response the revised draft alone. The fact that a check took place, area names, edit history, the skill name, and names of thinking tools (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
+- Make the response the revised draft alone. The fact that a check took place, area names, edit history, the skill name, and framework names (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
 - Keep only certain content in the draft. Change uncertain or ambiguous content into certain content, and delete it after the check before deletion when nothing supports a change. A draft that keeps blanks, requests for confirmation, or placeholders carries those defects into delivery.
 - Keep judgment statements, because they are the writer's decisions, and state them so they read one way within the range the draft's evidence supports.
 - Revise with information inside the draft and material you checked. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
@@ -74,7 +75,7 @@ Before checking, identify the conditions below. Infer any condition the user did
 
 | Condition | Applies to | Default when it cannot be inferred |
 |---|---|---|
-| Document type and purpose | Scope of the flow check | General business document |
+| Document type and purpose | Scope of the storyline check, standard for the formality check | General business document |
 | Target reader | The cynical reader's level of knowledge, reader acceptance, and jargon handling | Adult professional without a degree in the field |
 | Disclosure scope | Disclosure suitability checks | Public release |
 | Style | Whether the Korean itemized ending check applies | The style used most in the draft |
@@ -113,21 +114,21 @@ Run the checks in the order below. Edits at a larger level change the content at
 
 | Order | Area | Unit | Question |
 |---|---|---|---|
-| 1 | Structure | Whole draft, section | Do the stages move forward in order without stepping back, with items split by one criterion and placed in a consistent hierarchy? |
+| 1 | Structure | Whole draft, section | Do the storyline stages run in order without earlier and later stages mixed, with items split by one criterion and placed in a consistent hierarchy? |
 | 2 | Logic | Section, paragraph, sentence | Is each unit's conclusion clear, does every sentence support it, and do terms and statements agree with each other? |
 | 3 | Evidence | Sentence, number, table | Is all content certain, every number correct, and every claim as strong as its evidence? |
-| 4 | Expression | Sentence, word | Is the grammar correct, does the text describe draft content with positive form as the default, and can the target reader understand and accept it? |
+| 4 | Expression | Sentence, word | Are the sentences grammatical and in the required register, free of meta statements and empty nouns, and positive by default, so the target reader can understand and accept them? |
 | 5 | Disclosure suitability | Whole draft | Can readers within the disclosure scope receive the text without problems for people, organizations, or legal standing? |
 
-When an edit at a later step changes the result of an earlier step, check that earlier step again. For example, after deleting a paragraph, check the flow and the logical links again.
+When an edit at a later step changes the result of an earlier step, check that earlier step again. For example, after deleting a paragraph, check the storyline and the logical links again.
 
 ## 1. Structure
 
-### Flow
+### Storyline
 
-A draft moves in the flow that fits its purpose: situation, complication, question, answer (SCQA), or need, content, method (WWH: Why, What, How). Drafts that present an answer for analysis, diagnosis, or a decision (analysis reports, diagnostic reports, decision briefs, etc.) follow the SCQA flow, and drafts that propose work or action (proposals, plans, recommendations, etc.) follow the WWH flow. The whole draft follows one flow, and the need section of a WWH draft may itself move in the SCQA flow. A draft may include only some stages. Place the stages it includes in the order of the tables below, because readers understand each stage on the basis of the stage before it.
+A draft follows the storyline that fits its purpose: situation, complication, question, answer (SCQA), or need, content, method (WWH: Why, What, How). Drafts that present an answer for analysis, diagnosis, or a decision (analysis reports, diagnostic reports, decision briefs, etc.) follow the SCQA storyline, and drafts that propose work or action (proposals, plans, recommendations, etc.) follow the WWH storyline. The whole draft follows one storyline, and the need section of a WWH draft may itself follow the SCQA storyline. A draft may include only some stages. Place the stages it includes in the order of the tables below, because readers understand each stage on the basis of the stage before it.
 
-In the SCQA flow, the variant that skips the question and moves through situation, complication, resolution (SCR) follows the same order, and the SCR resolution takes the place of the SCQA answer. Some drafts, such as status reports, end at the situation and complication.
+In the SCQA storyline, the variant that skips the question and moves through situation, complication, resolution (SCR) follows the same order, and the SCR resolution takes the place of the SCQA answer. Some drafts, such as status reports, end at the situation and complication.
 
 | SCQA stage | Content |
 |---|---|
@@ -142,8 +143,8 @@ In the SCQA flow, the variant that skips the question and moves through situatio
 | Content (What) | The actions, scope, and deliverables to carry out |
 | Method (How) | The way of working, procedure, schedule, and resources |
 
-- (How to check) Mark which stage each section and paragraph belongs to, and find the points where the stages step backward. For example, a draft that moves from situation to answer and then back to complication, or that returns to the need after the method, steps backward.
-- (Fix) Move the content that stepped backward to the position of its stage.
+- (How to check) Mark which stage each section and paragraph belongs to, and find the points where earlier and later stages are mixed. For example, a draft that presents the answer after the situation and the complication after the answer, or that splits the need before and after the method, has its stages mixed.
+- (Fix) Gather the content of each stage in one place and arrange the stages in the order of the tables.
 - Write current states and facts in the situation and complication, and put solutions and target states in the answer.
 - Write in the need why the work or action is needed, and put the actions and way of working in the content and method.
 - Confirm the evidence for every item of the answer in the situation or complication, and for every item of the content and method in the need. When the evidence sits elsewhere in the draft, move it to the earlier stage or add a linking sentence.
@@ -313,16 +314,27 @@ This check applies to Korean itemized items. Korean itemized writing shortens pa
 
 ### Meta statements
 
-A meta statement describes the text itself, the writing process, the writer, the tools used, or the user's request in place of draft content. A meta statement gives the reader no new information.
+A meta statement describes the text itself, the writing process, the writer, the frameworks and tools used to write it, or the user's request in place of draft content. A meta statement gives the reader no new information.
 
 - (Subject check) Put "The writer", "For the writer", "The model that wrote this text", or "The AI provider" in front of the sentence. When the sentence still sounds natural and keeps its original meaning, it is a meta statement.
 - (Deletion check) When deleting the sentence leaves the reader's information the same, it is a meta statement.
 - Typical examples: "This report analyzes A", "First we look at A, then we cover B", "After reviewing from multiple perspectives", "As you requested", "Classified systematically", "According to a web search I ran".
 - Treat as meta statements any counterexamples, exceptions, or comparisons of alternatives that were weighed during writing and moved into the text without a request from the user.
+- (Framework and tool names) Treat as meta statements any wording that names the frameworks (SCQA, WWH, MECE, So What, etc.), tools, or technology stack used to structure or write the draft. What the reader needs is the result of applying the framework or tool. For example, revise "the tasks classified by the MECE principle" to "the tasks" and "the average reduction rate calculated in Python" to "the average reduction rate".
+- Rewrite headings and item names that use a framework abbreviation or stage label as they are (Why, What, How, So What, etc.) into names that point to the content below. For example, revise the heading "Why" of a section that holds the background of a program to "Background".
+- Apply the same standard to the name of this skill, the framework names this skill uses (SCQA, SCR, WWH, So What, Why So), and its checking terms (cynical reader, restoration check, etc.).
 - (Engineering phrasing) Treat as meta statements any phrasing that describes the work, procedures, or decisions of people and organizations as if they were machines or software. Such phrasing carries the writer's own way of working over into the subject. Put "the AI model" in the subject or modifier position; when the sentence sounds more natural than the original, it is engineering phrasing.
 - Rewrite sentences that use terms such as input, output, pipeline, module, supply, mapping, trigger, or critical path for content outside engineering or software, naming the real actor and action. For example, revise "take stakeholder opinions as input and output an AI adoption plan" to "draw up an AI adoption plan that reflects stakeholder opinions".
 - (Fix) Delete the meta statement and go straight to the content. When a meta statement contains draft content, keep the draft content only.
 - Treat statements a genre convention requires, such as the methods section of a paper, and purpose statements the user asked for as draft content.
+
+### Empty nouns
+
+An empty noun stands in for the name of what it points to. Typical examples are "thing", "stuff", "aspect", and "area" (in Korean '것', '점', '부분', '곳', '바', '셈', '편' and short forms such as '거', '건', '걸'). The noun itself carries no information, so the reader has to find what it points to in the surrounding text.
+
+- (How to check) Read the sentence with the empty noun replaced by the name of what it points to. When the new sentence keeps the meaning or tells the reader more, revise it.
+- Replace an empty noun that leaves its target unnamed with the name the draft gives that target. For example, in a paragraph about duplicate data entry, revise "improve the problem area" to "improve the duplicate data entry steps".
+- Rewrite an empty noun that points to an action or a state with the noun or verb that names it. For example, revise "The thing that delays the schedule is the fact that approval steps overlap" to "Overlapping approval steps delay the schedule".
 
 ### Positive phrasing
 
@@ -332,14 +344,25 @@ When you can state the same content in positive form, state it in positive form.
 - Turn a condition stated in negative form into a requirement. For example, revise "you cannot migrate unless you clean up the data" to "migration requires a data cleanup".
 - Turn a double negative into one positive form. For example, revise "spending cannot proceed without approval" to "spending can proceed after approval".
 
+### Formality
+
+Write the draft in the written register that the document type requires. The cynical reader takes wording below that register as a sign that the draft was not reviewed enough.
+
+| Type | What to check | Original | Fix |
+|---|---|---|---|
+| Colloquial wording | Words, contractions, and slang that belong to conversation (in Korean, also spoken particles and shortened forms) | The team will figure out the cause | The team will identify the cause |
+| Informal wording | Wording below the register the document type requires: casual sentence endings (in Korean, endings such as '-어요' and '-네요'), exclamations, and emoji | Sadly, the budget falls short! | The budget falls short |
+
+- (Colloquial wording) Replace it with written wording of the same meaning that the target reader understands.
+- (Informal wording) Change the sentence ending to the form that fits the draft's style, and delete exclamations and emoji.
+
 ### Reader acceptance
 
 The target reader must understand and accept the draft on first reading.
 
-- (Vocabulary) Replace jargon the target reader would struggle to understand without a definition with plain words. Keep a term whose meaning changes when replaced, and explain it once where it first appears.
+- (Vocabulary) Replace jargon the target reader would struggle to understand without a definition with plain words. Choose the plain words from the written register that fits the document. Keep a term whose meaning changes when replaced, and explain it once where it first appears.
 - (Level of explanation) Delete explanations of what the target reader already knows.
 - (Tone) Replace wording that blames or belittles people or organizations, commanding wording, and threatening wording with wording that carries facts and a direction for improvement. Keep the facts and swap only the evaluative words. For example, revise "the schedule slipped because of the department's careless response" to "the schedule slipped because of the department's delayed response".
-- (Formality) Write business documents in the written register that fits the document type. Revise colloquial wording, informal wording, exclamations, and emoji into the written register, or delete them.
 
 ## 5. Disclosure suitability
 
@@ -400,7 +423,7 @@ The response starts at the first line of the revised draft and ends at its last 
 | Severity | Standard |
 |---|---|
 | High | Defects that make the draft wrong or cause harm (errors in facts and numbers, contradictions, uncertain or ambiguous factual statements, remaining unfinished markers, disclosure suitability violations) |
-| Medium | Defects that weaken understanding and persuasion (flow, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, engineering phrasing, positive phrasing, reader acceptance) |
+| Medium | Defects that weaken understanding and persuasion (storyline, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, framework and tool names, engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance) |
 | Low | Defects that leave the meaning unchanged (grammar, Korean itemized endings, notation, format consistency) |
 
 - List defects from high to low severity, and within the same severity in draft order.
@@ -491,7 +514,8 @@ After the checklist, read the revised draft again from start to finish through t
 - (Both modes) Did editing create new defects? Check the whole revised draft once more for structure, logic, evidence, expression, and disclosure suitability, in that order
 - (Both modes) Does anything still feel awkward when you read from start to finish as the target reader?
 - (Both modes) Did you read from start to finish as the cynical reader and confirm every doubted spot against the check standards?
-- (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, edit history, the skill name, or thinking tool names?
+- (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, edit history, the skill name, or framework names?
+- (Finalize mode) Are the headings and sentences of the revised draft free of framework names, tool names, technology stack names, and this skill's terms?
 - (Finalize mode) Are uncertain or ambiguous content, unfinished markers, and confirmation requests all resolved?
 - (Finalize mode) Did each item for the check before deletion go through the search for grounds, and did a single question cover only the items without grounds?
 - (Finalize mode) Are links broken by deletion repaired and empty sections removed?
