@@ -103,7 +103,7 @@ The cynical reader raises the challenges below in each area.
 | Logic | So what is the claim? Why does this differ from the earlier statement? |
 | Evidence | Who confirmed this? Were only the numbers that fit the conclusion chosen? |
 | Expression | Why can this not be said in plain words? What remains once the modifiers are deleted? |
-| Disclosure suitability | Who is harmed by this information or wording? Does any wording give grounds for a complaint? |
+| Disclosure suitability | Does any information here harm me or other stakeholders? Does any wording invite misunderstanding? |
 
 Use the cynical reader's doubts and challenges as leads for finding defects. Confirm each doubted spot against the check standards of its area, and fix or report each confirmed defect by the standards of that area.
 
