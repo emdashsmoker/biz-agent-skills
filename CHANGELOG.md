@@ -32,9 +32,17 @@ Changelog rules
 ### pre-delivery-check
 - Added the pre-delivery-check skill that checks and fixes a draft before delivery in the order of structure, logic, evidence, expression and disclosure suitability, including a review mode that reports a defect list (#130)
 - Added a checking stance that runs every check as a cynical reader who sees the draft for the first time, with the reader's attitudes, the challenge raised in each area and a matching item in the final checklist (#131)
+- Added a formality check that compares colloquial and informal wording with the register the document type requires (#132)
+- Added an empty noun check for nouns that stand in for the name of what they point to (#132)
+- Added framework and tool names to the meta statement check, with a matching item in the final checklist (#132)
+- Changed the flow check into the storyline check that describes a stage order defect as earlier and later stages being mixed (#132)
 
 * 제출을 앞둔 원고를 구성, 논리, 근거, 표현, 공개 적합성 순서로 점검하여 수정하는 탈고 스킬 추가 (결함 목록을 보고하는 검토 모드 포함) (#130)
 * 원고를 처음 읽는 냉소적인 독자의 관점으로 모든 분야를 점검하는 점검 관점 추가 (독자의 태도, 분야별 반문, 산출 전 점검 항목 포함) (#131)
+* 문서 종류가 요구하는 격식을 기준으로 구어체 및 비격식체를 점검하는 격식 점검 추가 (#132)
+* 가리키는 대상의 이름 대신 사용한 명사를 점검하는 빈자리 명사 점검 추가 (#132)
+* 메타 서술 점검에 프레임워크 및 도구 이름 노출 기준 추가 (산출 전 점검 항목 포함) (#132)
+* 흐름 점검을 스토리라인 점검으로 변경 (단계 순서 결함을 단계의 앞뒤 혼재로 서술) (#132)
 
 ## 2026-12-04
 
