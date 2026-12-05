@@ -1,6 +1,6 @@
 ---
 name: pre-delivery-check
-description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH order, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content and hides the checking process. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
+description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content and hides the checking process. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -24,6 +24,7 @@ The terms below keep one meaning throughout this file.
 | Paragraph | In prose, all sentences between two blank lines. In itemized text, one top-level item with all its sub-items |
 | Sentence | In prose, a unit that ends with a sentence-final ending or a period. In itemized text, one item |
 | Level | All items at the same heading step or the same indentation step |
+| Storyline | The order in which the draft's sections and paragraphs move through stages, such as SCQA, SCR, or WWH |
 | Keyword style | A heading or item written as a noun phrase that names only the topic, with no judgment, such as "Background" or "Market trends" |
 | Sentence style | A heading or item that carries a judgment or fact as one sentence, such as "Rising demand calls for more supply" |
 | Point | The one conclusion a unit delivers to the reader |
@@ -74,7 +75,7 @@ Before checking, identify the conditions below. Infer any condition the user did
 
 | Condition | Applies to | Default when it cannot be inferred |
 |---|---|---|
-| Document type and purpose | Scope of the flow check, standard for the formality check | General business document |
+| Document type and purpose | Scope of the storyline check, standard for the formality check | General business document |
 | Target reader | The cynical reader's level of knowledge, reader acceptance, and jargon handling | Adult professional without a degree in the field |
 | Disclosure scope | Disclosure suitability checks | Public release |
 | Style | Whether the Korean itemized ending check applies | The style used most in the draft |
@@ -113,21 +114,21 @@ Run the checks in the order below. Edits at a larger level change the content at
 
 | Order | Area | Unit | Question |
 |---|---|---|---|
-| 1 | Structure | Whole draft, section | Do the stages run in order without earlier and later stages mixed, with items split by one criterion and placed in a consistent hierarchy? |
+| 1 | Structure | Whole draft, section | Do the storyline stages run in order without earlier and later stages mixed, with items split by one criterion and placed in a consistent hierarchy? |
 | 2 | Logic | Section, paragraph, sentence | Is each unit's conclusion clear, does every sentence support it, and do terms and statements agree with each other? |
 | 3 | Evidence | Sentence, number, table | Is all content certain, every number correct, and every claim as strong as its evidence? |
 | 4 | Expression | Sentence, word | Are the sentences grammatical and in the required register, free of meta statements and empty nouns, and positive by default, so the target reader can understand and accept them? |
 | 5 | Disclosure suitability | Whole draft | Can readers within the disclosure scope receive the text without problems for people, organizations, or legal standing? |
 
-When an edit at a later step changes the result of an earlier step, check that earlier step again. For example, after deleting a paragraph, check the flow and the logical links again.
+When an edit at a later step changes the result of an earlier step, check that earlier step again. For example, after deleting a paragraph, check the storyline and the logical links again.
 
 ## 1. Structure
 
-### Flow
+### Storyline
 
-A draft moves in the flow that fits its purpose: situation, complication, question, answer (SCQA), or need, content, method (WWH: Why, What, How). Drafts that present an answer for analysis, diagnosis, or a decision (analysis reports, diagnostic reports, decision briefs, etc.) follow the SCQA flow, and drafts that propose work or action (proposals, plans, recommendations, etc.) follow the WWH flow. The whole draft follows one flow, and the need section of a WWH draft may itself move in the SCQA flow. A draft may include only some stages. Place the stages it includes in the order of the tables below, because readers understand each stage on the basis of the stage before it.
+A draft follows the storyline that fits its purpose: situation, complication, question, answer (SCQA), or need, content, method (WWH: Why, What, How). Drafts that present an answer for analysis, diagnosis, or a decision (analysis reports, diagnostic reports, decision briefs, etc.) follow the SCQA storyline, and drafts that propose work or action (proposals, plans, recommendations, etc.) follow the WWH storyline. The whole draft follows one storyline, and the need section of a WWH draft may itself follow the SCQA storyline. A draft may include only some stages. Place the stages it includes in the order of the tables below, because readers understand each stage on the basis of the stage before it.
 
-In the SCQA flow, the variant that skips the question and moves through situation, complication, resolution (SCR) follows the same order, and the SCR resolution takes the place of the SCQA answer. Some drafts, such as status reports, end at the situation and complication.
+In the SCQA storyline, the variant that skips the question and moves through situation, complication, resolution (SCR) follows the same order, and the SCR resolution takes the place of the SCQA answer. Some drafts, such as status reports, end at the situation and complication.
 
 | SCQA stage | Content |
 |---|---|
@@ -419,7 +420,7 @@ The response starts at the first line of the revised draft and ends at its last 
 | Severity | Standard |
 |---|---|
 | High | Defects that make the draft wrong or cause harm (errors in facts and numbers, contradictions, uncertain or ambiguous factual statements, remaining unfinished markers, disclosure suitability violations) |
-| Medium | Defects that weaken understanding and persuasion (flow, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance) |
+| Medium | Defects that weaken understanding and persuasion (storyline, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance) |
 | Low | Defects that leave the meaning unchanged (grammar, Korean itemized endings, notation, format consistency) |
 
 - List defects from high to low severity, and within the same severity in draft order.
