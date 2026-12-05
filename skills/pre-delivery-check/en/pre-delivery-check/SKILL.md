@@ -1,6 +1,6 @@
 ---
 name: pre-delivery-check
-description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content and hides the checking process. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
+description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including framework names and engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -46,7 +46,7 @@ The terms below keep one meaning throughout this file.
 
 Finalize mode works like a system instruction. When the model writes new text, it applies the checks from the first sentence. When it revises a draft from the user, it runs the full check procedure and presents the result.
 
-- Make the response the revised draft alone. The fact that a check took place, area names, edit history, the skill name, and names of thinking tools (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
+- Make the response the revised draft alone. The fact that a check took place, area names, edit history, the skill name, and framework names (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
 - Keep only certain content in the draft. Change uncertain or ambiguous content into certain content, and delete it after the check before deletion when nothing supports a change. A draft that keeps blanks, requests for confirmation, or placeholders carries those defects into delivery.
 - Keep judgment statements, because they are the writer's decisions, and state them so they read one way within the range the draft's evidence supports.
 - Revise with information inside the draft and material you checked. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
@@ -314,12 +314,15 @@ This check applies to Korean itemized items. Korean itemized writing shortens pa
 
 ### Meta statements
 
-A meta statement describes the text itself, the writing process, the writer, the tools used, or the user's request in place of draft content. A meta statement gives the reader no new information.
+A meta statement describes the text itself, the writing process, the writer, the frameworks and tools used to write it, or the user's request in place of draft content. A meta statement gives the reader no new information.
 
 - (Subject check) Put "The writer", "For the writer", "The model that wrote this text", or "The AI provider" in front of the sentence. When the sentence still sounds natural and keeps its original meaning, it is a meta statement.
 - (Deletion check) When deleting the sentence leaves the reader's information the same, it is a meta statement.
 - Typical examples: "This report analyzes A", "First we look at A, then we cover B", "After reviewing from multiple perspectives", "As you requested", "Classified systematically", "According to a web search I ran".
 - Treat as meta statements any counterexamples, exceptions, or comparisons of alternatives that were weighed during writing and moved into the text without a request from the user.
+- (Framework and tool names) Treat as meta statements any wording that names the frameworks (SCQA, WWH, MECE, So What, etc.), tools, or technology stack used to structure or write the draft. What the reader needs is the result of applying the framework or tool. For example, revise "the tasks classified by the MECE principle" to "the tasks" and "the average reduction rate calculated in Python" to "the average reduction rate".
+- Rewrite headings and item names that use a framework abbreviation or stage label as they are (Why, What, How, So What, etc.) into names that point to the content below. For example, revise the heading "Why" of a section that holds the background of a program to "Background".
+- Apply the same standard to the name of this skill, the framework names this skill uses (SCQA, SCR, WWH, So What, Why So), and its checking terms (cynical reader, restoration check, etc.).
 - (Engineering phrasing) Treat as meta statements any phrasing that describes the work, procedures, or decisions of people and organizations as if they were machines or software. Such phrasing carries the writer's own way of working over into the subject. Put "the AI model" in the subject or modifier position; when the sentence sounds more natural than the original, it is engineering phrasing.
 - Rewrite sentences that use terms such as input, output, pipeline, module, supply, mapping, trigger, or critical path for content outside engineering or software, naming the real actor and action. For example, revise "take stakeholder opinions as input and output an AI adoption plan" to "draw up an AI adoption plan that reflects stakeholder opinions".
 - (Fix) Delete the meta statement and go straight to the content. When a meta statement contains draft content, keep the draft content only.
@@ -420,7 +423,7 @@ The response starts at the first line of the revised draft and ends at its last 
 | Severity | Standard |
 |---|---|
 | High | Defects that make the draft wrong or cause harm (errors in facts and numbers, contradictions, uncertain or ambiguous factual statements, remaining unfinished markers, disclosure suitability violations) |
-| Medium | Defects that weaken understanding and persuasion (storyline, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance) |
+| Medium | Defects that weaken understanding and persuasion (storyline, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, framework and tool names, engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance) |
 | Low | Defects that leave the meaning unchanged (grammar, Korean itemized endings, notation, format consistency) |
 
 - List defects from high to low severity, and within the same severity in draft order.
@@ -511,7 +514,8 @@ After the checklist, read the revised draft again from start to finish through t
 - (Both modes) Did editing create new defects? Check the whole revised draft once more for structure, logic, evidence, expression, and disclosure suitability, in that order
 - (Both modes) Does anything still feel awkward when you read from start to finish as the target reader?
 - (Both modes) Did you read from start to finish as the cynical reader and confirm every doubted spot against the check standards?
-- (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, edit history, the skill name, or thinking tool names?
+- (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, edit history, the skill name, or framework names?
+- (Finalize mode) Are the headings and sentences of the revised draft free of framework names, tool names, technology stack names, and this skill's terms?
 - (Finalize mode) Are uncertain or ambiguous content, unfinished markers, and confirmation requests all resolved?
 - (Finalize mode) Did each item for the check before deletion go through the search for grounds, and did a single question cover only the items without grounds?
 - (Finalize mode) Are links broken by deletion repaired and empty sections removed?
