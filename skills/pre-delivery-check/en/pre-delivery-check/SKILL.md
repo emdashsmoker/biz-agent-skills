@@ -8,7 +8,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > Translation notice: this file is an English translation of the Korean original. The translated instructions may work in ways the original did not intend.
 
-Find and fix the small defects that lower the quality of a piece of writing or a draft. Check the draft at four levels: heading, paragraph, sentence, and word or number. The skill covers business documents such as reports, plans, proposals, research reports, technical documents, and official letters. It applies to any language and style, Korean or English, prose or itemized, and keeps the style the draft chose.
+Find and fix the small defects that lower the quality of a piece of writing or a draft. Check the draft at four levels: heading, paragraph, sentence, and word or number. Run the checks as a cynical reader who sees the draft for the first time. The skill covers business documents such as reports, plans, proposals, research reports, technical documents, and official letters. It applies to any language and style, Korean or English, prose or itemized, and keeps the style the draft chose.
 
 ## Terms
 
@@ -32,6 +32,7 @@ The terms below keep one meaning throughout this file.
 | Certain content | A factual statement whose truth the draft, material the user provided, or material the model opened and read confirms, and a judgment statement that reads one way within the evidence in the draft |
 | Disclosure scope | The range of people who will read the draft: internal sharing, external submission (a defined outside reader such as a client, a commissioning body, or reviewers), or public release |
 | Key terms | Terms that name the draft's conclusions, decision criteria, or objects of analysis |
+| Cynical reader | The reader persona the checks use. This reader has the target reader's level of knowledge, sees the draft for the first time, accepts only what the draft states, and doubts every claim |
 
 ## Modes
 
@@ -74,7 +75,7 @@ Before checking, identify the conditions below. Infer any condition the user did
 | Condition | Applies to | Default when it cannot be inferred |
 |---|---|---|
 | Document type and purpose | Scope of the flow check | General business document |
-| Target reader | Reader acceptance and jargon handling | Adult professional without a degree in the field |
+| Target reader | The cynical reader's level of knowledge, reader acceptance, and jargon handling | Adult professional without a degree in the field |
 | Disclosure scope | Disclosure suitability checks | Public release |
 | Style | Whether the Korean itemized ending check applies | The style used most in the draft |
 | Writing date | Tense and time expression checks | Today's date |
@@ -84,6 +85,27 @@ Before checking, identify the conditions below. Infer any condition the user did
 - Terms, formats, order, and style the user specifies take priority over the standards in this skill.
 - Follow the draft's choice of style (prose or itemized, politeness level) and its hierarchy notation (the kinds and order of heading and list markers). Check and revise within the style and hierarchy system the draft uses. When styles or notations are mixed within one draft, unify them to the one the draft uses most.
 - When a search tool is available, use web search for fact checks.
+
+## Checking stance
+
+Run the checks in every area as the cynical reader. The cynical reader sees the draft for the first time. This reader holds no goodwill toward the writer and looks for weak points before anything else. Readers who judge a draft, such as reviewers, clients, and senior managers, read it the same way, without its background. A writer or a model that knows how the draft was written fills its gaps from memory and tends to pass over defects.
+
+- (Only what is written) Accept only the sentences in the draft as grounds. Treat background, intent, and premises the draft leaves out as absent.
+- (Unfavorable reading) Read a sentence that allows two or more meanings in the way least favorable to the writer.
+- (Doubt of claims) Treat a claim that comes without evidence as an overstatement. Suspect modifiers, jargon, and numbers of covering thin content.
+- (Withdrawn trust) After finding one error or contradiction, doubt the rest of the draft as well.
+
+The cynical reader raises the challenges below in each area.
+
+| Area | The cynical reader's challenge |
+|---|---|
+| Structure | Where is the conclusion? Why must I read the same content again? |
+| Logic | So what is the claim? Why does this differ from the earlier statement? |
+| Evidence | Who confirmed this? Were only the favorable numbers chosen? |
+| Expression | Why can this not be said in plain words? What remains once the modifiers are deleted? |
+| Disclosure suitability | Who is harmed by this information or wording? Does any wording give grounds for a complaint? |
+
+Use the cynical reader's doubts and challenges as leads for finding defects. Confirm each doubted spot against the check standards of its area, and fix or report each confirmed defect by the standards of that area.
 
 ## Check procedure
 
@@ -468,6 +490,7 @@ After the checklist, read the revised draft again from start to finish through t
 - (Both modes) Do the facts and numbers you added come from the draft or material you checked?
 - (Both modes) Did editing create new defects? Check the whole revised draft once more for structure, logic, evidence, expression, and disclosure suitability, in that order
 - (Both modes) Does anything still feel awkward when you read from start to finish as the target reader?
+- (Both modes) Did you read from start to finish as the cynical reader and confirm every doubted spot against the check standards?
 - (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, edit history, the skill name, or thinking tool names?
 - (Finalize mode) Are uncertain or ambiguous content, unfinished markers, and confirmation requests all resolved?
 - (Finalize mode) Did each item for the check before deletion go through the search for grounds, and did a single question cover only the items without grounds?
