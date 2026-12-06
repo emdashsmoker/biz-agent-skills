@@ -166,7 +166,7 @@ Generative models tend to converge on shapes common in their training data, so t
 - (Fonts) Default fonts such as Inter, Roboto, Arial, or Open Sans; font stacks made only of system fallbacks; the same font size for every element
 - (Color) Purple-to-blue gradients; decorative gradients without meaning; Tailwind's default indigo and purple
 - (Layout) Repeated cards with identical padding, corner radius, and height; default 2x2 or 3x3 card grids; repeated three-column icon, title, and description rows; monotonous symmetry with everything centered
-- (Effects) Glassmorphism; heavy drop shadows; repeated scroll fade-in animations without purpose; decorative lines under titles; full-width decorative bars and side ribbons; horizontal or vertical ribbon markers and ribbon decorations
+- (Effects) Glassmorphism; heavy drop shadows; repeated scroll fade-in animations without purpose; decorative lines under titles; full-width decorative bars and side ribbons; horizontal or vertical ribbon markers and ribbon decorations (including the overuse of rectangular bands, vertical accent bars, and similar, and shapes that imitate a real ribbon)
 - (Copy) Vague aspirational headlines like "Build the future"; generic descriptions like "Your all-in-one platform" that fit any product; copy with nothing specific in it
 
 ## Visual check

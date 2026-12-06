@@ -378,7 +378,7 @@ The default is a white background with neutral text. Use chromatic color only fo
 
 These are default designs that generative models produce over and over. If any appears in a draft, redesign.
 
-- (Band and ribbon decoration) vertical bands on card sides, horizontal bands on box tops or bottoms, full-width color bars, short accent lines under titles, ribbon markers before titles or items, curved ribbons behind titles, and other horizontal or vertical ribbon decorations
+- (Band and ribbon decoration) vertical bands on card sides, horizontal bands on box tops or bottoms, full-width color bars, short accent lines under titles, ribbon markers before titles or items, curved ribbons behind titles, and other horizontal or vertical ribbon decorations. This covers the overuse of rectangular bands, vertical accent bars, and similar, and shapes that imitate a real ribbon
 - (Code block imitation) text running beside a vertical band or bracket-like curve, filled rectangles used as text boxes, title bars with copy buttons and window dots, line numbers or prompt symbols, dark rounded rectangles combined with monospace text and three colored dots
 - (Uniform repetition) card grids with identical size, padding, and corners, 2x2 and 3x3 bento cards, three-column repeats of icon plus title plus description, monotonous symmetry with everything centered
 - (Effect overuse) purple-to-blue gradients, decorative gradients, gradient text, Tailwind default indigo and purple, translucent glass effects, heavy drop shadows, purposeless fade-in scroll animations, isometric cubes and 3D pie charts
