@@ -29,10 +29,32 @@ Changelog rules
 
 ## 2026-12-06
 
+### biz-code-style
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+
+### biz-code-style-lite
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+
+### digest
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+
+### environment-analysis
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+
 ### environment-analysis-lite
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 501 lines in the English edition, with every rule kept (#134)
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 501줄로 변경 (규칙 내용 유지) (#134)
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
 
 ### grand-viz-style
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 502 lines in the English edition, with every rule kept (#135)
@@ -45,15 +67,34 @@ Changelog rules
 * 헤드메시지의 조사 등 문법 준수 규칙 추가 (#136)
 * 장표 문구의 숫자 선언('3대 과제' 등) 자제 규칙 추가 (#136)
 
+### logical-write
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+
 ### logical-write-lite
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 504 lines in the English edition, with every rule kept (#134)
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 504줄로 변경 (규칙 내용 유지) (#134)
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
 
 ### pre-delivery-check
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 502 lines in the English edition, with every rule kept (#133)
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 502줄로 변경 (규칙 내용 유지) (#133)
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+
+### pref-architect
+- Added the reason to the number declaration rule of the write-standard module (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+
+* write-standard 모듈의 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+
+### slop-proof
+- Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+
+* 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
 
 ### strategy-builder
 - Changed the length of SKILL.md to 500 lines in the Korean and English editions, with every rule kept (#134)

@@ -412,7 +412,7 @@ Apply to code comments, commit messages, logs, chart and diagram labels, slide c
 - State results you ran and checked directly as settled, and name only the part left unchecked. Do not describe work you have not run as in progress; state the finished result or the reason the work cannot be done
 - Do not use modifiers whose removal keeps the meaning, tautologies ("improvement is needed, so improvement is required"), or circular definitions ("data governance is the system that governs data")
 - Do not use contrast constructions such as "not simply A but B". State B directly
-- Do not announce counts in advance, as in "three strategies", "four measures" or "one principle". List the content directly
+- Do not announce counts in advance, as in "three strategies", "four measures" or "one principle". List the content directly. A count announcement can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items
 - Do not write about the text itself, the authoring process, the tools used, or the user's request ("this analysis", "as you requested", "calculated with Python"). Do not surface the names of thinking tools such as MECE or 5W1H in deliverables
 - Do not write inverse logic, inverse rules, paradoxes, or counterexamples the user did not ask for. If one is truly needed, ask the user before writing it
 - Do not mix facts and judgments in one sentence or one classification

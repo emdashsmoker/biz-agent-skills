@@ -371,7 +371,7 @@ The patterns below either keep the same meaning when deleted or make text look A
 | Dramatic fragments | Innovation. That is it. Fast. Accurate. | Merge into complete sentences |
 | Overgeneralization | This signals a paradigm shift for the whole industry | Narrow the conclusion to the scope of the evidence |
 | Vague partial agreement | half right, quite right, largely agree | State what is agreed and what is not |
-| Number announcements | three major strategies, four plans, five key tasks, one principle and so on | List the content without announcing the count first. Counts that emerge from the list itself (divided into short, mid, and long term) are fine |
+| Number announcements | three major strategies, four plans, five key tasks, one principle and so on | List the content without announcing the count first. A number announcement can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items. Counts that emerge from the list itself (divided into short, mid, and long term) are fine |
 | Habit of threes | Forcing items into three regardless of content | Use the real number of items |
 | Praise and excuses | you hit the nail on the head, that's a deep question, that wasn't my intent | Delete and keep only the content or the corrected result |
 | Conclusion reversal | "but even better is" or "still, if I were you" after the conclusion, bringing in a new criterion | Keep one conclusion under the criteria the user set |

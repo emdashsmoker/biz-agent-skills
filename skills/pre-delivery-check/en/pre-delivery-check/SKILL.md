@@ -239,7 +239,7 @@ Numbers draw the reader's eye first and set the direction of the conclusion. A s
 
 - (Need) Identify the claim each number supports. Delete numbers that do not support the message or whose deletion leaves the message as strong as before.
 - (Direction) When the direction a number points differs from the sentence's message, handle it by the contradiction standards.
-- (Count announcements) Replace expressions that announce a count of items in advance (three key strategies, four measures, three principles) with the content of the items, stated directly without the count. Keep numbers that form part of an official name (the Third Basic Plan, etc.) as part of the name.
+- (Count announcements) Replace expressions that announce a count of items in advance (three key strategies, four measures, three principles) with the content of the items, stated directly without the count. A count announcement can answer "So what does this mean?" and "Why can you say so?" only after it is broken down further into its sub-items. Keep numbers that form part of an official name (the Third Basic Plan, etc.) as part of the name.
 - (Recalculate) Recalculate totals, ratios, rates of change, compound annual growth rates, and rankings from the source data and compare them with the draft. When a code execution tool is available, calculate with code. Without one, set up the formula, calculate twice, and treat a value as confirmed only when both results match.
 - (Match) Write the same number as the same value in the summary, body, tables, and figures.
 - (Units and bases) State units, currency, base year, nominal or real terms, and the period covered. Express the difference between two percentages in percentage points (%p) and the rate of change of a percentage in percent (%).
