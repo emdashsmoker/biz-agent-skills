@@ -34,6 +34,11 @@ Changelog rules
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 501줄로 변경 (규칙 내용 유지) (#134)
 
+### grand-viz-style
+- Changed the length of SKILL.md to 500 lines in the Korean edition and 502 lines in the English edition, with every rule kept (#135)
+
+* SKILL.md 분량을 한국어판 500줄 및 영어판 502줄로 변경 (규칙 내용 유지) (#135)
+
 ### logical-write-lite
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 504 lines in the English edition, with every rule kept (#134)
 

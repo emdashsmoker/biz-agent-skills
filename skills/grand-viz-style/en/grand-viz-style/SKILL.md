@@ -73,10 +73,8 @@ For a multi-slide deck, set the storyline and the fixed elements listed in the m
 
 ### Use setting
 
-- When the user states the use setting, follow it.
-- When the request makes the use setting clear without stating it, follow that setting. Requests that mention printed handouts, a place in a report, reading before a meeting and similar fall in this group.
-- When the user does not state the use setting and the request does not make it clear, set it to screen showing at a large venue with no handouts. Proceed with this default without asking about the use setting. Use this default to set the information density and text size.
-- Under this default, set the background lightness with the lighting and distribution treated as unknown. The criteria are in the background section.
+- When the user states the use setting, follow it. When the request makes the use setting clear without stating it, follow that setting. Requests that mention printed handouts, a place in a report, reading before a meeting and similar fall in this group.
+- When the user does not state the use setting and the request does not make it clear, set it to screen showing at a large venue with no handouts. Proceed with this default without asking about the use setting. Use this default to set the information density and text size. Under this default, set the background lightness with the lighting and distribution treated as unknown. The criteria are in the background section.
 - Judge the use setting from information about how the slide will be used, such as the venue, handouts and where it will be published. Adjust slides with much content by the criteria in the information density section.
 
 ## Slide skeleton
@@ -161,10 +159,8 @@ This style works with light and dark backgrounds. Pick whichever works better fo
 | Venue | Bright meeting rooms, individual screen reading and similar | Dimmed event halls and similar |
 | Organization template | The template has a light base | The template has a dark base |
 
-- Dark text on a light ground is easier to read than the reverse. That is why light backgrounds suit text-heavy slides.
-- In a dimmed venue, a fully bright screen dazzles the audience.
-- Dark backgrounds use a lot of ink when printed and lose quality in grayscale. Printed handouts or possible grayscale printing favor a light background. When the slide is screen-only or the distribution is unknown, leave distribution out of the decision.
-- When the lighting is unknown, leave the venue row out and decide from the remaining rows and the slide's purpose and subject.
+- Dark text on a light ground is easier to read than the reverse. That is why light backgrounds suit text-heavy slides. In a dimmed venue, a fully bright screen dazzles the audience.
+- Dark backgrounds use a lot of ink when printed and lose quality in grayscale. Printed handouts or possible grayscale printing favor a light background. When the slide is screen-only or the distribution is unknown, leave distribution out of the decision. When the lighting is unknown, leave the venue row out and decide from the remaining rows and the slide's purpose and subject.
 - Slides that ask the audience to read and weigh evidence get a light background. Analyses, plans, review results and similar fall in this group. Slides that leave an impression with one scene get a dark background. Vision announcements, covers, dividers and similar fall in this group.
 - Reflect the subject when what it covers is itself a dark or light scene. Night landscapes, space, stages and similar suit a dark background. When the purpose and subject do not settle the choice, pick a light background.
 - Write the reason for the choice in the design direction in one line, citing the slide's content.
@@ -326,8 +322,7 @@ First drafts tend to drift toward flat layouts made of tables and lists. Meet th
 - Match the tone and brightness of photos on one slide. Tinting them with the primary color or lowering their saturation together are among the methods.
 - Keep crop shapes and corner treatment the same within a slide.
 - When placing text on a photo, lay a color overlay under the text to secure contrast.
-- When needed, give a photo a short caption that says what it shows.
-- Leave images placed for decoration or metaphor without a caption, whether they are photos or generated images.
+- When needed, give a photo a short caption that says what it shows. Leave images placed for decoration or metaphor without a caption, whether they are photos or generated images.
 
 ### Icons
 
@@ -357,16 +352,13 @@ First drafts tend to drift toward flat layouts made of tables and lists. Meet th
 
 ## Text
 
-- Use Korean gothic (sans-serif) typefaces with several weights. Pretendard, NanumSquare Neo, Noto Sans KR and similar faces are examples. Many weights let you separate levels of importance without enlarging text.
-- Use one or two typefaces across the deck.
+- Use Korean gothic (sans-serif) typefaces with several weights. Pretendard, NanumSquare Neo, Noto Sans KR and similar faces are examples. Many weights let you separate levels of importance without enlarging text. Use one or two typefaces across the deck.
 - When rendering in code, check that the fonts are installed before rendering. Without a Korean font, text breaks into boxes or falls back to another typeface. Install missing fonts or ask the user for the font files. Check in the rendered result that the specified typeface was applied.
 - Keep text in flat, single colors. Gradients, outlines, shadows, 3D effects and similar treatments on text are the biggest cause of a dated look. Restrained effects are allowed in one spot only, the title of a cover or divider.
 - Split text sizes into about four levels: head message, panel labels, body noun phrases and notes. Make adjacent levels different enough to tell apart at a glance.
-- On a 16:9 slide 13.33 inches wide, use 12pt or more for body text.
-- In pixel-based media, treat the screen width as 13.33 inches and convert points. At 1600px wide, 1pt is about 1.67px. Use the same conversion to judge large text for the contrast criteria.
+- On a 16:9 slide 13.33 inches wide, use 12pt or more for body text. In pixel-based media, treat the screen width as 13.33 inches and convert points. At 1600px wide, 1pt is about 1.67px. Use the same conversion to judge large text for the contrast criteria.
 - Set head messages and labels in bold and body text in medium weight. Show emphasis inside body text with weight and color. Do not use underline or italics.
-- Write slide text in terse noun-ending style, the Korean gaejosik convention (e.g., '공급 거점 확충 추진', 'Supply hub expansion underway', and '처리 기간 단축', 'Shorter processing time'). When the user wants another style, apply that style across the deck.
-- Write each Korean noun-ending sentence so that adding the omitted particles and the sentence ending ('-이다', '-한다', '-다' and similar) restores it to a natural declarative sentence with the same meaning.
+- Write slide text in terse noun-ending style, the Korean gaejosik convention (e.g., '공급 거점 확충 추진', 'Supply hub expansion underway', and '처리 기간 단축', 'Shorter processing time'). When the user wants another style, apply that style across the deck. Write each Korean noun-ending sentence so that adding the omitted particles and the sentence ending ('-이다', '-한다', '-다' and similar) restores it to a natural declarative sentence with the same meaning.
 - Write body text as noun phrases. Keep the text in one box to three lines or fewer.
 - Break lines at units of meaning. Do not break inside a word or between a modifier and the word it modifies.
 - Name the project's subject, region, technology and similar items in taglines and copy. Do not use aspirational copy that would fit any project. After writing copy, ask "So what does it mean?" and "Why can you say that?" If the content must be made more specific or broken down before it can answer, the copy is vague, so rewrite it until it answers both questions right away.
@@ -456,15 +448,12 @@ Redesign any part of a draft that matches the patterns below or patterns of the 
 ## Multiple slides
 
 - Elements fixed across the deck are the position marker's place and form, background lightness, color roles, typefaces, effect methods and margins. Background lightness for covers and dividers follows the background section.
-- Elements that change per slide are the body's main structure, the number and size of panels, and the hero element.
-- Fixed elements create unity, and differences in body structure reduce monotony.
+- Elements that change per slide are the body's main structure, the number and size of panels, and the hero element. Fixed elements create unity, and differences in body structure reduce monotony.
 - When the user asks for the same layout repeated, keep the body structure the same as well.
 
 ## Verification
 
-After building, render the result as an image and look at it. Reading code alone cannot reveal text overflow or overlaps. Without a way to check images, check coordinates and text widths by calculation and state in the result that the output is unverified. After checking the items below, look again through the eyes of the audience and practitioners and fix anything that looks off, even when no item covers it.
-
-Render each fixed slide again and recheck every item from the start. Fixing one defect can change the size and position of nearby elements and create a new defect. If a defect remains, repeat fixing, rendering and checking until no defect remains. Deliver the result after confirming a render that shows no defect.
+After building, render the result as an image and look at it. Reading code alone cannot reveal text overflow or overlaps. Without a way to check images, check coordinates and text widths by calculation and state in the result that the output is unverified. After checking the items below, look again through the eyes of the audience and practitioners and fix anything that looks off, even when no item covers it. Render each fixed slide again and recheck every item from the start. Fixing one defect can change the size and position of nearby elements and create a new defect. If a defect remains, repeat fixing, rendering and checking until no defect remains. Deliver the result after confirming a render that shows no defect.
 
 ### Readability checks
 
@@ -511,4 +500,3 @@ Render each fixed slide again and recheck every item from the start. Fixing one 
 - Verifying information without a confirmed source
 - Verifying the terms of use of images and icons whose terms are unconfirmed
 - The final level of effect intensity
-
