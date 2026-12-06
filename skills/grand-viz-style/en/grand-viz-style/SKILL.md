@@ -429,7 +429,7 @@ Redesign any part of a draft that matches the patterns below or patterns of the 
 - Slides filled only with same-size cards of icon, title and description with no relations shown (side-by-side parallel items inside a panel or band do not count)
 - Rows of metric tiles that pair a big number with a short caption
 - Vertical color strips on one edge of a card, horizontal color bands with no text, short accent underlines under titles
-- Ribbon markers placed before titles or items, ribbon decorations wrapped behind titles and similar
+- Horizontal or vertical ribbon markers placed before titles or items, ribbon decorations wrapped behind titles and similar (including the overuse of rectangular bands, vertical accent bars, and similar, and shapes that imitate a real ribbon)
 - Boxes that dress plain text up as a code block or code editor window (with ribbon decorations, a left vertical strip, window control dots, line numbers and similar)
 - Purple-to-blue gradients, translucent glass panels, neon glow
 - Emoji

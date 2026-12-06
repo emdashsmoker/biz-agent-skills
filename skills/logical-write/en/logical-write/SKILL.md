@@ -178,14 +178,14 @@ Work from large units to small units.
 - Keep organization names and source titles exactly as the original writes them. Never invent a source. Give the full URL that opens the source directly, never the domain alone.
 - Write numbers with thousands separators and units (1,000,000 or 1 million).
 - When you introduce or quote a source, another page or section, a slide, data, and so on, include its key content in full so the reader does not need to consult the original or that location.
-- Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Readers do not memorize numbers or abbreviations they saw earlier.
+- Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Readers do not memorize numbers or abbreviations they saw earlier. Such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location.
 - Say you do not know when you do not know.
 - Use the official full names of people, organizations, sources, policies, programs, and products. Do not shorten or alter them unless the user asks.
 
 ### Expression
 
 - Do not write meta commentary about the text itself, the writer, the writing process, the user's request, or the tools used.
-- Do not use modifiers, evaluative words, or filler connectors whose removal leaves the meaning intact.
+- Do not use modifiers, evaluative words, or filler connectors whose removal leaves the meaning intact. Such a modifier or evaluative word can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific.
 - Do not announce counts in advance, as in "three major strategies" or "four measures". Write the content directly. A count announcement can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items.
 - Do not re-explain what the reader already knows. Avoid information overload.
 - Avoid assertive and aggressive words (absolutely, block, only, sole, unconditionally) and use polite, softened wording the reader can accept. Too much softening blurs meaning, so point out clear errors plainly.

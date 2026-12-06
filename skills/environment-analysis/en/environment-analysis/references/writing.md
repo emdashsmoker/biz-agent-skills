@@ -76,7 +76,7 @@ Each analysis section describes the current state first and recent changes after
 - Put subtitles in parentheses in the form `(Subtitle) Content`. Do not attach subtitles with colons or hyphens
 - Name subtitles by their content. Avoid empty subtitles such as "(Explanation)", "(Evidence)", or "(Claim)", and avoid repeating the same subtitle
 - Use the official full names of organizations, policies, programs, and products. Spell out abbreviations at first use
-- When referring to another section, a source, data, and so on, write the needed content in the sentence itself so the reader does not have to consult it. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on
+- When referring to another section, a source, data, and so on, write the needed content in the sentence itself so the reader does not have to consult it. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location
 - Some markdown renderers turn the tilde into strikethrough, so write ranges with a hyphen (for example, 2021-2025)
 - Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are
 - Report outlooks published by sources with who made them, the publication year, and the outlook period
@@ -95,7 +95,7 @@ Do not use the expressions below.
 | Symbol abuse | Em dashes, dramatic ellipses, bold for emphasis |
 | Procedure terms | Module, verification level, quality tier, rating |
 
-Do not use a number declaration, because it can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items.
+Do not use a number declaration, because it can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items. Do not use an exaggeration either, because it can answer both questions only after the content is made more specific.
 
 ## Quantitative data
 

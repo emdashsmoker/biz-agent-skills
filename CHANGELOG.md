@@ -31,53 +31,92 @@ Changelog rules
 
 ### biz-code-style
 - Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the modifier rule (an overdone modifier can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
+- Added ribbon markers placed before titles or items to the patterns to avoid, with ribbon decorations covered in both the horizontal and the vertical direction (the overuse of rectangular bands and vertical accent bars counts together with shapes that imitate a real ribbon) (#138)
 
 * 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* 수식어 규칙에 이유 추가 (과잉 수식어는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 피할 패턴에 제목이나 항목 앞의 리본 표지 추가 (가로 및 세로 방향의 리본 장식 포함, 직사각형 띠와 세로 강조 막대의 남발 및 실제 리본을 모방한 형태 포함) (#138)
 
 ### biz-code-style-lite
 - Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the modifier rule (an overdone modifier can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
+- Added ribbon markers placed before titles or items to the patterns to avoid, with ribbon decorations covered in both the horizontal and the vertical direction (the overuse of rectangular bands and vertical accent bars counts together with shapes that imitate a real ribbon) (#138)
 
 * 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* 수식어 규칙에 이유 추가 (과잉 수식어는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 피할 패턴에 제목이나 항목 앞의 리본 표지 추가 (가로 및 세로 방향의 리본 장식 포함, 직사각형 띠와 세로 강조 막대의 남발 및 실제 리본을 모방한 형태 포함) (#138)
+
+### clear-comm
+- Added the reason to the rule that keeps content from being replaced with numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
+
+* 내용을 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ### digest
 - Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the modifier rule (an overdone modifier can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
+- Added the reason to the rule that keeps content from being replaced with the original's numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original) (#138)
 
 * 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* 수식어 규칙에 이유 추가 (과잉 수식어는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 내용을 원문의 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문을 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ### environment-analysis
 - Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the modifier rule (an overdone modifier can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
 
 * 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* 수식어 규칙에 이유 추가 (과잉 수식어는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ### environment-analysis-lite
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 501 lines in the English edition, with every rule kept (#134)
 - Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the modifier rule (an overdone modifier can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 501줄로 변경 (규칙 내용 유지) (#134)
 * 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* 수식어 규칙에 이유 추가 (과잉 수식어는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ### grand-viz-style
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 502 lines in the English edition, with every rule kept (#135)
 - Added a head message rule that keeps commas and other symbols to a minimum (#136)
 - Added a head message rule that keeps grammar with particles included (#136)
 - Added a slide copy rule that holds back on number declarations such as '3대 과제' (#136)
+- Changed the ribbon marker pattern in the patterns to avoid to cover the horizontal and the vertical direction (the overuse of rectangular bands and vertical accent bars counts together with shapes that imitate a real ribbon) (#138)
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 502줄로 변경 (규칙 내용 유지) (#135)
 * 헤드메시지의 쉼표 등 기호 사용 최소화 규칙 추가 (#136)
 * 헤드메시지의 조사 등 문법 준수 규칙 추가 (#136)
 * 장표 문구의 숫자 선언('3대 과제' 등) 자제 규칙 추가 (#136)
+* 지양 패턴의 리본 표지 항목을 가로 및 세로 방향 포함으로 변경 (직사각형 띠와 세로 강조 막대의 남발 및 실제 리본을 모방한 형태 포함) (#138)
 
 ### logical-write
 - Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the modifier rule (an overdone modifier can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
 
 * 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* 수식어 규칙에 이유 추가 (과잉 수식어는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ### logical-write-lite
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 504 lines in the English edition, with every rule kept (#134)
 - Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the modifier rule (an overdone modifier can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 504줄로 변경 (규칙 내용 유지) (#134)
 * 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* 수식어 규칙에 이유 추가 (과잉 수식어는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ### pre-delivery-check
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 502 lines in the English edition, with every rule kept (#133)
@@ -88,18 +127,38 @@ Changelog rules
 
 ### pref-architect
 - Added the reason to the number declaration rule of the write-standard module (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the modifier rule of the write-standard module (an adjective without grounds can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
+- Added the reason to the rule of the write-standard module that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
+- Added horizontal and vertical ribbon markers and ribbon decorations to the design patterns to avoid of the code-standard module (the overuse of rectangular bands and vertical accent bars counts together with shapes that imitate a real ribbon) (#138)
 
 * write-standard 모듈의 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* write-standard 모듈의 수식어 규칙에 이유 추가 (근거 없는 형용사는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* write-standard 모듈의 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+* code-standard 모듈의 지양 디자인 패턴에 가로 및 세로 방향의 리본 표지와 리본 장식 요소 추가 (직사각형 띠와 세로 강조 막대의 남발 및 실제 리본을 모방한 형태 포함) (#138)
+
+### project-plan
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
+
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
+
+### rfp-strategy
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location) (#138)
+
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 원문이나 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ### slop-proof
 - Added the reason to the number declaration rule (a number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items) (#137)
+- Added the reason to the inflated vocabulary rule (an inflated word can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific) (#138)
 
 * 숫자 선언 규칙에 이유 추가 (숫자 선언은 하위 항목으로 더 분해해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#137)
+* 부풀린 어휘 규칙에 이유 추가 (부풀린 어휘는 내용을 더 구체화해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ### strategy-builder
 - Changed the length of SKILL.md to 500 lines in the Korean and English editions, with every rule kept (#134)
+- Added the reason to the rule that keeps content from being replaced with codes, numbers, abbreviations, or summary labels (such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults that location) (#138)
 
 * SKILL.md 분량을 한국어판 및 영어판 500줄로 변경 (규칙 내용 유지) (#134)
+* 내용을 코드, 번호, 약칭, 요약 문구로 치환하지 않는 규칙에 이유 추가 (치환한 표현은 해당 위치를 확인해야 "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가"에 답할 수 있음) (#138)
 
 ## 2026-12-05
 
