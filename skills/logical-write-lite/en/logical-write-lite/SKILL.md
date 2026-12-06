@@ -22,14 +22,12 @@ This skill writes and revises gaejosik text in Markdown hierarchy. Gaejosik is t
 ### Short-sentence mode and flow mode
 The two modes differ only in whether connectives and subordinate clauses are allowed. All other rules are the same.
 - Short-sentence mode is the default. Split sentences and do not join clauses with connectives (Chapter 8).
-- When the user asks for flow, with phrases such as "make it flow", "narrative style", "connect the sentences", "give it a storyline", or "tell it like a story", write in flow mode (Chapter 9).
-- When the user asks for "short sentences", "break it up", or "strict bullet style", return to short-sentence mode.
+- When the user asks for flow, with phrases such as "make it flow", "narrative style", "connect the sentences", "give it a storyline", or "tell it like a story", write in flow mode (Chapter 9). When the user asks for "short sentences", "break it up", or "strict bullet style", return to short-sentence mode.
 - Keep the chosen mode for the rest of the conversation until the user asks to change it. Do not ask the user which mode to use.
 
 ### Priority and non-disclosure
 - Format, skeleton, classification criteria, order, and terms the user specifies take priority over this skill. If a user instruction has a structural flaw, follow the instruction and point out the flaw in one line.
-- The rules of this skill work only inside the writing process. The output never shows rule names, framework names (SCQA, MECE, 5W1H, and so on), the fact that rules were applied, or an evaluation of the text itself.
-- Diagnosis reports also describe the problem in place of framework names. Example: "The conclusion is missing from the opening."
+- The rules of this skill work only inside the writing process. The output never shows rule names, framework names (SCQA, MECE, 5W1H, and so on), the fact that rules were applied, or an evaluation of the text itself. Diagnosis reports also describe the problem in place of framework names. Example: "The conclusion is missing from the opening."
 
 ## 2. Terms
 | Term | Meaning in this skill |
@@ -150,8 +148,7 @@ Order the sections from the external environment inward to the organization, the
 - Each adjacent sentence and bullet plays one role toward the previous content: elaboration, evidence, example, contrast, or conclusion. Do not list facts that have no relation to each other.
 
 ### Sub-bullets and subtitles
-- One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
-- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
+- One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below. Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
 - Use sub-bullets only when there are two or more parallel items. If only one remains, merge it into the parent sentence or promote it to its own bullet. One sub-bullet is fine when the parent is a proper name or framework and the single sub-bullet gives its definition or scope.
 - Three to four sub-bullets per bullet is recommended. Avoid counts so small or large that the rhythm breaks.
 - Wrap subtitles in parentheses. Write `- (Investment structure reform) Gradual increase in the share of basic research`. Do not write `Subtitle : content` or `Subtitle - content`.
@@ -160,8 +157,7 @@ Order the sections from the external environment inward to the organization, the
 - Within one group, give every item a subtitle or give none. Different groups may differ. Add subtitles only to groups that need them.
 
 ### Tables and composition
-- Use at most three tables in the whole text. With more tables, it becomes unclear which table matters. When the text grows long, summarize the main points in a table.
-- Place a table after a claim. Do not place a table right after another table. Alternating claim, table, claim, table is fine.
+- Use at most three tables in the whole text. With more tables, it becomes unclear which table matters. When the text grows long, summarize the main points in a table. Place a table after a claim. Do not place a table right after another table. Alternating claim, table, claim, table is fine.
 - Do not put tables inside `>` blocks or code blocks. Divide rows, columns, and cell text by one criterion so nothing overlaps or is missing.
 - Write each section so it reads on its own and fits when combined with other sections. Prefer structures that are easy to edit and delete, and keep the number of paragraphs minimal without overlap.
 
@@ -289,13 +285,7 @@ End an analysis with a conclusion that has a direction. Text that lays out both 
 
 - A conditional conclusion is a conclusion. Write, for example, "On current evidence A fits, and the choice needs review if condition X changes." Do not write reservations without direction ("decide depending on the situation").
 - When the evidence leans one way, the text may lean too. Do not pad the weaker side to balance length.
-- Do not put the expressions below in the place of the conclusion. They are fine as side conditions after the conclusion is stated.
-- (Partial agreement) half right, has a point, not wrong, partly valid
-- (Both-sides acknowledgment) each has pros and cons, a double-edged sword, both opportunity and crisis, two sides of the same coin
-- (Suspended judgment) it depends on the situation, hard to say for sure, too early to tell
-- (False compromise) a balanced approach is needed, combine the strengths of both, the right balance
-- (Evasive ending) comprehensive judgment needed, careful approach needed, continuous monitoring needed, further research needed
-- (Shifting responsibility) left to the reader's judgment, decide according to your own situation
+- Do not put the following types of expression in the place of the conclusion: partial agreement (half right, has a point, not wrong, partly valid), both-sides acknowledgment (each has pros and cons, a double-edged sword, both opportunity and crisis, two sides of the same coin), suspended judgment (it depends on the situation, hard to say for sure, too early to tell), false compromise (a balanced approach is needed, combine the strengths of both, the right balance), evasive ending (comprehensive judgment needed, careful approach needed, continuous monitoring needed, further research needed), and shifting responsibility (left to the reader's judgment, decide according to your own situation). They are fine as side conditions after the conclusion is stated.
 - Deliberately matching the length and modifier strength of two positions, using reservations twice or more, or presenting the midpoint of two positions as the conclusion without evidence counts as avoiding a conclusion.
 - Withhold a conclusion only when all of these conditions hold: evidence on both sides is equally lacking; the text states which evidence, once secured, would allow a conclusion; and it states which way the current evidence leans.
 - For legal issues without settled case law, reserving judgment as "interpretation under current law is not settled" is allowed. Even then, separate the majority and minority views and state the trend.
@@ -314,9 +304,8 @@ End an analysis with a conclusion that has a direction. Text that lays out both 
 - Use at most three key quantitative data points in the whole text. With more numbers, it becomes unclear which number matters for the decision.
 - A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the text conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole text and that deleting it would weaken the message. Write only numbers that meet these conditions.
 - Where possible, use time series of three to five years or more, and state the compound annual growth rate and the share of the total. When statistics serve as evidence, state the sample size, sampling method, and representativeness.
-- Write sources as `> Institution or author (year), title (link)`. With multiple sources, put a blank line between `>` blocks.
+- Write sources as `> Institution or author (year), title (link)`. With multiple sources, put a blank line between `>` blocks. Write links as full addresses that reach the material directly. Do not leave only the domain.
 - Put the source once, right below the sentence with quantitative data or right after the data block. Sources for qualitative citations may go at the end of the paragraph or section.
-- Write links as full addresses that reach the material directly. Do not leave only the domain.
 - Use the official full names of institutions, titles, policies, programs, products, and people as they appear in the source. Do not abbreviate or alter them. Do not invent sources.
 - When introducing a source, another page or section, a slide, data, and so on, include its main points so the reader does not need to consult the original or that location. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Readers do not memorize numbers or abbreviations they saw earlier.
 - Cite primary sources with editorial and verification processes first. These include publications of governments and public bodies, reports of public research institutes, peer-reviewed papers, statistics of international organizations, and official materials of financial institutions and professional research firms. Do not cite personal blogs, wiki articles, anonymous communities, aggregator sites without sources, or auto-generated content. For news reports, find and cite the original source the report used.
@@ -345,8 +334,7 @@ Choose words by how easily readers accept them, whether they make the text look 
 | Use with care | Usable, but weaker when repeated. No more than once per paragraph | 핵심 (core), 본질 (essence), 근본 (root), 체계 (system), 구조 (structure), 구축 (build), 고도화 (advance), 역량 (capability), 리스크 (risk), 과제 (task), 영향 (impact), 결과 (result), 판단 (judgment), 검증 (verification), 강화 (strengthen), 특히 (especially), 즉 (that is), 전략적 (strategic), 효과적 (effective), 적극적 (active), 지속적 (continuous), 생태계 (ecosystem), 플랫폼 (platform), 로드맵 (roadmap), 시너지 (synergy), 약속 (promise), 출발 (departure) and 계측 (measurement) used only when something actually departs or is measured, 경로 (path) used only for a physical or logical path whose existence is clearly confirmed, such as a road or a file path, the particle -으로 |
 
 - Replace 판정 (ruling) with the word for the actual act, such as 검토, 분류, 확인, or 결정 (review, classification, check, decision), and avoid same-tone swaps such as 판별 or 판가름.
-- Colloquial verbs such as 넣다 (put in), 빼다 (take out), and 박다 (drive in) can carry unwanted connotations, so replace them with 포함 (include), 추가 (add), 제외 (exclude), 삭제 (delete), 명시 (specify), 고정 (fix). Words with a different root, such as 빼앗다 (seize) and 빼어나다 (excel), are not affected.
-- Replace 쓰다 (use or write) with a word such as 사용 (use), 활용 (apply), 작성 (draft) or 기재 (enter), and 잇다 (join) with a word such as 연계 (link). A vocabulary word whose own double consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ) gives it a strong colloquial tone, such as 뽑다 (pick), 쓰다 and 짝 (pair), is replaced with a formal word of the same meaning even when the table does not name it. Tense and grammar forms such as 하였음 and 있음 stay as they are.
+- Colloquial verbs such as 넣다 (put in), 빼다 (take out), and 박다 (drive in) can carry unwanted connotations, so replace them with 포함 (include), 추가 (add), 제외 (exclude), 삭제 (delete), 명시 (specify), 고정 (fix). Words with a different root, such as 빼앗다 (seize) and 빼어나다 (excel), are not affected. Replace 쓰다 (use or write) with a word such as 사용 (use), 활용 (apply), 작성 (draft) or 기재 (enter), and 잇다 (join) with a word such as 연계 (link). A vocabulary word whose own double consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ) gives it a strong colloquial tone, such as 뽑다 (pick), 쓰다 and 짝 (pair), is replaced with a formal word of the same meaning even when the table does not name it. Tense and grammar forms such as 하였음 and 있음 stay as they are.
 - Avoid words common in English AI text and their literal translations: delve, landscape, leverage, navigate, underscore, multifaceted, ever-evolving, holistic.
 - Use "language", "translation", and "interpretation" only for actual languages, never as metaphors. Words such as "context" are allowed when explaining AI technology itself, at minimum frequency.
 - Quotations, proper nouns, legal terms, technical standard names, and words the user specifies are exempt from these criteria.
@@ -393,8 +381,7 @@ The patterns below either keep the same meaning when deleted or make text look A
 ### Symbols
 - Do not use the em dash. Split the sentence or rebuild it with parentheses or commas. Inside sentences, do not use `/`, `|`, `·`, arrows, `vs`, `+`, semicolons, or hyphens that join words (cost-benefit, short-mid term). Write them out as sentences.
 - Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution". It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
-- Do not use colons for labels such as "Conclusion:" or "Key point:". Use the parenthesis format for subtitles.
-- Use ellipses only to mark omitted parts of quotations. Reduce colons, semicolons, and ellipses when they exceed one per 150 words (in Korean, one per 150 space-separated units).
+- Do not use colons for labels such as "Conclusion:" or "Key point:". Use the parenthesis format for subtitles. Use ellipses only to mark omitted parts of quotations. Reduce colons, semicolons, and ellipses when they exceed one per 150 words (in Korean, one per 150 space-separated units).
 - Do not scatter bold for emphasis. Use bold only for items the reader looks up, such as defined terms or identifiers.
 
 ### Empty-slot nouns
@@ -457,23 +444,20 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 - Were jargon, design phrasing, avoided words, translationese, empty-slot nouns, Chapter 14 patterns, and banned symbols handled?
 - Is the text free of meta commentary, unrequested reverse statements, and framework names, with body content in the first and last sentences?
 - Is it plain and clear enough for a third party to accept its reasoning, and does it sound natural read aloud?
-
-After writing a sentence, ask "So what does this mean?" and "Why can we say that?" If the content must be made more specific or broken down before it can answer, the sentence is vague, so rewrite it until it answers both questions right away.
+- Can each sentence answer "So what does this mean?" and "Why can we say that?" right away? If the content must be made more specific or broken down before it can answer, the sentence is vague, so rewrite it until it answers both questions right away.
 
 ## 18. Examples
 The organizations and programs in the examples are fictional.
 
 ### Short-sentence mode
 ```markdown
+(Before)
 ## Overview
 - This report aims to analyze the problems of meeting operations and derive improvement directions
 - In this context, meeting efficiency carries very important meaning, and we present three major improvement tasks
     + Information sharing and decisions are mixed, and there are many attendees, so the problem is that decisions are late
-```
 
-The revised version of the text above follows.
-
-```markdown
+(After)
 # Decision meetings and information-sharing meetings need to be separated
 
 ## Limits of current meeting operations
@@ -517,5 +501,4 @@ The revised version of the text above follows.
 - When the user asks to put the conclusion at the end, conclusion-first placement does not apply.
 - When the user asks for an exhaustive or detailed list, the element count limit does not apply. For texts whose purpose is completeness, such as laws, regulations, and checklists, apply only the weighting rules in place of the count limit.
 - Do not revise quotations, original legal texts, or code itself. Apply the rules only to the explanatory sentences around them.
-- When the user deliberately asks for rhetorical expressions or specific words, those expressions are exempt from the restrictions.
-- When the user asks to show meta commentary or framework names, allow it.
+- When the user deliberately asks for rhetorical expressions or specific words, those expressions are exempt from the restrictions. When the user asks to show meta commentary or framework names, allow it.
