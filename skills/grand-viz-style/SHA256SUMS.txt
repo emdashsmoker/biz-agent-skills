@@ -1,2 +1,2 @@
-79eb140e7025cb6e89f286285d6fa6315b1654bab754aaa677ff5f29fd24582d  grand-viz-style-en.skill
-09190c7469210eb42ace08720583375d6fcdb654ac44cb32587d5f99d0d67ef0  grand-viz-style-ko.skill
+40e410afef45d0b077f94c35c27cd5c2a28565da76d3549f7f9f461699233113  grand-viz-style-en.skill
+388caef2b801453ced9c87d3db12c0b6d6271a33446af2bc0d4392188af5391c  grand-viz-style-ko.skill
