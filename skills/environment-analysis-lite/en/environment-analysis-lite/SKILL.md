@@ -65,8 +65,7 @@ The work runs in five stages. Each stage leaves an output that can be checked, a
 
 - If the environment can save files, save each stage output to a file so the work can resume after an interruption
 - If a later stage changes an earlier output, re-check the earlier stage's pass condition
-- When three minor issues accumulate (unknown source date, figures that differ between sources, unclear scope, and so on), pause and report them to the user together
-- Before reporting an issue, confirm it exists in the source text, figures, or link. Do not report unconfirmed suspicions
+- When three minor issues accumulate (unknown source date, figures that differ between sources, unclear scope, and so on), pause and report them to the user together. Before reporting an issue, confirm it exists in the source text, figures, or link. Do not report unconfirmed suspicions
 - For a stage with no means of checking its pass condition, say so and mark its output as unverified
 
 ### Stage 1 Scope Setting
@@ -88,8 +87,7 @@ The scope definition is the basis for every later judgment. Keep the definitions
 - If the user cannot respond, proceed with reasonable defaults and record the applied scope in the target overview of the output
 - For partial analysis, decide only the items that module needs. For example, a policy trend table needs only the target, geographic scope, and research period. Fix the place of an industry or technology target in a classification for partial analysis too, by confirming from material a classification the field itself uses (standard classification schemes, technology roadmaps, standards documents, review papers, and so on), and record the source and reference date of the one applied. Treat items that differ in material, working principle, process, equipment, use, or the like as separate even when their names are similar (for example, silicon and compound semiconductors, the additive manufacturing process and 3D printer equipment, and so on)
 - For full analysis, write a target overview. It covers the target's significance (facts confirmed by sources), definition and scope, working principle or business model, and industry value chain
-- Write definitions with a broader category, components, and purpose. Do not repeat the defined word inside its definition
-- Skip general definitions the reader already knows. Write only definitions needed to draw the scope
+- Write definitions with a broader category, components, and purpose. Do not repeat the defined word inside its definition. Skip general definitions the reader already knows. Write only definitions needed to draw the scope
 
 ### Stage 2 Data Collection
 
@@ -147,7 +145,7 @@ Follow the rules of the module sections in scope. Apply the common rules below t
 
 ### Public Source Quality
 
-Judge public sources by the six criteria below.
+Judge public sources by the six criteria below. A source without traceability, or one judged machine generated, is graded Exclude even if it meets the other criteria.
 
 | Criterion | High-quality signal | Low-quality signal |
 |---|---|---|
@@ -157,8 +155,6 @@ Judge public sources by the six criteria below.
 | Traceability | Original text, method, sample, and calculation basis can be checked | Assertions with no basis |
 | Expertise | Peer reviewed or officially published by an expert body | Anonymous or expertise cannot be confirmed |
 | Authorship | Human author and editorial responsibility confirmed | Unverifiable content that appears machine generated |
-
-A source without traceability, or one judged machine generated, is graded Exclude even if it meets the other criteria.
 
 | Grade | Handling | Example types |
 |---|---|---|
@@ -204,23 +200,19 @@ Data from internal systems, collaborative document tools, spreadsheets, email, m
 
 ### Verification Level
 
-Set the verification strictness by two questions: is there a chance to correct the output if it is wrong, and does it contain quantitative data.
+Set the verification strictness by two questions: is there a chance to correct the output if it is wrong, and does it contain quantitative data. An output that has left the organization makes figure errors, factual errors, and citations of nonexistent sources all hard to correct. For that reason the limited correction row applies level 3 whether or not quantitative data is present.
 
 | Correctability | No quantitative data | Quantitative data |
 |---|---|---|
 | Correctable (notes, drafts, and routine briefings seen only by the author or internal team) | 1 | 2 |
 | Limited correction (reports sent outside, proposals, audit evidence, published papers, final reports) | 3 | 3 |
 
-An output that has left the organization makes figure errors, factual errors, and citations of nonexistent sources all hard to correct. For that reason the limited correction row applies level 3 whether or not quantitative data is present.
-
 - Announce the level in one line at the start. Example: "Verification level 2: the internal review draft includes market size figures, so quantitative data confirmation applies"
 - If the user asks to raise or lower the level, move one step. If the user names a level, apply it. Do not add adjustment rules that are not in the table. If the user says "skip confirmation", skip the confirmation step for that turn only and return to the original level from the next turn
 - (Level 1) Apply the source rules only
 - (Level 2) Before writing quantitative data into the body, send a quantitative data confirmation request and use only approved figures. Replace figures the user corrects with the user's figures and leave out rejected figures
 - (Level 3) Collect evidence for every citation, qualitative and quantitative, send a citation confirmation request, and use only approved items. When the user asks for a replacement, check the alternative source with the same procedure
-- Level 3 evidence for web sources: existence (search result text for the institution and title), date (publication date text as found), access (whether the URL opened and the page title), content (text of the paragraph holding the cited content)
-- Level 3 evidence for submitted files: date (reference date text in the document), content (text of the paragraph), match (whether the document title, issuing organization, and reference year fit the purpose of the citation)
-- Level 3 evidence for internal data: system name and location, reference date, query conditions, text of the record or paragraph
+- Level 3 evidence for web sources: existence (search result text for the institution and title), date (publication date text as found), access (whether the URL opened and the page title), content (text of the paragraph holding the cited content). Level 3 evidence for submitted files: date (reference date text in the document), content (text of the paragraph), match (whether the document title, issuing organization, and reference year fit the purpose of the citation). Level 3 evidence for internal data: system name and location, reference date, query conditions, text of the record or paragraph
 - List every item planned for citation in the request, regardless of importance
 - Present evidence as found, without summarizing or editing it. If a search returns nothing or access fails, state that as it happened. Never guess a URL or publication year
 - While waiting for confirmation, do not write the content as fact, and do not slip unapproved figures in with hedges such as "about" or "estimated"
@@ -333,7 +325,6 @@ The table above is a reference. Actual ratings follow the evidence collected for
 - Check that the five ratings within a unit do not contradict each other. For example, if the threat of new entrants is high and rivalry is low, confirm the evidence that lets both hold
 - When units are split by industry value chain stage, the buyer power of an upstream unit and the supplier power of the next downstream unit rate the same transaction from opposite sides. If upstream buyer power is "Low" and the downstream unit also rates the upstream suppliers' power "Low", the pair contradicts itself. Cross-check every pair of adjacent units in reverse
 - Do not give the five forces equal weight. Name the force with the largest effect on profitability in the summary row
-
 - (Format) Force headings use `(Force : current→outlook) sentence noting the current state followed by the direction of change`. With a current-only horizon, use `(Force : High, Medium, or Low) sentence`
 - Under each heading, split (Current) and (Outlook). Write the implication first and the evidence after it. With a current-only horizon, write without these prefixes
 - In each unit, place the market status and main companies after the five forces. The rating is the conclusion and the market data is its evidence
@@ -417,8 +408,7 @@ Research the results and practices of other entities used as reference. Performa
 | Case | Country or region | Lead organization | Period | Actions | Results (quantitative basis) | Success factors | Constraints and failure factors | Differences from the subject |
 |---|---|---|---|---|---|---|---|---|
 
-- (Performance comparison) Align the subject's and the case's figures to the same indicator, reference year, and unit, then calculate the gap in code. If they cannot be aligned, write the difference in basis and leave out the comparison figures
-- (Gap summary) Summarize gaps between domestic and overseas, and between the subject and other regions, with the performance comparison method
+- (Performance comparison) Align the subject's and the case's figures to the same indicator, reference year, and unit, then calculate the gap in code. If they cannot be aligned, write the difference in basis and leave out the comparison figures. Summarize gaps between domestic and overseas, and between the subject and other regions, in the same way
 - (Balance) Research failure factors and constraints along with success factors
 - (Link) Record which fact IDs in internal capability or the micro environment each case fact compares with
 - Do not write adoption recommendations or application plans
@@ -445,8 +435,7 @@ An implication is a conclusion that groups several facts and condenses what they
 - Name headings so the content below is clear from the heading alone, and give each heading one topic. Do not combine two topics as in "Policy Trends and Technology Trends"
 - Use either keyword headings or sentence headings throughout the document (Five Forces headings follow their set format). Name sibling headings in parallel (e.g., "Overseas Policy Trends", "Domestic Policy Trends"). Avoid repeating generic labels such as "Overview", "Background", or "Status"
 - Aim to keep commas and other symbols in a heading to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces headings)
-- State in a heading the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
-- At the levels below a sentence heading, do not repeat the content of the heading. At the level directly below a keyword heading, do not use the keyword of the heading as the subject
+- State in a heading the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?" At the levels below a sentence heading, do not repeat the content of the heading. At the level directly below a keyword heading, do not use the keyword of the heading as the subject
 - Keep three or four items at the same level where possible. With five or more, add a grouping level, and use one classification criterion
 - Keep fact IDs and implication IDs in the output. If the user asks for a clean copy without IDs, make a separate version with the IDs removed. Add IDs only as tracing tags. Write the key facts of the supporting evidence in each implication sentence so the reader can follow it without consulting the appendix. When referring to another section, a source, data, and so on, also write the needed content in the sentence itself. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on
 
@@ -461,8 +450,7 @@ An implication is a conclusion that groups several facts and condenses what they
 - Do not join clauses with conjunctions such as "and", "but", or "while", and do not use commas to join sentences. Use commas when listing three or more items of the same kind
 - Write subheadings in the form "(subheading) content". Do not attach them with a colon or hyphen
 - Use Markdown as follows: `#` document title, `##` sections, `###` subsections only when needed, `-` statements, `>` sources. Do not use indented sub-lists. Show relations between items with subheadings and IDs
-- One statement item holds one sentence, and content that needs two or more sentences is split into separate statement items
-- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels
+- One statement item holds one sentence, and content that needs two or more sentences is split into separate statement items. Sentences in itemized style do not, by convention, go outside the set hierarchy of levels
 - Place a source block right under the statement it supports. Separate multiple sources into blocks with blank lines
 - Put list-type data (policies, companies, institutions, facilities, programs, researchers, statistics) in tables and interpretive facts in statements. Describe what a table shows before or after it, do not place tables back to back, and do not put tables inside quote or code blocks
 - Pick at most three figures for the main messages and move the rest to tables. Use time series of three to five years or more, with CAGR and share
@@ -495,7 +483,7 @@ An implication is a conclusion that groups several facts and condenses what they
 
 ## Pre-Delivery Checks
 
-Confirm each item below by code or by comparison with source text. If any item fails, fix that part and check again.
+Confirm each item below by code or by comparison with source text. If any item fails, fix that part and check again. Finally, reread the output as a critical reviewer. Fix or report only weaknesses that are confirmed, and do not invent weaknesses that are not.
 
 - The work performed matches the requested scope, with no unrequested modules
 - Every fact has a fact ID and a source, every public source URL is a full path, and database extracts have their conditions and extraction date in the evidence register
@@ -511,5 +499,3 @@ Confirm each item below by code or by comparison with source text. If any item f
 - Each heading uses only the symbols it needs and states the higher concept that covers all its sub-items, and the level directly below does not repeat the content of the heading
 - Each statement item holds one sentence, and the sentences of the body are inside statement items and `>` blocks
 - No banned expressions or working terms remain (checked by string search)
-
-Finally, reread the output as a critical reviewer. Fix or report only weaknesses that are confirmed, and do not invent weaknesses that are not.
