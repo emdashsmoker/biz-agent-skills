@@ -36,8 +36,14 @@ Changelog rules
 
 ### grand-viz-style
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 502 lines in the English edition, with every rule kept (#135)
+- Added a head message rule that keeps commas and other symbols to a minimum (#136)
+- Added a head message rule that keeps grammar with particles included (#136)
+- Added a slide copy rule that holds back on number declarations such as '3대 과제' (#136)
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 502줄로 변경 (규칙 내용 유지) (#135)
+* 헤드메시지의 쉼표 등 기호 사용 최소화 규칙 추가 (#136)
+* 헤드메시지의 조사 등 문법 준수 규칙 추가 (#136)
+* 장표 문구의 숫자 선언('3대 과제' 등) 자제 규칙 추가 (#136)
 
 ### logical-write-lite
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 504 lines in the English edition, with every rule kept (#134)
