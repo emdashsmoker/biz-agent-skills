@@ -95,7 +95,7 @@ A body slide has the zones below. Place and size each zone to fit the content.
 
 - Put a judgment in the head message. "Energy trends" is a topic label. "Energy supply expansion urgent as industrial parks electrify" is a judgment.
 - Color only one or two keywords. Coloring the whole sentence in the accent color cancels the emphasis.
-- Keep it to two lines or fewer. Keep commas and other symbols in the head message to a minimum. Use a symbol only when convention or grammar requires it (figures and their units, a year in parentheses, quotation marks, the symbols in the original wording of a project name and similar). Replace a list of items with the higher concept that covers them all (preferred), or connect the items with particles (such as 와 and 과 in Korean text).
+- Keep it to two lines or fewer. Keep commas and other symbols in the head message to a minimum. Use a symbol only when convention or grammar requires it (figures and their units, a year in parentheses, quotation marks, the symbols in the original wording of a project name and similar). Replace a list of items with the higher concept that covers them all (preferred), or connect the items with particles (such as 와 and 과 in Korean text). Keep the grammar of the head message, particles included, even with fewer symbols. In Korean text, attach a particle to the topic word.
 - When the user specifies a template with large section titles, place the judgment as one line under the section title.
 
 ### Body panels
