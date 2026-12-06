@@ -307,7 +307,7 @@ End an analysis with a conclusion that has a direction. Text that lays out both 
 - Write sources as `> Institution or author (year), title (link)`. With multiple sources, put a blank line between `>` blocks. Write links as full addresses that reach the material directly. Do not leave only the domain.
 - Put the source once, right below the sentence with quantitative data or right after the data block. Sources for qualitative citations may go at the end of the paragraph or section.
 - Use the official full names of institutions, titles, policies, programs, products, and people as they appear in the source. Do not abbreviate or alter them. Do not invent sources.
-- When introducing a source, another page or section, a slide, data, and so on, include its main points so the reader does not need to consult the original or that location. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Readers do not memorize numbers or abbreviations they saw earlier.
+- When introducing a source, another page or section, a slide, data, and so on, include its main points so the reader does not need to consult the original or that location. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Readers do not memorize numbers or abbreviations they saw earlier. Such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location.
 - Cite primary sources with editorial and verification processes first. These include publications of governments and public bodies, reports of public research institutes, peer-reviewed papers, statistics of international organizations, and official materials of financial institutions and professional research firms. Do not cite personal blogs, wiki articles, anonymous communities, aggregator sites without sources, or auto-generated content. For news reports, find and cite the original source the report used.
 - Sources and notes cite only external material the reader can look up. Do not cite items such as the target RFP, input files, internal documents, the user's request, or the drafting process.
 
@@ -362,7 +362,7 @@ The patterns below either keep the same meaning when deleted or make text look A
 | Glue phrases | In this context, from this perspective, this has major implications | Delete and go straight to content. State implications concretely |
 | Stock openings | The need is emerging, interest is growing, the era has arrived | Start with a specific fact |
 | Importance announcements | What matters is, notably, the key here is | Delete |
-| Excess modifiers | very, outstanding, groundbreaking, explosive, undeniable, self-evident | Delete, or replace with specific evidence, figures, or comparisons |
+| Excess modifiers | very, outstanding, groundbreaking, explosive, undeniable, self-evident | Delete, or replace with specific evidence, figures, or comparisons. An excess modifier can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific |
 | Stacked hedges | appears to be somewhat moderately positive | State uncertainty once |
 | Abstract repackaging | under the goal called cost reduction, AI as a means of innovation | Unwrap "Y called X" and "X as Y" and write X directly |
 | Declarative definitions | Its essence is next-word prediction, its structure is the transformer | Delete definitions the reader knows and fill the space with analysis or judgment |

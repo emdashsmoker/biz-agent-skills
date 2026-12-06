@@ -19,7 +19,7 @@ Build the strategy framework of a public agency, company, or nonprofit in 10 ste
 - A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the deliverable conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole deliverable and that deleting it would weaken the message. Write only numbers that meet these conditions. After writing, check every number against the same conditions again.
 - Describe the beneficiary's view first and apply the beneficiary tracing rule to every strategy element.
 - At each step, present the input form, get the user's confirmation, then move to the next step.
-- Put comparisons and links in tables. Numbers carry over the number of the parent element. When the body refers to another element or step, write its name and the needed content in the sentence itself together with the number. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on.
+- Put comparisons and links in tables. Numbers carry over the number of the parent element. When the body refers to another element or step, write its name and the needed content in the sentence itself together with the number. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults that location.
 
 ## User input rules
 

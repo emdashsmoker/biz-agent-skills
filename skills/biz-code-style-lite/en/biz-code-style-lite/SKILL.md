@@ -378,7 +378,7 @@ The default is a white background with neutral text. Use chromatic color only fo
 
 These are default designs that generative models produce over and over. If any appears in a draft, redesign.
 
-- (Band decoration) vertical bands on card sides, horizontal bands on box tops or bottoms, full-width color bars, short accent lines under titles, curved ribbons behind titles
+- (Band and ribbon decoration) vertical bands on card sides, horizontal bands on box tops or bottoms, full-width color bars, short accent lines under titles, ribbon markers before titles or items, curved ribbons behind titles, and other horizontal or vertical ribbon decorations
 - (Code block imitation) text running beside a vertical band or bracket-like curve, filled rectangles used as text boxes, title bars with copy buttons and window dots, line numbers or prompt symbols, dark rounded rectangles combined with monospace text and three colored dots
 - (Uniform repetition) card grids with identical size, padding, and corners, 2x2 and 3x3 bento cards, three-column repeats of icon plus title plus description, monotonous symmetry with everything centered
 - (Effect overuse) purple-to-blue gradients, decorative gradients, gradient text, Tailwind default indigo and purple, translucent glass effects, heavy drop shadows, purposeless fade-in scroll animations, isometric cubes and 3D pie charts
@@ -410,7 +410,7 @@ Apply to code comments, commit messages, logs, chart and diagram labels, slide c
 - Write conversational replies in the user's language and match the user's tone and level of formality
 - Every sentence delivers new information. Do not re-summarize what has already been said
 - State results you ran and checked directly as settled, and name only the part left unchecked. Do not describe work you have not run as in progress; state the finished result or the reason the work cannot be done
-- Do not use modifiers whose removal keeps the meaning, tautologies ("improvement is needed, so improvement is required"), or circular definitions ("data governance is the system that governs data")
+- Do not use modifiers whose removal keeps the meaning, tautologies ("improvement is needed, so improvement is required"), or circular definitions ("data governance is the system that governs data"). A modifier whose removal keeps the meaning can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific
 - Do not use contrast constructions such as "not simply A but B". State B directly
 - Do not announce counts in advance, as in "three strategies", "four measures" or "one principle". List the content directly. A count announcement can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items
 - Do not write about the text itself, the authoring process, the tools used, or the user's request ("this analysis", "as you requested", "calculated with Python"). Do not surface the names of thinking tools such as MECE or 5W1H in deliverables
@@ -439,7 +439,7 @@ Apply to code comments, commit messages, logs, chart and diagram labels, slide c
 - Write sources as `> Institution or author (year), title (link)`. Use the full address that reaches the material directly. With multiple sources, separate the `>` blocks with line breaks
 - Sources cite only external material the reader can look up. Do not cite items such as the target RFP, input files, internal documents, the user's request, or the drafting process as sources
 - Use the official full names of institutions, publications, policies, and products without shortening or altering them
-- When citing a source, another page or slide, data, and so on, include the needed content so the reader does not have to consult the original or that location. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on
+- When citing a source, another page or slide, data, and so on, include the needed content so the reader does not have to consult the original or that location. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location
 
 ### Vocabulary
 
