@@ -93,9 +93,9 @@ A body slide has the zones below. Place and size each zone to fit the content.
 
 ### Head message
 
-- Put a judgment in the head message. "Energy trends" is a topic label. "Energy demand, supply expansion urgent as industrial parks electrify" is a judgment.
+- Put a judgment in the head message. "Energy trends" is a topic label. "Energy supply expansion urgent as industrial parks electrify" is a judgment.
 - Color only one or two keywords. Coloring the whole sentence in the accent color cancels the emphasis.
-- Keep it to two lines or fewer.
+- Keep it to two lines or fewer. Keep commas and other symbols in the head message to a minimum. Use a symbol only when convention or grammar requires it (figures and their units, a year in parentheses, quotation marks, the symbols in the original wording of a project name and similar). Replace a list of items with the higher concept that covers them all (preferred), or connect the items with particles (such as 와 and 과 in Korean text). Keep the grammar of the head message, particles included. In Korean text, attach a particle to the topic word.
 - When the user specifies a template with large section titles, place the judgment as one line under the section title.
 
 ### Body panels
@@ -361,7 +361,7 @@ First drafts tend to drift toward flat layouts made of tables and lists. Meet th
 - Write slide text in terse noun-ending style, the Korean gaejosik convention (e.g., '공급 거점 확충 추진', 'Supply hub expansion underway', and '처리 기간 단축', 'Shorter processing time'). When the user wants another style, apply that style across the deck. Write each Korean noun-ending sentence so that adding the omitted particles and the sentence ending ('-이다', '-한다', '-다' and similar) restores it to a natural declarative sentence with the same meaning.
 - Write body text as noun phrases. Keep the text in one box to three lines or fewer.
 - Break lines at units of meaning. Do not break inside a word or between a modifier and the word it modifies.
-- Name the project's subject, region, technology and similar items in taglines and copy. Do not use aspirational copy that would fit any project. After writing copy, ask "So what does it mean?" and "Why can you say that?" If the content must be made more specific or broken down before it can answer, the copy is vague, so rewrite it until it answers both questions right away.
+- Name the project's subject, region, technology and similar items in taglines and copy. Do not use aspirational copy that would fit any project. After writing copy, ask "So what does it mean?" and "Why can you say that?" If the content must be made more specific or broken down before it can answer, the copy is vague, so rewrite it until it answers both questions right away. Hold back on number declarations that put the count of sub-items forward ('3대 과제', 'three major tasks', '4대 전략', 'four key strategies' and similar). A number declaration can answer the two questions only after it is broken down further into its sub-items. Keep a name set by the user or the institution as it is.
 - Slide text conveys the information the audience needs. Do not put meta information or meta narration from the maker's point of view on slides, such as the production process, tools used, internal reasoning, or the fact that drafting rules such as the same scale or a zero baseline were followed. Ask whether the copy still reads naturally, with its meaning unchanged, when "the maker", "to the maker", "the model that wrote the text", or "the AI provider" is put in front of it. If it does, the copy is unneeded meta narration, so rewrite it from the audience's point of view.
 
 ## Data display
