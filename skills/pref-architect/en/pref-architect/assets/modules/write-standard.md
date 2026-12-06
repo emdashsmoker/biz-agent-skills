@@ -167,7 +167,7 @@ Use this when (Korean word list) is Apply and the output is Korean. The list is 
 - (Words to replace for a colloquial tone) Replace 쓰다 with a word such as 사용 or 작성 and 잇다 with a word such as 연계. A vocabulary word whose own double consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ) gives it a strong colloquial tone, such as 뽑다, 쓰다 and 짝, is replaced with a formal word of the same meaning even when this list does not name it. Tense and grammar forms such as 하였음 and 있음 stay as they are.
 - (Words to use sparingly) 영역, 탁월, 훌륭, 결론, 결과, 영향, 단일, 우선, 순위, 연결, 판단, 진단, 평가, 검증, 리스크, 통제, 관리, 한계, 명제, 객관, 주관, 위험, 위협, 유보, 확정, 규제, 준법, 컴플라이언스, 논리, 역량, 환경, 조직, 인사, 보상, 거버넌스, 가드, 가드레일, 책임, 소속, 근거, 확인, 근본, 본질, 격차, 결정, 매칭, 핵심, 문제, 이슈, 선도, 체계, 구조, 구축, 고도화, 정합, 원칙, 구성, 결합, 온전, 교차, 규칙, 출발, '-측' words (계측, 실측, 시측, and so on), 약속, and the particles '-으로' and '-로'
 - (Words not used as metaphors) Use 언어, 번역, and 통역 only for actual languages. Use 경로 (path) only for a physical or logical path whose existence is clearly confirmed, such as a road or a file path.
-- (Number declarations) Do not announce item counts in advance, as in "4대 방안," "세 가지 약속" or "한 가지 원칙." Write the content directly.
+- (Number declarations) Do not announce item counts in advance, as in "4대 방안," "세 가지 약속" or "한 가지 원칙." Write the content directly. A number declaration can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items.
 
 Text that explains AI technology itself may need some avoided words such as "맥락." Even then, keep their frequency to a minimum.
 

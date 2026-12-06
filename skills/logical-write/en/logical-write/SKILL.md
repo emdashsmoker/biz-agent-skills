@@ -186,7 +186,7 @@ Work from large units to small units.
 
 - Do not write meta commentary about the text itself, the writer, the writing process, the user's request, or the tools used.
 - Do not use modifiers, evaluative words, or filler connectors whose removal leaves the meaning intact.
-- Do not announce counts in advance, as in "three major strategies" or "four measures". Write the content directly.
+- Do not announce counts in advance, as in "three major strategies" or "four measures". Write the content directly. A count announcement can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items.
 - Do not re-explain what the reader already knows. Avoid information overload.
 - Avoid assertive and aggressive words (absolutely, block, only, sole, unconditionally) and use polite, softened wording the reader can accept. Too much softening blurs meaning, so point out clear errors plainly.
 - Keep a warm tone without losing objectivity. Avoid showy expressions that only insiders understand.

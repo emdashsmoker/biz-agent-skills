@@ -95,6 +95,8 @@ Do not use the expressions below.
 | Symbol abuse | Em dashes, dramatic ellipses, bold for emphasis |
 | Procedure terms | Module, verification level, quality tier, rating |
 
+Do not use a number declaration, because it can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items.
+
 ## Quantitative data
 
 - Write every figure so that who measured what, when, and by which method can be answered. Example: "A 2024 survey by OO Research projects the domestic market to grow from about KRW 1.2 trillion in 2023 to about KRW 2.0 trillion in 2028, a compound annual growth rate of about 10.8% (survey-based estimate, base scenario)"

@@ -122,7 +122,7 @@ Expressions whose removal leaves the meaning unchanged.
 - (Repeated structure) Do not repeat the same subject-predicate shape in three or more adjacent sentences.
 - (Overgeneralization) Do not write conclusions beyond the evidence, such as "this signals a paradigm shift for the whole industry".
 - (Vague partial agreement) Replace "half right", "quite right", and "largely agree" with the specific range of agreement and disagreement.
-- (Number announcements) Do not announce the number of items in advance, as in "three major strategies", "four measures" or "one principle". List the content directly. A count that emerges from the listed items ("divided into short, mid, and long term") is fine.
+- (Number announcements) Do not announce the number of items in advance, as in "three major strategies", "four measures" or "one principle". List the content directly. A number announcement can answer "So what does it mean?" and "Why can you say that?" only after it is broken down further into its sub-items. A count that emerges from the listed items ("divided into short, mid, and long term") is fine.
 - (Fitting to a count) Do not habitually fit items to three. Write two if there are two and four if there are four.
 
 ### Symbol overuse
