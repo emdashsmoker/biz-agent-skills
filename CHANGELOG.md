@@ -27,6 +27,13 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-06
+
+### pre-delivery-check
+- Changed the length of SKILL.md to 500 lines in the Korean edition and 502 lines in the English edition, with every rule kept (#133)
+
+* SKILL.md 분량을 한국어판 500줄 및 영어판 502줄로 변경 (규칙 내용 유지) (#133)
+
 ## 2026-12-05
 
 ### pre-delivery-check
