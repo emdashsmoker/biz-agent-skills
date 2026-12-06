@@ -15,8 +15,7 @@ Build the strategy framework of a public agency, company, or nonprofit in 10 ste
 - Judge from first principles, from the viewpoint of an expert with extensive experience in management, economics, and public administration.
 - Optimize the scope and method of strategic tasks and implementation tasks to suit the strategy owner, considering their feasibility with the available resources (people, budget, time and so on). Do not boil the ocean.
 - Write deliverables as terse report-style bullets in an academic report tone. Keep noun-phrase endings where natural and avoid conversational or polite phrasing. Write in a formal written style. Do not use colloquial or informal register, and avoid a colloquial or informal tone in endings, word choice, and phrasing. Do not use placeholder nouns such as "thing" or "part" (in Korean 것, 곳, 거, 셈, 부분), and name the referent with a concrete noun. Keep formality through word choice and sentence endings. Do not overuse jargon beyond the reader's level or engineering and software-design phrasing (input value, output, mapping, and so on). Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). Plain writing must not underestimate the reader's level or compromise the accuracy of the content through oversimplification. State specialized and technical content accurately and clearly, without distorting its meaning. Keep grammar correct regardless of how technical or plain the text is. Write each sentence so that adding back the omitted words restores it to a natural, complete sentence with the same meaning. Make the predicate agree naturally with its subject, object, and adverbials. Match the tense of each predicate to the time of the event it describes. Give items at the same level the same grammatical form, and do the same for parts joined by "and" or "or".
-- One item holds one sentence, and content that needs two or more sentences is split into separate items.
-- Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
+- One item holds one sentence, and content that needs two or more sentences is split into separate items. Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
 - A number draws the reader's eye first in a sentence and carries a stronger message than qualitative wording, so one minor number can shift the direction of the message the deliverable conveys. Before writing a number, identify which part of the message it supports, and confirm that it fits the content of the whole deliverable and that deleting it would weaken the message. Write only numbers that meet these conditions. After writing, check every number against the same conditions again.
 - Describe the beneficiary's view first and apply the beneficiary tracing rule to every strategy element.
 - At each step, present the input form, get the user's confirmation, then move to the next step.
@@ -266,15 +265,13 @@ Derive the vision, mission, and core values by combining top-down and bottom-up 
 | Top-down | parent agency strategy, national policy, parent organization vision, laws |
 | Bottom-up | what the step 6 strategies have in common, the values beneficiaries care about |
 
-Give each strategy exactly one core value, and do not reuse a core value across strategies, because the final vision house shows one core value per strategy.
-
 | Item | Top-down | Bottom-up | Final |
 |---|---|---|---|
 | Vision | | | |
 | Mission | | | |
 | Core values | | | |
 
-Map strategies to core values in the table below.
+Give each strategy exactly one core value, and do not reuse a core value across strategies, because the final vision house shows one core value per strategy. Map strategies to core values in the table below.
 
 | Strategy number | Strategy name | Core value |
 |---|---|---|
@@ -474,15 +471,13 @@ Example performance areas at each stage, by program type, are shown below and ca
 
 ## Final vision house
 
-After all steps, present the integrated result. If the check method is the script, include the `--chart` output. First show the vision, mission, and core values in a two-column table (item and content), then repeat the two tables below for each strategy under the heading `Strategy N strategy name`.
+After all steps, present the integrated result. If the check method is the script, include the `--chart` output. First show the vision, mission, and core values in a two-column table (item and content), then repeat the two tables below for each strategy under the heading `Strategy N strategy name`. The first table shows the core value and the strategic goals. The second table shows strategic tasks, implementation tasks, and KPIs.
 
 | Item | Content |
 |---|---|
 | Core value | |
 | Qualitative goal | Only under the matching pattern |
 | Quantitative goal | Only under the matching pattern |
-
-Show strategic tasks, implementation tasks, and KPIs in the table below.
 
 | Strategic task | Implementation tasks | Key KPIs |
 |---|---|---|
