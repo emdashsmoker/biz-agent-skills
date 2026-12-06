@@ -29,10 +29,25 @@ Changelog rules
 
 ## 2026-12-06
 
+### environment-analysis-lite
+- Changed the length of SKILL.md to 500 lines in the Korean edition and 501 lines in the English edition, with every rule kept (#134)
+
+* SKILL.md 분량을 한국어판 500줄 및 영어판 501줄로 변경 (규칙 내용 유지) (#134)
+
+### logical-write-lite
+- Changed the length of SKILL.md to 500 lines in the Korean edition and 504 lines in the English edition, with every rule kept (#134)
+
+* SKILL.md 분량을 한국어판 500줄 및 영어판 504줄로 변경 (규칙 내용 유지) (#134)
+
 ### pre-delivery-check
 - Changed the length of SKILL.md to 500 lines in the Korean edition and 502 lines in the English edition, with every rule kept (#133)
 
 * SKILL.md 분량을 한국어판 500줄 및 영어판 502줄로 변경 (규칙 내용 유지) (#133)
+
+### strategy-builder
+- Changed the length of SKILL.md to 500 lines in the Korean and English editions, with every rule kept (#134)
+
+* SKILL.md 분량을 한국어판 및 영어판 500줄로 변경 (규칙 내용 유지) (#134)
 
 ## 2026-12-05
 
