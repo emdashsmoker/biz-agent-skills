@@ -52,8 +52,7 @@ Finalize mode works like a system instruction. When the model writes new text, i
 - Revise with information inside the draft and material you checked. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
 - When a deletion or edit breaks the link between sentences, rewrite the link with content from the draft. When deletions empty a section, delete its heading as well.
 - Keep the original format (paragraphs, tables, list markers). When the draft arrives as a file and the environment can produce files, return a file in the same format.
-
-Review mode shows in advance what finalize mode will revise or delete.
+- Review mode shows in advance what finalize mode will revise or delete.
 
 ### Check before deletion
 
@@ -85,7 +84,6 @@ Before checking, identify the conditions below. Infer any condition the user did
 - When the user names check areas, check only those areas. Otherwise check every area.
 - Terms, formats, order, and style the user specifies take priority over the standards in this skill.
 - Follow the draft's choice of style (prose or itemized, politeness level) and its hierarchy notation (the kinds and order of heading and list markers). Check and revise within the style and hierarchy system the draft uses. When styles or notations are mixed within one draft, unify them to the one the draft uses most.
-- When a search tool is available, use web search for fact checks.
 
 ## Checking stance
 
@@ -96,7 +94,7 @@ Run the checks in every area as the cynical reader. The cynical reader sees the 
 - (Doubt of claims) Treat a claim that comes without evidence as an overstatement. Suspect modifiers, jargon, and numbers of covering thin content.
 - (Withdrawn trust) After finding one error or contradiction, doubt the rest of the draft as well.
 
-The cynical reader raises the challenges below in each area.
+Use the cynical reader's doubts and challenges as leads for finding defects. Confirm each doubted spot against the check standards of its area, and fix or report each confirmed defect by the standards of that area. The cynical reader raises the challenges below in each area.
 
 | Area | The cynical reader's challenge |
 |---|---|
@@ -106,11 +104,9 @@ The cynical reader raises the challenges below in each area.
 | Expression | Why can this not be said in plain words? What remains once the modifiers are deleted? |
 | Disclosure suitability | Does any information here harm me or other stakeholders? Does any wording invite misunderstanding? |
 
-Use the cynical reader's doubts and challenges as leads for finding defects. Confirm each doubted spot against the check standards of its area, and fix or report each confirmed defect by the standards of that area.
-
 ## Check procedure
 
-Run the checks in the order below. Edits at a larger level change the content at smaller levels, so start with the larger level. Check disclosure suitability last so it covers wording changed during editing.
+Run the checks in the order below. Edits at a larger level change the content at smaller levels, so start with the larger level. Check disclosure suitability last so it covers wording changed during editing. When an edit at a later step changes the result of an earlier step, check that earlier step again. For example, after deleting a paragraph, check the storyline and the logical links again.
 
 | Order | Area | Unit | Question |
 |---|---|---|---|
@@ -119,8 +115,6 @@ Run the checks in the order below. Edits at a larger level change the content at
 | 3 | Evidence | Sentence, number, table | Is all content certain, every number correct, and every claim as strong as its evidence? |
 | 4 | Expression | Sentence, word | Are the sentences grammatical and in the required register, free of meta statements and empty nouns, and positive by default, so the target reader can understand and accept them? |
 | 5 | Disclosure suitability | Whole draft | Can readers within the disclosure scope receive the text without problems for people, organizations, or legal standing? |
-
-When an edit at a later step changes the result of an earlier step, check that earlier step again. For example, after deleting a paragraph, check the storyline and the logical links again.
 
 ## 1. Structure
 
@@ -299,8 +293,7 @@ Check the grammar of each sentence with the restoration, agreement, tense, and p
 
 This check applies to Korean itemized items. Korean itemized writing shortens particles and predicates, so the reader must be able to restore the omitted elements to get the meaning. Writing practice sets itemized endings, so use the restoration check below as the standard.
 
-- (Restoration check) Restore the ending of the item to a '-다' form. After a predicative noun (필요 "need", 추진 "pursue", 완료 "complete", 예정 "planned", etc.), add the fitting form among '-하다', '-되다', and '-이다'. Change '-ㅁ' and '-음' to '-다'.
-- When the restored sentence sounds natural and keeps the original meaning, the ending is correct. When it sounds awkward or changes the meaning, revise it.
+- (Restoration check) Restore the ending of the item to a '-다' form. After a predicative noun (필요 "need", 추진 "pursue", 완료 "complete", 예정 "planned", etc.), add the fitting form among '-하다', '-되다', and '-이다'. Change '-ㅁ' and '-음' to '-다'. When the restored sentence sounds natural and keeps the original meaning, the ending is correct. When it sounds awkward or changes the meaning, revise it.
 
 | Original | Restored sentence | Fix |
 |---|---|---|
@@ -348,13 +341,10 @@ When you can state the same content in positive form, state it in positive form.
 
 Write the draft in the written register that the document type requires. The cynical reader takes wording below that register as a sign that the draft was not reviewed enough.
 
-| Type | What to check | Original | Fix |
-|---|---|---|---|
-| Colloquial wording | Words, contractions, and slang that belong to conversation (in Korean, also spoken particles and shortened forms) | The team will figure out the cause | The team will identify the cause |
-| Informal wording | Wording below the register the document type requires: casual sentence endings (in Korean, endings such as '-어요' and '-네요'), exclamations, and emoji | Sadly, the budget falls short! | The budget falls short |
-
-- (Colloquial wording) Replace it with written wording of the same meaning that the target reader understands.
-- (Informal wording) Change the sentence ending to the form that fits the draft's style, and delete exclamations and emoji.
+| Type | What to check | How to fix | Original | Fix |
+|---|---|---|---|---|
+| Colloquial wording | Words, contractions, and slang that belong to conversation (in Korean, also spoken particles and shortened forms) | Replace it with written wording of the same meaning that the target reader understands | The team will figure out the cause | The team will identify the cause |
+| Informal wording | Wording below the register the document type requires: casual sentence endings (in Korean, endings such as '-어요' and '-네요'), exclamations, and emoji | Change the sentence ending to the form that fits the draft's style, and delete exclamations and emoji | Sadly, the budget falls short! | The budget falls short |
 
 ### Reader acceptance
 
@@ -366,13 +356,7 @@ The target reader must understand and accept the draft on first reading.
 
 ## 5. Disclosure suitability
 
-Apply the checks below according to the disclosure scope. These checks look for risk signals. The writer and the responsible staff make the final legal call.
-
-| Check | Internal sharing | External submission | Public release |
-|---|---|---|---|
-| Security and personal data | Apply | Apply | Apply |
-| External sensitivity | Exclude | Apply | Apply |
-| Law and contracts | Apply | Apply | Apply |
+Apply the security and personal data check and the law and contracts check at every disclosure scope. Apply the external sensitivity check only to external submission and public release. These checks look for risk signals. The writer and the responsible staff make the final legal call.
 
 Revise sensitive information by this rule. When generalizing the information keeps the point of the sentence, generalize it. When the information itself is the point of the sentence, delete the sentence.
 
@@ -401,11 +385,7 @@ Information with external sensitivity causes no problem inside the organization 
 
 ## Output format
 
-### Finalize mode
-
-The response starts at the first line of the revised draft and ends at its last line. Greetings, summaries, change notes, and confirmation requests are information outside the draft, so leave them out of the response.
-
-### Review mode
+A finalize mode response starts at the first line of the revised draft and ends at its last line. Greetings, summaries, change notes, and confirmation requests are information outside the draft, so leave them out of the response. A review mode response follows the format below.
 
 ```
 ## Overall assessment
