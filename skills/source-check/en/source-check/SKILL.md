@@ -95,7 +95,7 @@ This applies when citing a provision of a domestic or foreign rule that sets com
 - (Location check) Compare the name of the rule and the provision number written in the citing sentence (article, paragraph, subparagraph, item, annex, and so on) with those of the original provision that holds the supporting wording
 - (Wording check) Write the key terms the citing sentence relies on (the party, subject, requirement, effect, deadline, figure, and so on) exactly as the original words them. Use code to match the strings of the obtained original and confirm that the key terms appear in the original text of that provision. In an environment that cannot run code, show the excerpt of the original provision next to the citing sentence so the user can compare them
 - (Meaning check) Read the main clause, provisos, and the provisions it applies by reference or delegates to, and so on, and confirm that the citing sentence means what the provision means
-- (Mismatch handling) Correct a citation that does not match so that it follows the original. Leave out a provision whose original text cannot be obtained, together with any statement that rests only on that provision
+- (Mismatch handling) Correct a citation that does not match so that it follows the original. Do not write a provision whose original text cannot be obtained or any statement that rests only on that provision
 
 ## Source Quality Filtering
 
