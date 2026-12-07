@@ -59,6 +59,8 @@ The regulation category covers binding rules. Record the stage of each rule, suc
 | Year | Country or agency | Law or rule name | Main content | Who it applies to | Stage |
 |---|---|---|---|---|---|
 
+Record a fact that cites a provision of a domestic or foreign rule only after comparing it with the current original text obtained in this task. Compare the name of the rule and the provision number (article, paragraph, subparagraph, and so on) with those of the original provision that holds the supporting wording. Use string matching in code to confirm that the key terms the fact statement relies on (the party, requirement, effect, figure, and so on) appear in the original text of that provision. A provision number or its wording becomes a different fact when a single character differs, just as a figure does. Correct a citation that does not match so that it follows the original. When the original text cannot be obtained, leave out the provision number and its content and mark the fact as unconfirmed.
+
 ## Organizing technology trends
 
 The technology category records, as facts, where the topic technology stands on its development path. The question comes from the technology S-curve of Foster (1986). The S-curve is the path on which performance gains from cumulative R&D effort are slow at first, speed up in the middle, and slow again as the technology nears its limit. Record what material confirms among the items below.

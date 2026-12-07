@@ -87,6 +87,16 @@ These apply at every level. Narrowing where evidence may come from keeps facts t
 > Publisher (Year), Title (full URL)
 ```
 
+### Citing Provisions of Rules
+
+This applies when citing a provision of a domestic or foreign rule that sets compliance duties, such as a statute, an administrative rule, a local ordinance, a guideline, or a certification standard. A provision number or its wording becomes a different fact when a single character differs, just as a figure does. A wrong provision citation leads the reader to misjudge a compliance duty. So compare a provision citation with the original text in the same way as a figure before writing it.
+
+- (Obtain the original) Obtain the original text of the provision from files the user provided or from an official publication opened through this task's web search (a legal information system, the responsible agency's publication, and so on). Use the text in force at the reference date of the output and record its effective date
+- (Location check) Compare the name of the rule and the provision number written in the citing sentence (article, paragraph, subparagraph, item, annex, and so on) with those of the original provision that holds the supporting wording
+- (Wording check) Write the key terms the citing sentence relies on (the party, subject, requirement, effect, deadline, figure, and so on) exactly as the original words them. Use code to match the strings of the obtained original and confirm that the key terms appear in the original text of that provision. In an environment that cannot run code, show the excerpt of the original provision next to the citing sentence so the user can compare them
+- (Meaning check) Read the main clause, provisos, and the provisions it applies by reference or delegates to, and so on, and confirm that the citing sentence means what the provision means
+- (Mismatch handling) Correct a citation that does not match so that it follows the original. When the original text cannot be obtained, leave out the provision number and its content and mark the place as "not found in the provided files or search results"
+
 ## Source Quality Filtering
 
 This applies at every level. Search results mix in writing with no editorial process, promotional writing, and auto-generated writing. If you cite them, factual errors remain even with a citation attached. So before citing, sort every collected source into three grades (high quality, marginal, low quality) and handle each grade differently.
@@ -353,6 +363,7 @@ Before sending the answer, check the items below and fix anything that falls sho
 - Did you announce the check level in one line before starting work?
 - Does every statement of fact rest on the provided files or this task's search results?
 - Was every calculated value computed with code? In an environment that cannot run code, did you give only the formula and inputs?
+- For every provision citation, were the rule name and provision number compared with those of the original provision, and were the key terms matched with code?
 - Does every citation link give the full URL of the page that holds the information?
 - Did every cited source pass the criteria?
 - Are sources presumed AI-generated kept out of the citations?

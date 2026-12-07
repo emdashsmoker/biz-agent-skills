@@ -135,7 +135,7 @@ Pure software development projects are outside the scope of the module skeletons
 - For news reports, find and cite the original source the report used. If the original cannot be found, do not base a conclusion on the report alone.
 - Do not use personal blogs, anonymous communities, wiki articles, or AI-generated content sites as evidence. On the self-disclosure path of the competitor search, posts an organization publishes about itself count as that organization's own statement.
 - Cite sources as "Organization or author (year), title (URL)". The URL goes down to the page that holds the material.
-- Cite only statute articles whose text has been checked, with their article numbers.
+- Cite a provision of a domestic or foreign rule that sets compliance duties, such as a statute, an administrative rule, a guideline, or a certification standard, together with its number, only after checking the current original text. Compare the name of the rule and the provision number (article, paragraph, subparagraph, and so on) with those of the original provision that holds the supporting wording. Use string matching in code to confirm that the key terms the citing sentence relies on (the party, requirement, effect, figure, and so on) appear in the original text of that provision. A provision number or its wording becomes a different fact when a single character differs, just as a figure does. Correct a citation that does not match so that it follows the original. When the original text cannot be obtained, leave out the provision number and its content and mark the place [CONFIRM].
 - Regulatory figures such as procurement thresholds and participation floors change. Check the value in force on the notice date before using it.
 - Use only the staff and advisory candidates the user provides. Do not invent names or compile lists of individuals from the web. Competitor tables list organizations only.
 
@@ -152,6 +152,7 @@ Pure software development projects are outside the scope of the module skeletons
 - Was the score total computed in code and matched to the RFP total?
 - Are eligibility conditions that could block participation in bold?
 - Do the figures and wording in the outputs match the source?
+- For every provision citation, were the rule name and provision number compared with those of the original provision, and were the key terms matched with code?
 - (Strategy mode) Is every requirement assigned to at least one task?
 - (Strategy mode) Does every underlying-need hypothesis have a module or task that answers it?
 - (Strategy mode) Does every differentiator have at least one piece of evidence from track record, data, or people?
