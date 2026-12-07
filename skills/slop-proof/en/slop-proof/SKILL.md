@@ -335,7 +335,7 @@ When direct meta commentary gets blocked, LLMs produce workarounds. The tests lo
 |---|---|---|
 | Conclusion with no evidence | "The new policy will revolutionize productivity" | Add evidence or a source |
 | Figures with no source | "The market is expected to grow 30%" | Cite the source or delete |
-| Authority in place of argument | Presenting the source as the ground for a conclusion, as in "According to Institute X" | State the evidence the source presents, and mark the source in the text's own way |
+| Authority in place of argument | Presenting the source as the ground for a conclusion, as in "According to Institute X, an interagency council is needed" | State the evidence the source presents, and mark the source in the text's own way |
 | Generalization with no cases | "Global companies have all adopted this approach recently" | Name cases or narrow the scope |
 | Overreaching implication | "This signals a paradigm shift for the entire industry" | Shrink the conclusion to the scope of the evidence |
 | A because A | "Improvement is needed because improvement is required" | Support it with a different proposition or delete |

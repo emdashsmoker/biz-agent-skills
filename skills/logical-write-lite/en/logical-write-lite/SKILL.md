@@ -239,7 +239,7 @@ Use this mode when the user asks for flowing prose. It lifts only the connective
 - Do not stop at the surface reason. Ask "why" repeatedly and go down to the root cause.
 - The scope of the conclusion does not exceed the scope of the evidence. If the conclusion becomes too narrow to support a decision, strengthen the evidence.
 - The burden of proof lies with the party making the claim. Write claims in a falsifiable form. Form hypotheses before gathering data and revise them when counterevidence appears.
-- Do not use authority in place of evidence. The name of an institution or expert only marks the source, and the evidence is the content of that source. Check that the cited authority has expertise in the relevant field.
+- Support a conclusion with the evidence the source presents, and mark the source in the text's own way. The name of an institution or expert only marks the source, and the evidence is the content of that source. Check that the cited authority has expertise in the relevant field.
 - Do not mix fact and judgment in one sentence. State unknown information as unknown.
 - Do not treat missing information as evidence of absence. Distinguish "not confirmed" from "does not exist". Write "none" only within a scope that was fully surveyed, and state that scope.
 - State the type and direction of each relation. For causation, confirm order and mechanism. For correlation, do not assert causation. For dependence, state which side cannot exist without the other. For association, state its specific nature. Do not lump relations together as "related". Give separate evidence for each direction of a two-way relation, and when needed state whether it is 1:1, 1:N, or N:M and whether it is required.
