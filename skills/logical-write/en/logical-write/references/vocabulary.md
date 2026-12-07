@@ -88,7 +88,7 @@ Use these words only under their conditions.
 - (Assertion posing as neutral) 좌우 (determine)
 - (Unused in work or daily language) 통독 (reading through), overused to mean reading the whole text
 - (Colloquial or vulgar connotation) 넣다 (put in; replace with 포함 "include" or 추가 "add"), 빼다 (take out; replace with 제외 "exclude" or 삭제 "delete"), 박다 (hammer in; replace with 명시 "specify" or 고정 "fix"), 쑤시다 (poke; replace with 점검 "inspect" or 조사 "investigate"), 동시삽입 (simultaneous insertion; replace with 병기 "state alongside"). All inflected forms count, such as "넣을 것", "뺄 것", "빼고", "코드에 박아 넣다" (hard-code), "박음", "쑤심"
-- (Strong colloquial tone) 쓰다 (use or write; replace with a word such as 사용 "use", 활용 "apply", 작성 "draft" or 기재 "enter"), 잇다 (join; replace with a word such as 연계 "link"). All inflected forms count, such as "씀", "쓰는", "잇는". A vocabulary word whose own double consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ) gives it a strong colloquial tone, such as 뽑다, 쓰다 and 짝, is replaced with a formal word of the same meaning even when this list does not name it. Tense and grammar forms such as 하였음 and 있음 stay as they are
+- (Strong colloquial tone) 쓰다 (use or write; replace with a word such as 사용 "use", 활용 "apply", 작성 "draft" or 기재 "enter"), 잇다 (join; replace with a word such as 연계 "link"), 넓히다 (widen; replace with 확대 "expand"), 줄이다 (cut down; replace with 축소 "reduce" or 절감 "save"). All inflected forms count, such as "씀", "쓰는", "잇는", "넓힘", "줄임". A verb-form colloquialism states an action with a native verb in place of a predicative noun. It is replaced with a predicative noun of the same meaning even when this list does not name it. A vocabulary word whose own double consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ) gives it a strong colloquial tone, such as 뽑다, 쓰다 and 짝, is replaced with a formal word of the same meaning even when this list does not name it. Tense and grammar forms such as 하였음 and 있음 stay as they are
 
 ### Cautionary
 
@@ -224,7 +224,7 @@ Words that English-language LLMs overuse, appearing in Korean output as literal 
 - Are translationese and literal forms of English LLM words absent?
 - Are 판정 and its same-tone swaps 판별 and 판가름 absent?
 - Are inflected forms of colloquial or vulgar verbs (넣다, 빼다, 박다, 쑤시다) absent?
-- Are words with a strong colloquial tone, such as 쓰다 and 잇다, absent?
+- Are words with a strong colloquial tone, such as 쓰다, 잇다, 넓히다, and 줄이다, absent?
 - Are contrast emphasis, self-posed questions, and count announcements absent?
 - Did you write concrete grounds in place of exaggerated evaluations?
 - Does no cautionary word appear twice or more in one paragraph?

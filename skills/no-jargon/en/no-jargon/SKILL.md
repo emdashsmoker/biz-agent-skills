@@ -40,6 +40,7 @@ A word is jargon if the reference reader cannot understand it without a definiti
 - (Disguised everyday words) Treat a word as jargon when it looks like an everyday word but carries a different meaning within a field (e.g., "significant" in statistics, "consideration" in contract law, "exposure" in finance)
 - (Design phrasing) Treat engineering and software-design expressions (input value, output, mapping, interface, pipeline, and so on) as jargon when they describe content outside that field (for example, "use interview results as input" becomes "reflect the views heard in interviews")
 - (Abbreviations) Write the full name alongside an abbreviation, acronym, or shortened form the first time it appears, even if the reader seems likely to know it
+- (Numbers and codes) Treat numbers or codes assigned within the text (task 2-1, S1-T2) and source names given without their content ("following the recommendation of Report A") as jargon, because the reader has to look up the place of definition or the source to understand them. State the name of the item and the content the reader needs in place of the number or code. Write numbers and sources together with a name or content
 - (Familiar words) Writers find it hard to notice jargon from their own field, so question the most familiar words first
 
 ## Handling order
@@ -114,7 +115,7 @@ Rewriting "supplementary budget" as only "extra spending" hides that it is a for
 
 These rules prevent a childish tone. Keep vocabulary and explanations simple, and keep the tone at the level of an official document written for adult readers.
 
-- Do not use informal wording, conversational phrasing, exclamations, emoji, or direct address to readers (such as "folks" or "everyone")
+- Do not use informal wording, conversational phrasing, exclamations, emoji, or direct address to readers (such as "folks" or "everyone"). Replace a phrasal verb that has a formal one-word equivalent with that word, such as reduce for cut down and identify for figure out.
 - Do not use phrases that comment on difficulty ("simply put", "in plain terms", "this may sound complicated, but"). If the content is written simply, there is no need to comment on its difficulty.
 - Use an analogy only when it carries the structure of the concept accurately
 - Do not use an analogy that conveys only some properties of a concept while giving the impression that it represents the whole
@@ -247,6 +248,7 @@ Before producing the result, check the items below and fix anything that does no
 - Does any jargon remain that does not help deliver the text's purpose or conclusion?
 - Is any disguised everyday word used without explanation?
 - Does each abbreviation have its full name written alongside it the first time it appears?
+- Is the text free of sentences that point to content only with a number, code, or source name?
 - Do sentences rewritten in plain words pass the precision preservation criteria?
 - Does each explanation block sit right after the item where its term first appears?
 - Is each term defined only once, either in the body or in an explanation block?

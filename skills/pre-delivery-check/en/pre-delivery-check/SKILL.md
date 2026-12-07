@@ -1,6 +1,6 @@
 ---
 name: pre-delivery-check
-description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures and count announcements, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including framework and tool names and engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
+description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, references in place of content, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including framework and tool names and engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -52,7 +52,6 @@ Finalize mode works like a system instruction. When the model writes new text, i
 - Revise with information inside the draft and material you checked. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
 - When a deletion or edit breaks the link between sentences, rewrite the link with content from the draft. When deletions empty a section, delete its heading as well.
 - Keep the original format (paragraphs, tables, list markers). When the draft arrives as a file and the environment can produce files, return a file in the same format.
-- Review mode shows in advance what finalize mode will revise or delete.
 
 ### Check before deletion
 
@@ -64,7 +63,7 @@ Before deleting unconfirmed content in finalize mode, check for grounds in the o
 
 ### Review mode
 
-- Leave the draft as it is and report a defect list. When the user then asks for a revised version, write it in finalize mode.
+- Leave the draft as it is and report a defect list. The defect list shows in advance what finalize mode will revise or delete. When the user then asks for a revised version, write it in finalize mode.
 - Put only defects you confirmed in the draft on the defect list. List items that the draft and checkable material cannot settle in a separate needs-confirmation list.
 - Describe each defect as a state of the draft, for example "the section's conclusion reads two ways." The state of the draft is the information the writer can act on at once.
 
@@ -111,7 +110,7 @@ Run the checks in the order below. Edits at a larger level change the content at
 | Order | Area | Unit | Question |
 |---|---|---|---|
 | 1 | Structure | Whole draft, section | Do the storyline stages run in order without earlier and later stages mixed, with items split by one criterion and placed in a consistent hierarchy? |
-| 2 | Logic | Section, paragraph, sentence | Is each unit's conclusion clear, does every sentence support it, and do terms and statements agree with each other? |
+| 2 | Logic | Section, paragraph, sentence | Is each unit's conclusion clear where it stands, does every sentence support it, and do terms and statements agree with each other? |
 | 3 | Evidence | Sentence, number, table | Is all content certain, every number correct, and every claim as strong as its evidence? |
 | 4 | Expression | Sentence, word | Are the sentences grammatical and in the required register, free of meta statements and empty nouns, and positive by default, so the target reader can understand and accept them? |
 | 5 | Disclosure suitability | Whole draft | Can readers within the disclosure scope receive the text without problems for people, organizations, or legal standing? |
@@ -180,6 +179,8 @@ Each unit has a conclusion that reads one way, and every sentence in the unit su
 | Section | A summary of all paragraphs below becomes the heading and the section's point sentence | The paragraphs below support every part of the heading's claim |
 
 - A sentence whose point you can state only by making it more specific or breaking it down is vague. Revise it so the point shows in the sentence.
+- (Reference-dependent wording) When a sentence mentions a source, another place in the draft, or data, state in the sentence the content the reader needs, so the reader does not have to check the source or that place separately. A sentence that replaces content with a source name, number, code, abbreviation, summary phrase, or location, such as "following the recommendation of Report A (2024)", "linked to task 2-1", "carry out S1-T2", "by the criterion defined above", or "see the appendix", can answer "So what does this mean?" and "Why can you say so?" only after the reader checks the source or that place. Readers do not keep in mind numbers or abbreviations defined elsewhere in the draft. For example, revise "linked to task 2-1" to "linked to the data standardization task" and "following the recommendation of Report A (2024)" to "following Report A (2024)'s recommendation to set up an interagency council". Keep numbers, codes, and sources written together with a name or content. When the cited content cannot be stated from the draft or checked material, follow the check before deletion.
+- (Count announcements) Replace expressions that announce a count of items in advance (three key strategies, four measures, three principles) with the content of the items, stated directly without the count. A count announcement can answer "So what does this mean?" and "Why can you say so?" only after it is broken down further into its sub-items. Keep numbers that form part of an official name (the Third Basic Plan, etc.) as part of the name.
 - When a conclusion reads two or more ways, or ends with judgment withheld, state the conclusion the draft's evidence points to.
 - Delete sentences that do not support the conclusion (off-topic statements, background unrelated to the conclusion, repetition of the same content).
 - Delete factual statements without evidence, and narrow judgment statements with weak evidence to the range the evidence supports.
@@ -239,7 +240,6 @@ Numbers draw the reader's eye first and set the direction of the conclusion. A s
 
 - (Need) Identify the claim each number supports. Delete numbers that do not support the message or whose deletion leaves the message as strong as before.
 - (Direction) When the direction a number points differs from the sentence's message, handle it by the contradiction standards.
-- (Count announcements) Replace expressions that announce a count of items in advance (three key strategies, four measures, three principles) with the content of the items, stated directly without the count. A count announcement can answer "So what does this mean?" and "Why can you say so?" only after it is broken down further into its sub-items. Keep numbers that form part of an official name (the Third Basic Plan, etc.) as part of the name.
 - (Recalculate) Recalculate totals, ratios, rates of change, compound annual growth rates, and rankings from the source data and compare them with the draft. When a code execution tool is available, calculate with code. Without one, set up the formula, calculate twice, and treat a value as confirmed only when both results match.
 - (Match) Write the same number as the same value in the summary, body, tables, and figures.
 - (Units and bases) State units, currency, base year, nominal or real terms, and the period covered. Express the difference between two percentages in percentage points (%p) and the rate of change of a percentage in percent (%).
@@ -343,7 +343,7 @@ Write the draft in the written register that the document type requires. The cyn
 
 | Type | What to check | How to fix | Original | Fix |
 |---|---|---|---|---|
-| Colloquial wording | Words, contractions, and slang that belong to conversation (in Korean, also spoken particles and shortened forms) | Replace it with written wording of the same meaning that the target reader understands | The team will figure out the cause | The team will identify the cause |
+| Colloquial wording | Words, contractions, and slang that belong to conversation (in Korean, also spoken particles and shortened forms). In Korean the words include verb-form colloquialisms (expressions that state an action with a native verb, such as 씀, 넓힘, 박음, 쑤심, and 줄이다) and double-consonant colloquialisms (words whose own double consonant, ㄲ, ㄸ, ㅃ, ㅆ, or ㅉ, gives them a strong colloquial tone, such as 뽑다, 빼다, and 짝) | Replace it with written wording of the same meaning that the target reader understands. Replace a verb-form colloquialism with a predicative noun of the same meaning (사용, 확대, 명시, 점검, 축소). Keep tense and grammar forms such as 하였음 and 있음 | The team will figure out the cause | The team will identify the cause |
 | Informal wording | Wording below the register the document type requires: casual sentence endings (in Korean, endings such as '-어요' and '-네요'), exclamations, and emoji | Change the sentence ending to the form that fits the draft's style, and delete exclamations and emoji | Sadly, the budget falls short! | The budget falls short |
 
 ### Reader acceptance
@@ -403,7 +403,7 @@ A finalize mode response starts at the first line of the revised draft and ends 
 | Severity | Standard |
 |---|---|
 | High | Defects that make the draft wrong or cause harm (errors in facts and numbers, contradictions, uncertain or ambiguous factual statements, remaining unfinished markers, disclosure suitability violations) |
-| Medium | Defects that weaken understanding and persuasion (storyline, classification, hierarchy, conclusion clarity, off-topic content, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, count announcements, meta statements, framework and tool names, engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance) |
+| Medium | Defects that weaken understanding and persuasion (storyline, classification, hierarchy, conclusion clarity, off-topic content, reference-dependent wording, count announcements, inconsistent terms, external term conventions, facts mixed with judgments, claim strength, numbers unrelated to the message, meta statements, framework and tool names, engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance) |
 | Low | Defects that leave the meaning unchanged (grammar, Korean itemized endings, notation, format consistency) |
 
 - List defects from high to low severity, and within the same severity in draft order.
