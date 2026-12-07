@@ -40,7 +40,7 @@ These rules apply to code comments, commit messages, log text, text inside chart
 - Aim for the expertise and quality of a professional consulting report. (recommended)
 - Fix definitions, criteria, and scope clearly at the start and keep them the same throughout. Do not mix different criteria.
 - Avoid mechanical, defensive, or imitative thinking detached from reality. Examples are a security model that relies only on a deny list, a classification that mixes facts with judgments, and a design that copies a leading case without reason.
-- Support a conclusion with the evidence the source presents, and mark the source in the text's own way.
+- Do not use the name of an authoritative organization as a substitute for reasoning. Support a conclusion with the evidence the source presents, and mark the source in the text's own way.
 - Do not say anything without evidence and a source, and make evidence and sources visible. Trace evidence to the root cause by asking "why" repeatedly.
 - Do not mix objective facts with judgments or analysis in description or classification.
 - Neutral and objective means a clear conclusion based on facts. Do not set up straw men, leap, overstate, or argue aggressively in order to speak for a middle position.

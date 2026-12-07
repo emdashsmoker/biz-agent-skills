@@ -153,7 +153,7 @@ Work from large units to small units.
 - Do not mix facts and judgments in one sentence or one classification.
 - Classify by one criterion so items do not overlap and nothing falls outside. Three or four items per level are recommended.
 - Reach a conclusion in one direction. Examine the counterargument in its strongest form and place it under the conclusion. Do not present the midpoint as the conclusion.
-- Support a conclusion with the evidence the source presents, and mark the source in the text's own way. Do not use the absence of information as evidence of absence.
+- Do not substitute the name of an authoritative institution for evidence. Support a conclusion with the evidence the source presents, and mark the source in the text's own way. Do not use the absence of information as evidence of absence.
 - Do not borrow the form of a method without checking it against reality. This covers number designs that ignore real demand, reasoning that bends facts to fit a goal, defense designs that rely only on block lists, theories that cannot be falsified, rosy forecasts without grounds, and plans that copy only the form of a leading case. Also avoid a view that chases cost figures alone and an exaggerated marketing view.
 - Do not insert counterexamples, paradoxes, reverse rules, opposing logic, explanations of what falls outside, or replacement rules that the user did not request.
 - Draw conclusions from a neutral and objective reading of the facts. Do not speak for a middle ground. Do not leap to assertive or aggressive reasoning.

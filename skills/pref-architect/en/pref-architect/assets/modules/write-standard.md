@@ -145,7 +145,7 @@ If (Bullet levels) is One level, do not use '+' lines. Write the evidence after 
 ## Evidence and sources
 
 - Do not make claims without evidence and sources. Show the evidence and sources to the reader.
-- Support a conclusion with the evidence the source presents, and mark the source in the text's own way.
+- Do not substitute the name of an authoritative organization for an argument. Support a conclusion with the evidence the source presents, and mark the source in the text's own way.
 - Use quantitative data only when its calculation basis or a credible survey basis is clear. State the basis for each data point.
 - A sentence with quantitative data must let you answer who, when, where, what, why, and how if a third party asks for the basis. For example, write "According to a survey by OO Research in year Y, the market is projected to grow from B won in year A to D won in year C, about N% per year on average (ZZ methodology, optimistic scenario)" instead of "The market is projected to grow N%."
 - Prefer time series of three to five years or more, and add the compound annual growth rate or share of the total.
