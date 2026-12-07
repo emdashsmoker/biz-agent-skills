@@ -61,7 +61,7 @@ Each analysis section describes the current state first and recent changes after
 ## Sentences
 
 - One sentence carries one message. If who, when, where, what, why, or how appears twice in one sentence, split it
-- Write bullets as compact statements. Drop filler words and keep a clear subject and verb where the statement needs them. Use a formal written style with no colloquial, informal, or chatty phrasing in endings, word choice, or expressions
+- Write bullets as compact statements. Drop filler words and keep a clear subject and verb where the statement needs them. Use a formal written style with no colloquial, informal, or chatty phrasing in endings, word choice, or expressions. Replace a phrasal verb that has a formal one-word equivalent with that word, such as reduce for cut down and identify for figure out
 - Keep formality through word choice and sentence endings. Do not overuse jargon beyond the reader's level or engineering and software-design phrasing (input value, output, mapping, pipeline, and so on). Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). Plain writing must not underestimate the reader's level or compromise the accuracy of the content through oversimplification
 - State specialized and technical content accurately, plainly, and clearly, without distorting its meaning
 - Keep grammar correct regardless of how technical or plain the text is

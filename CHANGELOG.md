@@ -31,13 +31,21 @@ Changelog rules
 
 ### biz-code-style
 - Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+- Added a rule that replaces a verb-form colloquialism, an action stated with a native verb in place of a predicative noun, with the predicative noun of the same meaning, and added 넓히다 (확대) and 줄이다 (축소, 절감) to the colloquial word list (#140)
+- Changed the authority substitution check to cover any sentence that presents a source as the ground for a conclusion (the conclusion states the evidence the source presents, and the source is marked in the text's own citation style) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+* 동사형 구어(서술성 명사 대신 고유어 동사로 행위를 서술한 표현)의 서술성 명사 대체 규칙 추가 (구어 어휘 목록의 넓히다와 줄이다 포함) (#140)
+* 권위 대체 논증의 판정 범위 변경 (출처를 결론의 근거로 내세운 서술의 결함 판정, 출처가 제시한 근거의 서술, 글의 방식에 따른 출처 표기) (#140)
 
 ### biz-code-style-lite
 - Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+- Added a rule that replaces a verb-form colloquialism, an action stated with a native verb in place of a predicative noun, with the predicative noun of the same meaning, and added 넓히다 (확대) and 줄이다 (축소, 절감) to the colloquial word list (#140)
+- Added a fix to the authority substitution rule (the conclusion states the evidence the source presents, and the source is marked in the text's own citation style) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+* 동사형 구어(서술성 명사 대신 고유어 동사로 행위를 서술한 표현)의 서술성 명사 대체 규칙 추가 (구어 어휘 목록의 넓히다와 줄이다 포함) (#140)
+* 권위 대체 논증 규칙의 처리 방법 추가 (출처가 제시한 근거의 서술, 글의 방식에 따른 출처 표기) (#140)
 
 ### clear-comm
 - Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
@@ -46,48 +54,93 @@ Changelog rules
 
 ### digest
 - Added a rule for provisions carried over from the source document, covering domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name, the provision number, and key terms are kept as the source document writes them and confirmed by string matching in code) (#139)
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 표기 규칙 추가 (원문에 수록된 규범 명칭, 조항 번호, 핵심어의 표기 유지, 코드 기반 문자열 대조) (#139)
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
 
 ### environment-analysis
 - Added a recording rule for facts that cite provisions of domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a fact that rests only on a provision whose original text cannot be obtained is not recorded) (#139)
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항을 인용하는 팩트의 기록 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항에만 의존하는 팩트의 미기록) (#139)
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
 
 ### environment-analysis-lite
 - Added a recording rule for facts that cite provisions of domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a fact that rests only on a provision whose original text cannot be obtained is not recorded) (#139)
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항을 인용하는 팩트의 기록 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항에만 의존하는 팩트의 미기록) (#139)
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
 
 ### logical-write
 - Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+- Added a rule that replaces a verb-form colloquialism, an action stated with a native verb in place of a predicative noun, with the predicative noun of the same meaning, and added 넓히다 (확대) and 줄이다 (축소, 절감) to the colloquial word list (#140)
+- Changed the authority substitution check to cover any sentence that presents a source as the ground for a conclusion (the conclusion states the evidence the source presents, and the source is marked in the text's own citation style) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+* 동사형 구어(서술성 명사 대신 고유어 동사로 행위를 서술한 표현)의 서술성 명사 대체 규칙 추가 (구어 어휘 목록의 넓히다와 줄이다 포함) (#140)
+* 권위 대체 논증의 판정 범위 변경 (출처를 결론의 근거로 내세운 서술의 결함 판정, 출처가 제시한 근거의 서술, 글의 방식에 따른 출처 표기) (#140)
 
 ### logical-write-lite
 - Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+- Added a rule that replaces a verb-form colloquialism, an action stated with a native verb in place of a predicative noun, with the predicative noun of the same meaning, and added 넓히다 (확대) and 줄이다 (축소, 절감) to the colloquial word list (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+* 동사형 구어(서술성 명사 대신 고유어 동사로 행위를 서술한 표현)의 서술성 명사 대체 규칙 추가 (구어 어휘 목록의 넓히다와 줄이다 포함) (#140)
+
+### network-analysis
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
+
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
+
+### no-jargon
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
+- Added numbers or codes assigned within the text (task 2-1, S1-T2) and source names given without their content to the words that need explanation (the item name and the content the reader needs are stated in place) (#140)
+
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
+* 글 안에서 부여한 번호나 코드(2-1 과제, S1-T2) 및 내용 없이 제시한 문헌명의 설명 필요 용어 분류 추가 (항목 이름 및 독자에게 필요한 내용의 서술) (#140)
 
 ### pre-delivery-check
 - Added a comparison with the current original text to the fact check for statements that cite provisions of domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the original provision, and key terms are confirmed in the original text by string matching in code or one by one beside the original text where code cannot be run) (#139)
+- Added verb-form colloquialisms (씀, 넓힘, 박음, 쑤심, 줄이다) and double-consonant colloquialisms (뽑다, 빼다, 짝) to the colloquial wording check (each is replaced with a predicative noun or a formal word of the same meaning, and tense and grammar endings such as 하였음 and 있음 are kept) (#140)
+- Added a check for reference-dependent wording, in which a source name, number, code, abbreviation, summary phrase, or location replaces the content (the content the reader needs is stated in place, and numbers, codes, and sources written with a name or content are kept) (#140)
 
 * 사실 확인에 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항을 인용한 서술의 현행 원문 대조 추가 (규범 명칭 및 조항 번호의 원문 대조, 핵심어의 코드 기반 문자열 대조, 코드 실행 도구가 없는 환경의 수동 대조) (#139)
+* 구어체 점검 대상의 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝) 예시 추가 (같은 뜻의 서술성 명사 및 격식 어휘로의 대체, 하였음과 있음 등 시제 및 문법 표현의 유지) (#140)
+* 문헌명, 번호, 코드, 약칭, 요약 문구, 위치 표현으로 내용을 대신한 참조 의존 서술의 점검 추가 (독자에게 필요한 내용의 서술, 이름이나 내용과 함께 표기한 번호, 코드, 출처의 유지) (#140)
 
 ### pref-architect
 - Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+- Added a rule that replaces a verb-form colloquialism, an action stated with a native verb in place of a predicative noun, with the predicative noun of the same meaning, and added 넓히다 (확대) and 줄이다 (축소, 절감) to the colloquial word list (#140)
+- Added a fix to the authority substitution rule (the conclusion states the evidence the source presents, and the source is marked in the text's own citation style) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+* 동사형 구어(서술성 명사 대신 고유어 동사로 행위를 서술한 표현)의 서술성 명사 대체 규칙 추가 (구어 어휘 목록의 넓히다와 줄이다 포함) (#140)
+* 권위 대체 논증 규칙의 처리 방법 추가 (출처가 제시한 근거의 서술, 글의 방식에 따른 출처 표기) (#140)
 
 ### project-plan
 - Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
 
 ### rfp-strategy
 - Added provisions of domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards to the law article citation rule (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
 
 * 법령 조문 인용 규칙의 적용 대상에 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
+
+### slop-proof
+- Added a rule that replaces a verb-form colloquialism, an action stated with a native verb in place of a predicative noun, with the predicative noun of the same meaning, and added 넓히다 (확대) and 줄이다 (축소, 절감) to the colloquial word list (#140)
+- Added a check for reference-dependent wording, in which a source name, number, code, abbreviation, summary phrase, or location replaces the content (the content the reader needs is stated in place, and numbers, codes, and sources written with a name or content are kept) (#140)
+- Changed the authority substitution check to cover any sentence that presents a source as the ground for a conclusion (the conclusion states the evidence the source presents, and the source is marked in the text's own citation style) (#140)
+
+* 동사형 구어(서술성 명사 대신 고유어 동사로 행위를 서술한 표현)의 서술성 명사 대체 규칙 추가 (구어 어휘 목록의 넓히다와 줄이다 포함) (#140)
+* 문헌명, 번호, 코드, 약칭, 요약 문구, 위치 표현으로 내용을 대신한 참조 의존 서술의 점검 추가 (독자에게 필요한 내용의 서술, 이름이나 내용과 함께 표기한 번호, 코드, 출처의 유지) (#140)
+* 권위 대체 논증의 판정 범위 변경 (출처를 결론의 근거로 내세운 서술의 결함 판정, 출처가 제시한 근거의 서술, 글의 방식에 따른 출처 표기) (#140)
 
 ### source-check
 - Added a provision citation procedure for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the original text in force is obtained from submitted materials or an official publication, the rule name and the provision number are compared with the original provision, key terms are confirmed in the original text by string matching in code, the meaning of the citing sentence is compared with the provision, and a provision whose original text cannot be obtained is not written) (#139)
@@ -96,8 +149,17 @@ Changelog rules
 
 ### strategy-builder
 - Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
 
 * 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
+
+### think-review
+- Added a rule that replaces colloquial verbs with formal words of the same meaning (the Korean edition covers verb-form colloquialisms such as 씀 and 줄이다 and double-consonant colloquialisms such as 뽑다 and 짝, and the English edition covers phrasal verbs that have a formal one-word equivalent, such as reduce in place of cut down) (#140)
+- Added numbers or codes assigned within the text (task 2-1, S1-T2) and source names given without their content to the words that need explanation (the item name and the content the reader needs are stated in place) (#140)
+
+* 동사형 구어(씀, 넓힘, 박음, 쑤심, 줄이다) 및 쌍자음 구어(뽑다, 빼다, 짝)의 격식 어휘 대체 규칙 추가 (영어판은 격식 단일 동사가 있는 구동사의 대체) (#140)
+* 글 안에서 부여한 번호나 코드(2-1 과제, S1-T2) 및 내용 없이 제시한 문헌명의 설명 필요 용어 분류 추가 (항목 이름 및 독자에게 필요한 내용의 서술) (#140)
 
 ## 2026-12-06
 

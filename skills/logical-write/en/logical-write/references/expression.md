@@ -127,7 +127,7 @@ Drawing a conclusion from itself without grounds.
 |---|---|---|
 | Conclusion without grounds | "AI adoption will revolutionize productivity" | Add specific grounds or a source |
 | Figures without sources | "The market is expected to grow 30%" | State the source or delete |
-| Authority in place of argument | Concluding from the name of a famous institution alone | Present real grounds in addition to the authority |
+| Authority in place of argument | Presenting the source as the ground for a conclusion, as in "According to Institute X, an interagency council is needed" | State the evidence the source presents, and mark the source in the text's own way |
 | Generalization without cases | "Global companies have all adopted AI recently" | Name specific cases or narrow the scope |
 
 ## Meta commentary

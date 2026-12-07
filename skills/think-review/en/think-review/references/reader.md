@@ -74,6 +74,7 @@ Test question 1 is whether the reader understands it without explanation.
 - Judge by how people learn the word: through daily life, or through studying or working in a specific field. The second kind is jargon.
 - Words that look everyday but mean something else within a field count as jargon. Examples are "significant" in statistics, "good faith" in law, and "exposure" in finance.
 - Spell out every abbreviation and acronym in full the first time, whether or not the reader knows it.
+- Treat numbers or codes assigned within the text (task 2-1, S1-T2) and source names given without their content ("following the recommendation of Report A") as words the reader cannot understand without explanation, because the reader has to look up the place of definition or the source to understand them. State the name of the item and the content the reader needs in place of the number or code. Write numbers and sources together with a name or content.
 - The more familiar a word feels to the writer, the easier it is to skip the test. Suspect familiar words first.
 
 Test question 2 is whether the term must be used. Apply it only to words that test question 1 flagged as jargon.
@@ -122,7 +123,7 @@ Step 2 is the explanation block. Keep terms that would change meaning if replace
 #### Keeping tone
 
 - Keep the tone of a formal document for adults even when the vocabulary is simple.
-- Change casual speech, informal register, exclamations, emoji, and direct address to the reader ("folks", "you guys") into the wording of a formal document.
+- Change casual speech, informal register, exclamations, emoji, and direct address to the reader ("folks", "you guys") into the wording of a formal document. Replace a phrasal verb that has a formal one-word equivalent with that word, such as reduce for cut down and identify for figure out.
 - Delete phrases that comment on difficulty, such as "simply put", "in plain terms", or "this may sound hard, but". If the content is written plainly, no commentary is needed.
 - Use metaphors only when they carry the concept's structure accurately. Pair every metaphor with an explanation of how the thing actually works.
 - Ease comes from words and logic. Splitting sentences short is no means of making text easy.
@@ -186,6 +187,7 @@ After: Blockchain is a ledger technology in which many participants each keep an
 - Did you explain the words the reference reader cannot understand without explanation?
 - Did you explain everyday-looking words with field-specific meanings?
 - Did you spell out abbreviations in full?
+- Did you state the item name and the content the reader needs in sentences that pointed to content only with a number, code, or source name?
 - Did replacing terms with plain words keep the information needed to tell things apart?
 - Does each explanation block sit right after the term's first appearance, with each definition given once in one place?
 - Did you use one term per concept?
