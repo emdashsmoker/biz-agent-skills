@@ -1,2 +1,2 @@
-7f9d7bfa979691aa0543f20557ac02a4dc8caced4b489b5a50f79d9a84a86bc2  rfp-strategy-en.skill
-fbb3d4f43cd6e8c424c325edf404e70c9067730e580206b1df6cefaeaccac1d2  rfp-strategy-ko.skill
+104087e9a0bb3dc0353625b3116854ed7802481bf0c5469818d243eed739035b  rfp-strategy-en.skill
+297891dc63faf1448b67287d63213371a029229b05dbbda3a9c7f5c9fe958293  rfp-strategy-ko.skill
