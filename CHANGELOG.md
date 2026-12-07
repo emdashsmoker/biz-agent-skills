@@ -27,6 +27,78 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-07
+
+### biz-code-style
+- Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### biz-code-style-lite
+- Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### clear-comm
+- Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### digest
+- Added a rule for provisions carried over from the source document, covering domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name, the provision number, and key terms are kept as the source document writes them and confirmed by string matching in code) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 표기 규칙 추가 (원문에 수록된 규범 명칭, 조항 번호, 핵심어의 표기 유지, 코드 기반 문자열 대조) (#139)
+
+### environment-analysis
+- Added a recording rule for facts that cite provisions of domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a fact that rests only on a provision whose original text cannot be obtained is not recorded) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항을 인용하는 팩트의 기록 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항에만 의존하는 팩트의 미기록) (#139)
+
+### environment-analysis-lite
+- Added a recording rule for facts that cite provisions of domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a fact that rests only on a provision whose original text cannot be obtained is not recorded) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항을 인용하는 팩트의 기록 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항에만 의존하는 팩트의 미기록) (#139)
+
+### logical-write
+- Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### logical-write-lite
+- Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### pre-delivery-check
+- Added a comparison with the current original text to the fact check for statements that cite provisions of domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the original provision, and key terms are confirmed in the original text by string matching in code or one by one beside the original text where code cannot be run) (#139)
+
+* 사실 확인에 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항을 인용한 서술의 현행 원문 대조 추가 (규범 명칭 및 조항 번호의 원문 대조, 핵심어의 코드 기반 문자열 대조, 코드 실행 도구가 없는 환경의 수동 대조) (#139)
+
+### pref-architect
+- Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### project-plan
+- Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### rfp-strategy
+- Added provisions of domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards to the law article citation rule (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 법령 조문 인용 규칙의 적용 대상에 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### source-check
+- Added a provision citation procedure for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the original text in force is obtained from submitted materials or an official publication, the rule name and the provision number are compared with the original provision, key terms are confirmed in the original text by string matching in code, the meaning of the citing sentence is compared with the provision, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 절차 추가 (제출 자료나 공식 게시본에서 시행 중인 원문 확보, 규범 명칭 및 조항 번호의 원문 대조, 핵심어의 코드 기반 문자열 대조, 인용 문장과 조항의 의미 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
+### strategy-builder
+- Added a provision citation rule for domestic or foreign rules that set compliance duties, such as statutes, administrative rules, guidelines, and certification standards (the rule name and the provision number are compared with the current original text, key terms are confirmed in the original text by string matching in code, and a provision whose original text cannot be obtained is not written) (#139)
+
+* 준수 의무를 정한 국내외 규범(법령, 행정규칙, 지침, 인증 기준 등)의 조항 인용 규칙 추가 (규범 명칭 및 조항 번호의 현행 원문 대조, 핵심어의 코드 기반 문자열 대조, 원문을 확보하지 못한 조항의 미기재) (#139)
+
 ## 2026-12-06
 
 ### biz-code-style
