@@ -27,6 +27,55 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-08
+
+### biz-code-style
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+
+### biz-code-style-lite
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+
+### clear-comm
+- Added defensive wording to the expressions to avoid (rebutting an objection the reader never raised, conceding only half, adding a weakness or a remedy the reader did not ask about, and so on), which is replaced with positive sentences that state the claim, the evidence, and the scope in which the claim holds (#141)
+
+* 지양할 표현에 방어 표현(상대가 제기하지 않은 반론 반박, 절반 인정, 상대가 묻지 않은 약점이나 보완 방안의 추가 등) 추가 (주장, 근거, 성립 범위를 서술하는 긍정형 문장으로 대체) (#141)
+
+### logical-write
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+
+### logical-write-lite
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+
+### pre-delivery-check
+- Added a reader acceptance check that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+
+* 독자 수용성 점검에 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 기준 추가 (#141)
+
+### pref-architect
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+
+### slop-proof
+- Added a stock phrase entry that replaces defensive and self-deprecating phrases (rebutting an imagined objection set up as a straw man, offering an unrequested remedy, exposing an unrequested weakness of the subject, and so on) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+
+* 상투 어구에 방어 및 자기비하 표현(허수아비로 제시한 가상의 반론 반박, 요청받지 않은 보완 방안, 서술 대상의 약점 노출 등)의 긍정형 표현 대체 항목 추가 (#141)
+
+### source-check
+- Changed the default behavior to filter mode, which applies the base rules and source quality filtering without asking the user anything (approval mode runs only when the user asks for an approval procedure, with quantitative data approval and approval of every citation as its approval scopes) (#141)
+- Removed the check level numbers, the level notice, and the level adjustment steps (#141)
+
+* 기본 동작 변경 (사용자 질의 없이 기본 규칙 및 출처 품질 선별을 적용하는 필터 모드의 기본값 지정, 사용자가 승인 절차를 요청한 경우의 승인 모드 작동, 승인 범위의 정량 데이터 승인 및 모든 인용 승인 구분) (#141)
+* 확인 레벨 번호, 레벨 알림, 레벨 조정 절차 삭제 (#141)
+
 ## 2026-12-07
 
 ### biz-code-style
