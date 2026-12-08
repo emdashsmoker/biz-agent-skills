@@ -130,6 +130,13 @@ An acknowledgment of a problem, opinion, or proposal takes up a fact the reader 
 - Rewrite a prohibition such as "You must not do X" as a sentence with the action and its effect, such as "If you check the format before saving, the file will save without errors."
 - For wrong content, place the written value and the correct value side by side so the difference shows.
 
+### The writer's side
+
+- In sentences that report results or abilities, rewrite defensive and self-deprecating expressions as positive sentences that state the facts and the next action. A defensive expression is an excuse that shifts the responsibility for a result onto circumstances or other people. A self-deprecating expression belittles the abilities, results, or worth of the writer or the writer's organization.
+- Write "It is not our fault, but your delivery is running late" as "Your delivery will arrive on June 12, two days late, because of a surge in parcel volume at the carrier."
+- Write "Our team lacked the skills to finish the analysis" as "We have finished 7 of the 10 analysis items. We will send the other 3 by Friday."
+- Keep confirmed facts such as delays, errors, and missed targets as they are.
+
 ## Logic
 
 ### Grounds
@@ -310,6 +317,7 @@ Thank you,
 - In a reply, can the reader decide their next step from the main point alone?
 - In a reply, did you use acknowledgment and questions only when their conditions apply?
 - Does each criticism make the problem the subject and state the fix?
+- Do sentences that report results or abilities state the facts and the next action without excuses or self-deprecation?
 - Within the same context, did you refer to the same thing by the name you first gave it and apply the same criteria to every item you compared?
 - Did you explain, where they first appear, terms the reader did not use and that are not common in the reader's work or channel?
 - Apart from the names and terms kept as they are, did you open up every run of three or more space-separated nouns?
