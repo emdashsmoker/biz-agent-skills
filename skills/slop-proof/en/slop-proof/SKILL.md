@@ -96,6 +96,7 @@ Treat these as non-preferred: delve, landscape, tapestry, realm, leverage, navig
 
 - (Blurred conclusions) "This speaks volumes", "This offers important implications", "This is meaningful". State the specific implication or delete.
 - (Assertions with no evidence) "cannot be overlooked", "undeniable", "clearly", "self-evident", "it goes without saying". Delete and state the fact.
+- (Excuses and self-deprecation) "we had no choice but to", "unavoidably", "given the circumstances", "no more than". When such wording makes excuses to head off expected criticism or lowers the capability or results of the writer or the writer's organization, replace it with the confirmed facts, the scope covered, and the plan for improvement, or delete it when no fact is available. Wording that lowers the text itself or the writing process goes under meta commentary in section 3.
 - (Stock openers and generalizations) "The era of X has arrived", "The importance of X grows by the day", "Interest in X is rising", "The need for X is emerging", "X is drawing global attention", "X has become a global trend", "X is widely used across many fields". Replace with a specific case or evidence, or delete when none exists.
 
 "What matters is" and "Notably" go under reader prompts in section 3. "Not just A but B" and "three key strategies" go under formulaic rhetoric in section 2. "The single mechanism of X" goes under abstract repackaging in section 2. "Half right" goes under conclusion avoidance in section 4.

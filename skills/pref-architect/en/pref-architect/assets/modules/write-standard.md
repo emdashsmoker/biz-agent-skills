@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.13"
+  generator-version: "1.14"
 ---
 
 # write-standard
@@ -69,6 +69,7 @@ The rules below apply regardless of output language.
 - Use positive phrasing for the same content. For example, write "conversion is possible once structured data is secured" instead of "data readiness is lacking." A positive sentence states the target state directly, so it is clear and easy to revise and combine sentence by sentence. A negative sentence describes problems case by case, so it is complex and the reader has to infer the target state.
 - Use polite wording that is not aggressive. For example, write "needs strengthening" instead of "capability is severely lacking." Point out clearly wrong content plainly. Too much softening blurs meaning, so soften only as much as needed.
 - Avoid assertive and aggressive words (absolutely, block, only, sole, unconditionally, top priority, and so on).
+- Avoid defensive wording (excuses and disclaimers written to head off expected criticism) and self-deprecating wording (wording that lowers the capability or results of the writer or the writer's organization), and state the confirmed facts, the scope covered, and the plan for improvement directly. For example, write "we reviewed public statistics" instead of "we had no choice but to review only public statistics, which is a limitation."
 - Do not use em dashes (—) or tildes (~). Write ranges with a hyphen (-).
 - Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution." It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - Use simple words and simple logic. Simplicity applies to logic and explanations. Keep the tone at the level of formal documents for adult professionals.

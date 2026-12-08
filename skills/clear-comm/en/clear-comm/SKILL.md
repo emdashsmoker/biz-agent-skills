@@ -162,6 +162,7 @@ Apart from greetings and sentences of acknowledgment, thanks, or apology, do not
 
 - (Cushions) "I was wondering if," "If it's not too much trouble," "I know you're busy, but" (in Korean, "다름이 아니라", "혹시 실례가 되지 않는다면", "바쁘신 줄 알지만")
 - (Self-lowering) expressions that lower the writer, such as "humble as I am" or "if I may be so bold" (in Korean, "부족한 제가" or "감히")
+- (Advance defenses) expressions that add an excuse or a disclaimer in advance to head off expected criticism, such as "I had no choice but to" or "Please don't take this the wrong way" (in Korean, "어쩔 수 없이" or "오해하지 않으셨으면 합니다"). State the confirmed facts and the next step
 - (Evaluative praise) words that judge the reader or the work without content, such as "Great question," "Excellent point," "That's truly amazing," "You hit the nail on the head," "That's a deep question," or "Perfect." Such words put the writer in the position of judging the reader.
 - (Exclamatory courtesy) thanks and apologies inflated with exclamation, such as "Thank you so much"
 - (Generic empathy lines) comfort lines used regardless of the situation, such as "That must be so frustrating" or "I'm here for you." Replace them with a sentence that acknowledges the specific facts the person went through

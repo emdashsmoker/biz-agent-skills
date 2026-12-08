@@ -31,6 +31,7 @@ These rules apply to code comments, commit messages, log text, text inside chart
 - For the same content, lead with positive wording ("the transition becomes possible once structured data is secured" over "data readiness is insufficient"). A positive sentence states the target state directly, so it is clear and easy to revise and combine sentence by sentence. A negative sentence describes problems case by case, so it is complex and the reader has to infer the target state.
 - Use polite, non-aggressive euphemism ("needs reinforcement" over "capability is severely lacking", "B is needed for A" over "absolutely impossible"). Criticize what is clearly wrong, and do not let euphemism blur the meaning.
 - Avoid assertive and aggressive words such as absolutely, block, only, sole, unconditionally, top priority, and final. (recommended)
+- Avoid defensive wording (excuses and disclaimers written to head off expected criticism) and self-deprecating wording (wording that lowers the capability or results of the writer or the writer's organization), and state the confirmed facts, the scope covered, and the plan for improvement directly ("we reviewed public statistics" over "we had no choice but to review only public statistics, which is a limitation", "we carried out two similar projects" over "our record is no more than two similar projects").
 - Limit expert-only details to what the reader needs to follow the text. (recommended)
 - Do not explain knowledge the target reader already has. (recommended)
 

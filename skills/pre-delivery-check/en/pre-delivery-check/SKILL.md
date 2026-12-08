@@ -353,6 +353,7 @@ The target reader must understand and accept the draft on first reading.
 - (Vocabulary) Replace jargon the target reader would struggle to understand without a definition with plain words. Choose the plain words from the written register that fits the document. Keep a term whose meaning changes when replaced, and explain it once where it first appears.
 - (Level of explanation) Delete explanations of what the target reader already knows.
 - (Tone) Replace wording that blames or belittles people or organizations, commanding wording, and threatening wording with wording that carries facts and a direction for improvement. Keep the facts and swap only the evaluative words. For example, revise "the schedule slipped because of the department's careless response" to "the schedule slipped because of the department's delayed response".
+- (Defensiveness and self-deprecation) Replace excuses and disclaimers written to head off expected criticism, and wording that lowers the capability or results of the writer or the writer's organization, with wording that carries the confirmed facts, the scope covered, and the plan for improvement. The cynical reader reads excuses and self-deprecation as weak points of the draft. For example, revise "we had no choice but to review only public statistics, which is a limitation" to "we reviewed public statistics", and revise "our record is no more than two similar projects" to "we carried out two similar projects".
 
 ## 5. Disclosure suitability
 
