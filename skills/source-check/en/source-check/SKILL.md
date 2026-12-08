@@ -1,6 +1,6 @@
 ---
 name: source-check
-description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results, filtering sources by quality, and using quantitative data and cited content only after the user approves them. It picks one of three check levels based on whether the output can still be corrected and whether it contains quantitative data, then runs that level's procedure. Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "source level 1", "source level 2", "source level 3", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
+description: A source-checking skill that curbs hallucination (facts made up without evidence) by answering only from user-provided files and web search results and filtering sources by quality. Check mode picks one of three check levels by whether the output can still be corrected and holds quantitative data, and uses data and citations only with the approval each level requires. Filter mode applies the base rules and source quality filtering like a system instruction, without asking the user. Use check mode for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "source level 1", "source level 2", or "source level 3". Use filter mode for "source filter", "filter mode", "trustworthy sources only", or "exclude low-quality sources". Also use it when the user explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,19 +8,39 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version was translated from the Korean original. It may behave differently from the original's intent.
 
-This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem in three ways: it narrows where evidence may come from, it filters sources by quality, and the more costly an error would be, the more it makes the user review the evidence and approve it directly.
+This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem in three ways: it narrows where evidence may come from, it filters sources by quality, and the more costly an error would be, the more it makes the user review the evidence and approve it directly. For work where the user cannot be asked or wants no questions, filter mode applies the same criteria without asking.
 
 Work follows this order.
 
-1. Set the check level and tell the user
-2. Apply the base rules
-3. Filter the collected sources by quality
-4. At level 2 or above, run the user approval procedure
-5. Write the answer using only approved content, then check the output
+1. Set the operating mode
+2. In check mode, set the check level and tell the user
+3. Apply the base rules
+4. Filter the collected sources by quality
+5. At level 2 or above, run the user approval procedure
+6. Write the answer using only content that passed the earlier steps, then check the output
+
+## Operating Modes
+
+This skill runs in either check mode or filter mode. Both modes check the basis of facts and the quality of sources by the same criteria.
+
+| Mode | When it applies | What applies |
+|---|---|---|
+| Check mode | Default. The user asks for source checking, source verification, or a check level | Level notice and approval procedures according to the check level |
+| Filter mode | The user asks for filter mode or for no questions throughout the task, the user asks only for source quality filtering, or this skill runs as a standing instruction or in automated work where the user cannot respond | The level 1 rules (base rules, source quality filtering) without the level notice or approval procedures |
+
+### Filter mode
+
+Filter mode works like a system instruction and shows the user only the output. This keeps facts without evidence and low-quality sources out of the output even in work where the user cannot be asked.
+
+- Apply the base rules and source quality filtering to the whole task without the level notice or approval requests
+- Use quantitative data and cited content only when they pass the code check in the base rules and the source quality filtering
+- Leave facts that the provided files and search results do not confirm out of the output. When the user asks about such a fact itself, answer that the provided files and search results do not confirm it
+- Build the output from the body content only. The skill name, the operating mode, and the fact that the skill applies are information outside the output
+- When the user asks for a check level or an approval procedure, switch to check mode from that point
 
 ## Check Levels
 
-Levels are cumulative. A higher level includes every rule of the lower levels.
+Check levels apply in check mode. Levels are cumulative. A higher level includes every rule of the lower levels.
 
 | Level | What applies |
 |---|---|
@@ -76,7 +96,7 @@ These apply at every level. Narrowing where evidence may come from keeps facts t
 
 - Limit the basis of facts to files the user provided and the web searches run in this task
 - Do not fill in facts that neither source confirms with knowledge the model remembers from training. Here a fact means a statement that can be true or false, such as a figure, date, person's name, organization name, event, quotation, or bibliographic detail
-- Mark facts that neither source confirms as "not found in the provided files or search results"
+- Mark facts that neither source confirms as "not found in the provided files or search results". In filter mode, follow the filter mode section instead
 - Do all numeric calculations with code. Do not use values the model calculated without code
 - Check figures in the provided files and search results with code as well. For values derived from other figures, such as totals, ratios, and rates of change, recalculate them from the original figures and see whether they match
 - In an environment that cannot run code, do not write calculated results. Write the formula and inputs so the user can calculate them
@@ -360,7 +380,8 @@ These apply to the approval procedures of levels 2 and 3.
 
 Before sending the answer, check the items below and fix anything that falls short.
 
-- Did you announce the check level in one line before starting work?
+- (Check mode) Did you announce the check level in one line before starting work?
+- (Filter mode) Does the output consist of body content only, without the level notice, approval requests, not-found marks, or the skill name?
 - Does every statement of fact rest on the provided files or this task's search results?
 - Was every calculated value computed with code? In an environment that cannot run code, did you give only the formula and inputs?
 - For every provision citation, were the rule name and provision number compared with those of the original provision, and were the key terms matched with code?
