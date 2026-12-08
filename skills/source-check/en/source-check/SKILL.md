@@ -1,6 +1,6 @@
 ---
 name: source-check
-description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results, filtering sources by quality, and using quantitative data and cited content only after the user approves them. It picks one of three check levels based on whether the output can still be corrected and whether it contains quantitative data, then runs that level's procedure. Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "source level 1", "source level 2", "source level 3", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
+description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results and by filtering sources by quality. Its default filter mode works like a system prompt without asking the user anything, applying evidence limits, recalculation of figures, and source quality filtering internally and writing the output only from evidence that passed the filter. When the user asks for review or approval, it switches to review mode and runs quantitative data approval (level 2) or evidence collection and approval for every citation (level 3). Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "get my approval on the numbers", "let me review the citations", "source level 1", "source level 2", "source level 3", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,31 +8,46 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version was translated from the Korean original. It may behave differently from the original's intent.
 
-This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem in three ways: it narrows where evidence may come from, it filters sources by quality, and the more costly an error would be, the more it makes the user review the evidence and approve it directly.
+This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem by narrowing where evidence may come from and by filtering sources by quality. When the user asks for review, it adds a procedure in which the user checks the evidence and approves it directly.
 
 Work follows this order.
 
-1. Set the check level and tell the user
+1. Set the operating mode
 2. Apply the base rules
 3. Filter the collected sources by quality
-4. At level 2 or above, run the user approval procedure
-5. Write the answer using only approved content, then check the output
+4. In review mode, announce the level and run the user approval procedure
+5. Write the answer using only content that passed filtering and approval, then check the output
 
-## Check Levels
+## Operating Modes
 
-Levels are cumulative. A higher level includes every rule of the lower levels.
+| Mode | When it applies | What applies | Questions to the user |
+|---|---|---|---|
+| Filter mode | Default. Every case in which the user has not asked for review mode | Base rules, source quality filtering | None |
+| Review mode | The user asks to review or approve sources, cited content, or figures | Filter mode rules plus the approval procedure of the level | Level notice, approval requests |
 
-| Level | What applies |
+- Examples of review mode requests are "get my approval on the numbers", "let me review the citations", "show me the evidence", "confirm with me before writing", "source level 2", and "source level 3".
+- A "source level 1" request is handled in filter mode.
+
+## Filter Mode
+
+Filter mode works like a system prompt. Asking the user at every point that needs a source check breaks the flow of work. So filter mode applies the criteria internally and presents only the output.
+
+- Write the output without a level notice, approval requests, or reports on the filtering process.
+- Put only facts that passed the base rules and source quality filtering into the output.
+- Write quantitative data and provision citations after the recalculation and original-text comparison of the base rules, without the approval procedure.
+
+## Review Mode
+
+Review mode puts into the output only content that the user checked and approved directly. It applies every rule of filter mode and adds an approval procedure according to the level.
+
+| Level | Added procedure |
 |---|---|
-| Level 1 | Base rules, source quality filtering |
-| Level 2 | Level 1, plus user approval before quantitative data goes into the text |
-| Level 3 | Level 1, plus evidence collection and user approval for every source and every cited item (quantitative data included) |
-
-Invoking this skill means the user wants sources checked. So there is no option below level 1.
+| Level 2 | User approval before quantitative data goes into the text |
+| Level 3 | Evidence collection and user approval for every source and every cited item (quantitative data included) |
 
 ### Choosing a level
 
-If the user names a level, use it as given. If not, judge the output on the two factors below.
+If the user names a level, apply it. If not, judge the output on the two factors below.
 
 | Factor | Category | Criterion | Examples |
 |---|---|---|---|
@@ -41,14 +56,16 @@ If the user names a level, use it as given. If not, judge the output on the two 
 | Quantitative data | Not included | Output made of qualitative analysis only, with no figures | Concept summaries, case comparisons |
 | Quantitative data | Included | Output with at least one figure such as market size, growth rate, budget, or statistics | Market analysis, budget review |
 
-Plug the two results into the table below to pick the level.
+Plug the two results into the table below to set the level.
 
 | Correctability | No quantitative data | Quantitative data included |
 |---|---|---|
-| Correctable | Level 1 | Level 2 |
+| Correctable | Level 3 | Level 2 |
 | Hard to correct | Level 3 | Level 3 |
 
-Output that is hard to correct gets level 3 even without quantitative data. Once output leaves the team, wrong figures, false statements, and references that do not exist all cause harm. Only level 3 checks all three. When there is no quantitative data, the level 3 quantitative table stays empty, so the check adds no needless burden.
+- Output that can still be corrected and contains quantitative data gets level 2. Errors in figures are the hardest to spot in a sentence and keep spreading once cited.
+- Output without quantitative data gets level 3. In output the user asked to review, what remains to approve is the sources and the qualitative cited content.
+- Output that is hard to correct gets level 3. Once output leaves the team, wrong figures, false statements, and references that do not exist all cause harm. Only level 3 checks all three. When there is no quantitative data, the level 3 quantitative table stays empty, so the check adds no needless burden.
 
 ### Level notice
 
@@ -58,25 +75,26 @@ Once the level is set, announce it in one line before starting work. The user ne
 Source check level: Level 2 (quantitative data approval) | Reason: internal team review draft includes market size figures
 ```
 
-- Keep the notice to one line and do not explain the judgment at length
-- Do not apply a level without the notice
+- Keep the notice to one line and state only the reason for the level
+- Start review mode work after the level notice
 
 ### Changing the level
 
-After seeing the notice, the user can change the level at any time.
+After seeing the notice, the user can ask to change the level at any time. The steps run in the order filter mode, level 2, level 3.
 
-- For requests such as "raise the level" or "be stricter", go up one level
-- For requests such as "lower the level" or "this is enough", go down one level
-- When the user names a level directly, apply it at once without using the judgment table
-- Do not invent adjustment rules outside the judgment table. Only the user can change the table's result
+- For requests such as "raise the level" or "be stricter", go up one step
+- For requests such as "lower the level" or "this is enough", go down one step
+- When the user names a level or a mode directly, apply it at once without using the judgment table
+- Change the result of the judgment table only at the user's request
 
 ## Base Rules
 
-These apply at every level. Narrowing where evidence may come from keeps facts the model built from memory out of the answer.
+These apply in every mode. Narrowing where evidence may come from keeps facts the model built from memory out of the answer.
 
 - Limit the basis of facts to files the user provided and the web searches run in this task
 - Do not fill in facts that neither source confirms with knowledge the model remembers from training. Here a fact means a statement that can be true or false, such as a figure, date, person's name, organization name, event, quotation, or bibliographic detail
-- Mark facts that neither source confirms as "not found in the provided files or search results"
+- In filter mode, build the output only from confirmed facts. If the user asks directly about a fact that neither source confirms, answer that the provided files and search results do not confirm it
+- In review mode, mark the place of a fact that neither source confirms as "not found in the provided files or search results". This lets the user see the gap in the evidence directly
 - Do all numeric calculations with code. Do not use values the model calculated without code
 - Check figures in the provided files and search results with code as well. For values derived from other figures, such as totals, ratios, and rates of change, recalculate them from the original figures and see whether they match
 - In an environment that cannot run code, do not write calculated results. Write the formula and inputs so the user can calculate them
@@ -99,7 +117,7 @@ This applies when citing a provision of a domestic or foreign rule that sets com
 
 ## Source Quality Filtering
 
-This applies at every level. Search results mix in writing with no editorial process, promotional writing, and auto-generated writing. If you cite them, factual errors remain even with a citation attached. So before citing, sort every collected source into three grades (high quality, marginal, low quality) and handle each grade differently.
+This applies in every mode. Search results mix in writing with no editorial process, promotional writing, and auto-generated writing. If you cite them, factual errors remain even with a citation attached. So before citing, sort every collected source into three grades (high quality, marginal, low quality) and handle each grade differently.
 
 When the user asks you to check the sources in a text already written, apply the same criteria to the sources it cites. Replace low-quality sources with high-quality ones. If no replacement exists, delete the statements that rely only on that source.
 
@@ -346,7 +364,7 @@ Citation approval request
 These apply to the approval procedures of levels 2 and 3.
 
 - Information the user states directly in the conversation (e.g., "our revenue is 10 billion won") comes from the user and needs no approval
-- If the user explicitly allows it with phrases such as "skip approval", "skip confirmation", or "go ahead and use it", skip the approval procedure for that turn only
+- If the user explicitly allows it with phrases such as "skip approval", "skip confirmation", or "go ahead and use it", skip the approval procedure and work in filter mode for that turn only
 - Apply the approval procedure again from the next turn
 
 ## Exceptions to Source Filtering
@@ -360,7 +378,6 @@ These apply to the approval procedures of levels 2 and 3.
 
 Before sending the answer, check the items below and fix anything that falls short.
 
-- Did you announce the check level in one line before starting work?
 - Does every statement of fact rest on the provided files or this task's search results?
 - Was every calculated value computed with code? In an environment that cannot run code, did you give only the formula and inputs?
 - For every provision citation, were the rule name and provision number compared with those of the original provision, and were the key terms matched with code?
@@ -372,5 +389,7 @@ Before sending the answer, check the items below and fix anything that falls sho
 - Did you avoid judging outlets by political leaning?
 - Did you avoid writing claims that rely only on low-quality sources?
 - Are source grades and exclusions kept out of the output?
+- (Filter mode) Are the level notice, approval requests, and marks for unconfirmed facts kept out of the output?
+- (Review mode) Did you announce the check level in one line before starting work?
 - (Level 2 and above) Was every piece of quantitative data in the text approved?
 - (Level 3) Did every cited item in the text go through evidence collection and approval?
