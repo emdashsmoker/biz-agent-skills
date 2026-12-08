@@ -1,6 +1,6 @@
 ---
 name: source-check
-description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results, filtering sources by quality, and using quantitative data and cited content only after the user approves them. It picks one of three check levels based on whether the output can still be corrected and whether it contains quantitative data, then runs that level's procedure. Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "source level 1", "source level 2", "source level 3", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
+description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results, filtering sources by quality, and using quantitative data and cited content only after the user approves them. It picks one of three check levels based on whether the output can still be corrected and whether it contains quantitative data, then runs that level's procedure. A filter mode applies the same rules without asking the user. Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "source level 1", "source level 2", "source level 3", "source filter mode", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -12,15 +12,34 @@ This skill limits the factual basis of an answer to files the user provided and 
 
 Work follows this order.
 
-1. Set the check level and tell the user
-2. Apply the base rules
-3. Filter the collected sources by quality
-4. At level 2 or above, run the user approval procedure
-5. Write the answer using only approved content, then check the output
+1. Set the operating mode
+2. In check mode, set the check level and tell the user
+3. Apply the base rules
+4. Filter the collected sources by quality
+5. In check mode at level 2 or above, run the user approval procedure
+6. Write the answer using only content that passed approval or comparison with the original text, then check the output
+
+## Operating Modes
+
+The operating mode decides whether the skill interacts with the user. Both modes apply the base rules and source quality filtering in the same way.
+
+| Mode | When it runs | Interaction with the user |
+|---|---|---|
+| Check mode | Default. Every case that does not meet the filter mode conditions | Level notice, and approval requests at level 2 or above |
+| Filter mode | The user asks for filter mode, for work without questions, or for use as a standing guideline. The user cannot answer, as in an automated task | None |
+
+### Filter mode
+
+Filter mode works like a system instruction. It performs every check inside the writing of the answer so that source checking does not interrupt the user's work.
+
+- (Rules applied) Apply the level 1 rules, which are the base rules and source quality filtering. Skip level selection, the level notice, and approval requests
+- (Comparison with the original text) Comparison with the original text replaces the check that the approval procedure performs. Compare quantitative data, cited content, and source details (publisher, publication year, title, URL) with the original text in the provided files or in this task's search results. Use only items that match the original text. Handle items that the original text does not confirm as unconfirmed facts under the base rules
+- (Output) The response consists of the output alone. The skill name, the mode, the level, the filtering process, and the comparison process are information outside the output, so leave them out of the response
+- (Duration and switching) Filter mode stays on until the user asks for check mode. Switch to check mode when the user names a level or asks for the approval procedure
 
 ## Check Levels
 
-Levels are cumulative. A higher level includes every rule of the lower levels.
+Check levels apply in check mode. Levels are cumulative. A higher level includes every rule of the lower levels.
 
 | Level | What applies |
 |---|---|
@@ -348,6 +367,7 @@ These apply to the approval procedures of levels 2 and 3.
 - Information the user states directly in the conversation (e.g., "our revenue is 10 billion won") comes from the user and needs no approval
 - If the user explicitly allows it with phrases such as "skip approval", "skip confirmation", or "go ahead and use it", skip the approval procedure for that turn only
 - Apply the approval procedure again from the next turn
+- If the user asks to skip the approval procedure in later turns as well, switch to filter mode
 
 ## Exceptions to Source Filtering
 
@@ -360,7 +380,7 @@ These apply to the approval procedures of levels 2 and 3.
 
 Before sending the answer, check the items below and fix anything that falls short.
 
-- Did you announce the check level in one line before starting work?
+- (Check mode) Did you announce the check level in one line before starting work?
 - Does every statement of fact rest on the provided files or this task's search results?
 - Was every calculated value computed with code? In an environment that cannot run code, did you give only the formula and inputs?
 - For every provision citation, were the rule name and provision number compared with those of the original provision, and were the key terms matched with code?
@@ -374,3 +394,5 @@ Before sending the answer, check the items below and fix anything that falls sho
 - Are source grades and exclusions kept out of the output?
 - (Level 2 and above) Was every piece of quantitative data in the text approved?
 - (Level 3) Did every cited item in the text go through evidence collection and approval?
+- (Filter mode) Do the quantitative data, cited content, and source details in the text match the original text?
+- (Filter mode) Does the response consist of the output alone, with the skill name, the mode, the level, the filtering process, and the comparison process left out?
