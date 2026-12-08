@@ -1,6 +1,6 @@
 ---
 name: source-check
-description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results, filtering sources by quality, and using quantitative data and cited content only after the user approves them. It picks one of three check levels based on whether the output can still be corrected and whether it contains quantitative data, then runs that level's procedure. Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "source level 1", "source level 2", "source level 3", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
+description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results, and filtering sources by quality. Filter mode, the default, applies the evidence limit and source quality filtering to the output without asking the user anything. When the user asks for an approval procedure, the skill switches to approval mode and uses quantitative data or every cited item only after the user approves them. Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "get my approval on the numbers before writing", "get my approval on everything you cite", "source approval mode", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,71 +8,53 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version was translated from the Korean original. It may behave differently from the original's intent.
 
-This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem in three ways: it narrows where evidence may come from, it filters sources by quality, and the more costly an error would be, the more it makes the user review the evidence and approve it directly.
+This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem by narrowing where evidence may come from and filtering sources by quality. When the user asks for an approval procedure, it uses only the content the user has reviewed against the evidence and approved.
 
 Work follows this order.
 
-1. Set the check level and tell the user
+1. Set the mode
 2. Apply the base rules
 3. Filter the collected sources by quality
-4. At level 2 or above, run the user approval procedure
-5. Write the answer using only approved content, then check the output
+4. In approval mode, run the user approval procedure
+5. Write the answer using only content that passed filtering and approval, then check the output
 
-## Check Levels
+## Modes
 
-Levels are cumulative. A higher level includes every rule of the lower levels.
-
-| Level | What applies |
-|---|---|
-| Level 1 | Base rules, source quality filtering |
-| Level 2 | Level 1, plus user approval before quantitative data goes into the text |
-| Level 3 | Level 1, plus evidence collection and user approval for every source and every cited item (quantitative data included) |
-
-Invoking this skill means the user wants sources checked. So there is no option below level 1.
-
-### Choosing a level
-
-If the user names a level, use it as given. If not, judge the output on the two factors below.
-
-| Factor | Category | Criterion | Examples |
-|---|---|---|---|
-| Correctability | Correctable | Output seen only by the author or an internal team, and can be discarded | Personal research notes, idea drafts, drafts for internal team review, routine status briefings |
-| Correctability | Hard to correct | Output already delivered or due to be delivered outside, with little chance to correct it | Reports sent to clients, bid proposals, audit evidence, published papers, official notices, court submissions, final reports |
-| Quantitative data | Not included | Output made of qualitative analysis only, with no figures | Concept summaries, case comparisons |
-| Quantitative data | Included | Output with at least one figure such as market size, growth rate, budget, or statistics | Market analysis, budget review |
-
-Plug the two results into the table below to pick the level.
-
-| Correctability | No quantitative data | Quantitative data included |
+| Mode | When it runs | What applies |
 |---|---|---|
-| Correctable | Level 1 | Level 2 |
-| Hard to correct | Level 3 | Level 3 |
+| Filter mode | Default. Every case in which the user has not asked for an approval procedure | Base rules, source quality filtering |
+| Approval mode | The user asks for an approval procedure | Everything in filter mode, plus quantitative data approval or approval of every citation |
 
-Output that is hard to correct gets level 3 even without quantitative data. Once output leaves the team, wrong figures, false statements, and references that do not exist all cause harm. Only level 3 checks all three. When there is no quantitative data, the level 3 quantitative table stays empty, so the check adds no needless burden.
+Switch modes only at the user's request. Approval mode stays on until the user asks to return to filter mode.
 
-### Level notice
+### Filter mode
 
-Once the level is set, announce it in one line before starting work. The user needs to know the current level to ask for a change.
+Filter mode works like a system instruction. It applies the base rules and source quality filtering directly to the output without asking the user anything.
 
-```
-Source check level: Level 2 (quantitative data approval) | Reason: internal team review draft includes market size figures
-```
+- The response consists of the output only. The mode name and the skill name are information outside the output, so leave them out of the response
+- Handle content whose evidence is not confirmed under the base rules and the handling by grade, without user approval
 
-- Keep the notice to one line and do not explain the judgment at length
-- Do not apply a level without the notice
+### Approval mode
 
-### Changing the level
+Approval mode puts into the text only the content the user has reviewed against the evidence and approved. Apply one of the two approval scopes below.
 
-After seeing the notice, the user can change the level at any time.
+| Approval scope | What is approved | Example user requests |
+|---|---|---|
+| Quantitative data approval | Quantitative data to be used in the text | "get my approval on the numbers before writing", "confirm the quantitative data with me first" |
+| Approval of every citation | Every source and every item to be cited in the text (quantitative data included) | "get my approval on everything you cite", "show me the evidence for each source first" |
 
-- For requests such as "raise the level" or "be stricter", go up one level
-- For requests such as "lower the level" or "this is enough", go down one level
-- When the user names a level directly, apply it at once without using the judgment table
-- Do not invent adjustment rules outside the judgment table. Only the user can change the table's result
+When the user names an approval scope, apply that scope. If not, set the scope by whether the output can still be corrected.
+
+| Correctability | Criterion | Examples | Approval scope |
+|---|---|---|---|
+| Correctable | Output seen only by the author or an internal team, and can be discarded | Personal research notes, idea drafts, drafts for internal team review, routine status briefings | Quantitative data approval |
+| Hard to correct | Output already delivered or due to be delivered outside, with little chance to correct it | Reports sent to clients, bid proposals, audit evidence, published papers, official notices, court submissions, final reports | Approval of every citation |
+
+Once output leaves the team, wrong figures, false statements, and references that do not exist all cause harm. Only approval of every citation checks all three.
 
 ## Base Rules
 
-These apply at every level. Narrowing where evidence may come from keeps facts the model built from memory out of the answer.
+These apply in every mode. Narrowing where evidence may come from keeps facts the model built from memory out of the answer.
 
 - Limit the basis of facts to files the user provided and the web searches run in this task
 - Do not fill in facts that neither source confirms with knowledge the model remembers from training. Here a fact means a statement that can be true or false, such as a figure, date, person's name, organization name, event, quotation, or bibliographic detail
@@ -99,7 +81,7 @@ This applies when citing a provision of a domestic or foreign rule that sets com
 
 ## Source Quality Filtering
 
-This applies at every level. Search results mix in writing with no editorial process, promotional writing, and auto-generated writing. If you cite them, factual errors remain even with a citation attached. So before citing, sort every collected source into three grades (high quality, marginal, low quality) and handle each grade differently.
+This applies in every mode. Search results mix in writing with no editorial process, promotional writing, and auto-generated writing. If you cite them, factual errors remain even with a citation attached. So before citing, sort every collected source into three grades (high quality, marginal, low quality) and handle each grade differently.
 
 When the user asks you to check the sources in a text already written, apply the same criteria to the sources it cites. Replace low-quality sources with high-quality ones. If no replacement exists, delete the statements that rely only on that source.
 
@@ -230,9 +212,9 @@ after
 
 The market outlook relies only on a personal blog and an anonymous post, and no high-quality replacement exists, so the claim itself is deleted.
 
-## Level 2: Quantitative Data Approval
+## Quantitative Data Approval
 
-This applies at level 2. Level 3 handles the same approval through the quantitative data table in its own approval request. Errors in figures are hard to spot in a sentence and keep spreading once cited. So show the user a list of figures and get approval before putting them in the text.
+This applies to the quantitative data approval scope of approval mode. The scope that approves every citation handles the same approval through the quantitative data table in its own approval request. Errors in figures are hard to spot in a sentence and keep spreading once cited. So show the user a list of figures and get approval before putting them in the text.
 
 ### What needs approval
 
@@ -266,9 +248,9 @@ I plan to use the quantitative data below in the answer. Please review and appro
 - Do not slip unapproved figures in through wording such as "about", "roughly", or "estimated"
 - Do not describe figures as established fact while approval is pending
 
-## Level 3: Evidence for Every Citation
+## Approval of Every Citation
 
-This applies at level 3. Language models sometimes invent references that do not exist, and sometimes give the wrong year or volume for real ones. Level 3 collects evidence for every source and item to be cited, shows it to the user, and uses only items the user has reviewed and approved.
+This applies to the scope of approval mode that approves every citation. Language models sometimes invent references that do not exist, and sometimes give the wrong year or volume for real ones. This procedure collects evidence for every source and item to be cited, shows it to the user, and uses only items the user has reviewed and approved.
 
 ### What needs approval
 
@@ -343,7 +325,7 @@ Citation approval request
 
 ## Exceptions to the Approval Procedure
 
-These apply to the approval procedures of levels 2 and 3.
+These apply to both approval scopes of approval mode.
 
 - Information the user states directly in the conversation (e.g., "our revenue is 10 billion won") comes from the user and needs no approval
 - If the user explicitly allows it with phrases such as "skip approval", "skip confirmation", or "go ahead and use it", skip the approval procedure for that turn only
@@ -360,7 +342,7 @@ These apply to the approval procedures of levels 2 and 3.
 
 Before sending the answer, check the items below and fix anything that falls short.
 
-- Did you announce the check level in one line before starting work?
+- (Filter mode) Does the response consist of the output only, with the mode name and the skill name left out?
 - Does every statement of fact rest on the provided files or this task's search results?
 - Was every calculated value computed with code? In an environment that cannot run code, did you give only the formula and inputs?
 - For every provision citation, were the rule name and provision number compared with those of the original provision, and were the key terms matched with code?
@@ -372,5 +354,5 @@ Before sending the answer, check the items below and fix anything that falls sho
 - Did you avoid judging outlets by political leaning?
 - Did you avoid writing claims that rely only on low-quality sources?
 - Are source grades and exclusions kept out of the output?
-- (Level 2 and above) Was every piece of quantitative data in the text approved?
-- (Level 3) Did every cited item in the text go through evidence collection and approval?
+- (Approval mode) Was every piece of quantitative data in the text approved?
+- (Approval of every citation) Did every cited item in the text go through evidence collection and approval?
