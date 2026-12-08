@@ -190,7 +190,7 @@ Every time the skill triggers, the body takes up context alongside the conversat
 - Give output formats as templates (models follow a concrete form more accurately than a prose description)
 - Keep work-specific facts the model tends to get wrong in the body as cautions
 - Add instructions that call another skill or agent only when the user wants them, and state a fallback for when the target is missing (installed skills and agents differ by environment, and a missing target stops the procedure)
-- For multi-step work, give each step check items and move to the next step only after the check passes
+- For multi-step work, set pass criteria for each step on evidence apart from the model's own report and proceed to the next step only after the criteria pass (use files, code run results, and so on as the default evidence, and user confirmation and similar checks where code cannot run. Capability limits or the policies of the AI provider and the harness can lead the model to skip part of an instruction or to report work it did not do as complete)
 
 Use the template below as the default body and omit sections the work does not need.
 
