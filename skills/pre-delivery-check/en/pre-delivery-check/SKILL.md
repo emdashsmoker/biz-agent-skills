@@ -353,6 +353,7 @@ The target reader must understand and accept the draft on first reading.
 - (Vocabulary) Replace jargon the target reader would struggle to understand without a definition with plain words. Choose the plain words from the written register that fits the document. Keep a term whose meaning changes when replaced, and explain it once where it first appears.
 - (Level of explanation) Delete explanations of what the target reader already knows.
 - (Tone) Replace wording that blames or belittles people or organizations, commanding wording, and threatening wording with wording that carries facts and a direction for improvement. Keep the facts and swap only the evaluative words. For example, revise "the schedule slipped because of the department's careless response" to "the schedule slipped because of the department's delayed response".
+- (Defensive tone) Replace defensive or self-deprecating wording with positive wording that states the conclusion and the target state directly. Defensive wording answers objections and limits the reader never raised and so weakens the conclusion. Self-deprecating wording puts the author's own weaknesses first and so lowers the reader's trust. Examples are remedies nobody asked for, weaknesses of one's own nobody asked about, granting a claim only in part ("half right"), and refuting a claim nobody made (setting up a straw man). For example, revise "claim A is half right" to "A holds under condition B".
 
 ## 5. Disclosure suitability
 
