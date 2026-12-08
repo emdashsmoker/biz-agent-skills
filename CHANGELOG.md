@@ -30,57 +30,65 @@ Changelog rules
 ## 2026-12-08
 
 ### biz-code-style
-- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, lowering commitment with passive wording, reluctantly following outside conditions such as requirements and constraints, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141, #143)
 - Added a rule that prompts, instructions, code, and other outputs that hand work to LLMs and agents include a completion check (on evidence apart from the model's own report, with user confirmation and similar checks where code cannot run) (#142)
+- Added a rule that prompts and instructions handed to LLMs and agents are written so that the model can follow them without omission (one action per instruction, completion criteria that can be checked, each instruction placed in the step where it applies, and so on) (#143)
 
-* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안, 실행 의지를 낮추는 소극적 서술, 외부 조건에 마지못해 따르는 서술 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141, #143)
 * 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙 추가 (모델의 보고와 별개인 증거로 확인, 코드 실행이 불가한 환경은 사용자 확인 등으로 대체) (#142)
+* 누락 없는 이행을 위한 LLM 및 에이전트용 지시문 작성 규칙 추가 (지시 하나에 행동 하나 배정, 확인 가능한 완료 기준 제시, 지시가 적용되는 단계 안에 지시 배치 등) (#143)
 
 ### biz-code-style-lite
-- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, lowering commitment with passive wording, reluctantly following outside conditions such as requirements and constraints, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141, #143)
 - Added a rule that prompts, instructions, code, and other outputs that hand work to LLMs and agents include a completion check (on evidence apart from the model's own report, with user confirmation and similar checks where code cannot run) (#142)
+- Added a rule that prompts and instructions handed to LLMs and agents are written so that the model can follow them without omission (one action per instruction, completion criteria that can be checked, each instruction placed in the step where it applies, and so on) (#143)
 
-* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안, 실행 의지를 낮추는 소극적 서술, 외부 조건에 마지못해 따르는 서술 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141, #143)
 * 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙 추가 (모델의 보고와 별개인 증거로 확인, 코드 실행이 불가한 환경은 사용자 확인 등으로 대체) (#142)
+* 누락 없는 이행을 위한 LLM 및 에이전트용 지시문 작성 규칙 추가 (지시 하나에 행동 하나 배정, 확인 가능한 완료 기준 제시, 지시가 적용되는 단계 안에 지시 배치 등) (#143)
 
 ### clear-comm
-- Added defensive wording to the expressions to avoid (rebutting an objection the reader never raised, conceding only half, adding a weakness or a remedy the reader did not ask about, and so on), which is replaced with positive sentences that state the claim, the evidence, and the scope in which the claim holds (#141)
+- Added defensive wording to the expressions to avoid (rebutting an objection the reader never raised, conceding only half, adding a weakness or a remedy the reader did not ask about, lowering commitment with passive wording, reluctantly following outside conditions such as requirements and constraints, and so on), which is replaced with positive sentences that state the claim, the evidence, and the scope in which the claim holds (#141, #143)
 
-* 지양할 표현에 방어 표현(상대가 제기하지 않은 반론 반박, 절반 인정, 상대가 묻지 않은 약점이나 보완 방안의 추가 등) 추가 (주장, 근거, 성립 범위를 서술하는 긍정형 문장으로 대체) (#141)
+* 지양할 표현에 방어 표현(상대가 제기하지 않은 반론 반박, 절반 인정, 상대가 묻지 않은 약점이나 보완 방안의 추가, 실행 의지를 낮추는 소극적 문장, 외부 조건에 마지못해 따르는 문장 등) 추가 (주장, 근거, 성립 범위를 서술하는 긍정형 문장으로 대체) (#141, #143)
 
 ### logical-write
-- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, lowering commitment with passive wording, reluctantly following outside conditions such as requirements and constraints, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141, #143)
 
-* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안, 실행 의지를 낮추는 소극적 서술, 외부 조건에 마지못해 따르는 서술 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141, #143)
 
 ### logical-write-lite
-- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, lowering commitment with passive wording, reluctantly following outside conditions such as requirements and constraints, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141, #143)
 
-* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안, 실행 의지를 낮추는 소극적 서술, 외부 조건에 마지못해 따르는 서술 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141, #143)
 
 ### pre-delivery-check
-- Added a reader acceptance check that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+- Added a reader acceptance check that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, lowering commitment with passive wording, reluctantly following outside conditions such as requirements and constraints, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141, #143)
 
-* 독자 수용성 점검에 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 기준 추가 (#141)
+* 독자 수용성 점검에 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안, 실행 의지를 낮추는 소극적 서술, 외부 조건에 마지못해 따르는 서술 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 기준 추가 (#141, #143)
 
 ### pref-architect
-- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+- Added a rule that replaces defensive expressions (rebutting an imagined objection set up as a straw man, conceding only half of a claim, offering an unrequested remedy, lowering commitment with passive wording, reluctantly following outside conditions such as requirements and constraints, and so on) and self-deprecating expressions (exposing an unrequested weakness, lowering the claim through modesty) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141, #143)
 - Added a rule to the code-standard module that prompts, instructions, code, and other outputs that hand work to LLMs and agents include a completion check (on evidence apart from the model's own report, with user confirmation and similar checks where code cannot run) (#142)
-- Changed the metadata version of the skill from 1.13 to 1.14, with the generator-version of the write-standard and code-standard modules set to 1.14 (#142)
+- Changed the metadata version of the skill from 1.13 to 1.15, with the generator-version of the write-standard and code-standard modules set to 1.15 (#142, #143)
+- Added a rule to the code-standard module that prompts and instructions handed to LLMs and agents are written so that the model can follow them without omission (one action per instruction, completion criteria that can be checked, each instruction placed in the step where it applies, and so on) (#143)
 
-* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141)
+* 방어적 표현(허수아비로 제시한 가상의 반론 반박, 주장의 절반 인정, 요청받지 않은 보완 방안, 실행 의지를 낮추는 소극적 서술, 외부 조건에 마지못해 따르는 서술 등) 및 자기비하적 표현(요청받지 않은 약점 노출, 겸양에 따른 주장의 가치 저하)의 긍정형 표현 대체 규칙 추가 (#141, #143)
 * code-standard 모듈에 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙 추가 (모델의 보고와 별개인 증거로 확인, 코드 실행이 불가한 환경은 사용자 확인 등으로 대체) (#142)
-* 스킬의 metadata version을 1.13에서 1.14로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.14로 일치) (#142)
+* 스킬의 metadata version을 1.13에서 1.15로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.15로 일치) (#142, #143)
+* code-standard 모듈에 누락 없는 이행을 위한 LLM 및 에이전트용 지시문 작성 규칙 추가 (지시 하나에 행동 하나 배정, 확인 가능한 완료 기준 제시, 지시가 적용되는 단계 안에 지시 배치 등) (#143)
 
 ### skill-forge
 - Changed the multi-step check item in body writing so that each step passes on evidence apart from the model's own report (files, code run results, and so on by default, with user confirmation and similar checks where code cannot run) (#142)
+- Added to the multi-step check item in body writing a guideline that keeps instructions easy to follow without omission (one action per instruction, each instruction placed in the step where it applies, and so on) (#143)
 
 * 본문 작성의 여러 단계 작업 점검 항목을 모델의 보고와 별개인 증거 기준으로 변경 (기본 증거로 파일과 코드 실행 결과 등 사용, 코드 실행이 불가한 환경은 사용자 확인 등으로 대체) (#142)
+* 본문 작성의 여러 단계 작업 점검 항목에 누락 없는 이행을 위한 지시문 작성 기준 추가 (지시 하나에 행동 하나 배정, 지시가 적용되는 단계 안에 지시 배치 등) (#143)
 
 ### slop-proof
-- Added a stock phrase entry that replaces defensive and self-deprecating phrases (rebutting an imagined objection set up as a straw man, offering an unrequested remedy, exposing an unrequested weakness of the subject, and so on) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141)
+- Added a stock phrase entry that replaces defensive and self-deprecating phrases (rebutting an imagined objection set up as a straw man, offering an unrequested remedy, lowering commitment with passive wording, reluctantly following outside conditions such as requirements and constraints, exposing an unrequested weakness of the subject, and so on) with positive phrasing that states the claim, the evidence, and the scope in which the claim holds (#141, #143)
 
-* 상투 어구에 방어 및 자기비하 표현(허수아비로 제시한 가상의 반론 반박, 요청받지 않은 보완 방안, 서술 대상의 약점 노출 등)의 긍정형 표현 대체 항목 추가 (#141)
+* 상투 어구에 방어 및 자기비하 표현(허수아비로 제시한 가상의 반론 반박, 요청받지 않은 보완 방안, 실행 의지를 낮추는 소극적 서술, 외부 조건에 마지못해 따르는 서술, 서술 대상의 약점 노출 등)의 긍정형 표현 대체 항목 추가 (#141, #143)
 
 ### source-check
 - Changed the default behavior to filter mode, which applies the base rules and source quality filtering without asking the user anything (approval mode runs only when the user asks for an approval procedure, with quantitative data approval and approval of every citation as its approval scopes) (#141)
