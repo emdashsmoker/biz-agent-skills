@@ -40,15 +40,15 @@ Approval mode puts into the text only the content the user has reviewed against 
 
 | Approval scope | What is approved | Example user requests |
 |---|---|---|
-| Quantitative data approval | Quantitative data to be used in the text | "get my approval on the numbers before writing", "confirm the quantitative data with me first" |
-| Approval of every citation | Every source and every item to be cited in the text (quantitative data included) | "get my approval on everything you cite", "show me the evidence for each source first" |
+| Quantitative data approval | Quantitative data to be used in the text | "get my approval on the numbers before writing", "confirm the quantitative data with me first", and so on |
+| Approval of every citation | Every source and every item to be cited in the text (quantitative data included) | "get my approval on everything you cite", "show me the evidence for each source first", and so on |
 
 When the user names an approval scope, apply that scope. If not, set the scope by whether the output can still be corrected.
 
 | Correctability | Criterion | Examples | Approval scope |
 |---|---|---|---|
-| Correctable | Output seen only by the author or an internal team, and can be discarded | Personal research notes, idea drafts, drafts for internal team review, routine status briefings | Quantitative data approval |
-| Hard to correct | Output already delivered or due to be delivered outside, with little chance to correct it | Reports sent to clients, bid proposals, audit evidence, published papers, official notices, court submissions, final reports | Approval of every citation |
+| Correctable | Output seen only by the author or an internal team, and can be discarded | Personal research notes, idea drafts, drafts for internal team review, routine status briefings, and so on | Quantitative data approval |
+| Hard to correct | Output already delivered or due to be delivered outside, with little chance to correct it | Reports sent to clients, bid proposals, audit evidence, published papers, official notices, court submissions, final reports, and so on | Approval of every citation |
 
 Once output leaves the team, wrong figures, false statements, and references that do not exist all cause harm. Only approval of every citation checks all three.
 

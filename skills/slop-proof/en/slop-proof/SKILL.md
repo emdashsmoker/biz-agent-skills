@@ -96,10 +96,10 @@ Treat these as non-preferred: delve, landscape, tapestry, realm, leverage, navig
 
 - (Blurred conclusions) "This speaks volumes", "This offers important implications", "This is meaningful". State the specific implication or delete.
 - (Assertions with no evidence) "cannot be overlooked", "undeniable", "clearly", "self-evident", "it goes without saying". Delete and state the fact.
-- (Defensive and self-deprecating phrases) Rebutting an imagined objection set up as a straw man, such as "some may point out X, but", offering a remedy that no one requested, such as "this weakness will be addressed later", and exposing a weakness of the subject that no one asked about, such as "X has its limits, but". Replace with positive phrasing that states the claim, the evidence, and the scope in which the claim holds.
+- (Defensive and self-deprecating phrases) Rebutting an imagined objection set up as a straw man, such as "some may point out X, but", offering a remedy that no one requested, such as "this weakness will be addressed later", and exposing a weakness of the subject that no one asked about, such as "X has its limits, but", among others. Replace with positive phrasing that states the claim, the evidence, and the scope in which the claim holds.
 - (Stock openers and generalizations) "The era of X has arrived", "The importance of X grows by the day", "Interest in X is rising", "The need for X is emerging", "X is drawing global attention", "X has become a global trend", "X is widely used across many fields". Replace with a specific case or evidence, or delete when none exists.
 
-"What matters is" and "Notably" go under reader prompts in section 3. "Not just A but B" and "three key strategies" go under formulaic rhetoric in section 2. "The single mechanism of X" goes under abstract repackaging in section 2. "Imperfect as it is" and "a limitation of this analysis is", which lower the text or the writer, go under meta statements in section 3. "Half right" goes under conclusion avoidance in section 4.
+"What matters is" and "Notably" go under reader prompts in section 3. "Not just A but B" and "three key strategies" go under formulaic rhetoric in section 2. "The single mechanism of X" goes under abstract repackaging in section 2. Phrases such as "Imperfect as it is" and "a limitation of this analysis is", which lower the text or the writer, go under meta statements in section 3. "Half right" goes under conclusion avoidance in section 4.
 
 ## 2. Sentences
 
