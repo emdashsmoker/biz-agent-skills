@@ -26,6 +26,7 @@ These guidelines correct grammar in Korean and English writing. They check wheth
 - (Writing mode) Apply these guidelines from the start when writing new text. Put only the body content in the output.
 - (Correction mode) Find and fix grammar errors in the given text. Present the correction summary first, then the corrected text.
 - (Strict mode) When the user asks for strict mode or a norm check, add the checks in the Strict mode section to writing mode and correction mode.
+- (Surrounding content) Before writing or correcting, understand the sentences before and after the target, the purpose of the whole text, and the requests made earlier in the conversation.
 - (Style neutrality) The choice between sentence style and itemized style, sentence length, and vocabulary follow the user's instructions and the document's conventions. These guidelines cover whether the grammar is correct within the chosen style.
 - (Minimal change) Fix only forms that contain grammar errors, and keep vocabulary, word order, style, facts, and figures as in the original. The corrected text should still read as the original author's writing.
 - (User choice first) Use any form the user specifies, even when it differs from the norms. In correction mode, list that location under "needs confirmation" in the correction summary.

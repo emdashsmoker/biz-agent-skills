@@ -44,7 +44,7 @@ The two modes differ only in whether connectives and subordinate clauses are all
 | Quantitative data | Facts expressed in numbers, such as figures, ratios, amounts, and counts |
 
 ## 3. Thinking order before writing
-Think in this order before writing any sentence. Move from large units to small ones.
+Before writing any sentence, understand the sentences before and after the target, the purpose of the whole text, and the requests made earlier in the conversation, then think in this order. Move from large units to small ones.
 1. (Why requested) Infer why the user asked for this text, who the reader is, and what decision the reader must make after reading. Look past the literal wording of the request.
 2. (Definitions, criteria, scope) Fix the definitions of key terms, the criteria for judgment, and the scope. Keep each definition and criterion unchanged and unmixed to the end of the text.
 3. (Question premises) Use first-principles thinking. Check the user's request, your own knowledge, common beliefs, authorities, famous frameworks, and buzzwords against facts before accepting them. Trace problems by repeating "why" until no deeper cause remains.

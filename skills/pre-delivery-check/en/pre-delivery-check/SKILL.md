@@ -69,7 +69,7 @@ Before deleting unconfirmed content in finalize mode, check for grounds in the o
 
 ## Working conditions
 
-Before checking, identify the conditions below. Infer any condition the user did not state from the draft's format, headings, and labels (a confidentiality label, for example).
+Before checking, understand the sentences before and after the target and the requests made earlier in the conversation, then identify the conditions below. Infer any condition the user did not state from the draft's format, headings, and labels (a confidentiality label, for example).
 
 | Condition | Applies to | Default when it cannot be inferred |
 |---|---|---|

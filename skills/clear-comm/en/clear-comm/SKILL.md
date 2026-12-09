@@ -10,6 +10,8 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 Write text that speaks directly to a reader in polite prose. Put the main point the reader needs near the top. Give each sentence one idea the reader needs.
 
+Before writing or revising, understand the sentences before and after the target, the earlier messages exchanged with the reader, and the user's earlier requests.
+
 ## Terms
 
 - (Reader) The person who will read the text and reply, act, or learn something new. There can be more than one.

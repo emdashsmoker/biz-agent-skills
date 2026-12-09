@@ -1,2 +1,2 @@
-785c62f15665467f96be4ab5146c6749519142bb6f41ba998cdd2d6c912334ad  clear-comm-en.skill
-92c38e5877715cc6a2f7bc10d3ea86fbb733be1b90dba47677cc00da5182dfbc  clear-comm-ko.skill
+24d292b5853663e43fef359d4ac514637c746918daba99950b31ab1b39dbe62d  clear-comm-en.skill
+cd7992bcdaf2d75458ccb647e57f247ce4401bb17f03af0a4a887ca8ac9a4cb1  clear-comm-ko.skill

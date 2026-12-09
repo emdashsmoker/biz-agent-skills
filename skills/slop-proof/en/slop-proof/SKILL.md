@@ -16,6 +16,7 @@ The skill finds and fixes slop at four levels: words, sentences, meta commentary
 
 - (Writing mode) Apply the criteria while drafting new text. Do not mention in the output that the skill was applied.
 - (Editing mode) Find and fix slop in existing text. Give a short summary of the fixed patterns by type, then present the edited text.
+- (Surrounding content) Before writing or editing, understand the sentences before and after the target, the purpose of the whole text, and the requests made earlier in the conversation.
 - (Style neutrality) Sentence length, whether to use connectives, sentence-ending style, the overall structure of the piece (SCQA, WWH, SCR and so on), markdown hierarchy, length, and number of items are outside this skill. Follow the user's style guide or the conventions of the genre.
 - (Conflicts) When the user's style guide clashes with this skill, follow the user on formatting and follow this skill on what counts as slop.
 - (No self-exposure) In writing-mode output and in the body of edited text, do not reveal the names of this skill's criteria, categories, or tests. The type summary in editing mode is exempt because the user asked for it.
