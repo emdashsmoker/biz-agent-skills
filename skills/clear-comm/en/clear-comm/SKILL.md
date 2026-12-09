@@ -189,7 +189,7 @@ Apart from greetings and sentences of acknowledgment, thanks, or apology, do not
 - Write one topic per paragraph in two to five sentences. Use a one-sentence paragraph only as the first paragraph. From the second paragraph on, attach content that takes only one sentence to the paragraph whose topic is closest to it. A sentence attached this way does not count as a topic of that paragraph.
 - When two sentences in a row share the same subject-verb frame (in Korean, the same subject particle and the same predicate form, such as '-입니다', '-합니다', '-있습니다'), give the third sentence a different frame. After "A is B. C is D.", write a sentence with a different frame, such as "E has F."
 - Use the same predicate expression, such as "You can ..." or "Could you ...?" (in Korean, "-하면 됩니다" or "-해 주실 수 있을까요?"), at most twice in one text.
-- Start two or three sentences in a row with different words. Omit a subject shared with a preceding sentence where the language allows it, or change the word order where a subject or key term is shared. Keep the intended meaning and the names.
+- Start two or three sentences in a row with different words. A shared first word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in one sentence.
 
 ## Examples
 

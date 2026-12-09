@@ -187,7 +187,7 @@ These rules apply equally to short-sentence mode and flow mode.
 (Before) The government expanded the R&D budget and reformed the evaluation system to improve the research environment and raise performance
 (After)
 - Government to expand the R&D budget in stages to improve the research environment
-- Performance evaluation system to be reformed to raise research performance
+- Government to reform the performance evaluation system to raise research performance
 ```
 
 ### Endings and notation
@@ -207,7 +207,7 @@ These rules apply equally to short-sentence mode and flow mode.
 - Add thousands separators and units to numbers. Example: 1,000,000 or 1 million. Use only symbols that can be typed on a standard keyboard.
 
 ### Rhythm
-- Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length, sub-bullet count, subject, predicate, or ending, and when three or more adjacent sentences share one structure, change one. Within any two or three adjacent sentences, start each with a different word and end each with a different word. Omit a subject shared with a preceding sentence where the language allows it, and change the word order or the predicate where a key term or predicate is shared. Keep the intended meaning and the terms.
+- Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length, sub-bullet count, subject, predicate, or ending, and when three or more adjacent sentences share one structure, change one. Within any two or three adjacent sentences, start each with a different word and end each with a different word. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
 
 ## 8. Short-sentence mode
 This is the default mode. Connectives easily become a path for putting one 5W1H element into a sentence twice, so split the sentence at those points.

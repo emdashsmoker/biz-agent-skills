@@ -25,7 +25,7 @@ Wrong (two whats, two results)
 
 Correct
 - Company to expand the job training budget in stages to improve the learning environment
-- Training evaluation system to be reorganized to raise training results
+- Company to reorganize the training evaluation system to raise training results
 ```
 
 ```markdown
@@ -34,7 +34,7 @@ Wrong (two hows)
 
 Correct
 - Institute to raise the share of self-directed projects in stages to increase research focus
-- Repeatedly submitted administrative forms to be merged to reduce researchers' administrative load
+- Institute to merge repeatedly submitted administrative forms to reduce researchers' administrative load
 ```
 
 ## Common notation
@@ -295,5 +295,5 @@ Gloss: the "before" text says complaint handling is delayed at "the place" of in
 - Keep each sentence from growing too short or too long. Even a simple sentence must carry enough 5W1H information.
 - Keep the number of child items under one item neither too small nor too large.
 - Avoid repeating the same word, subject, predicate, or ending within two or three adjacent sentences.
-- Within any two or three adjacent sentences, start each with a different word and end each with a different word. Omit a subject shared with a preceding sentence where the language allows it, and change the word order or the predicate where a key term or predicate is shared. Keep the intended meaning and the terms.
+- Within any two or three adjacent sentences, start each with a different word and end each with a different word. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
 - Read the text aloud and fix places where the rhythm stumbles.
