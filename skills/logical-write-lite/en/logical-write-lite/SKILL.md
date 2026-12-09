@@ -207,7 +207,7 @@ These rules apply equally to short-sentence mode and flow mode.
 - Add thousands separators and units to numbers. Example: 1,000,000 or 1 million. Use only symbols that can be typed on a standard keyboard.
 
 ### Rhythm
-- Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length, sub-bullet count, subject, predicate, or ending, and when three or more adjacent sentences share one structure, change one. Within any two or three adjacent sentences, start each with a different word and end each with a different word. Resolve a repeated subject, key term, or predicate by omitting the subject where the language allows it, changing the word order, replacing the predicate, or a similar revision. Keep the original meaning and terms in the revised sentence.
+- Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length, sub-bullet count, subject, predicate, or ending, and when three or more adjacent sentences share one structure, change one. From the drafting stage, compose any two or three adjacent sentences so that each starts with a different word and ends with a different word. Omit a subject shared with a preceding sentence where the language allows it, and change the word order or the predicate where a key term or predicate is shared. Keep the intended meaning and the terms.
 
 ## 8. Short-sentence mode
 This is the default mode. Connectives easily become a path for putting one 5W1H element into a sentence twice, so split the sentence at those points.

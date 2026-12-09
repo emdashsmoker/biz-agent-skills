@@ -199,7 +199,7 @@ When colons, semicolons, and ellipses together exceed one per 150 words on avera
 | Repeated heading labels | Generic headings such as "Overview", "Background", "Status", "Conclusion" repeated mechanically | Rename with keywords from the content |
 | Repeated subheading labels | Empty labels such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)" | Rename with keywords that carry content |
 | Fixed syntax | Three or more neighboring sentences with the same subject-predicate pattern | Vary the structure to create rhythm |
-| Repeated first or last word | Two or three neighboring sentences that start with the same word or end with the same word | Resolve a repeated subject, key term, or predicate by omitting the subject where the language allows it, changing the word order, replacing the predicate, or a similar revision. Keep the original meaning and terms in the revised sentence |
+| Repeated first or last word | Two or three neighboring sentences that start with the same word or end with the same word | Omit a subject shared with a preceding sentence where the language allows it, and change the word order or the predicate where a key term or predicate is shared. Keep the intended meaning and the terms |
 | Parallel-list habit | Lists with no relation between items | Add relations such as cause, elaboration, or contrast |
 | Bold subheading overuse | A bold label on every bullet | Add labels only where needed |
 
