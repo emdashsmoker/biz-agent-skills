@@ -5,7 +5,7 @@ These rules apply to code comments, commit messages, log text, text inside chart
 ## Sentence basics
 
 - Put one message in one sentence. Write simple sentences in which the subject and predicate hold one relationship.
-- Write so the rhythm sounds natural when read aloud. Keep sentences from being too short or too long, and keep words, subjects, predicates, and endings from repeating unnaturally. From the drafting stage, compose any two or three adjacent sentences so that each starts with a different word and ends with a different word. Omit a subject shared with a preceding sentence where the language allows it, and change the word order or the predicate where a key term or predicate is shared. Keep the intended meaning and the terms.
+- Write so the rhythm sounds natural when read aloud. Keep sentences from being too short or too long, and keep words, subjects, predicates, and endings from repeating unnaturally. Within any two or three adjacent sentences, start each with a different word and end each with a different word. Omit a subject shared with a preceding sentence where the language allows it, and change the word order or the predicate where a key term or predicate is shared. Keep the intended meaning and the terms.
 - Do not write compound or complex sentences, ungrammatical sentences, or sentences with dropped particles.
 - Each of who, when, where, what, why, and how appears once per sentence. If one appears twice, split the sentence.
 - Include Why, What, and How in a sentence. (recommended)
