@@ -32,16 +32,20 @@ Changelog rules
 ### biz-code-style
 - Changed the completion check rule for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
 - Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
+- Changed the completion check rule for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a rule that allows for variance in how models follow instructions (high-compliance instructions and the verification steps the work needs) (#147)
 
 * 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
 * 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
+* 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 지시 이행 편차를 고려한 작성 규칙으로 변경 (이행률이 높은 지시문 및 필요한 검증 단계 작성) (#147)
 
 ### biz-code-style-lite
 - Changed the completion check rule for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
 - Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
+- Changed the completion check rule for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a rule that allows for variance in how models follow instructions (high-compliance instructions and the verification steps the work needs) (#147)
 
 * 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
 * 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
+* 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 지시 이행 편차를 고려한 작성 규칙으로 변경 (이행률이 높은 지시문 및 필요한 검증 단계 작성) (#147)
 
 ### clear-comm
 - Added a rule that sentences in a row start with different words (overlapping content merged into one sentence, a common element stated once in one sentence) (#145)
@@ -79,6 +83,8 @@ Changelog rules
 - Added a rule to the write-standard module that writing and revising text start after a review of the surrounding context (the conversation so far and the whole target text reviewed, the context around the place being worked on understood) (#146)
 - Added a rule to the code-standard module that writing and changing code start after a review of the surrounding code (the conversation so far and all related code reviewed, the code around the place being worked on understood) (#146)
 - Changed the metadata version of the skill from 1.17 to 1.18, with the generator-version of the write-standard and code-standard modules set to 1.18 (#146)
+- Changed the completion check rule in the code-standard module for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a rule that allows for variance in how models follow instructions (high-compliance instructions and the verification steps the work needs) (#147)
+- Changed the metadata version of the skill from 1.18 to 1.19, with the generator-version of the code-standard module set to 1.19 (#147)
 
 * code-standard 모듈의 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
 * 스킬의 metadata version을 1.15에서 1.16으로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.16으로 일치) (#144)
@@ -87,11 +93,15 @@ Changelog rules
 * write-standard 모듈에 글의 작성 및 수정 전의 앞뒤 문맥 파악 규칙 추가 (대화 경과 및 대상 글 전체의 확인, 작업 위치의 앞뒤 문맥 파악) (#146)
 * code-standard 모듈에 코드의 작성 및 수정 전의 앞뒤 코드 파악 규칙 추가 (대화 경과 및 관련 코드 전체의 확인, 작업 위치의 앞뒤 코드 파악) (#146)
 * 스킬의 metadata version을 1.17에서 1.18로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.18로 일치) (#146)
+* code-standard 모듈의 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 지시 이행 편차를 고려한 작성 규칙으로 변경 (이행률이 높은 지시문 및 필요한 검증 단계 작성) (#147)
+* 스킬의 metadata version을 1.18에서 1.19로 변경 (code-standard 모듈의 generator-version은 1.19로 일치) (#147)
 
 ### skill-forge
 - Changed the multi-step check item in body writing to a criterion that holds in any execution environment (pass criteria that a third party can check from each step's results alone) (#144)
+- Changed the multi-step check item in body writing to a rule that allows for variance in how models follow instructions (high-compliance instructions and the verification steps the work needs) (#147)
 
 * 본문 작성의 여러 단계 작업 점검 항목을 실행 환경과 무관한 기준으로 변경 (제3자가 단계 결과만으로 확인할 수 있는 통과 기준 제시) (#144)
+* 본문 작성의 여러 단계 작업 점검 항목을 지시 이행 편차를 고려한 작성 규칙으로 변경 (이행률이 높은 지시문 및 필요한 검증 단계 작성) (#147)
 
 ### slop-proof
 - Added the repeated first or last word pattern to structural monotony (adjacent sentences that start with the same word or end with the same word, corrected by merging overlapping content into one sentence and stating a common element once) (#145)
