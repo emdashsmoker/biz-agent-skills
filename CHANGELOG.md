@@ -57,16 +57,22 @@ Changelog rules
 ### logical-write
 - Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
 - Added a rule that writing, revising, and diagnosing start after a review of the surrounding context (the conversation so far and the whole target text reviewed, the context around the place being worked on understood) (#146)
+- Changed the English sentence-mode names to simple-sentence mode and linking mode, shared with logical-write-lite (with "simple sentences" as the English request phrase for 단문으로) (#148)
 
 * 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
 * 작성, 교정, 진단 전의 앞뒤 문맥 파악 규칙 추가 (대화 경과 및 대상 글 전체의 확인, 작업 위치의 앞뒤 문맥 파악) (#146)
+* 영어판의 문장 모드 명칭을 logical-write-lite와 같은 simple-sentence mode 및 linking mode로 변경 ("단문으로" 요청의 영어 표현은 "simple sentences") (#148)
 
 ### logical-write-lite
 - Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
 - Added a rule that writing, revising, and diagnosing start after a review of the surrounding context (the conversation so far and the whole target text reviewed, the context around the place being worked on understood) (#146)
+- Changed the sentence-mode names to 단문 모드 and 연결 모드, shared with logical-write (simple-sentence mode and linking mode in the English edition, with "simple sentences" as the English request phrase for 단문으로) (#148)
+- Changed the name of the write, revise, and diagnose split to 작업 모드, shared with logical-write (Task modes in the English edition) (#148)
 
 * 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
 * 작성, 교정, 진단 전의 앞뒤 문맥 파악 규칙 추가 (대화 경과 및 대상 글 전체의 확인, 작업 위치의 앞뒤 문맥 파악) (#146)
+* 문장 모드 명칭을 logical-write와 같은 단문 모드 및 연결 모드로 변경 (영어판은 simple-sentence mode 및 linking mode, "단문으로" 요청의 영어 표현은 "simple sentences") (#148)
+* 작성, 교정, 진단 구분의 명칭을 logical-write와 같은 작업 모드로 변경 (영어판은 Task modes) (#148)
 
 ### pre-delivery-check
 - Added a rhythm item to the reader acceptance check that revises adjacent sentences to start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence, the original meaning and terms kept) (#145)
