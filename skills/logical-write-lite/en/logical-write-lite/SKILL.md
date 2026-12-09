@@ -484,7 +484,7 @@ The organizations and programs in the examples are fictional.
 
 ## Status of Foundation B's sales channel support
 - Foundation B's sales channel support concentrated on offline trade fairs, with a low share of online sales support
-- Experience in supporting product planning and promotional material production for trade fair participants
+- Experience accumulated in supporting product planning and promotional material production for trade fair participants
 
 ## Implications for sales channel support
 - Program effect likely to shrink as purchases move online while support stays offline

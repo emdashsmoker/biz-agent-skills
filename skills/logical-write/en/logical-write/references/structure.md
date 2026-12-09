@@ -298,7 +298,7 @@ After (cause, competition, and response split into separate items)
     + That supplier's capacity falls short of our order volume
 - Competitive position worsening during the delay
     + Competitor absorbed early demand by launching a similar product first
-    + Our marketing budget about half the competitor's
+    + Its marketing budget about twice ours
 - Sourcing diversification as the first response priority
     + Stable parts supply is the precondition for a shorter launch schedule and a larger marketing budget to take effect
     + Launch schedule and marketing increase to be reviewed in turn after securing multiple suppliers
