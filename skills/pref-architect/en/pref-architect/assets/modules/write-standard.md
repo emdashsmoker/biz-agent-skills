@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.16"
+  generator-version: "1.17"
 ---
 
 # write-standard
@@ -59,7 +59,7 @@ The rules below apply regardless of output language.
 - Put one message in one sentence. Write sentences with a single subject-predicate relation.
 - Within one sentence, who, when, where, what, why, and how each appear once at most. If an element appears twice, split the sentence in two.
 - Where possible, include why, what, and how in each sentence.
-- Write so the rhythm sounds natural when read aloud. Keep sentences from being too short or too long, and avoid repeating the same word, subject, predicate, or ending back to back.
+- Write so the rhythm sounds natural when read aloud. Keep sentences from being too short or too long, and avoid repeating the same word, subject, predicate, or ending back to back. Within any two or three adjacent sentences, start each with a different word and end each with a different word. Resolve a repeated subject, key term, or predicate by omitting the subject where the language allows it, changing the word order, replacing the predicate, or a similar revision. Keep the original meaning and terms in the revised sentence.
 - Do not build a sentence from a string of nouns alone. Show the relations between words with particles and modifiers. For example, write "whether research infrastructure is in place" instead of "research technology resource capability status."
 - Do not use modifiers, evaluative words, abstract nouns, or connectors whose removal leaves the meaning intact.
 - Do not use tautology or adjectives without grounds. An adjective without grounds can answer "So what does it mean?" and "Why can you say that?" only after the content is made more specific.
@@ -190,6 +190,7 @@ Text that explains AI technology itself may need some avoided words such as "맥
 - Can a reader tell what follows from the header names alone?
 - Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Does each sentence carry one message, with who, when, where, what, why, and how appearing once at most?
+- Do two or three adjacent sentences start with different words and end with different words?
 - If (Bullet levels) is Two levels, does each bullet hold one sentence, and are the sentences of the body inside the format?
 - Does every quantitative data point have a basis and source?
 - Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?

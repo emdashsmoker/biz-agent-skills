@@ -25,7 +25,7 @@ Wrong (two whats, two results)
 
 Correct
 - Company to expand the job training budget in stages to improve the learning environment
-- Company to reorganize the training evaluation system to raise training results
+- Training evaluation system to be reorganized to raise training results
 ```
 
 ```markdown
@@ -34,7 +34,7 @@ Wrong (two hows)
 
 Correct
 - Institute to raise the share of self-directed projects in stages to increase research focus
-- Institute to merge repeatedly submitted administrative forms to reduce researchers' administrative load
+- Repeatedly submitted administrative forms to be merged to reduce researchers' administrative load
 ```
 
 ## Common notation
@@ -294,5 +294,6 @@ Gloss: the "before" text says complaint handling is delayed at "the place" of in
 
 - Keep each sentence from growing too short or too long. Even a simple sentence must carry enough 5W1H information.
 - Keep the number of child items under one item neither too small nor too large.
-- Avoid repeating the same word, subject, predicate, or ending in adjacent sentences.
+- Avoid repeating the same word, subject, predicate, or ending within two or three adjacent sentences.
+- Within any two or three adjacent sentences, start each with a different word and end each with a different word. Resolve a repeated subject, key term, or predicate by omitting the subject where the language allows it, changing the word order, replacing the predicate, or a similar revision. Keep the original meaning and terms in the revised sentence.
 - Read the text aloud and fix places where the rhythm stumbles.

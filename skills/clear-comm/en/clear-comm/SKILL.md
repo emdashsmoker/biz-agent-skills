@@ -189,6 +189,7 @@ Apart from greetings and sentences of acknowledgment, thanks, or apology, do not
 - Write one topic per paragraph in two to five sentences. Use a one-sentence paragraph only as the first paragraph. From the second paragraph on, attach content that takes only one sentence to the paragraph whose topic is closest to it. A sentence attached this way does not count as a topic of that paragraph.
 - When two sentences in a row share the same subject-verb frame (in Korean, the same subject particle and the same predicate form, such as '-입니다', '-합니다', '-있습니다'), give the third sentence a different frame. After "A is B. C is D.", write a sentence with a different frame, such as "E has F."
 - Use the same predicate expression, such as "You can ..." or "Could you ...?" (in Korean, "-하면 됩니다" or "-해 주실 수 있을까요?"), at most twice in one text.
+- Start two or three sentences in a row with different words. Resolve a repeated subject or key term by omitting the subject where the language allows it or by changing the word order. Keep the original meaning and names in the revised sentence.
 
 ## Examples
 
@@ -316,7 +317,7 @@ Thank you,
 - Apart from the names and terms kept as they are, did you open up every run of three or more space-separated nouns?
 - Would deleting each punctuation mark change the meaning or the places where the reader pauses, and are two items in a sentence joined with "and" or "or" in place of a comma?
 - Is every expression from the list of expressions to avoid gone?
-- Is there no run of three or more sentences with the same subject-verb frame, and does no predicate expression appear three or more times in one text?
+- Do two or three sentences in a row start with different words, is there no run of three or more sentences with the same subject-verb frame, and does no predicate expression appear three or more times in one text?
 - If it is an email, does it have an opening greeting, a closing line, and a signature, and does an opener email have a subject line?
 
 ## Exceptions

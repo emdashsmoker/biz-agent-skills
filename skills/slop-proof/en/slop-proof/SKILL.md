@@ -199,6 +199,7 @@ When colons, semicolons, and ellipses together exceed one per 150 words on avera
 | Repeated heading labels | Generic headings such as "Overview", "Background", "Status", "Conclusion" repeated mechanically | Rename with keywords from the content |
 | Repeated subheading labels | Empty labels such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)" | Rename with keywords that carry content |
 | Fixed syntax | Three or more neighboring sentences with the same subject-predicate pattern | Vary the structure to create rhythm |
+| Repeated first or last word | Two or three neighboring sentences that start with the same word or end with the same word | Resolve a repeated subject, key term, or predicate by omitting the subject where the language allows it, changing the word order, replacing the predicate, or a similar revision. Keep the original meaning and terms in the revised sentence |
 | Parallel-list habit | Lists with no relation between items | Add relations such as cause, elaboration, or contrast |
 | Bold subheading overuse | A bold label on every bullet | Add labels only where needed |
 
@@ -443,6 +444,7 @@ Check the items below before delivering. Fix anything that fails, then deliver.
 - No em dashes, dramatic ellipses, emphasis bold, label colons, sentence-joining semicolons, slashes, joining hyphens, or operator symbols that join concepts
 - For Korean text, no middle dot appears outside official names, and no established Korean spelling of a proper noun was switched to English
 - No three or more neighboring sentences with the same structure, and no headings or subheadings repeated as empty labels
+- Two or three neighboring sentences start with different words and end with different words
 - The text reads with natural rhythm out loud
 - The first sentence carries content (a greeting, a restated request, or a process announcement needs fixing)
 - The last sentence carries content (a greeting, an invitation for more questions, or a disclaimer needs fixing)
