@@ -216,7 +216,7 @@ Work from large units to small units.
 - Does every claim have evidence, and does each conclusion stay within the scope of its evidence?
 - Does the conclusion point in one direction?
 - Does each 5W1H element appear only once per sentence?
-- Are runs of two or three adjacent sentences that start with the same keyword or subject, or end with the same phrase, absent?
+- Does each adjacent sentence start with what belongs to it alone and end with a predicate that names its own action or state?
 - In strict mode, are conjunctions and clause-linking endings absent?
 - In flow mode, do conjunctions appear only where they show a real relation, with no stacked linking endings in one sentence?
 - Do noun-form endings read naturally, with no honorific, colloquial, or informal wording?

@@ -188,7 +188,7 @@ Apart from greetings and sentences of acknowledgment, thanks, or apology, do not
 - When three sentences in a row have similar length, add a condition or a reason to one of them to change its length. Within one paragraph, treat three consecutive sentences as similar in length when the longest and the shortest differ by one space-separated word or less (in Korean, one 어절).
 - Write one topic per paragraph in two to five sentences. Use a one-sentence paragraph only as the first paragraph. From the second paragraph on, attach content that takes only one sentence to the paragraph whose topic is closest to it. A sentence attached this way does not count as a topic of that paragraph.
 - When two sentences in a row share the same subject-verb frame (in Korean, the same subject particle and the same predicate form, such as '-입니다', '-합니다', '-있습니다'), give the third sentence a different frame. After "A is B. C is D.", write a sentence with a different frame, such as "E has F."
-- When two or three adjacent sentences start with the same keyword or subject, open the next sentence with another element, such as a reason, a condition, or a time. In Korean, the subject can also be dropped. Keep the terms and the level of politeness.
+- State the subject that two or three adjacent sentences share once, in the first sentence. Start each following sentence with what belongs to it alone, such as a reason, a condition, or a time. In Korean, the following sentences can drop the shared subject. Keep the terms and the level of politeness consistent.
 - Use the same predicate expression, such as "You can ..." or "Could you ...?" (in Korean, "-하면 됩니다" or "-해 주실 수 있을까요?"), at most twice in one text.
 
 ## Examples
@@ -318,7 +318,7 @@ Thank you,
 - Would deleting each punctuation mark change the meaning or the places where the reader pauses, and are two items in a sentence joined with "and" or "or" in place of a comma?
 - Is every expression from the list of expressions to avoid gone?
 - Is there no run of three or more sentences with the same subject-verb frame, and does no predicate expression appear three or more times in one text?
-- Is there no run of two or three adjacent sentences that start with the same keyword or subject?
+- Does each adjacent sentence start with what belongs to it alone?
 - If it is an email, does it have an opening greeting, a closing line, and a signature, and does an opener email have a subject line?
 
 ## Exceptions

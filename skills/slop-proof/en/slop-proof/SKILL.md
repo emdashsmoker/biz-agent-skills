@@ -199,7 +199,7 @@ When colons, semicolons, and ellipses together exceed one per 150 words on avera
 | Repeated heading labels | Generic headings such as "Overview", "Background", "Status", "Conclusion" repeated mechanically | Rename with keywords from the content |
 | Repeated subheading labels | Empty labels such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)" | Rename with keywords that carry content |
 | Fixed syntax | Three or more neighboring sentences with the same subject-predicate pattern | Vary the structure to create rhythm |
-| Repeated openings and endings | Two or three neighboring sentences that start with the same keyword or subject, or end with the same phrase (for example "is needed", "is planned") | Move the shared phrase to the parent item or heading, or change the word order and sentence construction. Keep the terms, the style, the grammatical form of items at the same level, and the meaning |
+| Repeated openings and endings | Two or three neighboring sentences that start with the same keyword or subject, or end with the same phrase (for example "is needed", "is planned") | State the shared subject, keyword, or predicate once in the parent item or heading. Start each sentence with what belongs to it alone and end it with a predicate that names its own action or state |
 | Parallel-list habit | Lists with no relation between items | Add relations such as cause, elaboration, or contrast |
 | Bold subheading overuse | A bold label on every bullet | Add labels only where needed |
 
@@ -444,7 +444,7 @@ Check the items below before delivering. Fix anything that fails, then deliver.
 - No em dashes, dramatic ellipses, emphasis bold, label colons, sentence-joining semicolons, slashes, joining hyphens, or operator symbols that join concepts
 - For Korean text, no middle dot appears outside official names, and no established Korean spelling of a proper noun was switched to English
 - No three or more neighboring sentences with the same structure, and no headings or subheadings repeated as empty labels
-- No run of two or three neighboring sentences that start with the same keyword or subject, or end with the same phrase
+- Each neighboring sentence starts with what belongs to it alone and ends with a predicate that names its own action or state
 - The text reads with natural rhythm out loud
 - The first sentence carries content (a greeting, a restated request, or a process announcement needs fixing)
 - The last sentence carries content (a greeting, an invitation for more questions, or a disclaimer needs fixing)

@@ -207,7 +207,7 @@ These rules apply equally to short-sentence mode and flow mode.
 - Add thousands separators and units to numbers. Example: 1,000,000 or 1 million. Use only symbols that can be typed on a standard keyboard.
 
 ### Rhythm
-- Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length or sub-bullet count, and when three or more adjacent sentences share one structure, change one. When two or three adjacent sentences start with the same keyword or subject, or end with the same phrase (for example -필요 (needed), -추진 (pursued)), move the shared phrase to the parent bullet or header, or change the word order and sentence construction. Keep the terms, the style, the grammatical form of items at the same level, and the meaning of each sentence.
+- Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length or sub-bullet count, and when three or more adjacent sentences share one structure, change one. State a subject, keyword, or predicate that two or three adjacent sentences share once, in the parent bullet or header. Start each sentence with what belongs to it alone, such as its object, condition, or time, and end it with a predicate that names its own action or state. Keep the terms, the style, and the grammatical form of items at the same level consistent.
 
 ## 8. Short-sentence mode
 This is the default mode. Connectives easily become a path for putting one 5W1H element into a sentence twice, so split the sentence at those points.
@@ -443,7 +443,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 - Does every number support a specific part of the message, fit the content of the whole text, and remain necessary for delivering the message?
 - Were jargon, design phrasing, avoided words, translationese, empty-slot nouns, Chapter 14 patterns, and banned symbols handled?
 - Is the text free of meta commentary, unrequested reverse statements, and framework names, with body content in the first and last sentences?
-- Is it plain and clear enough for a third party to accept its reasoning, and does it sound natural read aloud? Are runs of two or three adjacent sentences that start with the same keyword or subject, or end with the same phrase, absent?
+- Is it plain and clear enough for a third party to accept its reasoning, and does it sound natural read aloud? Does each adjacent sentence start with what belongs to it alone and end with a predicate that names its own action or state?
 - Can each sentence answer "So what does this mean?" and "Why can we say that?" right away? If the content must be made more specific or broken down before it can answer, the sentence is vague, so rewrite it until it answers both questions right away.
 
 ## 18. Examples
