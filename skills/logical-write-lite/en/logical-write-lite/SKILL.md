@@ -1,6 +1,6 @@
 ---
 name: logical-write-lite
-description: "Skill for Korean-style bullet-point report writing (gaejosik), translated from the Korean edition. It applies Markdown hierarchy (#, ##, -, +, quote blocks), conclusion-first order, single-criterion classification, one message per unit and per sentence, each 5W1H element used once, nominal endings, evidence and source notation, directional conclusions, jargon handling, and removal of meta commentary and AI cliches. Short-sentence mode with no connectives is the default. Flow mode, which allows connectives and subordinate clauses, applies when the user asks for flowing prose. Use it to write, revise, or diagnose reports, plans, proposals, policy or business analyses, research summaries, and environment-to-strategy documents. Always use this skill when the user asks for '/logical-write-lite', 'bullet-point report style', 'nominal endings', 'conclusion first', 'build the storyline', 'make it flow', 'style edit', 'structure review', or 'logic review'. Do not use it for fiction, essays, or conversational writing."
+description: "Skill for Korean-style bullet-point report writing (gaejosik), translated from the Korean edition. It applies Markdown hierarchy (#, ##, -, +, quote blocks), conclusion-first order, single-criterion classification, one message per unit and per sentence, each 5W1H element used once, nominal endings, evidence and source notation, directional conclusions, jargon handling, and removal of meta commentary and AI cliches. Simple-sentence mode with no connectives is the default. Linking mode, which allows connectives and subordinate clauses, applies when the user asks for flowing prose. Use it to write, revise, or diagnose reports, plans, proposals, policy or business analyses, research summaries, and environment-to-strategy documents. Always use this skill when the user asks for '/logical-write-lite', 'bullet-point report style', 'nominal endings', 'conclusion first', 'build the storyline', 'make it flow', 'style edit', 'structure review', or 'logic review'. Do not use it for fiction, essays, or conversational writing."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -19,10 +19,10 @@ This skill writes and revises gaejosik text in Markdown hierarchy. Gaejosik is t
 | Revise | A request to fix existing text | The revised text first, then a summary of about three lines listing the types of fixes and where they occur. No completion reports such as "I have revised it" |
 | Diagnose | A request to review structure or logic | Pass or fail for each item of the Chapter 17 checklist, the location of each problem, and the fix direction (revised text only on request) |
 
-### Short-sentence mode and flow mode
+### Sentence modes
 The two modes differ only in whether connectives and subordinate clauses are allowed. All other rules are the same.
-- Short-sentence mode is the default. Split sentences and do not join clauses with connectives (Chapter 8).
-- When the user asks for flow, with phrases such as "make it flow", "narrative style", "connect the sentences", "give it a storyline", or "tell it like a story", write in flow mode (Chapter 9). When the user asks for "short sentences", "break it up", or "strict bullet style", return to short-sentence mode.
+- Simple-sentence mode is the default. Split sentences and do not join clauses with connectives (Chapter 8).
+- When the user asks for flow, with phrases such as "make it flow", "narrative style", "connect the sentences", "give it a storyline", or "tell it like a story", write in linking mode (Chapter 9). When the user asks for "simple sentences", "break it up", or "strict bullet style", return to simple-sentence mode.
 - Keep the chosen mode for the rest of the conversation until the user asks to change it. Do not ask the user which mode to use.
 
 ### Priority and non-disclosure
@@ -175,7 +175,7 @@ This chapter applies to classifying, grouping, and building tables of contents. 
 - Do not change a real-world classification because it is easier to chart or fits a framework better. Understand the real structure first, then decide how to present it, and do not mix facts and judgments in one classification.
 
 ## 7. Common sentence rules
-These rules apply equally to short-sentence mode and flow mode.
+These rules apply equally to simple-sentence mode and linking mode.
 
 ### One message per sentence
 - Each sentence carries one message. Split two independent contents into two sentences or two bullets.
@@ -209,7 +209,7 @@ These rules apply equally to short-sentence mode and flow mode.
 ### Rhythm
 - Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length, sub-bullet count, subject, predicate, or ending, and when three or more adjacent sentences share one structure, change one. Start adjacent sentences with different words and end them with different words. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
 
-## 8. Short-sentence mode
+## 8. Simple-sentence mode
 This is the default mode. Connectives easily become a path for putting one 5W1H element into a sentence twice, so split the sentence at those points.
 - Do not use connectives such as and, but, so, therefore, because of this, which, or the Korean clause-joining endings -으며, -있으며, -이며. Split the sentence or rebuild it in nominal form.
 - Means or cause markers (Korean -하여, -으로; English "by", "through", "due to") are allowed as long as how or why appears only once in the sentence.
@@ -217,8 +217,8 @@ This is the default mode. Connectives easily become a path for putting one 5W1H 
 - Do not just delete a comma and leave the sentence as it was. "The government expanded the budget, and as a result the research environment improved" becomes "Government to expand the R&D budget in stages" and "Research environment improvement expected from the budget expansion".
 - Always keep the commas in a list of three or more. Do not list with spaces only, as in "public industry research sectors". Write "public, industry, and research sectors".
 
-## 9. Flow mode
-Use this mode when the user asks for flowing prose. It lifts only the connective restriction of short-sentence mode and keeps every other rule. Flow comes from bullet order and causal logic more than from the number of connectives.
+## 9. Linking mode
+Use this mode when the user asks for flowing prose. It lifts only the connective restriction of simple-sentence mode and keeps every other rule. Flow comes from bullet order and causal logic more than from the number of connectives.
 - Use subordinate clauses only to reinforce the main message. The allowed roles are cause (a cause or a result), condition (when the message holds), specification (scope or example), and means (how the result is achieved).
 - A sentence has one subject and predicate frame. Subordinate clauses hang from that frame. Added clauses must not blur the main subject and predicate, and the sentence must read in one breath.
 - A subordinate clause must not bring in a 5W1H element that the main message already has. If two of the same element are needed, merge them into one causal chain or split the sentence. Split two facts that are only parallel.
@@ -437,7 +437,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 - Is the classification criterion one-dimensional with no overlap or omission, and are levels linked as conclusion and evidence?
 - Does each sentence carry one message with each 5W1H element once, with natural nominal endings and no ungrammatical sentences?
 - Does each bullet hold one sentence, and are the sentences of the body inside the hierarchy?
-- Were the mode rules kept (connectives and commas in short-sentence mode; clause roles and frame in flow mode)?
+- Were the mode rules kept (connectives and commas in simple-sentence mode; clause roles and frame in linking mode)?
 - Does each conclusion pair with evidence, stay within its scope, and have a direction?
 - Are there at most three key data points, each with source, calculation basis, full link, and official name, calculated with a tool?
 - Does every number support a specific part of the message, fit the content of the whole text, and remain necessary for delivering the message?
@@ -449,7 +449,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 ## 18. Examples
 The organizations and programs in the examples are fictional.
 
-### Short-sentence mode
+### Simple-sentence mode
 ```markdown
 (Before)
 ## Overview
@@ -473,7 +473,7 @@ The organizations and programs in the examples are fictional.
     + (Attendance scope) Attendee scope adjusted by relevance to each item
 ```
 
-### Flow mode
+### Linking mode
 ```markdown
 # Foundation B's sales channel support needs to be reorganized around online sales
 

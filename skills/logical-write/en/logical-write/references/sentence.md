@@ -9,7 +9,7 @@ Put one message in one sentence. The test for this is 5W1H singularity. Within o
 - Including why, what, and how in each sentence is recommended. Use each element once.
 - Splitting a sentence must not drop the 5W1H information each new sentence needs.
 - The reason to split a sentence is a repeated 5W1H element. Do not break sentences at random.
-- The conjunction limits of strict mode and the comma and semicolon limits common to both modes exist to block the paths through which the same element enters one sentence twice.
+- The conjunction limits of simple-sentence mode and the comma and semicolon limits common to both modes exist to block the paths through which the same element enters one sentence twice.
 - Do not write ungrammatical sentences, such as those with omitted particles, subject-predicate agreement errors, and so on.
 
 Test procedure:
@@ -76,7 +76,7 @@ Correct handling (listing commas kept)
 - Comprehensive analysis of demand in the public, industry, and research sectors
 ```
 
-## Strict mode
+## Simple-sentence mode
 
 - Do not use conjunctions or clause-linking endings. Targets include 그리고 "and", 그러나 "but", 그래서 "so", 그렇기 때문에 "therefore", 이는 "this", -으며, -있으며, -이며, and -고 (all "and").
 - When a conjunction seems necessary, split the sentence or rebuild it as a noun phrase.
@@ -92,7 +92,7 @@ Correct
 - Waiting time at the consultation desk up due to more process inquiries
 ```
 
-## Flow mode
+## Linking mode
 
 ### Allowed scope
 
@@ -159,7 +159,7 @@ Correct
 - Later cleanup grew harder as department-level cases piled up without a policy
 ```
 
-### Patterns to avoid in flow mode
+### Patterns to avoid in linking mode
 
 - (Chopping compulsion) Cutting every sentence to a few syllables and breaking the flow
 - (Listing compulsion) Repeating simple lists with no relation between adjacent sentences
