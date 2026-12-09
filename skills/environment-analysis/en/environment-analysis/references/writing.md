@@ -61,6 +61,7 @@ Each analysis section describes the current state first and recent changes after
 ## Sentences
 
 - One sentence carries one message. If who, when, where, what, why, or how appears twice in one sentence, split it
+- When two or three adjacent sentences start with the same keyword or subject, or end with the same phrase (for example "increased", "expected"), move the shared phrase to the parent bullet or header, or change the word order and sentence construction. Keep the terms, the style, the grammatical form of items at the same level, and the meaning of each sentence
 - Write bullets as compact statements. Drop filler words and keep a clear subject and verb where the statement needs them. Use a formal written style with no colloquial, informal, or chatty phrasing in endings, word choice, or expressions. Replace a phrasal verb that has a formal one-word equivalent with that word, such as reduce for cut down and identify for figure out
 - Keep formality through word choice and sentence endings. Do not overuse jargon beyond the reader's level or engineering and software-design phrasing (input value, output, mapping, pipeline, and so on). Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). Plain writing must not underestimate the reader's level or compromise the accuracy of the content through oversimplification
 - State specialized and technical content accurately, plainly, and clearly, without distorting its meaning
@@ -226,6 +227,7 @@ Gathering implications at the end of the report is the default. If the user want
 - Each header uses only the symbols it needs and states the higher concept that covers all its sub-items, and the level directly below does not repeat the content of the header
 - The first bullet of each section is a summary, and child bullets are evidence
 - Each sentence carries one message
+- Are runs of two or three adjacent sentences that start with the same keyword or subject, or end with the same phrase, absent?
 - Each bullet holds one sentence, and the sentences of the body are inside the bullet structure
 - Statements are compact and formal
 - Subtitles use parentheses and describe their content

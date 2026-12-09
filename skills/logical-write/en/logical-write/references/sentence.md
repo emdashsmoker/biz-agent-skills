@@ -294,5 +294,5 @@ Gloss: the "before" text says complaint handling is delayed at "the place" of in
 
 - Keep each sentence from growing too short or too long. Even a simple sentence must carry enough 5W1H information.
 - Keep the number of child items under one item neither too small nor too large.
-- Avoid repeating the same word, subject, predicate, or ending in adjacent sentences.
-- Read the text aloud and fix places where the rhythm stumbles.
+- When two or three adjacent sentences start with the same keyword or subject, or end with the same phrase (for example 필요 "needed", 추진 "pursued"), move the shared phrase to the parent item or heading, or change the word order and sentence construction. Keep the terms, the style, the grammatical form of items at the same level, and the meaning of each sentence.
+- Read the text aloud and fix sentences where a word keeps recurring or the rhythm stumbles.

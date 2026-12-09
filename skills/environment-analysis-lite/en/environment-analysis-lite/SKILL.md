@@ -450,7 +450,7 @@ An implication is a conclusion that groups several facts and condenses what they
 - Do not join clauses with conjunctions such as "and", "but", or "while", and do not use commas to join sentences. Use commas when listing three or more items of the same kind
 - Write subheadings in the form "(subheading) content". Do not attach them with a colon or hyphen
 - Use Markdown as follows: `#` document title, `##` sections, `###` subsections only when needed, `-` statements, `>` sources. Do not use indented sub-lists. Show relations between items with subheadings and IDs
-- One statement item holds one sentence, and content that needs two or more sentences is split into separate statement items. Sentences in itemized style do not, by convention, go outside the set hierarchy of levels
+- One statement item holds one sentence, and content that needs two or more sentences is split into separate statement items. Sentences in itemized style do not, by convention, go outside the set hierarchy of levels. When two or three adjacent sentences start with the same keyword or subject, or end with the same phrase (for example "increased", "expected"), move the shared phrase to the section heading or subheading, or change the word order and sentence construction. Keep the terms, the style, the grammatical form of items at the same level, and the meaning of each sentence
 - Place a source block right under the statement it supports. Separate multiple sources into blocks with blank lines
 - Put list-type data (policies, companies, institutions, facilities, programs, researchers, statistics) in tables and interpretive facts in statements. Describe what a table shows before or after it, do not place tables back to back, and do not put tables inside quote or code blocks
 - Pick at most three figures for the main messages and move the rest to tables. Use time series of three to five years or more, with CAGR and share
@@ -497,5 +497,5 @@ Confirm each item below by code or by comparison with source text. If any item f
 - No statement rests only on Exclude-grade sources, and no figure rests only on informal internal records
 - Personal information and data marked confidential are used only within the rules
 - Each heading uses only the symbols it needs and states the higher concept that covers all its sub-items, and the level directly below does not repeat the content of the heading
-- Each statement item holds one sentence, and the sentences of the body are inside statement items and `>` blocks
+- Each statement item holds one sentence, and the sentences of the body are inside statement items and `>` blocks. No run of two or three adjacent sentences starts with the same keyword or subject or ends with the same phrase
 - No banned expressions or working terms remain (checked by string search)

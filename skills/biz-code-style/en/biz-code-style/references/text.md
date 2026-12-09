@@ -5,7 +5,8 @@ These rules apply to code comments, commit messages, log text, text inside chart
 ## Sentence basics
 
 - Put one message in one sentence. Write simple sentences in which the subject and predicate hold one relationship.
-- Write so the rhythm sounds natural when read aloud. Keep sentences from being too short or too long, and keep words, subjects, predicates, and endings from repeating unnaturally.
+- Write so the rhythm sounds natural when read aloud. Keep sentences from being too short or too long, and keep words from repeating unnaturally.
+- When two or three adjacent sentences start with the same keyword or subject, or end with the same phrase (for example "is needed", "is planned"), move the shared phrase to the parent item or header, or change the word order and sentence construction. Keep the terms, the style, the grammatical form of items at the same level, and the meaning of each sentence.
 - Do not write compound or complex sentences, ungrammatical sentences, or sentences with dropped particles.
 - Each of who, when, where, what, why, and how appears once per sentence. If one appears twice, split the sentence.
 - Include Why, What, and How in a sentence. (recommended)
@@ -247,6 +248,7 @@ The praise word, dramatic fragment, and contrast emphasis are gone, replaced wit
 - Is narration about the text itself or the writing process absent?
 - Are translationese and AI-favored vocabulary absent?
 - Do no three adjacent sentences share the same structure?
+- Are runs of two or three adjacent sentences that start with the same keyword or subject, or end with the same phrase, absent?
 - Does every conclusion and claim have evidence, and every number a source?
 - Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?
 - Are no unneeded adnominal forms or particles left in noun endings?
