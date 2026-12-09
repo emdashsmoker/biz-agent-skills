@@ -27,6 +27,30 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-09
+
+### biz-code-style
+- Changed the completion check rule for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
+
+* 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
+
+### biz-code-style-lite
+- Changed the completion check rule for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
+
+* 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
+
+### pref-architect
+- Changed the completion check rule in the code-standard module for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
+- Changed the metadata version of the skill from 1.15 to 1.16, with the generator-version of the write-standard and code-standard modules set to 1.16 (#144)
+
+* code-standard 모듈의 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
+* 스킬의 metadata version을 1.15에서 1.16으로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.16으로 일치) (#144)
+
+### skill-forge
+- Changed the multi-step check item in body writing to a criterion that holds in any execution environment (pass criteria that a third party can check from each step's results alone) (#144)
+
+* 본문 작성의 여러 단계 작업 점검 항목을 실행 환경과 무관한 기준으로 변경 (제3자가 단계 결과만으로 확인할 수 있는 통과 기준 제시) (#144)
+
 ## 2026-12-08
 
 ### biz-code-style
