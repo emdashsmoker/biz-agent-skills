@@ -187,7 +187,7 @@ These rules apply equally to short-sentence mode and flow mode.
 (Before) The government expanded the R&D budget and reformed the evaluation system to improve the research environment and raise performance
 (After)
 - Government to expand the R&D budget in stages to improve the research environment
-- Government to reform the performance evaluation system to raise research performance
+- Performance evaluation system to be reformed to raise research performance
 ```
 
 ### Endings and notation

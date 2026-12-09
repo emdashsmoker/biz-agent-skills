@@ -25,7 +25,7 @@ Wrong (two whats, two results)
 
 Correct
 - Company to expand the job training budget in stages to improve the learning environment
-- Company to reorganize the training evaluation system to raise training results
+- Training evaluation system to be reorganized to raise training results
 ```
 
 ```markdown
@@ -34,7 +34,7 @@ Wrong (two hows)
 
 Correct
 - Institute to raise the share of self-directed projects in stages to increase research focus
-- Institute to merge repeatedly submitted administrative forms to reduce researchers' administrative load
+- Repeatedly submitted administrative forms to be merged to reduce researchers' administrative load
 ```
 
 ## Common notation
