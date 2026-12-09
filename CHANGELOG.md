@@ -45,34 +45,48 @@ Changelog rules
 
 ### clear-comm
 - Added a rule that sentences in a row start with different words (overlapping content merged into one sentence, a common element stated once in one sentence) (#145)
+- Added a rule that writing and revising start after a review of the surrounding context (the conversation with the user, earlier messages exchanged with the reader, and the whole target text reviewed, the context around the place being worked on understood) (#146)
 
 * 이어진 문장을 서로 다른 단어로 시작하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 한 문장에 한 번만 배치) (#145)
+* 작성 및 수정 전의 앞뒤 문맥 파악 규칙 추가 (사용자와의 대화 경과, 상대와 주고받은 이전 글, 대상 글 전체의 확인 및 작업 위치의 앞뒤 문맥 파악) (#146)
 
 ### logical-write
 - Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
+- Added a rule that writing, revising, and diagnosing start after a review of the surrounding context (the conversation so far and the whole target text reviewed, the context around the place being worked on understood) (#146)
 
 * 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
+* 작성, 교정, 진단 전의 앞뒤 문맥 파악 규칙 추가 (대화 경과 및 대상 글 전체의 확인, 작업 위치의 앞뒤 문맥 파악) (#146)
 
 ### logical-write-lite
 - Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
+- Added a rule that writing, revising, and diagnosing start after a review of the surrounding context (the conversation so far and the whole target text reviewed, the context around the place being worked on understood) (#146)
 
 * 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
+* 작성, 교정, 진단 전의 앞뒤 문맥 파악 규칙 추가 (대화 경과 및 대상 글 전체의 확인, 작업 위치의 앞뒤 문맥 파악) (#146)
 
 ### pre-delivery-check
 - Added a rhythm item to the reader acceptance check that revises adjacent sentences to start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence, the original meaning and terms kept) (#145)
+- Added a rule to the working conditions that writing, checking, and revising start after a review of the surrounding context (the conversation so far and the whole draft reviewed, the context around the place being worked on understood) (#146)
 
 * 독자 수용성 점검에 인접한 문장의 첫 단어 및 종결 반복을 수정하는 리듬 항목 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치, 원래의 뜻 및 용어 유지) (#145)
+* 작업 조건 파악에 작성, 점검, 수정 전의 앞뒤 문맥 파악 규칙 추가 (대화 경과 및 원고 전체의 확인, 작업 위치의 앞뒤 문맥 파악) (#146)
 
 ### pref-architect
 - Changed the completion check rule in the code-standard module for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
 - Changed the metadata version of the skill from 1.15 to 1.16, with the generator-version of the write-standard and code-standard modules set to 1.16 (#144)
 - Added a rule to the write-standard module that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
 - Changed the metadata version of the skill from 1.16 to 1.17, with the generator-version of the write-standard and code-standard modules set to 1.17 (#145)
+- Added a rule to the write-standard module that writing and revising text start after a review of the surrounding context (the conversation so far and the whole target text reviewed, the context around the place being worked on understood) (#146)
+- Added a rule to the code-standard module that writing and changing code start after a review of the surrounding code (the conversation so far and all related code reviewed, the code around the place being worked on understood) (#146)
+- Changed the metadata version of the skill from 1.17 to 1.18, with the generator-version of the write-standard and code-standard modules set to 1.18 (#146)
 
 * code-standard 모듈의 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
 * 스킬의 metadata version을 1.15에서 1.16으로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.16으로 일치) (#144)
 * write-standard 모듈에 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
 * 스킬의 metadata version을 1.16에서 1.17로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.17로 일치) (#145)
+* write-standard 모듈에 글의 작성 및 수정 전의 앞뒤 문맥 파악 규칙 추가 (대화 경과 및 대상 글 전체의 확인, 작업 위치의 앞뒤 문맥 파악) (#146)
+* code-standard 모듈에 코드의 작성 및 수정 전의 앞뒤 코드 파악 규칙 추가 (대화 경과 및 관련 코드 전체의 확인, 작업 위치의 앞뒤 코드 파악) (#146)
+* 스킬의 metadata version을 1.17에서 1.18로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.18로 일치) (#146)
 
 ### skill-forge
 - Changed the multi-step check item in body writing to a criterion that holds in any execution environment (pass criteria that a third party can check from each step's results alone) (#144)
