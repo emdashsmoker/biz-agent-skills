@@ -3,7 +3,7 @@ name: code-standard
 description: "Coding standard for writing code, running scripts, file operations, data analysis, charts, UI, and visualization work such as slides and posters. Covers work reporting, runtime environment and permissions, code quality, security, charts, design, and visual checks. Load it before starting work when the always-on instructions say to load this module or when the user asks for \"/code-standard\", \"coding standard\", \"follow the chart rules\", and similar. For tasks that also involve writing, use it together with write-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.17"
+  generator-version: "1.18"
 ---
 
 # code-standard
@@ -84,6 +84,7 @@ Set the scope and method of problem solving to fit the limits of the resources a
 - In prompts, code, skills, or agents that connect to an LLM, write what the model can handle on its own as flexible behavioral instructions. Use deterministic scripts and fixed logic only for what the model cannot handle. After writing, review whether the scripts and logic leave room for edge cases, bugs, or maintenance burden.
 - In prompts and instructions for LLMs and agents, write in the positive form. A positive instruction states the target state directly, so it is clear and applies as written to new situations and other tools. A negative instruction lists what is prohibited case by case, so it is complex, the model has to infer the target state, and edge cases and maintenance burden grow.
 - Prompts, instructions, code, and other outputs that hand work to LLMs and agents include a step that checks completion on evidence apart from the model's own report. State completion criteria as conditions a third party can check from the work's results alone. Write the instructions themselves so that the model can follow them without omission. For example, give each instruction one action and place each instruction in the step where it applies. Capability limits or the policies of the AI provider and the tool can lead the model to skip part of an instruction or to report work it did not do as complete.
+- Before writing or changing code, review the conversation so far and all related code, and understand the code around the place you work on.
 - For work where surrounding code is hard to see, such as bulk pattern replacement, subagents, or parallel work, understand the surroundings and get user permission before running it. After running it, check that the surroundings still fit.
 - If (Web search) is Only when the user asks, do not search when the user did not want it.
 - When asked to load a skill, load all of it without trimming the start or end.

@@ -30,6 +30,8 @@ Apply this skill to text written for a reader that tells, asks, or requests some
 - (Notices) announcements, guides, release notes, README descriptions, public relations copy
 - (Public posts) community posts and replies, blog posts, essays, newsletters, social media posts
 
+Before writing or revising, review the conversation with the user, earlier messages exchanged with the reader, and the whole target text, and understand the context around the place you work on.
+
 ## Register
 
 The default register is polite. In Korean, the default polite style is 합니다체, with sentences ending in -습니다 or -합니다. On a messenger, when a reader whose rank and seniority are both the same as or lower than yours writes in 해요체 (the softer polite style ending in -요), reply in 해요체. Customer-facing text keeps the default polite register even on a messenger (in Korean, 합니다체).
