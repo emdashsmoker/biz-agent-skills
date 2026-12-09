@@ -1,6 +1,6 @@
 ---
 name: logical-write
-description: "Logical outline-style (gaejosik) writing for reports, plans, proposals, and analyses in a Markdown hierarchy. Writes, revises, and diagnoses text with a conclusion-first layout, one-criterion classification without overlaps or gaps, paired claims and evidence, one message per sentence, noun-phrase endings, and cited sources, ready for hwpx or docx. Strict mode (no conjunctions) by default, flow mode on request. Use when the user types '/logical-write' or asks for report style, logical writing, conclusion first, a pyramid structure, MECE, flow, a clear conclusion, no meta commentary, no AI tells, less jargon, or tighter focus. Rules: references/sentence.md (sentences), references/structure.md (structure), references/logic.md (arguments), references/judgment.md (conclusions), references/classification.md (classification), references/expression.md (formulaic phrasing, meta commentary), references/vocabulary.md (word list), references/terms.md (jargon). Translated from the Korean original."
+description: "Logical outline-style (gaejosik) writing for reports, plans, proposals, and analyses in a Markdown hierarchy. Writes, revises, and diagnoses text with a conclusion-first layout, one-criterion classification without overlaps or gaps, paired claims and evidence, one message per sentence, noun-phrase endings, and cited sources, ready for hwpx or docx. Simple-sentence mode (no conjunctions) by default, linking mode on request. Use when the user types '/logical-write' or asks for report style, logical writing, conclusion first, a pyramid structure, MECE, flow, a clear conclusion, no meta commentary, no AI tells, less jargon, or tighter focus. Rules: references/sentence.md (sentences), references/structure.md (structure), references/logic.md (arguments), references/judgment.md (conclusions), references/classification.md (classification), references/expression.md (formulaic phrasing, meta commentary), references/vocabulary.md (word list), references/terms.md (jargon). Translated from the Korean original."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -30,24 +30,24 @@ In all three modes, keep the skill name, rule names, framework names (SCQA, MECE
 
 The two sentence modes differ only in whether they allow conjunctions and clause-linking endings. All other rules are the same.
 
-| Item | Strict mode (default) | Flow mode |
+| Item | Simple-sentence mode (default) | Linking mode |
 |---|---|---|
 | Conjunctions (그리고 "and", 그러나 "but", 그래서 "so", 그렇기 때문에 "therefore", 이는 "this", 이에 따라 "accordingly", and so on) | Do not use them. Show relations between sentences through item order and hierarchy | Use them only when a real causal, elaborating, contrasting, temporal, or conditional relation links the sentences |
 | Clause-linking endings (-으며 and -이며 "and", -고 "and", -면서 "while", -지만 "although", -함에 따라 "as", -할 경우 "if", and so on) | Do not use them. Write two facts as two sentences. Carry a means or cause inside one sentence as a single 5W1H element, such as -하여 "by" or -으로 "due to" | Use them only for clauses that support the core message: cause, condition, specification, or means |
-| Common rules | One message per sentence, each 5W1H element once, noun-phrase endings, parenthesized subheadings, source citations | Same as strict mode |
+| Common rules | One message per sentence, each 5W1H element once, noun-phrase endings, parenthesized subheadings, source citations | Same as simple-sentence mode |
 
 Choose the mode by these criteria.
 
-- Strict mode is the default.
-- Use flow mode when the user asks for "flow", "narrative", "connected sentences", "a storyline", or "context" (Korean requests include "흐름 있게", "서사적으로", "연결되게", "스토리라인 있게", "맥락 있게").
-- Use strict mode when the user asks for "short sentences", "broken up", or "strict" (Korean: "단문으로", "끊어서", "엄격하게").
+- Simple-sentence mode is the default.
+- Use linking mode when the user asks for "flow", "narrative", "connected sentences", "a storyline", or "context" (Korean requests include "흐름 있게", "서사적으로", "연결되게", "스토리라인 있게", "맥락 있게").
+- Use simple-sentence mode when the user asks for "simple sentences", "broken up", or "strict" (Korean: "단문으로", "끊어서", "엄격하게").
 - Apply the mode per request. When the user names a section, apply the mode to that section only. Without a named section, write the whole output in one mode.
 - Do not ask the user about the mode while writing.
 
 The same content in both modes looks like this.
 
 ```markdown
-Strict mode
+Simple-sentence mode
 ## Merge of repeated input fields needed
 - Field staff re-enter the same customer data on several screens, raising handling time per case
     + Complaints about repeated entry up with the month-end closing workload
@@ -56,7 +56,7 @@ Strict mode
     + Merge priority set from field survey results
     + Rollout to all departments after checking handling-time change in pilot departments
 
-Flow mode
+Linking mode
 ## Merge of repeated input fields needed
 - Handling time per case has grown as field staff re-enter the same customer data on several screens
     + Complaints about repeated entry rise as input volume peaks during month-end closing
@@ -218,8 +218,8 @@ Work from large units to small units.
 - Does every claim have evidence, and does each conclusion stay within the scope of its evidence?
 - Does the conclusion point in one direction?
 - Does each 5W1H element appear only once per sentence?
-- In strict mode, are conjunctions and clause-linking endings absent?
-- In flow mode, do conjunctions appear only where they show a real relation, with no stacked linking endings in one sentence?
+- In simple-sentence mode, are conjunctions and clause-linking endings absent?
+- In linking mode, do conjunctions appear only where they show a real relation, with no stacked linking endings in one sentence?
 - Do noun-form endings read naturally, with no honorific, colloquial, or informal wording?
 - Do adjacent sentences start with different words and end with different words?
 - Is the text free of grammar errors, design phrasing, and oversimplification, and of passages that make the reader look up another location or the original?

@@ -147,7 +147,7 @@ Use these words only under their conditions.
 
 ## Linking expressions
 
-Do not use the linking expressions below. Avoid this list in flow mode as well.
+Do not use the linking expressions below. Avoid this list in linking mode as well.
 
 - (Empty filler) 이러한 맥락에서 (in this context), 해당 맥락을 고려하면 (considering the context), 이러한 관점에서 볼 때 (from this perspective), 이러한 측면에서 (in this respect), 이러한 흐름 속에서 (amid this flow)
 - (Overused conjunctions) 그렇기 때문에 (therefore), 이는 (this), 이러한 (such), including literal renderings of English "this" such as "이는 -을 보여준다" (this shows), "이는 -을 시사한다" (this suggests), "이는 -을 제공한다" (this provides)
