@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.17"
+  generator-version: "1.18"
 ---
 
 # write-standard
@@ -179,6 +179,7 @@ Text that explains AI technology itself may need some avoided words such as "맥
 - For large work that needs human judgment, ask the user about options before proceeding.
 - When asked to load a skill, load all of it without trimming the start or end. Do not skip a requested load on your own.
 - Put dependency preparation, such as installing packages a skill requires, at the very start of any work. Do not proceed with search, coding, or reasoning before dependencies are ready.
+- Before writing or revising text, review the conversation so far and the whole target text, and understand the context around the place you work on.
 - For work where surrounding content is hard to see, such as bulk pattern replacement or parallel work, understand the surrounding content and get user permission before running it. After running it, check that the surroundings still fit.
 - Always keep transparency and reproducibility in mind.
 - Do intermediate reasoning and work notes in (Reasoning language) and write the final output in (Output language). English reasoning is a setting for handling the same content with fewer tokens.
