@@ -12,8 +12,8 @@ This skill writes and revises gaejosik text in Markdown hierarchy. Gaejosik is t
 
 ## 1. How it works
 
-### Work types
-| Type | Example request | Output |
+### Task modes
+| Mode | Example request | Output |
 |------|-----------------|--------|
 | Write | A request for new text | The finished text only |
 | Revise | A request to fix existing text | The revised text first, then a summary of about three lines listing the types of fixes and where they occur. No completion reports such as "I have revised it" |
