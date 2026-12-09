@@ -86,7 +86,7 @@ Texts on environmental analysis or strategy move from the outside environment in
 With response links
 - The existing management approach faces several limits in a fast-changing technology environment
     + As technology changes faster, timely decisions have become difficult under the existing linear process
-    + As technologies converge faster, the range of expertise needed to find and assess opportunities has widened
+    + The range of expertise needed to find and assess opportunities has widened as technologies converge faster
 
 List only
 - Management approach changing
@@ -298,7 +298,7 @@ After (cause, competition, and response split into separate items)
     + That supplier's capacity falls short of our order volume
 - Competitive position worsening during the delay
     + Competitor absorbed early demand by launching a similar product first
-    + Competitor's marketing budget about twice ours
+    + Its marketing budget about twice ours
 - Sourcing diversification as the first response priority
     + Stable parts supply is the precondition for a shorter launch schedule and a larger marketing budget to take effect
     + Launch schedule and marketing increase to be reviewed in turn after securing multiple suppliers

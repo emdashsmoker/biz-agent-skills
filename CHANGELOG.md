@@ -31,25 +31,58 @@ Changelog rules
 
 ### biz-code-style
 - Changed the completion check rule for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
+- Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
 
 * 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
+* 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
 
 ### biz-code-style-lite
 - Changed the completion check rule for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
+- Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
 
 * 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
+* 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
+
+### clear-comm
+- Added a rule that sentences in a row start with different words (overlapping content merged into one sentence, a common element stated once in one sentence) (#145)
+
+* 이어진 문장을 서로 다른 단어로 시작하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 한 문장에 한 번만 배치) (#145)
+
+### logical-write
+- Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
+
+* 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
+
+### logical-write-lite
+- Added a rule that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
+
+* 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
+
+### pre-delivery-check
+- Added a rhythm item to the reader acceptance check that revises adjacent sentences to start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence, the original meaning and terms kept) (#145)
+
+* 독자 수용성 점검에 인접한 문장의 첫 단어 및 종결 반복을 수정하는 리듬 항목 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치, 원래의 뜻 및 용어 유지) (#145)
 
 ### pref-architect
 - Changed the completion check rule in the code-standard module for prompts, instructions, code, and other outputs that hand work to LLMs and agents to a criterion that holds in any execution environment (completion criteria that a third party can check from the work's results alone) (#144)
 - Changed the metadata version of the skill from 1.15 to 1.16, with the generator-version of the write-standard and code-standard modules set to 1.16 (#144)
+- Added a rule to the write-standard module that adjacent sentences start with different words and end with different words (overlapping content merged into one sentence, a common element stated once in the parent item or in one sentence) (#145)
+- Changed the metadata version of the skill from 1.16 to 1.17, with the generator-version of the write-standard and code-standard modules set to 1.17 (#145)
 
 * code-standard 모듈의 프롬프트, 지침, 코드 등 LLM 및 에이전트에 작업을 맡기는 산출물의 완료 여부 확인 규칙을 실행 환경과 무관한 기준으로 변경 (제3자가 작업 결과만으로 확인할 수 있는 완료 기준 제시) (#144)
 * 스킬의 metadata version을 1.15에서 1.16으로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.16으로 일치) (#144)
+* write-standard 모듈에 인접한 문장을 서로 다른 단어로 시작하고 종결하는 문장 작성 규칙 추가 (겹치는 내용은 한 문장으로 병합, 공통 요소는 상위 항목이나 한 문장에 한 번만 배치) (#145)
+* 스킬의 metadata version을 1.16에서 1.17로 변경 (write-standard와 code-standard 모듈의 generator-version은 1.17로 일치) (#145)
 
 ### skill-forge
 - Changed the multi-step check item in body writing to a criterion that holds in any execution environment (pass criteria that a third party can check from each step's results alone) (#144)
 
 * 본문 작성의 여러 단계 작업 점검 항목을 실행 환경과 무관한 기준으로 변경 (제3자가 단계 결과만으로 확인할 수 있는 통과 기준 제시) (#144)
+
+### slop-proof
+- Added the repeated first or last word pattern to structural monotony (adjacent sentences that start with the same word or end with the same word, corrected by merging overlapping content into one sentence and stating a common element once) (#145)
+
+* 구조적 단조성에 첫 단어 및 마지막 단어 반복 패턴 추가 (같은 단어로 시작하거나 종결하는 인접한 문장, 겹치는 내용의 병합 및 공통 요소의 1회 배치로 교정) (#145)
 
 ## 2026-12-08
 

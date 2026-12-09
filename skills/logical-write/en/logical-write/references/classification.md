@@ -172,7 +172,7 @@ After
 - (Large firms) Many reported cases of AI applied to process optimization and quality prediction by in-house AI research teams
 - (Mid-sized firms) Cases confirmed of AI adoption in specific processes such as automated quality inspection
 - (Small firms) No full survey of AI adoption confirmed, so judgment on adoption level withheld
-- (Microbusinesses) No systematic survey of AI adoption capacity confirmed, so judgment withheld
+- (Microbusinesses) Adoption capacity unconfirmed, with no systematic survey results obtained
 ```
 
 The original asserts absence ("almost none", "none at all") without survey grounds and even concludes exclusion from policy. The revision turns the parts without full-survey grounds into "unconfirmed" and "judgment withheld".

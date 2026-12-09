@@ -353,6 +353,7 @@ The target reader must understand and accept the draft on first reading.
 - (Vocabulary) Replace jargon the target reader would struggle to understand without a definition with plain words. Choose the plain words from the written register that fits the document. Keep a term whose meaning changes when replaced, and explain it once where it first appears.
 - (Level of explanation) Delete explanations of what the target reader already knows.
 - (Tone) Replace wording that blames or belittles people or organizations, commanding wording, and threatening wording with wording that carries facts and a direction for improvement. Keep the facts and swap only the evaluative words. For example, revise "the schedule slipped because of the department's careless response" to "the schedule slipped because of the department's delayed response". Replace defensive expressions and self-deprecating expressions with positive phrasing that states the claim, the evidence, and the scope in which the claim holds. Both expressions draw the reader's attention to weaknesses that no one raised and make the claim less persuasive than its evidence supports. A defensive expression responds in advance to criticism that no one has raised. Examples include rebutting an imagined objection set up as a straw man, conceding only half of a claim ("half right"), offering a remedy that no one requested, lowering commitment with passive wording ("will make efforts to reflect it"), and following outside conditions such as requirements, constraints, premises, and evaluations reluctantly ("included at the RFP's request", "applied in line with the regulation", "added to address the evaluation"). A self-deprecating expression exposes a weakness that no one asked about or lowers the value of the claim through modesty. For example, revise "the survey is limited to the capital region, which is a limitation to be addressed later" to "results of a survey of manufacturers in the capital region".
+- (Rhythm) Revise adjacent sentences so that they start with different words and end with different words. The cynical reader takes sentences that keep starting or ending with the same word as a sign that the draft was not reviewed enough. A shared first or last word signals that the sentences overlap in content or repeat a common element, so merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence. Keep the original meaning and terms in the revised sentence.
 
 ## 5. Disclosure suitability
 
@@ -408,8 +409,7 @@ A finalize mode response starts at the first line of the revised draft and ends 
 
 - List defects from high to low severity, and within the same severity in draft order.
 - When many low-severity defects share one type, list two representative examples and the total count.
-- When there are no defects, write the single line "No defects" in place of the defect list.
-- When there are no needs-confirmation items, omit that section.
+- When there are no defects, write the single line "No defects" in place of the defect list, and when there are no needs-confirmation items, omit that section.
 
 ## Examples
 
