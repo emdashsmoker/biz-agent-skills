@@ -207,7 +207,7 @@ These rules apply equally to short-sentence mode and flow mode.
 - Add thousands separators and units to numbers. Example: 1,000,000 or 1 million. Use only symbols that can be typed on a standard keyboard.
 
 ### Rhythm
-- Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length, sub-bullet count, subject, predicate, or ending, and when three or more adjacent sentences share one structure, change one. Within any two or three adjacent sentences, start each with a different word and end each with a different word. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
+- Write so the text sounds natural when read aloud. Do not mechanically repeat sentence length, sub-bullet count, subject, predicate, or ending, and when three or more adjacent sentences share one structure, change one. Start adjacent sentences with different words and end them with different words. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
 
 ## 8. Short-sentence mode
 This is the default mode. Connectives easily become a path for putting one 5W1H element into a sentence twice, so split the sentence at those points.
@@ -443,7 +443,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 - Does every number support a specific part of the message, fit the content of the whole text, and remain necessary for delivering the message?
 - Were jargon, design phrasing, avoided words, translationese, empty-slot nouns, Chapter 14 patterns, and banned symbols handled?
 - Is the text free of meta commentary, unrequested reverse statements, and framework names, with body content in the first and last sentences?
-- Is it plain and clear enough for a third party to accept its reasoning, does it sound natural read aloud, and do two or three adjacent sentences start and end with different words?
+- Is it plain and clear enough for a third party to accept its reasoning, does it sound natural read aloud, and do adjacent sentences start and end with different words?
 - Can each sentence answer "So what does this mean?" and "Why can we say that?" right away? If the content must be made more specific or broken down before it can answer, the sentence is vague, so rewrite it until it answers both questions right away.
 
 ## 18. Examples

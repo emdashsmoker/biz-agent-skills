@@ -5,7 +5,7 @@ These rules apply to code comments, commit messages, log text, text inside chart
 ## Sentence basics
 
 - Put one message in one sentence. Write simple sentences in which the subject and predicate hold one relationship.
-- Write so the rhythm sounds natural when read aloud. Keep sentences from being too short or too long, and keep words, subjects, predicates, and endings from repeating unnaturally. Within any two or three adjacent sentences, start each with a different word and end each with a different word. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
+- Write so the rhythm sounds natural when read aloud. Keep sentences from being too short or too long, and keep words, subjects, predicates, and endings from repeating unnaturally. Start adjacent sentences with different words and end them with different words. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
 - Do not write compound or complex sentences, ungrammatical sentences, or sentences with dropped particles.
 - Each of who, when, where, what, why, and how appears once per sentence. If one appears twice, split the sentence.
 - Include Why, What, and How in a sentence. (recommended)
@@ -256,4 +256,4 @@ The praise word, dramatic fragment, and contrast emphasis are gone, replaced wit
 - Does each header hold one topic, and are subtitles wrapped in parentheses?
 - Does each bullet hold one sentence, and are the sentences of the body inside the format?
 - Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
-- Does the rhythm sound natural when read aloud, and do two or three adjacent sentences start and end with different words?
+- Does the rhythm sound natural when read aloud, and do adjacent sentences start and end with different words?

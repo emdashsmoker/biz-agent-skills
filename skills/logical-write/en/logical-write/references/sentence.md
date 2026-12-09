@@ -294,6 +294,6 @@ Gloss: the "before" text says complaint handling is delayed at "the place" of in
 
 - Keep each sentence from growing too short or too long. Even a simple sentence must carry enough 5W1H information.
 - Keep the number of child items under one item neither too small nor too large.
-- Avoid repeating the same word, subject, predicate, or ending within two or three adjacent sentences.
-- Within any two or three adjacent sentences, start each with a different word and end each with a different word. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
+- Avoid repeating the same word, subject, predicate, or ending in adjacent sentences.
+- Start adjacent sentences with different words and end them with different words. A shared first or last word signals that the sentences overlap in content or repeat a common element, so divide the content again. Merge overlapping content into one sentence and state a common element once, in the parent item or in one sentence.
 - Read the text aloud and fix places where the rhythm stumbles.
