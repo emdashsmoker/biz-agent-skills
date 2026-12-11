@@ -46,13 +46,22 @@ Changelog rules
 
 ### environment-analysis
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
+- Added a rule that sets the industry as the Five Forces analysis target (scoping on the industry that the subject belongs to or supports even when the request names an individual, agency, company, business or similar entity, the subject's competitiveness and differentiation in the internal status module and the implications, and a matching check) (#152)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
+* 5-Forces 분석 대상을 산업으로 설정하는 규칙 추가 (개인, 기관, 기업, 사업 등을 지칭하는 요청에도 주체가 속하거나 지원하는 산업 기준의 범위 설정, 내부현황 모듈과 시사점에서 주체의 경쟁력과 차별성 서술, 대응 점검 항목) (#152)
 
 ### environment-analysis-lite
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
+- Added a rule that sets the industry as the Five Forces analysis target (the industry that the subject belongs to or supports when the request names an individual, agency, company, business or similar entity, the subject's competitiveness and differentiation in the internal capability module and the implications, and a matching item in the final check) (#152)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
+* 5-Forces 분석 대상을 산업으로 설정하는 규칙 추가 (개인, 기관, 기업, 사업 등을 지칭하는 요청에서 해당 주체가 속하거나 지원하는 산업 분석, 내부역량 모듈과 시사점에서 분석 주체의 경쟁력과 차별성 서술, 최종 점검의 대응 항목) (#152)
+
+### five-forces
+- Added a rule that sets the industry as the Five Forces analysis target (a proposal of the industry that the entity belongs to or supports when the request names an individual, agency, company, business or similar entity, a review of the entity's competitiveness and differentiation in later work such as internal capability analysis or strategy work, and a check that the analysis target and headings point to an industry or a market) (#152)
+
+* 5-Forces 분석 대상을 산업으로 설정하는 규칙 추가 (개인, 기관, 기업, 사업 등에 대한 분석 요청 시 해당 주체가 속하거나 지원하는 산업 제안, 내부역량 분석과 전략 수립 등의 후속 단계에서 주체의 경쟁력과 차별성 검토, 분석 대상과 제목의 산업이나 시장 지칭 여부 점검) (#152)
 
 ### grand-viz-style
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
@@ -61,8 +70,10 @@ Changelog rules
 
 ### logical-write
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
+- Added a rule that sets the industry that the organization belongs to or supports as the target when Five Forces is chosen in the micro environment stage (#152)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
+* 미시환경 단계의 5-Forces 선택 시 대상 조직이 속하거나 지원하는 산업을 분석 대상으로 설정하는 규칙 추가 (#152)
 
 ### logical-write-lite
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
@@ -103,8 +114,10 @@ Changelog rules
 
 ### strategy-builder
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
+- Added a rule that sets the industry as the target when Five Forces is selected for the micro environment (the industry that the subject belongs to or supports, the subject's own competitiveness and differentiation in Step 3 internal status, and the industry name in the micro environment headings) (#152)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
+* 미시환경의 5-Forces 선택 시 분석 대상을 산업으로 설정하는 규칙 추가 (주체가 속하거나 지원하는 산업 분석, 3단계 내부현황에서 주체의 경쟁력과 차별성 서술, 미시환경 제목에 산업 명칭 표기) (#152)
 
 ### tidy-grammar
 - Added a criterion that keeps adnominal clauses (관형절) to a minimum in Korean itemized items, applied in correction mode as well (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles and item names, another expression for a form that does not restore to a natural sentence) (#149, #151)
