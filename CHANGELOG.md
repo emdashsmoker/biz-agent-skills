@@ -75,9 +75,9 @@ Changelog rules
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149)
 
 ### pre-delivery-check
-- Added a check that keeps adnominal clauses (관형절) to a minimum in Korean itemized drafts (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a check that keeps adnominal clauses (관형절) to a minimum in Korean itemized drafts (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #150)
 
-* 한국어 개조식 원고의 관형절 최소화 점검 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149)
+* 한국어 개조식 원고의 관형절 최소화 점검 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #150)
 
 ### pref-architect
 - Added a rule to the write-standard module that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
