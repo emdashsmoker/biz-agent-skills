@@ -1,2 +1,2 @@
-5e5398ca3ca96ea8e2cac52c2981ec047e56355c4b244345188af335bdb1df47  environment-analysis-lite-en.skill
-bcda396a4860051979a6fee4c8747812ab91cb357ec26c0739bae26f7e46d9e4  environment-analysis-lite-ko.skill
+be02cc74681b184bb7a04516c19bab4ab9524e9ce0b19ed8fea9f4bb2ad571d3  environment-analysis-lite-en.skill
+40150c78b8109fe188f708443927f3c81d3ea08ac4500c0c03f427e2ef43b0d6  environment-analysis-lite-ko.skill
