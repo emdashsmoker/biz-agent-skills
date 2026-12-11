@@ -164,7 +164,7 @@ The hierarchy of headings and items reflects the parent-child relations of the c
 - Use sub-items only when there are two or more. When there is a single sub-item, merge it into its parent or move it up a level. Classification presupposes two or more items.
 - Give each heading one topic. Rewrite a heading that lists two topics with one parent concept, or split it into two sections.
 - When headings and items at the same level mix keyword style and sentence style, unify them to the form the draft uses most at that level.
-- Write headings so readers can predict the content below. In Korean itemized drafts, use a noun phrase or a noun ending in headings, sub-labels, and titles of tables and figures, with no modifier that ends in an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던', and so on). For example, revise "변화하는 시장 환경" ("the market environment that is changing") to "시장 환경 변화" ("market environment change"), and "지원 대상을 확대하는 방안" to "지원 대상 확대 방안" ("plan to expand support coverage"). When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning (for example, 전체 세트 "full set" in place of 온전 세트 for 온전한 세트 "intact set").
+- Write headings so readers can predict the content below. In Korean itemized drafts, use a noun phrase or a noun ending in headings, sub-labels, and titles of tables and figures, with no modifier that ends in an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던', and so on). For example, revise "변화하는 시장 환경" ("the market environment that is changing") to "시장 환경 변화" ("market environment change"), and "지원 대상을 확대하는 방안" to "지원 대상 확대 방안" ("plan to expand support coverage"). When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning. For example, "건강한 산업 생태계" ("a healthy industrial ecosystem") reads as "the ecosystem of the health industry" once only the ending is deleted, so revise it to "산업 생태계의 건전성" ("the soundness of the industrial ecosystem").
 
 ## 2. Logic
 
@@ -470,7 +470,7 @@ The response deletes the meta statement, the statement holding a placeholder, an
 ### Strategy
 - (Process redesign) Pursue business process reengineering (BPR) starting with stakeholders' tasks
 - (Information assets) Lease GPU servers to build an on-premises LLM
-- (Operations) Set up LLM operations management (LLMOps) that reflects security and compliance standards
+- (Operations) Reflect security and compliance standards in LLM operations management (LLMOps)
 
 ### Decision process
 - Gather stakeholder views to shape the AI adoption plan

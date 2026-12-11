@@ -299,7 +299,7 @@ An adnominal clause (관형절) is a clause whose predicate ends in an adnominal
 | End of a statement item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조, 다음 달 착수할 예정, and so on | 승인 절차가 중복됨, 다음 달 착수 예정, and so on |
 | Inside a statement item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인, and so on | 이용자 감소를 확인, and so on |
 
-- When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning (for example, 전체 세트 "full set" in place of 온전 세트 for 온전한 세트 "intact set").
+- When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning. For example, "건강한 산업 생태계" ("a healthy industrial ecosystem") reads as "the ecosystem of the health industry" once only the ending is deleted, so revise it to "산업 생태계의 건전성" ("the soundness of the industrial ecosystem").
 - In a statement item, keep an adnominal clause that limits the modified noun so that converting it changes the meaning (삭제할 파일, and so on).
 - In correction mode, revise a form that departs from this criterion by the same steps as a grammar error, and enter '관형절' (adnominal clause) in the type column of the correction summary.
 

@@ -30,94 +30,94 @@ Changelog rules
 ## 2026-12-11
 
 ### biz-code-style
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 
 ### biz-code-style-lite
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 
 ### digest
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 
 ### environment-analysis
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 
 ### environment-analysis-lite
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 
 ### grand-viz-style
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 
 ### logical-write
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 
 ### logical-write-lite
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 
 ### network-analysis
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 
 ### pre-delivery-check
-- Added a check that keeps adnominal clauses (관형절) to a minimum in Korean itemized drafts (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #150)
+- Added a check that keeps adnominal clauses (관형절) to a minimum in Korean itemized drafts (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #150, #151)
 
-* 한국어 개조식 원고의 관형절 최소화 점검 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #150)
+* 한국어 개조식 원고의 관형절 최소화 점검 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #150, #151)
 
 ### pref-architect
-- Added a rule to the write-standard module that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
-- Changed the metadata version of the skill from 1.19 to 1.20, with the generator-version of the write-standard module set to 1.20 (#149)
+- Added a rule to the write-standard module that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
+- Changed the metadata version of the skill from 1.19 to 1.21, with the generator-version of the write-standard module set to 1.21 (#149, #151)
 
-* write-standard 모듈에 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149)
-* 스킬의 metadata version을 1.19에서 1.20으로 변경 (write-standard 모듈의 generator-version은 1.20으로 일치) (#149)
+* write-standard 모듈에 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
+* 스킬의 metadata version을 1.19에서 1.21로 변경 (write-standard 모듈의 generator-version은 1.21로 일치) (#149, #151)
 
 ### project-plan
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 
 ### rfp-strategy
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 
 ### slop-proof
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 
 ### strategy-builder
-- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149)
+- Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 
-* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149)
+* 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 
 ### tidy-grammar
-- Added a criterion that keeps adnominal clauses (관형절) to a minimum in Korean itemized items, applied in correction mode as well (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles and item names, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a criterion that keeps adnominal clauses (관형절) to a minimum in Korean itemized items, applied in correction mode as well (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles and item names, another expression for a form that does not restore to a natural sentence) (#149, #151)
 - Removed the alternative revision in the ending restoration test that kept the adnominal clause (목적을 달성할 필요가 있음) (#149)
 
-* 한국어 개조식 항목의 관형절 최소화 기준 추가 (명사절이나 서술성 명사구로 전환, 제목과 항목 이름의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 교정 모드에도 적용) (#149)
+* 한국어 개조식 항목의 관형절 최소화 기준 추가 (명사절이나 서술성 명사구로 전환, 제목과 항목 이름의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 교정 모드에도 적용) (#149, #151)
 * 종결 복원 테스트의 관형절 유지 대안 수정안 삭제 (목적을 달성할 필요가 있음) (#149)
 
 ### tidy-grammar-lite
-- Added a criterion that keeps adnominal clauses (관형절) to a minimum in Korean itemized items, applied in correction mode as well (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles and item names, another expression for a form that does not restore to a natural sentence) (#149)
+- Added a criterion that keeps adnominal clauses (관형절) to a minimum in Korean itemized items, applied in correction mode as well (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles and item names, another expression for a form that does not restore to a natural sentence) (#149, #151)
 - Removed the alternative revision in the ending restoration test that kept the adnominal clause (목적을 달성할 필요가 있음) (#149)
 
-* 한국어 개조식 항목의 관형절 최소화 기준 추가 (명사절이나 서술성 명사구로 전환, 제목과 항목 이름의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 교정 모드에도 적용) (#149)
+* 한국어 개조식 항목의 관형절 최소화 기준 추가 (명사절이나 서술성 명사구로 전환, 제목과 항목 이름의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 교정 모드에도 적용) (#149, #151)
 * 종결 복원 테스트의 관형절 유지 대안 수정안 삭제 (목적을 달성할 필요가 있음) (#149)
 
 ## 2026-12-09

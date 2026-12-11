@@ -192,7 +192,7 @@ An adnominal clause (관형절) is a clause whose predicate ends in an adnominal
 | End of an item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조 ("a structure in which approval steps overlap"), 목적을 달성할 필요 | 승인 절차가 중복됨 ("approval steps overlap"), 목적 달성 필요 ("goal achievement needed") |
 | Inside an item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인 ("confirmed the fact that users decreased"), 처리 기간을 단축하는 방안을 검토 ("reviewing a plan that shortens processing time") | 이용자 감소를 확인 ("confirmed the user decrease"), 처리 기간 단축 방안을 검토 ("reviewing a plan for shorter processing time") |
 
-When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning (for example, 전체 세트 "full set" in place of 온전 세트 for 온전한 세트 "intact set").
+When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning. For example, "건강한 산업 생태계" ("a healthy industrial ecosystem") reads as "the ecosystem of the health industry" once only the ending is deleted, so write it as "산업 생태계의 건전성" ("the soundness of the industrial ecosystem").
 
 At the end of an item, adnominal forms such as -할, -을 할, -시킬 or the particle -의 often remain and make the sentence awkward.
 
