@@ -291,7 +291,7 @@ Record the industry and market in which the subject participates or competes. Sh
 
 ### Five Forces Competitive Structure
 
-Rate the market's competitive structure with Porter's five competitive forces: threat of new entrants, bargaining power of suppliers, bargaining power of buyers, threat of substitutes, and rivalry among existing competitors.
+Rate the market's competitive structure with Porter's five competitive forces: threat of new entrants, bargaining power of suppliers, bargaining power of buyers, threat of substitutes, and rivalry among existing competitors. The analysis target is an industry and its markets. When the request names an entity such as an individual, an agency, a company, or a business, set the target to the industry that the entity belongs to or supports. The five forces are pressures that act alike on the profitability of every participant in the industry. Handle the subject's competitiveness and differentiation in the internal capability module and the implications.
 
 - (Unit of analysis) Choose markets by industry value chain stage, the whole industry, or a mix. Split product groups or regions with different competitive conditions into separate units
 - (Scope confirmation and user settings) If the user did not set units, identify the industry definition and industry value chain from submitted files or web search, draft the units, and confirm them with the user together with the geographic scope. Do not build the industry value chain from model knowledge alone. Follow units or rating criteria set by the user, and point out overlaps or gaps between units if found
@@ -492,7 +492,7 @@ Confirm each item below by code or by comparison with source text. If any item f
 - Every implication cites fact IDs, and every fact is used by at least one implication (checked by code that matches IDs)
 - Each fact's module and item placement follows the module sorting rule, and industry and organizational value chains are not mixed
 - Analysis sections and implications contain no prescriptions, target states, or recommendations
-- If Five Forces was performed, unit tables, summary rows, cross-checks among forces, and cross-checks between adjacent units are all complete
+- If Five Forces was performed, the analysis target and headings point to an industry or a market, and unit tables, summary rows, cross-checks among forces, and cross-checks between adjacent units are all complete
 - At verification level 2 or 3, no unapproved citation appears in the body
 - No statement rests only on Exclude-grade sources, and no figure rests only on informal internal records
 - Personal information and data marked confidential are used only within the rules

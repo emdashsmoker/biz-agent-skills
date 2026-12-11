@@ -1,2 +1,2 @@
-624534877596cbc63de1541206b32c4eaeaa073aca4c4871b958d3fd857a79f7  five-forces-en.skill
-ddfb70fda41de09066794ab920af7de958bcfe23aa435e8d6203cb8b21e24b2b  five-forces-ko.skill
+37cfbcc49a9718316be2be8c10954cc99a403a305cae08565b783ccb620ef635  five-forces-en.skill
+b0545a6cb75545a09da328a53f9271c5031c9ef2854468d48e8a4b37a89efbf4  five-forces-ko.skill
