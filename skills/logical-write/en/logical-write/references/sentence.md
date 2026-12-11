@@ -188,11 +188,11 @@ An adnominal clause (관형절) is a clause whose predicate ends in an adnominal
 
 | Position | Criterion | Form with an adnominal clause | Converted form |
 |---|---|---|---|
-| Headings, sub-labels, and titles of tables and figures | No modifier that ends in an adnominal ending | 변화하는 시장 환경 ("the market environment that is changing"), 새로운 지원 제도 ("new support program"), 제도 개편에 따른 영향 ("impact following the program reform") | 시장 환경 변화 ("market environment change"), 신규 지원 제도, 제도 개편의 영향 ("impact of the program reform") |
+| Headings, sub-labels, and titles of tables and figures | No modifier that ends in an adnominal ending | 변화하는 시장 환경 ("the market environment that is changing"), 새로운 지원 제도 ("new support program"), 지원 대상을 확대하는 방안 ("a plan that expands support coverage") | 시장 환경 변화 ("market environment change"), 신규 지원 제도, 지원 대상 확대 방안 ("plan to expand support coverage") |
 | End of an item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조 ("a structure in which approval steps overlap"), 목적을 달성할 필요 | 승인 절차가 중복됨 ("approval steps overlap"), 목적 달성 필요 ("goal achievement needed") |
 | Inside an item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인 ("confirmed the fact that users decreased"), 처리 기간을 단축하는 방안을 검토 ("reviewing a plan that shortens processing time") | 이용자 감소를 확인 ("confirmed the user decrease"), 처리 기간 단축 방안을 검토 ("reviewing a plan for shorter processing time") |
 
-In headings, sub-labels, and titles of tables and figures, apply this criterion also to a single adjective and to expressions such as -을 위한 ("for"), -에 따른 ("following"), and -에 대한 ("about"). At the end of an item, adnominal forms such as -할, -을 할, -시킬 or the particle -의 often remain and make the sentence awkward.
+At the end of an item, adnominal forms such as -할, -을 할, -시킬 or the particle -의 often remain and make the sentence awkward.
 
 | Awkward form | Natural form | Problem |
 |---|---|---|
