@@ -1,2 +1,2 @@
 d36acfc3434c8590f0fe6207211926f0a9a5b10968edb38073d99036a32a30cf  environment-analysis-en.skill
-a6141688e4c14220e3e37a76e43dce58a404e331a20f864fdaddc2f05db3e220  environment-analysis-ko.skill
+7eaa74c967340715ceb70ae68713b42d6aab6b26a78721da7de5400742bff57d  environment-analysis-ko.skill
