@@ -117,7 +117,7 @@ Order the sections from the external environment inward to the organization, the
 ### Headers
 - Name the headers first and set the flow between them. Check them again right before output. Name each header so the reader can tell the content below from the header alone.
 - One header holds one topic. Do not bundle two topics as in "Policy and technology trends", "A and B", or "A/B". Split the header.
-- Choose keyword headers (example: Policy trends) or sentence headers (example: Supply chain sites need to be dispersed) and keep one type throughout the text.
+- Choose keyword headers (example: Policy trends) or sentence headers (example: Supply chain sites need to be dispersed) and keep one type throughout the text. In Korean headers, sub-labels, and titles of tables and figures, use no modifier that ends in an adnominal ending (-는, -(으)ㄴ, -(으)ㄹ, -던), and write a noun phrase or a nominal ending. Apply this criterion also to a single adjective and to expressions such as -을 위한 (for), -에 따른 (following), and -에 대한 (about). Write 시장 환경 변화 (market environment change) in place of 변화하는 시장 환경, 신규 지원 제도 (new support program) in place of 새로운 지원 제도, and 수요 증가로 공급 확대 필요 (supply expansion needed due to demand growth) in place of 수요 증가에 따른 공급 확대 필요.
 - Do not repeat generic labels unrelated to content, such as "Overview", "Background", "Status", "Conclusion". If the user specifies a template, follow it.
 - Name sibling headers with the same pattern and keep their length and information density similar. Example: "Global market trends" and "Regional market trends"
 - A keyword header announces the subject and the first sentence carries the judgment. A sentence header carries the message and the first sentence starts the evidence. If the header and the first sentence point at different subjects, rename the header or move the content.
@@ -193,7 +193,7 @@ These rules apply equally to simple-sentence mode and linking mode.
 ### Endings and notation
 - End sentences in nominal form. Korean examples: -임, -함, -필요 (needed), -전망 (expected), -예정 (planned), -확인 (confirmed), -추진 (pursued). In English, the equivalent is a verbless phrase such as "Review required" or "Rollout planned".
 - Do not use verbal endings (Korean -한다, -된다) or honorific endings (Korean -합니다, -입니다). Quotations, legal texts, and original definitions keep their original form.
-- Keep nominal endings natural. Drop leftover adnominal verb forms: write 달성 필요 (achievement needed), 접근 필요, 내장 필요 in place of 달성할 필요, 접근할 필요, 내장시킬 필요. Untangle clumped phrases: rewrite 목차명에는 키워드 기반 재구성으로 반영 as 목차명은 키워드 기반으로 재구성 (table of contents names rebuilt around keywords). Keep an adnominal form when the verb limits its object, as in 삭제할 파일 (files to delete).
+- Keep nominal endings natural. Untangle clumped phrases: rewrite 목차명에는 키워드 기반 재구성으로 반영 as 목차명은 키워드 기반으로 재구성 (table of contents names rebuilt around keywords). Keep adnominal clauses (관형절, a clause whose predicate ends in -는, -(으)ㄴ, -(으)ㄹ, or -던 and modifies the noun that follows) to a minimum, and write the same content as a nominal clause (-(으)ㅁ, -기) or a predicate noun phrase. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. Write 달성 필요 (achievement needed), 접근 필요, 내장 필요 in place of 달성할 필요, 접근할 필요, 내장시킬 필요, write 승인 절차가 중복됨 (approval steps overlap) in place of 승인 절차가 중복되는 구조 (a structure in which approval steps overlap), and write 이용자 감소를 확인 (confirmed the user decrease) in place of 이용자가 감소한 사실을 확인 (confirmed the fact that users decreased). Keep an adnominal clause that limits the modified noun so that converting it changes the meaning, as in 삭제할 파일 (files to delete).
 - Check the grammar of each sentence for restoration, agreement, tense, and parallelism, in that order. Rewrite a sentence that fails any step.
     + (Restoration) Add back the omitted particles, predicate, and subject, and confirm that the result is a natural, complete sentence with the intended meaning. Restore a Korean sentence that ends in a noun or a nominalizing ending (-함, -임, -음 and similar) to a plain declarative sentence by adding an ending such as "-이다", "-한다", or "-다", or by changing the ending to such a form (e.g., "목적 달성 필요" restores to "목적 달성이 필요하다", and so on).
     + (Agreement) Read the predicate of the restored sentence with the subject, the object, and each adverbial, one at a time, as short sentences. For coordinated parts, attach the predicate to each part in turn. Confirm that the predicate agrees naturally with each part.
@@ -429,13 +429,13 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 - Do not explain what the reader already knows. Keep the information in one text within what the reader needs for the decision. Do not pile up technical details, term displays, or side facts that the reader's decision does not use.
 
 ## 17. Pre-output checklist
-- Is the flow visible from the headers alone, with one topic per header?
+- Is the flow visible from the headers alone, with one topic per header, and are headers, sub-labels, and titles of tables and figures free of modifiers that end in an adnominal ending?
 - Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Is the conclusion in the title or first section, and is each section's first sentence its conclusion?
 - Is there one skeleton, and does a text covering environment analysis and strategy keep the outside-in order?
 - Does each unit have one message in judgment form, compressed by choosing at most 3-4 elements?
 - Is the classification criterion one-dimensional with no overlap or omission, and are levels linked as conclusion and evidence?
-- Does each sentence carry one message with each 5W1H element once, with natural nominal endings and no ungrammatical sentences?
+- Does each sentence carry one message with each 5W1H element once, with natural nominal endings, with adnominal clauses that keep their meaning converted into nominal clauses or predicate noun phrases, and no ungrammatical sentences?
 - Does each bullet hold one sentence, and are the sentences of the body inside the hierarchy?
 - Were the mode rules kept (connectives and commas in simple-sentence mode; clause roles and frame in linking mode)?
 - Does each conclusion pair with evidence, stay within its scope, and have a direction?

@@ -34,6 +34,7 @@ Each analysis section describes the current state first and recent changes after
 - Title analysis sections with keywords that carry the category and topic. Do not title analysis sections with stage names such as macro environment or micro environment, or with generic labels such as overview, background, or current status
 - Summary, scope, implications, and appendix stay as functional headers. Subheaders inside the implications section use stage names for later analysis
 - Name sibling headers in the same pattern. Put "Domestic market trends" next to "Global market trends"
+- Write headers, subtitles, and titles of tables and figures as noun phrases or compact statements with no relative clause. Write "Market environment change" rather than "The market environment that is changing"
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces subheadings)
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
 - At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject
@@ -65,6 +66,7 @@ Each analysis section describes the current state first and recent changes after
 - Keep formality through word choice and sentence endings. Do not overuse jargon beyond the reader's level or engineering and software-design phrasing (input value, output, mapping, pipeline, and so on). Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). Plain writing must not underestimate the reader's level or compromise the accuracy of the content through oversimplification
 - State specialized and technical content accurately, plainly, and clearly, without distorting its meaning
 - Keep grammar correct regardless of how technical or plain the text is
+- Prefer a direct statement or a noun phrase to a relative clause that modifies a noun. A relative clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. Write "Approval steps overlap" rather than "A structure in which approval steps overlap". Keep a relative clause only when it limits the noun and removing it changes the meaning
 - Check the grammar of each sentence for restoration, agreement, tense, and parallelism, in that order. Rewrite a sentence that fails any step
     + (Restoration) Add back the omitted words and confirm that the result is a natural, complete sentence with the intended meaning
     + (Agreement) Read the predicate with the subject, the object, and each adverbial, one at a time, as short sentences. For coordinated parts, attach the predicate to each part in turn. Confirm that the predicate agrees naturally with each part
@@ -222,12 +224,12 @@ Gathering implications at the end of the report is the default. If the user want
 ## Writing check
 
 - The title carries the topic and scope
-- Analysis section titles are content keywords, and each header holds one topic
+- Analysis section titles are content keywords, each header holds one topic, and no title carries a relative clause
 - Each header uses only the symbols it needs and states the higher concept that covers all its sub-items, and the level directly below does not repeat the content of the header
 - The first bullet of each section is a summary, and child bullets are evidence
 - Each sentence carries one message
 - Each bullet holds one sentence, and the sentences of the body are inside the bullet structure
-- Statements are compact and formal
+- Statements are compact and formal, with relative clauses kept to those that limit a noun
 - Subtitles use parentheses and describe their content
 - Every figure has a source, a reference date, and a method
 - Every number supports a specific part of the message, fits the content of the whole text, and is necessary for delivering the message

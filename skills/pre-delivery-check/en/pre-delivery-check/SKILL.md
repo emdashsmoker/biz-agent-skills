@@ -164,7 +164,7 @@ The hierarchy of headings and items reflects the parent-child relations of the c
 - Use sub-items only when there are two or more. When there is a single sub-item, merge it into its parent or move it up a level. Classification presupposes two or more items.
 - Give each heading one topic. Rewrite a heading that lists two topics with one parent concept, or split it into two sections.
 - When headings and items at the same level mix keyword style and sentence style, unify them to the form the draft uses most at that level.
-- Write headings so readers can predict the content below.
+- Write headings so readers can predict the content below. In Korean itemized drafts, use a noun phrase or a noun ending in headings, sub-labels, and titles of tables and figures, with no modifier that ends in an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던'). Apply this criterion also to a single adjective and to expressions such as '-을 위한' (for), '-에 따른' (following), and '-에 대한' (about). For example, revise "변화하는 시장 환경" ("the market environment that is changing") to "시장 환경 변화" ("market environment change"), and "수요 증가에 따른 공급 확대 필요" to "수요 증가로 공급 확대 필요" ("supply expansion needed due to demand growth").
 
 ## 2. Logic
 
@@ -304,6 +304,7 @@ This check applies to Korean itemized items. Korean itemized writing shortens pa
 - Use one style, itemized or prose, for items at the same level.
 - Keep adverbial particles ('에' at/to, '에서' at/from, '와/과' with, '(으)로' by/toward, '보다' than). Word order alone cannot restore relations of place, partner, means, or comparison.
 - Give each item one predicate. When an item has two predicates, split it into two items.
+- (Adnominal clauses) Convert an adnominal clause (관형절, a clause whose predicate ends in '-는', '-(으)ㄴ', '-(으)ㄹ', or '-던' and modifies the noun that follows) into a nominal clause ('-(으)ㅁ', '-기') or a predicative noun phrase with the same content. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. For example, revise "승인 절차가 중복되는 구조" ("a structure in which approval steps overlap") to "승인 절차가 중복됨" ("approval steps overlap"), and "이용자가 감소한 사실을 확인" ("confirmed the fact that users decreased") to "이용자 감소를 확인" ("confirmed the user decrease"). Keep an adnominal clause that limits the modified noun so that converting it changes the meaning.
 
 ### Meta statements
 

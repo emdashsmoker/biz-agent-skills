@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.18"
+  generator-version: "1.20"
 ---
 
 # write-standard
@@ -83,7 +83,8 @@ The rules below apply regardless of output language.
 
 - If (Writing style) is Korean report style ending in a noun, do not use honorific endings, and write concisely on the basis of academic paper style. Write in a formal written style. Do not use colloquialisms, informal register, slang, or jargon. Also avoid a colloquial or informal tone in endings, words, and expressions.
 - Make noun endings sound natural. Write "목차명은 키워드 기반으로 재구성" instead of "목차명에는 키워드 기반 재구성으로 반영." Do not end awkwardly with 구조, 우선, 결론, 훌륭, 것, 곳, and the like.
-- Do not leave adnominal forms. Write "달성 필요" instead of "달성할 필요."
+- If (Writing style) is Korean report style ending in a noun, keep adnominal clauses (관형절, a clause whose predicate ends in -는, -(으)ㄴ, -(으)ㄹ, or -던 and modifies the noun that follows) to a minimum, and write the same content as a nominal clause (-(으)ㅁ, -기) or a predicate noun phrase. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. Write "달성 필요" instead of "달성할 필요," "승인 절차가 중복됨" instead of "승인 절차가 중복되는 구조," and "이용자 감소를 확인" instead of "이용자가 감소한 사실을 확인." Keep an adnominal clause that limits the modified noun so that converting it changes the meaning.
+- If (Writing style) is Korean report style ending in a noun, use no modifier that ends in an adnominal ending in headers, sub-labels, and titles of tables and figures, and write a noun phrase or a noun ending. Apply this criterion also to a single adjective and to expressions such as -을 위한, -에 따른, and -에 대한. Write "시장 환경 변화" instead of "변화하는 시장 환경," "신규 지원 제도" instead of "새로운 지원 제도," and "수요 증가로 공급 확대 필요" instead of "수요 증가에 따른 공급 확대 필요."
 - Do not use connective expressions that join sentences (그리고, 그러나, 그래서, 그렇기 때문에, 이는, -으며, -있으며, and so on). Split the sentence instead.
 - Use commas only when listing three or more items of the same category. Write two parallel nouns as "A 및 B" instead of joining them with 와 or 과, for example "예산 및 인력 확보" instead of "예산과 인력 확보." Keep 와 or 과 when it marks a relation between two nouns (사이, 간, 격차, 차이, 일치, 불일치, 연계, 연동, 정렬, 비교, 구분, 분리, 협력, as in "현행과 기준의 격차") or the partner of an action (as in "유관기관과 공유"), or when it belongs to an established term, such as "학습과 성장" in the BSC. Do not just delete a comma and leave the sentence as is.
 - Do not use the middle dot (·), slash (/), vertical bar (|), hyphens that join words, excessive abbreviations, or unnecessary loanwords and Sino-Korean words.
