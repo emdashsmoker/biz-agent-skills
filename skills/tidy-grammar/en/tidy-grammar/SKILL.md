@@ -105,6 +105,7 @@ When there are no grammar errors to fix, a single line "No grammar errors" repla
 - When the omitted particles and predicates are restored, does each sentence carry the intended meaning?
 - Does the tense of every predicate match the time of the event it describes?
 - Do items at the same level and coordinated parts share the same grammatical form?
+- Do Korean itemized items keep adnominal clauses to a minimum, and are titles and item names free of modifiers that end in an adnominal ending?
 - Do word forms follow the rules in the reference files, with each allowed variant used consistently throughout the document?
 - (Strict mode) Do spelling, spacing, and inflected forms match the norms?
 - Do revised sentences keep the original facts, figures, strength of claims, and honorific level?

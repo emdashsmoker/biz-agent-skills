@@ -65,6 +65,7 @@ Structure with bullets unless there is a good reason not to. Do not use indented
 - Choose keyword-style or sentence-style headers, whichever works better, and keep one style within a document.
 - Put one topic under one header. Do not bundle two topics in a header name, as in "X and Y", "X or Y", or "X/Y".
 - When structuring, name the headers first and with care, and set the storyline between them. Check the header names again just before final output. The header name alone should tell what is underneath.
+- In Korean headers, subtitles, and titles of tables, charts, and diagrams, use no modifier that ends in an adnominal ending (-는, -(으)ㄴ, -(으)ㄹ, -던, and so on), and write a noun phrase or a noun ending. For example, write "변화하는 시장 환경" (the market environment that is changing) as "시장 환경 변화" (market environment change), "새로운 지원 제도" as "신규 지원 제도" (new support program), and "지원 대상을 확대하는 방안" as "지원 대상 확대 방안" (plan to expand support coverage). When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning (for example, 전체 세트 "full set" in place of 온전 세트 for 온전한 세트 "intact set").
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
@@ -187,11 +188,12 @@ Narration aimed at the text itself, the writing process, the writer, or the tool
 
 ### Awkward noun endings (Korean text)
 
-An error where a noun-ending sentence fails to drop the verb and leaves an adnominal form. This rule only fixes grammatical errors in sentences that use noun endings.
+An error where a noun-ending sentence fails to drop the verb and leaves an adnominal form. The rules of this section apply only to sentences that use noun endings.
 
 - Write "목적 달성을 할 필요" and "목적을 달성할 필요" (the need to achieve the goal) as "목적 달성 필요". Write "선행할 필요", "정의할 필요", and "내장시킬 필요" the same way, as "선행 필요", "정의 필요", and "내장 필요".
 - Complete unfinished noun phrases such as "작업의 부담" (the burden of work) with a predicate noun, as in "작업 부담 발생" (work burden arises).
 - If deleting the adnominal form keeps the meaning, fix it. Leave cases where the verb limits the object and deleting it changes the meaning, as in "삭제할 파일" (the file to delete).
+- Keep adnominal clauses (관형절, a clause whose predicate ends in -는, -(으)ㄴ, -(으)ㄹ, -던, or a similar ending and modifies the noun that follows) to a minimum, and write the same content as a nominal clause (-(으)ㅁ, -기, and so on) or a predicate noun phrase. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. For example, write "승인 절차가 중복되는 구조" (a structure in which approval steps overlap) as "승인 절차가 중복됨" (approval steps overlap), and "이용자가 감소한 사실을 확인" (confirmed the fact that users decreased) as "이용자 감소를 확인" (confirmed the user decrease). Keep an adnominal clause that limits the modified noun so that converting it changes the meaning.
 
 ### Placeholder nouns (Korean text)
 
@@ -249,11 +251,11 @@ The praise word, dramatic fragment, and contrast emphasis are gone, replaced wit
 - Do no three adjacent sentences share the same structure?
 - Does every conclusion and claim have evidence, and every number a source?
 - Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?
-- Are no unneeded adnominal forms or particles left in noun endings?
+- Are no unneeded adnominal forms or particles left in noun endings, and are adnominal clauses that keep their meaning converted into nominal clauses or predicate noun phrases?
 - Do placeholder nouns hide no object that could be named with a specific noun?
 - Did you avoid swapping a placeholder noun for another placeholder or a colloquial contraction?
 - Did you avoid wrongly fixing expressions that meet the allowed conditions?
-- Does each header hold one topic, and are subtitles wrapped in parentheses?
+- Does each header hold one topic, are Korean titles free of modifiers that end in an adnominal ending, and are subtitles wrapped in parentheses?
 - Does each bullet hold one sentence, and are the sentences of the body inside the format?
 - Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Does the rhythm sound natural when read aloud, and do adjacent sentences start and end with different words?

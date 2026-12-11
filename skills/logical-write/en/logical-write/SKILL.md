@@ -79,7 +79,7 @@ Work from large units to small units.
 
 | File | Contents | When to read |
 |---|---|---|
-| `references/sentence.md` | 5W1H test procedure, detailed rules per mode, punctuation, endings, empty nouns such as 것, sentence rhythm | When writing or revising sentences |
+| `references/sentence.md` | 5W1H test procedure, detailed rules per mode, punctuation, endings, minimal adnominal clauses, empty nouns such as 것, sentence rhythm | When writing or revising sentences |
 | `references/structure.md` | Conclusion first, macro structures, order of analysis stages, heading names, one message per unit, placement of tables and data, diagnostic items | When designing or diagnosing structure |
 | `references/logic.md` | Paired claims and evidence, hypothesis thinking, formal fallacies, informal fallacies, cognitive biases, burden of proof | When building claims or reviewing arguments |
 | `references/judgment.md` | Fence-sitting tests, evidence quality ranking, placement of counterarguments, conditions for withholding a conclusion | When concluding between opposing positions |
@@ -123,6 +123,7 @@ Work from large units to small units.
 - Put one message in one sentence. Who, when, where, what, why, and how each appear once per sentence. Including why, what, and how in each sentence is recommended.
 - End sentences with noun forms (Korean -함, -임, -필요, -전망, -예정; in English a noun phrase such as "Budget expansion needed"). Do not use honorific endings, colloquialisms, informal register, trendy words, slang, or jargon of closed groups. Also avoid a colloquial or informal tone in endings, words, and expressions. Write in a formal written style at the level of academic writing.
 - Make noun-form endings read naturally. Revise "목차명에는 키워드 기반 재구성으로 반영" ("reflected in table-of-contents names as keyword-based restructuring") to "목차명은 키워드 기반으로 재구성" ("table-of-contents names restructured by keyword").
+- In Korean, keep adnominal clauses (관형절, a clause whose predicate ends in -는, -(으)ㄴ, -(으)ㄹ, -던, or a similar ending and modifies the noun that follows) to a minimum, and write the same content as a nominal clause (-(으)ㅁ, -기, and so on) or a predicate noun phrase. For example, write "승인 절차가 중복되는 구조" ("a structure in which approval steps overlap") as "승인 절차가 중복됨" ("approval steps overlap"). In headings, sub-labels, and titles of tables and figures, use no modifier that ends in an adnominal ending (write "변화하는 시장 환경" as "시장 환경 변화", "market environment change").
 - Check the grammar of each sentence for restoration, agreement, tense, and parallelism, in that order. Rewrite a sentence that fails any step.
     + (Restoration) Add back the omitted particles, predicate, and subject, and confirm that the result is a natural, complete sentence with the intended meaning. Restore a Korean sentence that ends in a noun or a nominalizing ending (-함, -임, -음 and similar) to a plain declarative sentence by adding an ending such as "-이다", "-한다", or "-다", or by changing the ending to such a form (e.g., "목적 달성 필요" restores to "목적 달성이 필요하다", and so on).
     + (Agreement) Read the predicate of the restored sentence with the subject, the object, and each adverbial, one at a time, as short sentences. For coordinated parts, attach the predicate to each part in turn. Confirm that the predicate agrees naturally with each part.
@@ -221,6 +222,7 @@ Work from large units to small units.
 - In simple-sentence mode, are conjunctions and clause-linking endings absent?
 - In linking mode, do conjunctions appear only where they show a real relation, with no stacked linking endings in one sentence?
 - Do noun-form endings read naturally, with no honorific, colloquial, or informal wording?
+- Are adnominal clauses that keep their meaning converted into nominal clauses or predicate noun phrases, and are headings, sub-labels, and titles of tables and figures free of modifiers that end in an adnominal ending?
 - Do adjacent sentences start with different words and end with different words?
 - Is the text free of grammar errors, design phrasing, and oversimplification, and of passages that make the reader look up another location or the original?
 - Are `+` items used only when two or more exist?

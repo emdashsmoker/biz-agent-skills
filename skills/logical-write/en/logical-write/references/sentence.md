@@ -182,9 +182,19 @@ Correct
 
 - Watch for awkward sentence endings on nouns such as 구조 "structure", 우선 "priority", 결론 "conclusion", 훌륭 "excellent", -것 "thing", -곳 "place", and nouns ending in the final consonant ㅅ.
 
-### Leftover adnominal forms
+### Minimal adnominal clauses
 
-In noun-ending style, adnominal forms such as -할, -을 할, -시킬 or the particle -의 sometimes remain and make the sentence awkward.
+An adnominal clause (관형절) is a clause whose predicate ends in an adnominal ending (-는, -(으)ㄴ, -(으)ㄹ, -던, and so on) and modifies the noun that follows. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. In noun-ending style, keep adnominal clauses to a minimum and write the same content as a nominal clause (명사절, a clause whose predicate ends in a nominal ending such as -(으)ㅁ or -기) or as a predicate noun phrase.
+
+| Position | Criterion | Form with an adnominal clause | Converted form |
+|---|---|---|---|
+| Headings, sub-labels, and titles of tables and figures | No modifier that ends in an adnominal ending | 변화하는 시장 환경 ("the market environment that is changing"), 새로운 지원 제도 ("new support program"), 지원 대상을 확대하는 방안 ("a plan that expands support coverage") | 시장 환경 변화 ("market environment change"), 신규 지원 제도, 지원 대상 확대 방안 ("plan to expand support coverage") |
+| End of an item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조 ("a structure in which approval steps overlap"), 목적을 달성할 필요 | 승인 절차가 중복됨 ("approval steps overlap"), 목적 달성 필요 ("goal achievement needed") |
+| Inside an item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인 ("confirmed the fact that users decreased"), 처리 기간을 단축하는 방안을 검토 ("reviewing a plan that shortens processing time") | 이용자 감소를 확인 ("confirmed the user decrease"), 처리 기간 단축 방안을 검토 ("reviewing a plan for shorter processing time") |
+
+When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning (for example, 전체 세트 "full set" in place of 온전 세트 for 온전한 세트 "intact set").
+
+At the end of an item, adnominal forms such as -할, -을 할, -시킬 or the particle -의 often remain and make the sentence awkward.
 
 | Awkward form | Natural form | Problem |
 |---|---|---|
@@ -196,9 +206,9 @@ In noun-ending style, adnominal forms such as -할, -을 할, -시킬 or the par
 | 접근할 시사 | 접근 가능 ("accessible") or a rebuilt sentence | "할" does not fit 시사 ("implication") |
 | 작업의 부담 | 작업 부담 발생 ("workload arises") | "의" inserted. "작업 부담" alone is incomplete, so add a predicate noun such as 발생 "arises", 증가 "rises", or 우려 "concern" |
 
-- (Test) When an adnominal form precedes a noun such as 필요, 시사, or 부담, and deleting the adnominal form keeps the meaning, revise it.
+- (Test) When converting an adnominal clause into a nominal clause or a predicate noun phrase keeps the meaning, revise it. The typical case is an adnominal form that precedes a noun such as 필요, 시사, or 부담 and can be deleted with the meaning kept.
 - (Handling) Delete the adnominal form and end on the noun phrase, or rebuild the particles.
-- (Allowed) Keep the adnominal form when it restricts the target and deleting it changes the meaning. The gap between 검토할 사항 and 검토 사항 ("items to review" and "review items") is small, so revise it. Keep 삭제할 파일 ("files to delete") because the verb picks out the target.
+- (Allowed) In an item, keep the adnominal clause when it restricts the modified noun and converting it changes the meaning. The gap between 검토할 사항 and 검토 사항 ("items to review" and "review items") is small, so revise it. Keep 삭제할 파일 ("files to delete") because the verb picks out the target.
 - Handle "-할 것", an adnominal form followed by 것, under the empty-noun rules below.
 
 ### Sentences made only of nouns

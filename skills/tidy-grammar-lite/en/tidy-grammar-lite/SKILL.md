@@ -279,15 +279,29 @@ Statement items in itemized style close with the nominal form of a predicate, '-
 
 Restore the end of the item into sentence style and check whether it yields a sentence with the intended meaning. To restore, add '-하다', '-되다', or '-이다' after the predicative noun or noun, or change '-(으)ㅁ' to '-다'. If this yields a sentence with the intended meaning, the item passes. If the intended meaning requires another predicate, such as '있다', '없다', '기대되다', or '우려되다', write that predicate in the item.
 
-This test tells whether the final noun works as the predicate. A noun modified by a relative clause is often the head of a noun phrase whose predicate was omitted, so it often fails this test.
+This test tells whether the final noun works as the predicate. A noun modified by an adnominal clause is often the head of a noun phrase whose predicate was omitted, so it often fails this test.
 
 | Original | Restored sentence | Result | Revision |
 |---|---|---|---|
 | 목적 달성 필요 | 목적 달성이 필요하다 | Pass | No change |
-| 목적을 달성할 필요 | 목적을 달성할 필요가 있다 | '있다' omitted | 목적 달성 필요, or 목적을 달성할 필요가 있음 |
-| 다음 달 착수할 예정 | 다음 달 착수할 예정이다 | Pass | No change |
+| 목적을 달성할 필요 | 목적을 달성할 필요가 있다 | '있다' omitted | 목적 달성 필요 |
+| 다음 달 착수 예정 | 다음 달 착수할 예정이다 | Pass | No change |
 | 추가 비용이 발생할 가능성 | 추가 비용이 발생할 가능성이 있다 | '있다' omitted | 추가 비용 발생 가능성 있음 |
 | 업무 처리 시간 단축 효과 | 업무 처리 시간 단축 효과가 기대된다 | '기대되다' omitted | 업무 처리 시간 단축 효과 기대 |
+
+### Minimal adnominal clauses
+
+An adnominal clause (관형절) is a clause whose predicate ends in an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던', and so on) and modifies the noun that follows. An adnominal clause adds one more subject-predicate relation to the item and puts the content to deliver in a modifier position. In itemized style, keep adnominal clauses to a minimum and write the same content as a nominal clause (명사절, a clause whose predicate ends in a nominal ending such as '-(으)ㅁ' or '-기') or as a predicative noun phrase.
+
+| Position | Criterion | Original | Revision |
+|---|---|---|---|
+| Titles and item names | No modifier that ends in an adnominal ending | 변화하는 시장 환경, 새로운 지원 제도, 지원 대상을 확대하는 방안, and so on | 시장 환경 변화, 신규 지원 제도, 지원 대상 확대 방안, and so on |
+| End of a statement item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조, 다음 달 착수할 예정, and so on | 승인 절차가 중복됨, 다음 달 착수 예정, and so on |
+| Inside a statement item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인, and so on | 이용자 감소를 확인, and so on |
+
+- When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning (for example, 전체 세트 "full set" in place of 온전 세트 for 온전한 세트 "intact set").
+- In a statement item, keep an adnominal clause that limits the modified noun so that converting it changes the meaning (삭제할 파일, and so on).
+- In correction mode, revise a form that departs from this criterion by the same steps as a grammar error, and enter '관형절' (adnominal clause) in the type column of the correction summary.
 
 ### Range of particle omission
 
@@ -436,6 +450,7 @@ When there are no grammar errors to fix, a single line "No grammar errors" repla
 - When the omitted particles and predicates are restored, does each sentence carry the intended meaning?
 - Does the tense of every predicate match the time of the event it describes?
 - Do items at the same level and coordinated parts share the same grammatical form?
+- Do Korean itemized items keep adnominal clauses to a minimum, and are titles and item names free of modifiers that end in an adnominal ending?
 - Do word forms follow the grammar rules in these guidelines, with each allowed variant used consistently throughout the document?
 - (Strict mode) Do spelling, spacing, and inflected forms match the norms?
 - Do revised sentences keep the original facts, figures, strength of claims, and honorific level?
