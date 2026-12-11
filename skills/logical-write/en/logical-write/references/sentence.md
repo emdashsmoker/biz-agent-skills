@@ -184,11 +184,11 @@ Correct
 
 ### Minimal adnominal clauses
 
-An adnominal clause (관형절) is a clause whose predicate ends in an adnominal ending (-는, -(으)ㄴ, -(으)ㄹ, -던) and modifies the noun that follows. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. In noun-ending style, keep adnominal clauses to a minimum and write the same content as a nominal clause (명사절, a clause whose predicate ends in the nominal ending -(으)ㅁ or -기) or as a predicate noun phrase.
+An adnominal clause (관형절) is a clause whose predicate ends in an adnominal ending (-는, -(으)ㄴ, -(으)ㄹ, -던, and so on) and modifies the noun that follows. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. In noun-ending style, keep adnominal clauses to a minimum and write the same content as a nominal clause (명사절, a clause whose predicate ends in a nominal ending such as -(으)ㅁ or -기) or as a predicate noun phrase.
 
 | Position | Criterion | Form with an adnominal clause | Converted form |
 |---|---|---|---|
-| Headings, sub-labels, and titles of tables and figures | No modifier that ends in an adnominal ending | 변화하는 시장 환경 ("the market environment that is changing"), 새로운 지원 제도 ("new support program"), 수요 증가에 따른 공급 확대 필요 ("supply expansion needed following demand growth") | 시장 환경 변화 ("market environment change"), 신규 지원 제도, 수요 증가로 공급 확대 필요 ("supply expansion needed due to demand growth") |
+| Headings, sub-labels, and titles of tables and figures | No modifier that ends in an adnominal ending | 변화하는 시장 환경 ("the market environment that is changing"), 새로운 지원 제도 ("new support program"), 제도 개편에 따른 영향 ("impact following the program reform") | 시장 환경 변화 ("market environment change"), 신규 지원 제도, 제도 개편의 영향 ("impact of the program reform") |
 | End of an item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조 ("a structure in which approval steps overlap"), 목적을 달성할 필요 | 승인 절차가 중복됨 ("approval steps overlap"), 목적 달성 필요 ("goal achievement needed") |
 | Inside an item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인 ("confirmed the fact that users decreased"), 처리 기간을 단축하는 방안을 검토 ("reviewing a plan that shortens processing time") | 이용자 감소를 확인 ("confirmed the user decrease"), 처리 기간 단축 방안을 검토 ("reviewing a plan for shorter processing time") |
 

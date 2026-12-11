@@ -291,16 +291,16 @@ This test tells whether the final noun works as the predicate. A noun modified b
 
 ### Minimal adnominal clauses
 
-An adnominal clause (관형절) is a clause whose predicate ends in an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던') and modifies the noun that follows. An adnominal clause adds one more subject-predicate relation to the item and puts the content to deliver in a modifier position. In itemized style, keep adnominal clauses to a minimum and write the same content as a nominal clause (명사절, a clause whose predicate ends in the nominal ending '-(으)ㅁ' or '-기') or as a predicative noun phrase.
+An adnominal clause (관형절) is a clause whose predicate ends in an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던', and so on) and modifies the noun that follows. An adnominal clause adds one more subject-predicate relation to the item and puts the content to deliver in a modifier position. In itemized style, keep adnominal clauses to a minimum and write the same content as a nominal clause (명사절, a clause whose predicate ends in a nominal ending such as '-(으)ㅁ' or '-기') or as a predicative noun phrase.
 
 | Position | Criterion | Original | Revision |
 |---|---|---|---|
-| Titles and item names | No modifier that ends in an adnominal ending | 변화하는 시장 환경, 새로운 지원 제도, 수요 증가에 따른 공급 확대 필요 | 시장 환경 변화, 신규 지원 제도, 수요 증가로 공급 확대 필요 |
-| End of a statement item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조, 다음 달 착수할 예정 | 승인 절차가 중복됨, 다음 달 착수 예정 |
-| Inside a statement item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인 | 이용자 감소를 확인 |
+| Titles and item names | No modifier that ends in an adnominal ending | 변화하는 시장 환경, 새로운 지원 제도, 제도 개편에 따른 영향, and so on | 시장 환경 변화, 신규 지원 제도, 제도 개편의 영향, and so on |
+| End of a statement item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조, 다음 달 착수할 예정, and so on | 승인 절차가 중복됨, 다음 달 착수 예정, and so on |
+| Inside a statement item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인, and so on | 이용자 감소를 확인, and so on |
 
 - In titles and item names, apply this criterion also to a single adjective and to expressions such as '-을 위한', '-에 따른', and '-에 대한'.
-- In a statement item, keep an adnominal clause that limits the modified noun so that converting it changes the meaning (삭제할 파일).
+- In a statement item, keep an adnominal clause that limits the modified noun so that converting it changes the meaning (삭제할 파일, and so on).
 - In correction mode, revise a form that departs from this criterion by the same steps as a grammar error, and enter '관형절' (adnominal clause) in the type column of the correction summary.
 
 ### Range of particle omission
