@@ -1,2 +1,2 @@
-51d29c57535f4e3ef4f7068dd804caba22881705558b3e3dea64fe564e771e98  pre-delivery-check-en.skill
-f9c6ab2d8ac6391c5a9bc7124d9d9d46c2e70fdbdb28146724f4c9681205d7a4  pre-delivery-check-ko.skill
+70391971e7e711e4ab3e9d0e5ce79ca5a35930d76c9830d4b01afad13beecb2e  pre-delivery-check-en.skill
+2de371ef7d70e70b9603336f01ceb05b4065c81149e9d5d267373126e9cd3b18  pre-delivery-check-ko.skill

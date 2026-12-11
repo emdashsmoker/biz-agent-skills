@@ -66,7 +66,7 @@ Each analysis section describes the current state first and recent changes after
 - Keep formality through word choice and sentence endings. Do not overuse jargon beyond the reader's level or engineering and software-design phrasing (input value, output, mapping, pipeline, and so on). Describe organic and complex matters such as the work, actions, procedures, and guidelines of individuals, organizations, and society through the actor and the actual action. Do not depict them as the workings of a computer, machine, or software architecture (input, processing, output, pass, gate, function-like code schemes, and so on). Plain writing must not underestimate the reader's level or compromise the accuracy of the content through oversimplification
 - State specialized and technical content accurately, plainly, and clearly, without distorting its meaning
 - Keep grammar correct regardless of how technical or plain the text is
-- Prefer a direct statement or a noun phrase to a relative clause that modifies a noun. A relative clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. For example, write "Approval steps overlap" rather than "A structure in which approval steps overlap". Keep a relative clause only when it limits the noun and removing it changes the meaning
+- Prefer a direct statement or a noun phrase to a relative clause that modifies a noun. A relative clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. For example, write "Approval steps overlap" rather than "A structure in which approval steps overlap"
 - Check the grammar of each sentence for restoration, agreement, tense, and parallelism, in that order. Rewrite a sentence that fails any step
     + (Restoration) Add back the omitted words and confirm that the result is a natural, complete sentence with the intended meaning
     + (Agreement) Read the predicate with the subject, the object, and each adverbial, one at a time, as short sentences. For coordinated parts, attach the predicate to each part in turn. Confirm that the predicate agrees naturally with each part
@@ -229,7 +229,7 @@ Gathering implications at the end of the report is the default. If the user want
 - The first bullet of each section is a summary, and child bullets are evidence
 - Each sentence carries one message
 - Each bullet holds one sentence, and the sentences of the body are inside the bullet structure
-- Statements are compact and formal, with relative clauses kept to those that limit a noun
+- Statements are compact and formal, with relative clauses kept to a minimum
 - Subtitles use parentheses and describe their content
 - Every figure has a source, a reference date, and a method
 - Every number supports a specific part of the message, fits the content of the whole text, and is necessary for delivering the message

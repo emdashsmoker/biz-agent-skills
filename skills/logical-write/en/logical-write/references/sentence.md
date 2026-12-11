@@ -190,7 +190,7 @@ An adnominal clause (관형절) is a clause whose predicate ends in an adnominal
 |---|---|---|---|
 | Headings, sub-labels, and titles of tables and figures | No modifier that ends in an adnominal ending | 변화하는 시장 환경 ("the market environment that is changing"), 새로운 지원 제도 ("new support program"), 지원 대상을 확대하는 방안 ("a plan that expands support coverage") | 시장 환경 변화 ("market environment change"), 신규 지원 제도, 지원 대상 확대 방안 ("plan to expand support coverage") |
 | End of an item | Turn the predicate of the adnominal clause into the ending of the item | 승인 절차가 중복되는 구조 ("a structure in which approval steps overlap"), 목적을 달성할 필요 | 승인 절차가 중복됨 ("approval steps overlap"), 목적 달성 필요 ("goal achievement needed") |
-| Inside an item | Convert when the meaning stays the same | 이용자가 감소한 사실을 확인 ("confirmed the fact that users decreased"), 처리 기간을 단축하는 방안을 검토 ("reviewing a plan that shortens processing time") | 이용자 감소를 확인 ("confirmed the user decrease"), 처리 기간 단축 방안을 검토 ("reviewing a plan for shorter processing time") |
+| Inside an item | Convert | 이용자가 감소한 사실을 확인 ("confirmed the fact that users decreased"), 처리 기간을 단축하는 방안을 검토 ("reviewing a plan that shortens processing time") | 이용자 감소를 확인 ("confirmed the user decrease"), 처리 기간 단축 방안을 검토 ("reviewing a plan for shorter processing time") |
 
 When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning. For example, "건강한 산업 생태계" ("a healthy industrial ecosystem") reads as "the ecosystem of the health industry" once only the ending is deleted, so write it as "산업 생태계의 건전성" ("the soundness of the industrial ecosystem").
 
@@ -206,9 +206,8 @@ At the end of an item, adnominal forms such as -할, -을 할, -시킬 or the pa
 | 접근할 시사 | 접근 가능 ("accessible") or a rebuilt sentence | "할" does not fit 시사 ("implication") |
 | 작업의 부담 | 작업 부담 발생 ("workload arises") | "의" inserted. "작업 부담" alone is incomplete, so add a predicate noun such as 발생 "arises", 증가 "rises", or 우려 "concern" |
 
-- (Test) When converting an adnominal clause into a nominal clause or a predicate noun phrase keeps the meaning, revise it. The typical case is an adnominal form that precedes a noun such as 필요, 시사, or 부담 and can be deleted with the meaning kept.
+- (Test) Adnominal clauses are targets for revision. The typical case is an adnominal form that precedes a noun such as 필요, 시사, or 부담.
 - (Handling) Delete the adnominal form and end on the noun phrase, or rebuild the particles.
-- (Allowed) In an item, keep the adnominal clause when it restricts the modified noun and converting it changes the meaning. The gap between 검토할 사항 and 검토 사항 ("items to review" and "review items") is small, so revise it. Keep 삭제할 파일 ("files to delete") because the verb picks out the target.
 - Handle "-할 것", an adnominal form followed by 것, under the empty-noun rules below.
 
 ### Sentences made only of nouns

@@ -32,35 +32,45 @@ Changelog rules
 ### biz-code-style
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 - Added rules on the register and example lists of prompts and instructions for models (formal written language that follows the spelling and grammar rules, the referent's name in place of placeholder nouns such as 것, 점 and 부분, and example lists that end with 등 in Korean or carry "such as" or "and so on" in English) (#153)
+- Removed the meaning test and the keep exception from the adnominal clause (관형절) rule (conversion only when the meaning stays the same, keeping a clause that limits the modified noun, and the matching wording in the final check) (#155)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 * 모델용 프롬프트와 지침의 문체 규칙 및 예시 목록 규칙 추가 (어문 규범에 부합하는 격식 있는 문어체 작성, 빈자리 명사를 지칭 대상의 명칭으로 표기, 예시 목록 끝에 '등' 추가, 영어판의 "such as" 및 "and so on" 표시) (#153)
+* 관형절 최소화 규칙의 판별 조건 및 유지 예외 삭제 (의미 보존 여부에 따른 전환 판단, 수식 대상을 한정하는 관형절의 유지, 최종 점검의 대응 문구) (#155)
 
 ### biz-code-style-lite
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 - Added rules on the register and example lists of prompts and instructions for models (formal written language that follows the spelling and grammar rules, the referent's name in place of placeholder nouns such as 것, 점 and 부분, and example lists that end with 등 in Korean or carry "such as" or "and so on" in English) (#153)
+- Removed the meaning test and the keep exception from the adnominal clause (관형절) rule (conversion only when the meaning stays the same, keeping a clause that limits the modified noun, and the matching wording in the final check) (#155)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 * 모델용 프롬프트와 지침의 문체 규칙 및 예시 목록 규칙 추가 (어문 규범에 부합하는 격식 있는 문어체 작성, 빈자리 명사를 지칭 대상의 명칭으로 표기, 예시 목록 끝에 '등' 추가, 영어판의 "such as" 및 "and so on" 표시) (#153)
+* 관형절 최소화 규칙의 판별 조건 및 유지 예외 삭제 (의미 보존 여부에 따른 전환 판단, 수식 대상을 한정하는 관형절의 유지, 최종 점검의 대응 문구) (#155)
 
 ### digest
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
+- Removed the keep exception from the adnominal clause (관형절) rule (keeping a clause that limits the modified noun, and the matching relative clause exception in the English edition) (#155)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
+* 관형절 최소화 규칙의 유지 예외 삭제 (수식 대상을 한정하는 관형절의 유지, 영어판의 관계절 유지 예외) (#155)
 
 ### environment-analysis
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 - Added a rule that sets the industry as the Five Forces analysis target (scoping on the industry that the subject belongs to or supports even when the request names an individual, agency, company, business or similar entity, the subject's competitiveness and differentiation in the internal status module and the implications, and a matching check) (#152)
+- Removed the meaning test and the keep exception from the adnominal clause (관형절) rule (conversion only when the meaning stays the same, keeping a clause that limits the modified noun, the matching relative clause exception in the English edition, and the matching wording in the final check) (#155)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 * 5-Forces 분석 대상을 산업으로 설정하는 규칙 추가 (개인, 기관, 기업, 사업 등을 지칭하는 요청에도 주체가 속하거나 지원하는 산업 기준의 범위 설정, 내부현황 모듈과 시사점에서 주체의 경쟁력과 차별성 서술, 대응 점검 항목) (#152)
+* 관형절 최소화 규칙의 판별 조건 및 유지 예외 삭제 (의미 보존 여부에 따른 전환 판단, 수식 대상을 한정하는 관형절의 유지, 영어판의 관계절 유지 예외, 최종 점검의 대응 문구) (#155)
 
 ### environment-analysis-lite
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 - Added a rule that sets the industry as the Five Forces analysis target (the industry that the subject belongs to or supports when the request names an individual, agency, company, business or similar entity, the subject's competitiveness and differentiation in the internal capability module and the implications, and a matching item in the final check) (#152)
+- Removed the keep exception from the adnominal clause (관형절) rule (keeping a clause that limits the modified noun, and the matching relative clause exception in the English edition) (#155)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
 * 5-Forces 분석 대상을 산업으로 설정하는 규칙 추가 (개인, 기관, 기업, 사업 등을 지칭하는 요청에서 해당 주체가 속하거나 지원하는 산업 분석, 내부역량 모듈과 시사점에서 분석 주체의 경쟁력과 차별성 서술, 최종 점검의 대응 항목) (#152)
+* 관형절 최소화 규칙의 유지 예외 삭제 (수식 대상을 한정하는 관형절의 유지, 영어판의 관계절 유지 예외) (#155)
 
 ### five-forces
 - Added a rule that sets the industry as the Five Forces analysis target (a proposal of the industry that the entity belongs to or supports when the request names an individual, agency, company, business or similar entity, a review of the entity's competitiveness and differentiation in later work such as internal capability analysis or strategy work, and a check that the analysis target and headings point to an industry or a market) (#152)
@@ -77,14 +87,18 @@ Changelog rules
 ### logical-write
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
 - Added a rule that sets the industry that the organization belongs to or supports as the target when Five Forces is chosen in the micro environment stage (#152)
+- Removed the meaning test and the keep exception from the adnominal clause (관형절) rule (conversion only when the meaning stays the same, keeping a clause that limits the modified noun, and the matching wording in the final check) (#155)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
 * 미시환경 단계의 5-Forces 선택 시 대상 조직이 속하거나 지원하는 산업을 분석 대상으로 설정하는 규칙 추가 (#152)
+* 관형절 최소화 규칙의 판별 조건 및 유지 예외 삭제 (의미 보존 여부에 따른 전환 판단, 수식 대상을 한정하는 관형절의 유지, 최종 점검의 대응 문구) (#155)
 
 ### logical-write-lite
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
+- Removed the meaning test and the keep exception from the adnominal clause (관형절) rule (conversion only when the meaning stays the same, keeping a clause that limits the modified noun, and the matching wording in the final check) (#155)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
+* 관형절 최소화 규칙의 판별 조건 및 유지 예외 삭제 (의미 보존 여부에 따른 전환 판단, 수식 대상을 한정하는 관형절의 유지, 최종 점검의 대응 문구) (#155)
 
 ### network-analysis
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
@@ -93,17 +107,21 @@ Changelog rules
 
 ### pre-delivery-check
 - Added a check that keeps adnominal clauses (관형절) to a minimum in Korean itemized drafts (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #150, #151)
+- Removed the keep exception from the adnominal clause (관형절) rule (keeping a clause that limits the modified noun) (#155)
 
 * 한국어 개조식 원고의 관형절 최소화 점검 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #150, #151)
+* 관형절 최소화 규칙의 유지 예외 삭제 (수식 대상을 한정하는 관형절의 유지) (#155)
 
 ### pref-architect
 - Added a rule to the write-standard module that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
-- Changed the metadata version of the skill from 1.19 to 1.22, with the generator-version set to 1.21 for the write-standard module and 1.22 for the code-standard module (#149, #151, #153)
+- Changed the metadata version of the skill from 1.19 to 1.23, with the generator-version set to 1.23 for the write-standard module and 1.22 for the code-standard module (#149, #151, #153, #155)
 - Added rules on the register and example lists of prompts and instructions to the code-standard module and to the writing principles for always-on instructions (formal written language that follows the spelling and grammar rules, the referent's name in place of placeholder nouns such as 것, 점 and 부분, and example lists that end with 등 in Korean or carry "such as" or "and so on" in English) (#153)
+- Removed the keep exception from the adnominal clause (관형절) rule of the write-standard module (keeping a clause that limits the modified noun) (#155)
 
 * write-standard 모듈에 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
-* 스킬의 metadata version을 1.19에서 1.22로 변경 (generator-version은 write-standard 모듈 1.21 및 code-standard 모듈 1.22로 설정) (#149, #151, #153)
+* 스킬의 metadata version을 1.19에서 1.23으로 변경 (generator-version은 write-standard 모듈 1.23 및 code-standard 모듈 1.22로 설정) (#149, #151, #153, #155)
 * code-standard 모듈과 상시 지침 작성 원칙에 프롬프트와 지침의 문체 규칙 및 예시 목록 규칙 추가 (어문 규범에 부합하는 격식 있는 문어체 작성, 빈자리 명사를 지칭 대상의 명칭으로 표기, 예시 목록 끝에 '등' 추가, 영어판의 "such as" 및 "and so on" 표시) (#153)
+* write-standard 모듈 관형절 최소화 규칙의 유지 예외 삭제 (수식 대상을 한정하는 관형절의 유지) (#155)
 
 ### project-plan
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
@@ -122,8 +140,10 @@ Changelog rules
 
 ### slop-proof
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
+- Removed the meaning test and the keep exception from the adnominal clause (관형절) rule (conversion only when the meaning stays the same, keeping a clause that limits the modified noun, and the matching wording in the final check) (#155)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
+* 관형절 최소화 규칙의 판별 조건 및 유지 예외 삭제 (의미 보존 여부에 따른 전환 판단, 수식 대상을 한정하는 관형절의 유지, 최종 점검의 대응 문구) (#155)
 
 ### strategy-builder
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
@@ -135,16 +155,20 @@ Changelog rules
 ### tidy-grammar
 - Added a criterion that keeps adnominal clauses (관형절) to a minimum in Korean itemized items, applied in correction mode as well (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles and item names, another expression for a form that does not restore to a natural sentence) (#149, #151)
 - Removed the alternative revision in the ending restoration test that kept the adnominal clause (목적을 달성할 필요가 있음) (#149)
+- Removed the meaning test and the keep exception from the adnominal clause (관형절) rule (conversion only when the meaning stays the same, keeping a clause that limits the modified noun) (#155)
 
 * 한국어 개조식 항목의 관형절 최소화 기준 추가 (명사절이나 서술성 명사구로 전환, 제목과 항목 이름의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 교정 모드에도 적용) (#149, #151)
 * 종결 복원 테스트의 관형절 유지 대안 수정안 삭제 (목적을 달성할 필요가 있음) (#149)
+* 관형절 최소화 규칙의 판별 조건 및 유지 예외 삭제 (의미 보존 여부에 따른 전환 판단, 수식 대상을 한정하는 관형절의 유지) (#155)
 
 ### tidy-grammar-lite
 - Added a criterion that keeps adnominal clauses (관형절) to a minimum in Korean itemized items, applied in correction mode as well (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles and item names, another expression for a form that does not restore to a natural sentence) (#149, #151)
 - Removed the alternative revision in the ending restoration test that kept the adnominal clause (목적을 달성할 필요가 있음) (#149)
+- Removed the meaning test and the keep exception from the adnominal clause (관형절) rule (conversion only when the meaning stays the same, keeping a clause that limits the modified noun) (#155)
 
 * 한국어 개조식 항목의 관형절 최소화 기준 추가 (명사절이나 서술성 명사구로 전환, 제목과 항목 이름의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 교정 모드에도 적용) (#149, #151)
 * 종결 복원 테스트의 관형절 유지 대안 수정안 삭제 (목적을 달성할 필요가 있음) (#149)
+* 관형절 최소화 규칙의 판별 조건 및 유지 예외 삭제 (의미 보존 여부에 따른 전환 판단, 수식 대상을 한정하는 관형절의 유지) (#155)
 
 ## 2026-12-09
 

@@ -192,8 +192,7 @@ An error where a noun-ending sentence fails to drop the verb and leaves an adnom
 
 - Write "목적 달성을 할 필요" and "목적을 달성할 필요" (the need to achieve the goal) as "목적 달성 필요". Write "선행할 필요", "정의할 필요", and "내장시킬 필요" the same way, as "선행 필요", "정의 필요", and "내장 필요".
 - Complete unfinished noun phrases such as "작업의 부담" (the burden of work) with a predicate noun, as in "작업 부담 발생" (work burden arises).
-- If deleting the adnominal form keeps the meaning, fix it. Leave cases where the verb limits the object and deleting it changes the meaning, as in "삭제할 파일" (the file to delete).
-- Keep adnominal clauses (관형절, a clause whose predicate ends in -는, -(으)ㄴ, -(으)ㄹ, -던, or a similar ending and modifies the noun that follows) to a minimum, and write the same content as a nominal clause (-(으)ㅁ, -기, and so on) or a predicate noun phrase. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. For example, write "승인 절차가 중복되는 구조" (a structure in which approval steps overlap) as "승인 절차가 중복됨" (approval steps overlap), and "이용자가 감소한 사실을 확인" (confirmed the fact that users decreased) as "이용자 감소를 확인" (confirmed the user decrease). Keep an adnominal clause that limits the modified noun so that converting it changes the meaning.
+- Keep adnominal clauses (관형절, a clause whose predicate ends in -는, -(으)ㄴ, -(으)ㄹ, -던, or a similar ending and modifies the noun that follows) to a minimum, and write the same content as a nominal clause (-(으)ㅁ, -기, and so on) or a predicate noun phrase. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. For example, write "승인 절차가 중복되는 구조" (a structure in which approval steps overlap) as "승인 절차가 중복됨" (approval steps overlap), and "이용자가 감소한 사실을 확인" (confirmed the fact that users decreased) as "이용자 감소를 확인" (confirmed the user decrease).
 
 ### Placeholder nouns (Korean text)
 
@@ -251,7 +250,7 @@ The praise word, dramatic fragment, and contrast emphasis are gone, replaced wit
 - Do no three adjacent sentences share the same structure?
 - Does every conclusion and claim have evidence, and every number a source?
 - Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?
-- Are no unneeded adnominal forms or particles left in noun endings, and are adnominal clauses that keep their meaning converted into nominal clauses or predicate noun phrases?
+- Are no unneeded adnominal forms or particles left in noun endings, and are adnominal clauses converted into nominal clauses or predicate noun phrases?
 - Do placeholder nouns hide no object that could be named with a specific noun?
 - Did you avoid swapping a placeholder noun for another placeholder or a colloquial contraction?
 - Did you avoid wrongly fixing expressions that meet the allowed conditions?
