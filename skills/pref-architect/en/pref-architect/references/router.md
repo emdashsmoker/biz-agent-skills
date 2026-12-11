@@ -17,6 +17,8 @@ Rules that depend on the kind of task stay out of the always-on instructions and
 - Attach a short reason to each rule. With a reason, the model judges new situations by the rule's purpose.
 - Do not use all-caps emphasis or heavy wording such as "never" or "no exceptions." Recent models can overreact to strong wording and apply a rule to unrelated tasks.
 - Write what to do rather than what not to do. A positive rule states the target state directly, so it is clear and applies as written to new situations. A negative rule lists what is prohibited case by case, so it is complex, the model has to infer the target state, and edge cases and maintenance burden grow.
+- Write instruction sentences in formal written language that follows the spelling and grammar rules of the language. Replace colloquial and informal wording with formal words of the same meaning. Replace empty nouns such as "thing", "stuff", and "aspect" ('것', '점', '부분', and so on in Korean) with the name of what they point to. The style of the instructions affects the style of the model's output, and models interpret an empty noun with no clear target in different ways.
+- Mark each list of examples as open with "such as", "and so on", or '등' in Korean. An open list lets the model apply the same criteria to cases outside it.
 - Write each module name exactly as the folder name to be installed, down to every character.
 - State that the module loading rule applies to short questions too. Models tend to skip loading skills when a question is short.
 

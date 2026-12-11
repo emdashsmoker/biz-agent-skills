@@ -31,13 +31,17 @@ Changelog rules
 
 ### biz-code-style
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
+- Added rules on the register and example lists of prompts and instructions for models (formal written language that follows the spelling and grammar rules, the referent's name in place of placeholder nouns such as 것, 점 and 부분, and example lists that end with 등 in Korean or carry "such as" or "and so on" in English) (#153)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
+* 모델용 프롬프트와 지침의 문체 규칙 및 예시 목록 규칙 추가 (어문 규범에 부합하는 격식 있는 문어체 작성, 빈자리 명사를 지칭 대상의 명칭으로 표기, 예시 목록 끝에 '등' 추가, 영어판의 "such as" 및 "and so on" 표시) (#153)
 
 ### biz-code-style-lite
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
+- Added rules on the register and example lists of prompts and instructions for models (formal written language that follows the spelling and grammar rules, the referent's name in place of placeholder nouns such as 것, 점 and 부분, and example lists that end with 등 in Korean or carry "such as" or "and so on" in English) (#153)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
+* 모델용 프롬프트와 지침의 문체 규칙 및 예시 목록 규칙 추가 (어문 규범에 부합하는 격식 있는 문어체 작성, 빈자리 명사를 지칭 대상의 명칭으로 표기, 예시 목록 끝에 '등' 추가, 영어판의 "such as" 및 "and so on" 표시) (#153)
 
 ### digest
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
@@ -92,10 +96,12 @@ Changelog rules
 
 ### pref-architect
 - Added a rule to the write-standard module that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
-- Changed the metadata version of the skill from 1.19 to 1.21, with the generator-version of the write-standard module set to 1.21 (#149, #151)
+- Changed the metadata version of the skill from 1.19 to 1.22, with the generator-version set to 1.21 for the write-standard module and 1.22 for the code-standard module (#149, #151, #153)
+- Added rules on the register and example lists of prompts and instructions to the code-standard module and to the writing principles for always-on instructions (formal written language that follows the spelling and grammar rules, the referent's name in place of placeholder nouns such as 것, 점 and 부분, and example lists that end with 등 in Korean or carry "such as" or "and so on" in English) (#153)
 
 * write-standard 모듈에 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체) (#149, #151)
-* 스킬의 metadata version을 1.19에서 1.21로 변경 (write-standard 모듈의 generator-version은 1.21로 일치) (#149, #151)
+* 스킬의 metadata version을 1.19에서 1.22로 변경 (generator-version은 write-standard 모듈 1.21 및 code-standard 모듈 1.22로 설정) (#149, #151, #153)
+* code-standard 모듈과 상시 지침 작성 원칙에 프롬프트와 지침의 문체 규칙 및 예시 목록 규칙 추가 (어문 규범에 부합하는 격식 있는 문어체 작성, 빈자리 명사를 지칭 대상의 명칭으로 표기, 예시 목록 끝에 '등' 추가, 영어판의 "such as" 및 "and so on" 표시) (#153)
 
 ### project-plan
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
@@ -106,6 +112,11 @@ Changelog rules
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence, and a matching rule on relative clauses in the English edition) (#149, #151)
 
 * 한국어 명사형 종결 문장의 관형절 최소화 규칙 추가 (명사절이나 서술성 명사구로 전환, 제목의 관형사형 어미 수식어 미사용, 자연스러운 복원이 어려운 형태의 표현 대체, 영어판의 관계절 대응 규칙) (#149, #151)
+
+### skill-forge
+- Added rules on the register and example lists of skill and agent instructions (formal written language that follows the spelling and grammar rules, the referent's name in place of placeholder nouns such as 것, 점 and 부분, and example lists that end with 등 in Korean or carry "such as" or "and so on" in English) (#153)
+
+* 스킬과 에이전트 지침의 문체 규칙 및 예시 목록 규칙 추가 (어문 규범에 부합하는 격식 있는 문어체 작성, 빈자리 명사를 지칭 대상의 명칭으로 표기, 예시 목록 끝에 '등' 추가, 영어판의 "such as" 및 "and so on" 표시) (#153)
 
 ### slop-proof
 - Added a rule that keeps adnominal clauses (관형절) to a minimum in Korean noun-ending text (the same content written as a nominal clause or a predicate noun phrase, no modifier with an adnominal ending in titles, another expression for a form that does not restore to a natural sentence) (#149, #151)
