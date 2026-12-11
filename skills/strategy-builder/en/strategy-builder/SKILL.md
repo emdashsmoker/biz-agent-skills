@@ -153,7 +153,7 @@ After the step 1 check passes, ask for the analysis tool (SWOT or gap analysis).
 
 ## Step 2 External environment
 
-Collect facts separately for the macro environment and the micro environment. A macro framework does not cover the micro environment, so run both. The default is free input, and the user may pick a framework.
+Collect facts separately for the macro environment and the micro environment. A macro framework does not cover the micro environment, so run both. The default is free input, and the user may pick a framework. If the user picks Five Forces, set the target of the analysis to the industry that the subject belongs to or supports. Five Forces analyzes pressures that act alike on the profitability of every participant in the industry. Handle the subject's own competitiveness and differentiation in Step 3 internal status. Use the name of that industry in the micro environment headings.
 
 | Scope | Framework | Components |
 |---|---|---|

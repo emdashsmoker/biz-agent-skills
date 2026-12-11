@@ -33,6 +33,7 @@ These rules take precedence over all other rules.
 
 ### Scoping principles
 
+- (Analysis target) The target is the industry that the subject belongs to or supports. Even when the request names an individual, an agency, a company, or a business, set the industry name and industry definition for that industry. The five forces are pressures that act alike on the profitability of every participant in the industry. Handle the subject's competitiveness and differentiation in the internal status module and the implications
 - (Industry definition) State clearly what is included and excluded. Decide whether adjacent industries or related technologies are part of the analysis or substitutes, which fixes the boundary of the analysis
 - (Time scope) If the user does not set it, use medium to long term (within 5 years). If "current" is chosen, do not output the intensity outlook column
 - (Industry value chain breakdown) Use the stage names the industry itself uses. Generic names such as "materials, components, equipment, infrastructure" appear only when the industry uses them widely. Units of analysis must not overlap and together must cover the whole industry
@@ -240,6 +241,7 @@ Write the output at the level of an industry analysis report that can go to exte
 
 ## Check
 
+- The analysis target and the headings point to an industry or a market
 - Units of analysis do not overlap and together cover the whole industry
 - For each force, the rating summary and the evidence are separate
 - A third party can follow the link from evidence to rating
