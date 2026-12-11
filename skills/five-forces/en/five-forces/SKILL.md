@@ -61,7 +61,7 @@ Time horizon options are listed below. If the user does not choose, use mid to l
 
 Scope rules:
 
-- Analyze an industry. When the user asks for a Five Forces analysis of an individual, an agency, a company, or a business, propose the industry that the entity belongs to or supports as the industry to analyze. Each Force is a pressure that acts alike on the profitability of every participant in the industry. Handle the entity's competitiveness and differentiation in an internal capability analysis or in strategy work that uses the industry analysis as evidence.
+- Analyze an industry. When the user asks for a Five Forces analysis of an entity such as an individual, an agency, a company, or a business, propose the industry that the entity belongs to or supports as the industry to analyze. Each Force is a pressure that acts alike on the profitability of every participant in the industry. Handle the entity's competitiveness and differentiation in later work, such as an internal capability analysis or strategy work, that uses the industry analysis as evidence.
 - Split the value chain markets so they do not overlap and so that all markets together make up the whole industry.
 - Name each market with the term the industry uses. Use generic names such as "materials", "components", "equipment", or "infrastructure" only when the industry uses them widely.
 - If the value chain does not need splitting or the user wants a whole-industry analysis, treat the whole industry as one market.
