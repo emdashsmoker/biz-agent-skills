@@ -109,7 +109,7 @@ Work from large units to small units.
 - The `+` mark is for indentation only. Do not use it inside a sentence to list or join things.
 - Use `>` blocks only for supporting data, sources, and jargon explanations. Separate multiple blocks with blank lines.
 - Put a subheading in front of a sentence as `- (Subheading) content`. Do not use `Subheading : content` or `Subheading - content`.
-- Name subheadings with keywords that carry content. Do not use empty labels such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)", or "(Section 1)", and do not repeat the same subheading. Add subheadings only where they help.
+- Name subheadings with keywords that carry content. Do not use empty labels such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)", or "(Section 1)", and do not repeat the same subheading. Add subheadings only where they help. Like a heading, a subheading is read before the body, so apply the same criteria to it, writing it in qualitative terms first and keeping numbers in it to a minimum.
 - Subheadings under the same parent follow the same classification criterion. Within one group, give every item a subheading or give none a subheading.
 - Keep headings at the same level in one form: all keyword headings or all sentence headings.
 - Give each heading one topic. Split "Policy trends" and "Technology trends" into two headings and do not join two topics with "and", "with", or "/" as in "Policy and technology trends".
