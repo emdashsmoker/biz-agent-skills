@@ -50,7 +50,7 @@ These apply in both sentence modes.
 | Periods | Periods mid-sentence or at the end of an item | Delete them. A mid-sentence period marks the place to split the item |
 | Semicolons | Semicolons that join sentences | Delete and split the item |
 | Separator symbols | \|, →, ←, ↑, ↓, vs | Delete or write out as a sentence |
-| Middle dots, slashes, joining hyphens | ·, /, - that list or link separate words ("기획·분석" [planning·analysis], "cost/benefit", "short-mid term" and so on) | Treat as characters that do not exist and build words and sentences without the three symbols. The criteria for use follow the Sentences part of the Core rules in SKILL.md |
+| Middle dots, slashes, joining hyphens | ·, /, - that list or link separate words ("기획·분석" [planning·analysis], "cost/benefit", "short-mid term" and so on) | Treat as characters that do not exist and build words and sentences without them. The criteria for use follow the Sentences part of the Core rules in SKILL.md |
 | Tildes | Two or more tildes in the same paragraph or item | Display each as a literal character by escaping as `\~`, and so on |
 | Excessive abbreviations | Unneeded English abbreviations, informal short forms | Spell them out |
 | Unneeded loanwords and Sino-Korean words | Loanwords with a native equivalent | Use the native word |
