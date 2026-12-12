@@ -33,24 +33,30 @@ Changelog rules
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
 - Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
+- Changed the rule for middle dots, slashes and joining hyphens to the rule for joining symbols shared across the writing skills (words and sentences built as if the middle dot, the slash and the joining hyphen that list or link words did not exist, official notation written as in the original of an official name in any kind of text, conventional notation used rarely and only in documents formally submitted outside the organization after a conservative judgment, and everyday and communicative text written without joining symbols except in official notation) (#160)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
 * 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
+* 가운뎃점, 빗금, 연결 하이픈 규칙을 글쓰기 스킬 공통의 연결 기호 규칙으로 변경 (낱말을 나열하거나 연결하는 가운뎃점, 빗금, 하이픈 없는 낱말 및 문장 구성, 글의 종류와 무관한 공식 명칭 원문 표기의 유지, 보수적 판단에 따른 외부 공식 제출 문서의 관행 표기 사용, 공식 표기를 제외한 일상 글 및 소통 글의 연결 기호 미사용) (#160)
 
 ### biz-code-style-lite
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
 - Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
+- Changed the rule for middle dots, slashes and joining hyphens to the rule for joining symbols shared across the writing skills (words and sentences built as if the middle dot, the slash and the joining hyphen that list or link words did not exist, official notation written as in the original of an official name in any kind of text, conventional notation used rarely and only in documents formally submitted outside the organization after a conservative judgment, and everyday and communicative text written without joining symbols except in official notation) (#160)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
 * 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
+* 가운뎃점, 빗금, 연결 하이픈 규칙을 글쓰기 스킬 공통의 연결 기호 규칙으로 변경 (낱말을 나열하거나 연결하는 가운뎃점, 빗금, 하이픈 없는 낱말 및 문장 구성, 글의 종류와 무관한 공식 명칭 원문 표기의 유지, 보수적 판단에 따른 외부 공식 제출 문서의 관행 표기 사용, 공식 표기를 제외한 일상 글 및 소통 글의 연결 기호 미사용) (#160)
 
 ### clear-comm
 - Changed the symbol rule to restrict only tildes at the end of a sentence (other tildes such as those in ranges left outside the rule) (#159)
+- Changed the symbol rule to build words and sentences without joining symbols (the middle dot, the slash and the joining hyphen that list or link words treated as characters that do not exist, and official notation written as in the original of an official name after a conservative judgment) (#160)
 
 * 기호 규칙의 물결표 제한 대상을 문장 끝의 물결표로 변경 (범위 표기 등 그 밖의 물결표는 제한 대상에서 제외) (#159)
+* 기호 규칙을 연결 기호 없는 낱말 및 문장 구성 기준으로 변경 (낱말을 나열하거나 연결하는 가운뎃점, 빗금, 붙임표의 미사용, 보수적 판단에 따른 공식 명칭 원문 표기의 유지) (#160)
 
 ### digest
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
@@ -93,19 +99,23 @@ Changelog rules
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
 - Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact, with the output check item and the tilde row of the common notation table changed to match) (#159)
+- Changed the rule for middle dots, slashes and joining hyphens to the rule for joining symbols shared across the writing skills (words and sentences built as if the middle dot, the slash and the joining hyphen that list or link words did not exist, official notation written as in the original of an official name in any kind of text, conventional notation used rarely and only in documents formally submitted outside the organization after a conservative judgment, and everyday and communicative text written without joining symbols except in official notation) (#160)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
 * 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인, 산출 전 점검 항목 및 공통 표기 표의 물결표 기준 동일 변경) (#159)
+* 가운뎃점, 빗금, 연결 하이픈 규칙을 글쓰기 스킬 공통의 연결 기호 규칙으로 변경 (낱말을 나열하거나 연결하는 가운뎃점, 빗금, 하이픈 없는 낱말 및 문장 구성, 글의 종류와 무관한 공식 명칭 원문 표기의 유지, 보수적 판단에 따른 외부 공식 제출 문서의 관행 표기 사용, 공식 표기를 제외한 일상 글 및 소통 글의 연결 기호 미사용) (#160)
 
 ### logical-write-lite
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
 - Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
+- Changed the rule for middle dots, slashes and joining hyphens to the rule for joining symbols shared across the writing skills (words and sentences built as if the middle dot, the slash and the joining hyphen that list or link words did not exist, official notation written as in the original of an official name in any kind of text, conventional notation used rarely and only in documents formally submitted outside the organization after a conservative judgment, and everyday and communicative text written without joining symbols except in official notation) (#160)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
 * 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
+* 가운뎃점, 빗금, 연결 하이픈 규칙을 글쓰기 스킬 공통의 연결 기호 규칙으로 변경 (낱말을 나열하거나 연결하는 가운뎃점, 빗금, 하이픈 없는 낱말 및 문장 구성, 글의 종류와 무관한 공식 명칭 원문 표기의 유지, 보수적 판단에 따른 외부 공식 제출 문서의 관행 표기 사용, 공식 표기를 제외한 일상 글 및 소통 글의 연결 기호 미사용) (#160)
 
 ### pre-delivery-check
 - Added a criterion for numbers in titles to the necessity check (numbers in a title that are not needed deleted and the title reworded in qualitative terms, and a number kept after a conservative judgment when rewording would change what the title refers to or weaken the key message) (#157)
@@ -119,6 +129,8 @@ Changelog rules
 - Changed the metadata version of the skill from 1.24 to 1.26, with the generator-version set to 1.26 for the write-standard module (#157, #158)
 - Changed the tilde ban in the write-standard and code-standard modules to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
 - Changed the metadata version of the skill from 1.26 to 1.27, with the generator-version set to 1.27 for the write-standard and code-standard modules (#159)
+- Changed the rule for middle dots, slashes and joining hyphens in the write-standard module to the rule for joining symbols shared across the writing skills (words and sentences built as if the middle dot, the slash and the joining hyphen that list or link words did not exist, official notation written as in the original of an official name in any kind of text, conventional notation used rarely and only in documents formally submitted outside the organization after a conservative judgment, and everyday and communicative text written without joining symbols except in official notation) (#160)
+- Changed the metadata version of the skill from 1.27 to 1.28, with the generator-version set to 1.28 for the write-standard module (#160)
 
 * write-standard 모듈에 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 스킬의 metadata version을 1.23에서 1.24로 변경 (generator-version은 write-standard 모듈 1.24로 설정) (#156)
@@ -126,6 +138,8 @@ Changelog rules
 * 스킬의 metadata version을 1.24에서 1.26으로 변경 (generator-version은 write-standard 모듈 1.26으로 설정) (#157, #158)
 * write-standard 및 code-standard 모듈의 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
 * 스킬의 metadata version을 1.26에서 1.27로 변경 (generator-version은 write-standard 및 code-standard 모듈 1.27로 설정) (#159)
+* write-standard 모듈의 가운뎃점, 빗금, 연결 하이픈 규칙을 글쓰기 스킬 공통의 연결 기호 규칙으로 변경 (낱말을 나열하거나 연결하는 가운뎃점, 빗금, 하이픈 없는 낱말 및 문장 구성, 글의 종류와 무관한 공식 명칭 원문 표기의 유지, 보수적 판단에 따른 외부 공식 제출 문서의 관행 표기 사용, 공식 표기를 제외한 일상 글 및 소통 글의 연결 기호 미사용) (#160)
+* 스킬의 metadata version을 1.27에서 1.28로 변경 (generator-version은 write-standard 모듈 1.28로 설정) (#160)
 
 ### rfp-strategy
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
@@ -136,6 +150,11 @@ Changelog rules
 - Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
 
 * 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
+
+### slop-proof
+- Changed the rule for middle dots, slashes and joining hyphens to the rule for joining symbols shared across the writing skills (words and sentences built as if the middle dot, the slash and the joining hyphen that list or link words did not exist, official notation written as in the original of an official name in any kind of text, conventional notation used rarely and only in documents formally submitted outside the organization after a conservative judgment, and everyday and communicative text written without joining symbols except in official notation) (#160)
+
+* 가운뎃점, 빗금, 연결 하이픈 규칙을 글쓰기 스킬 공통의 연결 기호 규칙으로 변경 (낱말을 나열하거나 연결하는 가운뎃점, 빗금, 하이픈 없는 낱말 및 문장 구성, 글의 종류와 무관한 공식 명칭 원문 표기의 유지, 보수적 판단에 따른 외부 공식 제출 문서의 관행 표기 사용, 공식 표기를 제외한 일상 글 및 소통 글의 연결 기호 미사용) (#160)
 
 ### source-check
 - Changed approval mode to approve every source and every cited item (the choice between quantitative data approval and approval of every citation by whether the output can still be corrected is removed, requests such as "get my approval on the numbers before writing" run the same citation approval, and filter mode stays the default) (#156)
