@@ -118,6 +118,7 @@ Do not use a number declaration, because it can answer "So what does it mean?" a
 
 - The format is `> Publisher or author (year), title (link)`
 - For several sources, use separate `>` blocks with a blank line between them
+- When several sources carry the same information (each one supports a statement on its own), cite one representative source only. Citing several sources for the same information adds to the reader's checking load without adding evidence. Select the most reliable source (the public source quality tier in references/sources.md, whether it is the original source, and so on) as the representative source, and among equally reliable sources select the one that covers the widest range of the cited content. Keep the source of any information that the representative source does not carry
 - Put the source of quantitative data right after the bullet group that contains it. Sources of qualitative statements can be gathered at the end of the section
 - Link to the full address of the page that carries the information
 - Cite internal material as `> System or document name (reference date), table or document identifier (query conditions)`, with no personally identifying information. Follow the internal source disclosure level set during scoping
