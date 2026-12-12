@@ -207,7 +207,7 @@ This applies in every mode. Search results often include several materials that 
 
 - (Sources of the same information) These are sources that each support one statement in the output on their own. The unit of judgment is the statement in the output. Sources that differ in wording, level of detail, or additional content are still sources of the same information when each of them supports the statement on its own
 - (Selection criteria) Select the most reliable source as the representative source. Compare reliability by the grade from source quality filtering first and then by whether the source is the original source. Among equally reliable sources, select the one that covers the widest range of the content to be cited in the output. A source with wide coverage supports several statements, so the number of sources in the whole output goes down
-- (Other sources) Cite another source only for a statement that the representative source does not confirm. After selection, check that every statement of fact still has a cited source
+- (Omission check) After selection, check that every statement of fact still has a cited source
 - (Sources used for checking) Use sources consulted for cross-checking a single-source claim and similar checks as a basis for the check only, and cite only the representative source in the output
 - (Approval mode) Select the representative sources without asking the user, and show only the selected representative sources in the approval request. Showing the candidate sources as well would make the approval list too long. When the user asks for a replacement, present the next source in the order among the sources of the same information
 - (Existing text) When the user asks to tidy the sources of text already written, apply the same criteria to the sources cited in that text
@@ -337,5 +337,5 @@ Before sending the answer, check the items below and fix anything that falls sho
 - Did you avoid judging outlets by political leaning?
 - Did you avoid writing claims that rely only on low-quality sources?
 - Are source grades and exclusions kept out of the output?
-- Does each set of sources that carry the same information show one representative source only, and is another source cited only for a statement that the representative source does not confirm?
+- Does each set of sources that carry the same information show one representative source only?
 - (Approval mode) Did every cited item and every piece of quantitative data in the text go through evidence collection and approval?

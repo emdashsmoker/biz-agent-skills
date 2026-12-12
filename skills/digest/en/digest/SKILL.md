@@ -318,7 +318,7 @@ Combine two or more inputs around topics.
 - When inputs disagree, write each input's position side by side with its source.
 - Keep the figures that drive the conclusion to three or fewer. More figures make the reader's basis for judgment unclear.
 - Use at most three tables, only where a summary helps, placed right after the claim they support. Do not place tables back to back.
-- Cite sources so each sentence can be traced to its input. Write sources in a `>` block as "Organization or author(year), title(link)", and use a separate block for each source. When several sources each support the same statement on their own, cite one representative source only. Citing several sources for one statement lowers readability and adds to the reader's cognitive load. Select the most reliable source (whether it is the original source, whether it has editing and verification, and so on) as the representative source, and among equally reliable sources select the one that covers the widest range of the cited content. Cite another source only for a statement that the representative source does not confirm.
+- Cite sources so each sentence can be traced to its input. Write sources in a `>` block as "Organization or author(year), title(link)", and use a separate block for each source. When several sources each support the same statement on their own, cite one representative source only. Citing several sources for one statement lowers readability and adds to the reader's cognitive load. Select the most reliable source (whether it is the original source, whether it has editing and verification, and so on) as the representative source, and among equally reliable sources select the one that covers the widest range of the cited content.
 
 ## Translation
 
