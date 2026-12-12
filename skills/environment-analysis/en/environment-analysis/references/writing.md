@@ -78,6 +78,7 @@ Each analysis section describes the current state first and recent changes after
 - Use commas to list three or more items of the same category. Join two items with "and"
 - Put subtitles in parentheses in the form `(Subtitle) Content`. Do not attach subtitles with colons or hyphens
 - Name subtitles by their content. Avoid empty subtitles such as "(Explanation)", "(Evidence)", or "(Claim)", and avoid repeating the same subtitle
+- Like a header, a subtitle is read before the body, so apply the same criteria to it, writing it in qualitative terms first and keeping numbers in it to a minimum
 - Use the official full names of organizations, policies, programs, and products. Spell out abbreviations at first use
 - When referring to another section, a source, data, and so on, write the needed content in the sentence itself so the reader does not have to consult it. Do not replace content with codes, numbers, abbreviations, or summary labels, and so on. Such a replacement can answer "So what does it mean?" and "Why can you say that?" only after the reader consults the original or that location
 - Some markdown renderers turn the tilde into strikethrough, so write ranges with a hyphen (for example, 2021-2025)

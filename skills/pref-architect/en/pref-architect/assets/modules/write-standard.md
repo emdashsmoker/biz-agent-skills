@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.25"
+  generator-version: "1.26"
 ---
 
 # write-standard
@@ -144,6 +144,7 @@ If (Bullet levels) is One level, do not use '+' lines. Write the evidence after 
 - Three or four sub-bullets are recommended for rhythm.
 - When putting a subheading or definition before a sentence, wrap it in parentheses. Write "(Cost structure) High share of fixed costs," not "Cost structure: High share of fixed costs" or "Cost structure - High share of fixed costs."
 - Name subheadings after their content. Do not use empty names such as "(Explanation)," "(Reason)," "(Claim)," "(Evidence)," or "(Section 1)," and do not repeat the same name.
+- Like a header, a subheading is read before the body, so apply the same criteria to it, writing it in qualitative terms first and keeping numbers in it to a minimum.
 
 ## Evidence and sources
 

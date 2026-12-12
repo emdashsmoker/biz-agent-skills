@@ -152,7 +152,7 @@ Order the sections from the external environment inward to the organization, the
 - Use sub-bullets only when there are two or more parallel items. If only one remains, merge it into the parent sentence or promote it to its own bullet. One sub-bullet is fine when the parent is a proper name or framework and the single sub-bullet gives its definition or scope.
 - Three to four sub-bullets per bullet is recommended. Avoid counts so small or large that the rhythm breaks.
 - Wrap subtitles in parentheses. Write `- (Investment structure reform) Gradual increase in the share of basic research`. Do not write `Subtitle : content` or `Subtitle - content`.
-- Name subtitles by content. Do not use empty labels such as (Explanation), (Reason), (Claim), (Evidence), (Section 1), and do not repeat the same subtitle.
+- Name subtitles by content. Do not use empty labels such as (Explanation), (Reason), (Claim), (Evidence), (Section 1), and do not repeat the same subtitle. Like a header, a subtitle is read before the body, so apply the same criteria to it, writing it in qualitative terms first and keeping numbers in it to a minimum.
 - Subtitles in one group follow the same classification criterion. (Policy), (Accountability), (Monitoring) fit together because each is an area of work. (Policy gap), (Missing verification), (Collecting department opinions) mix a limitation, an infrastructure issue, and an activity, so they do not fit.
 - Within one group, give every item a subtitle or give none. Different groups may differ. Add subtitles only to groups that need them.
 

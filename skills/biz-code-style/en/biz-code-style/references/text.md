@@ -74,6 +74,7 @@ Structure with bullets unless there is a good reason not to. Do not use indented
 - Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
 - Wrap a subtitle placed before a sentence in parentheses. Write "(SO WHAT) Define the purpose of the project", and do not use "SO WHAT : ..." or "SO WHAT - ...".
 - Do not use meaningless subtitles such as "(Explanation)", "(Reason)", "(Claim)", "(Evidence)", "(Section 1)", or repeat the same subtitle. Name subtitles by content, such as "(Adoption driven by field demand)".
+- Like a header, a subtitle is read before the body, so apply the same criteria to it, writing it in qualitative terms first and keeping numbers in it to a minimum.
 - Summarize long text in tables, with no more than three tables overall. (recommended)
 - Place a table right after the claim it supports. Do not place tables back to back.
 - Do not put tables inside blockquotes (>) or code blocks.
