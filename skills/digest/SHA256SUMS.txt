@@ -1,2 +1,2 @@
-46a9d3c57b21b63633b539de5e1b5dacd2ff02cbf7418795664d478355ffba5b  digest-en.skill
-fbddfc9123c3ad5134d4b16df1f6201955fdc252e00cbcdcf90c901a30f1a1dc  digest-ko.skill
+911739ed2a9f75e7a113818c059e10efdecdb43fe452a911f497cd2638e08652  digest-en.skill
+538ebd33f9a923f94bfc270be4163bc7ae6addcffde7f4e1ee5c0de5167b3eb0  digest-ko.skill
