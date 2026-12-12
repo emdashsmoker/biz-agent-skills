@@ -95,7 +95,7 @@ A body slide has the zones below. Place and size each zone to fit the content.
 
 - Put a judgment in the head message. "Energy trends" is a topic label. "Energy supply expansion urgent as industrial parks electrify" is a judgment.
 - Color only one or two keywords. Coloring the whole sentence in the accent color cancels the emphasis.
-- Keep it to two lines or fewer. Keep commas and other symbols in the head message to a minimum. Use a symbol only when convention or grammar requires it (figures and their units, a year in parentheses, quotation marks, the symbols in the original wording of a project name and similar). Put the judgment of the head message in qualitative terms and keep numbers in it to a minimum. This is because a number carries a stronger message than qualitative wording, and the head message is read first and sets the direction of the slide. Judging conservatively, use a number when replacing it with a qualitative expression would change what the head message refers to or weaken the key message (a number in a name set by the user or the institution, a figure that carries the key message, etc.). For example, change "Survey of 1,200 companies confirms demand for wider support" to "Company survey confirms demand for wider support" or similar. Replace a list of items with the higher concept that covers them all (preferred), or connect the items with particles (such as 와 and 과 in Korean text). Keep the grammar of the head message, particles included. In Korean text, attach a particle to the topic word.
+- Keep it to two lines or fewer. Keep commas and other symbols in the head message to a minimum. Use a symbol only when convention or grammar requires it (figures and their units, a year in parentheses, quotation marks, the symbols in the original wording of a project name and similar). Replace a list of items with the higher concept that covers them all (preferred), or connect the items with particles (such as 와 and 과 in Korean text). Keep the grammar of the head message, particles included. In Korean text, attach a particle to the topic word.
 - When the user specifies a template with large section titles, place the judgment as one line under the section title.
 
 ### Body panels
@@ -486,7 +486,7 @@ After building, render the result as an image and look at it. Reading code alone
 - Is the slide free of generic elements caught by the swap test?
 - Is every piece of slide text information the audience needs, with no meta information or meta narration?
 - Is slide text consistent in the noun-ending style or in the style the user set?
-- Is there no standalone number display, does the head message carry only the figures it needs, and does every figure have a unit, period, point of comparison and source?
+- Is there no standalone number display, and does every figure have a unit, period, point of comparison and source?
 - Do the slide's facts, figures and sources match the user's materials or verified materials?
 - Was no information without a source, uncertain or unknown made up without the user's confirmation?
 - For multi-slide decks, are the fixed elements consistent and do body structures differ?
