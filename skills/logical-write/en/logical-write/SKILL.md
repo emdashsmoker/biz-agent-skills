@@ -113,7 +113,7 @@ Work from large units to small units.
 - Subheadings under the same parent follow the same classification criterion. Within one group, give every item a subheading or give none a subheading.
 - Keep headings at the same level in one form: all keyword headings or all sentence headings.
 - Give each heading one topic. Split "Policy trends" and "Technology trends" into two headings and do not join two topics with "and", "with", or "/" as in "Policy and technology trends".
-- Write ranges with a hyphen (`-`) instead of a tilde (`~`). Two tildes on one line render as strikethrough in Markdown.
+- Write every range in the document with one notation, either the tilde (`~`) or the hyphen (`-`). Two tildes in one paragraph can be parsed as Markdown strikethrough, so write each tilde to render as a literal character.
 - Prefer characters you can type on a standard keyboard.
 
 ## Core rules
@@ -233,6 +233,7 @@ Work from large units to small units.
 - Are meta commentary, empty modifiers, count announcements, formula-style notation, and negate-then-assert contrasts absent?
 - Are the skill name, rule names, and framework names absent from the output?
 - Are counterexamples and reverse rules that the user did not request absent?
-- Are em dashes, tildes, and sentence-final periods absent?
+- Are em dashes and sentence-final periods absent?
+- Is every tilde interpreted as intended in each output format, such as Markdown, code, and markup?
 
 After writing a sentence, ask "So what does it mean?" and "Why can you say that?" If the content must be made more specific or broken down before it can answer, the sentence is vague, so rewrite it until it answers both questions right away.

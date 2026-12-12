@@ -223,7 +223,7 @@ description: "{The skill's tasks}. {When to use it}. Use this skill whenever the
 - Write domain examples broadly enough that no specific organization or task shows, and mark each list of examples as open with "such as", "and so on", or '등' in Korean (an open list lets the model apply the same criteria to cases outside it)
 - Use wording that depends on a specific product or harness name only when the user wants it
 - Do not write date conditions that become wrong as time passes
-- Use a hyphen for ranges (some Markdown renderers turn the tilde into strikethrough)
+- Write every range with one notation, either the tilde or the hyphen. Write each tilde to render as a literal character (some Markdown renderers parse two tildes in one paragraph as strikethrough). After writing, check that every tilde is interpreted as intended in each file format, such as Markdown, code, and markup
 - In skills that produce outputs, instruct that the output must not reveal that a skill was applied or show the internal work process
 
 ## File Layout
