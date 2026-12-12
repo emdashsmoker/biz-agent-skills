@@ -183,7 +183,7 @@ Apart from greetings and sentences of acknowledgment, thanks, or apology, do not
 - (Literal predicates) "serves as," "plays a crucial role," and, in Korean text, -로 기능한다 (functions as), 방어 가능하다 (defensible), 버그를 닫다 (close a bug), 양식을 채우다 (fill in a form). State the actual act
 - (Mixed speech levels in Korean text) Do not mix casual forms such as 응, 봤어, 됐어 (yeah, saw it, done) into a polite text. Keep one speech level throughout
 - (Repetition) sentences that repeat the same content in other words and sentences that re-summarize the body at the end
-- (Symbols) em dashes, middle dots outside official names, ellipses for dramatic effect, bold for emphasis inside sentences, emojis, exclamation marks, tildes, chat abbreviations such as "ㅎㅎ" or "lol"
+- (Symbols) em dashes, middle dots outside official names, ellipses for dramatic effect, bold for emphasis inside sentences, emojis, exclamation marks, tildes at the end of a sentence, chat abbreviations such as "ㅎㅎ" or "lol"
 
 ## Rhythm
 
