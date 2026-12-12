@@ -36,6 +36,7 @@ Each analysis section describes the current state first and recent changes after
 - Name sibling headers in the same pattern. Put "Domestic market trends" next to "Global market trends"
 - Write headers, subtitles, and titles of tables and figures as noun phrases or compact statements with no relative clause. For example, write "Market environment change" rather than "The market environment that is changing"
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, quotation marks, or the set format of Five Forces subheadings)
+- Write a header in qualitative terms first and keep numbers in it to a minimum. A number in a header carries a stronger message than qualitative wording, is read first and sets the direction of the text, so a number unrelated to the key message or a number declaration becomes noise. Judging conservatively, use a number when deleting it or replacing it with a qualitative expression would change what the header refers to or weaken the key message (a number in an official name, a figure that carries the key message, etc.). For example, write "Demand survey results from 1,200 companies" as "Company demand survey results" or similar, and state the survey size in the body
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?"
 - At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject
 - Review header names once more before the final output
@@ -226,7 +227,7 @@ Gathering implications at the end of the report is the default. If the user want
 
 - The title carries the topic and scope
 - Analysis section titles are content keywords, each header holds one topic, and no title carries a relative clause
-- Each header uses only the symbols it needs and states the higher concept that covers all its sub-items, and the level directly below does not repeat the content of the header
+- Each header uses only the symbols and numbers it needs and states the higher concept that covers all its sub-items, and the level directly below does not repeat the content of the header
 - The first bullet of each section is a summary, and child bullets are evidence
 - Each sentence carries one message
 - Each bullet holds one sentence, and the sentences of the body are inside the bullet structure

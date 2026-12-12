@@ -353,7 +353,7 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - Do not repeat the information in a label in its heading or its sentence. When the same label appears in several places, check whether the classification overlaps. Merge overlapping content into one place.
 - Give each heading one topic. Do not combine two topics as in "A and B". Within one text, keep headings either all keyword style or all sentence style.
 - Write headings, labels, and table titles as noun phrases or compact statements with no relative clause. For example, write "Market environment change" rather than "The market environment that is changing".
-- Aim to keep commas and other symbols in a heading to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
+- Aim to keep commas and other symbols in a heading to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks). Write a heading in qualitative terms first and keep numbers in it to a minimum. A number in a heading carries a stronger message than qualitative wording, is read first and sets the direction of the text, so a number unrelated to the key message or a number announcement becomes noise. Judging conservatively, use a number when deleting it or replacing it with a qualitative expression would change what the heading refers to or weaken the key message (a number in an official name, a figure that carries the key message, etc.). For example, write "Demand survey results from 1,200 companies" as "Company demand survey results" or similar, and state the survey size in the body.
 - State in a heading the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - At the levels below a sentence-style heading, do not repeat the content of the heading. At the level directly below a keyword-style heading, do not use the keyword of the heading as the subject.
 - One bullet holds one sentence, and content that needs two or more sentences is split into bullets at the same level or the level below.
@@ -391,6 +391,6 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - Is each next-step line a sentence with the deadline, the deliverable's recipient, and the deliverable mentioned in the transcript?
 - Is no paragraph missing from the translation?
 - Are headings, labels, and bullets classified by one criterion without overlap or omission?
-- Does each heading use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the heading?
+- Does each heading use only the symbols and numbers it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the heading?
 - Reading only the labels, is there no label whose content duplicates another and no label that repeats its heading or sentence?
 - Were the writing style rules followed?
