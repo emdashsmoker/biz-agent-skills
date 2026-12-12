@@ -227,6 +227,7 @@ If the environment can save files, keep the scope proposal, the fact register, m
 - Modules appear in the order macro environment, micro environment, internal status, benchmarking, implications
 - Every fact has an ID, a source, and a reference date
 - No fact comes from model memory and no figure lacks a source
+- The same information is cited with one representative source
 - Every figure was computed or rechecked in code
 - Module sections contain no interpretation, to-be states, or solutions
 - The macro, micro, and internal classification follows the controllability criterion

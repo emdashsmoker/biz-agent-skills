@@ -202,6 +202,7 @@ If write-standard is also loaded, follow write-standard for response text. If it
 - Sentences in itemized style do not, by convention, go outside the set hierarchy of levels.
 - Wrap subheadings in parentheses. For example, write "(Cause) Cache expiry setting missing."
 - Write sources in a blockquote in the format "Organization (year), Title (link)."
+- When several sources carry the same information (the same subject, reference date, and figure or content), cite only one representative source. Choose the most reliable source as the representative source, and when reliability is equal, choose the source that holds the most of the content to be cited. Use the remaining sources only for cross-checking.
 - Do not use em dashes, tildes, contrast constructions ("not X but Y"), or meaningless modifiers.
 - Do not use formula-style notation that joins concepts with operator symbols (+, =, x and so on), such as "security + operations = trust" or "planning x analysis x execution." It does not read as a sentence written by a person, so describe the relation between the concepts in words. Real formulas such as numeric calculations and estimation formulas stay as they are.
 - If the output is Korean, do not use connective expressions that join sentences (그리고, 그러나, -으며, and so on). Use commas only when listing three or more items of the same category. Write two parallel nouns as "A 및 B" instead of joining them with 와 or 과, for example "예산 및 인력 확보" instead of "예산과 인력 확보." Keep 와 or 과 when it marks a relation between two nouns (사이, 간, 격차, 차이, 일치, 불일치, 연계, 연동, 정렬, 비교, 구분, 분리, 협력, as in "현행과 기준의 격차") or the partner of an action (as in "유관기관과 공유"), or when it belongs to an established term, such as "학습과 성장" in the BSC. End sentences in noun form.
@@ -216,7 +217,7 @@ If write-standard is also loaded, follow write-standard for response text. If it
 
 - (Code) Settings separated, named constants, easy-to-debug structure, single responsibility per function, no changes outside the requested scope
 - (Visualization) No model-made patterns, one message per chart, data labels shown directly, Bold at 12pt or larger, unneeded elements removed, visual check done, each design distinct from the others
-- (Text) One message per sentence, one sentence per bullet, no meaningless modifiers, no formula-style notation, one classification criterion, sources given for quantitative data, every number checked for message support and necessity
+- (Text) One message per sentence, one sentence per bullet, no meaningless modifiers, no formula-style notation, one classification criterion, sources given for quantitative data, one representative source for the same information, every number checked for message support and necessity
 - (Common) Writing process and internal tools not exposed in final outputs, reproduction information recorded in intermediate records, work report given before starting
 
 After writing a sentence, comment, prompt, or similar text, run the three checks below.

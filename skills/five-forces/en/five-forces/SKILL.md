@@ -38,7 +38,7 @@ This document uses the following terms with these meanings only.
 - (Auto mode) If the user gives only an industry name, the skill proposes and performs every step from scope setting to the summary.
 - (Guided mode) If the user sets the scope or the units of analysis in advance, apply those values first.
 
-Use the user's attached material as the first source of evidence and fill gaps with web search. If the environment has no web search tool, ask the user to attach material. Do not build an industry definition, a value chain, or figures from model memory alone. Do not use any figure without a source. Cite sources as "Organization or author (year), Title (link)".
+Use the user's attached material as the first source of evidence and fill gaps with web search. If the environment has no web search tool, ask the user to attach material. Do not build an industry definition, a value chain, or figures from model memory alone. Do not use any figure without a source. Cite sources as "Organization or author (year), Title (link)". When several sources carry the same information (the same subject, reference date, and figure or content), cite only one representative source. Choose the most reliable source as the representative source, and when reliability is equal, choose the source that holds the most of the content to be cited. Use the remaining sources only for cross-checking.
 
 ## Step 1. Set the Scope
 
@@ -296,6 +296,7 @@ General framework names such as "competitive environment analysis", "industry st
 - Do buyer power and supplier power ratings avoid contradiction between adjacent markets?
 - Are only three strengths used: High, Medium, Low?
 - Does every figure have a source?
+- Is the same information cited with one representative source?
 - Does every number support a specific part of the message, fit the content of the whole output, and remain necessary for delivering the message?
 - Does every table cell match the body analysis?
 - Does every table have a summary row, with "-" in its strength cells?

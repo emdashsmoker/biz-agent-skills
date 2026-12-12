@@ -134,11 +134,11 @@ Follow the rules of the module sections in scope. Apply the common rules below t
 
 ### Common Principles
 
-- Knowledge sources are limited to user-submitted files, connected tool results, and web search results. Facts remembered by the model are not sources. Name each source by the material itself, and do not cite the user's request, the drafting process, or labels such as "user-submitted file" as sources
-- Do not write information that no source confirms. Mark it "unverified"
+- Knowledge sources are limited to user-submitted files, connected tool results, and web search results. Facts remembered by the model are not sources. Do not write information that no source confirms. Mark it "unverified". Name each source by the material itself, and do not cite the user's request, the drafting process, or labels such as "user-submitted file" as sources
 - Do not treat missing information as evidence of absence. Write "none" only for a scope that was fully surveyed, and state that scope
 - Do not justify a claim by an institution's reputation alone. Base it on the content and method of the source
 - State who produced a figure, when, and how, so a third party asking for the basis can get an answer. Example: "According to a 2024 survey by XX Institute, the domestic XX market is projected to grow from A in 2023 to B in 2028, a CAGR of N% (sum of industry revenue)"
+- When several sources carry the same information (the same subject, reference date, and figure or content), cite only one representative source. Choose the source with the highest reliability (primary data and public source quality grade) as the representative source, and when reliability is equal, choose the source that holds the most of the content to be cited. Use the remaining sources only for cross-checking
 - Public source format: Institution or author (year), title (URL). The URL is the full path of the page holding the information, never the domain alone
 - Internal source format: System or tool name (reference date), document or table name (location in the tool). Before using internal material, confirm the disclosure level with the user based on disclosure scope, internal security, and personal-information sensitivity: this format, "[organization] internal material", or no source line (recorded only in the evidence register)
 - Submitted file format: Title of the submitted material (issuing organization, reference date), page or sheet location
@@ -486,7 +486,7 @@ An implication is a conclusion that groups several facts and condenses what they
 Confirm each item below by code or by comparison with source text. If any item fails, fix that part and check again. Finally, reread the output as a critical reviewer. Fix or report only weaknesses that are confirmed, and do not invent weaknesses that are not.
 
 - The work performed matches the requested scope, with no unrequested modules
-- Every fact has a fact ID and a source, every public source URL is a full path, and database extracts have their conditions and extraction date in the evidence register
+- Every fact has a fact ID and a source, the same information is cited with one representative source, every public source URL is a full path, and database extracts have their conditions and extraction date in the evidence register
 - Every figure in the body matches the value recalculated in code
 - Every number in the body supports a specific part of the message, fits the content of the whole output, and is necessary for delivering the message
 - Every implication cites fact IDs, and every fact is used by at least one implication (checked by code that matches IDs)

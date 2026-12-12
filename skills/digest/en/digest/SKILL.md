@@ -319,6 +319,7 @@ Combine two or more inputs around topics.
 - Keep the figures that drive the conclusion to three or fewer. More figures make the reader's basis for judgment unclear.
 - Use at most three tables, only where a summary helps, placed right after the claim they support. Do not place tables back to back.
 - Cite sources so each sentence can be traced to its input. Write sources in a `>` block as "Organization or author(year), title(link)", and use a separate block for each source.
+- When several sources carry the same information, cite only one representative source. Treat information as the same when its subject, reference date, and figure or content are all the same. Choose the most reliable source, such as primary data produced by its publisher, as the representative source. When reliability is equal, choose the source that holds the most of the content to be cited. Use the remaining sources only for cross-checking. Citing several sources for the same information gives the reader no more evidence to trace and only lengthens the source list and the footnotes.
 
 ## Translation
 

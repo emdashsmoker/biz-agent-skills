@@ -175,6 +175,7 @@ Work from large units to small units.
 - For time series, three to five years or more is recommended, with the compound annual growth rate or the share of the total alongside.
 - Do numerical calculations with code, never by the model directly.
 - Cite sources as "Organization or author (year), title (URL)". Place the citation in a `>` block right below the sentence that holds the quantitative data. When consecutive data share a source, cite it once at the end of the data group. Sources for qualitative quotations may go at the end of the section.
+- When several sources carry the same information, cite only one representative source. Treat information as the same when its subject, reference date, and figure or content are all the same. Choose the most reliable source, such as primary data produced by its publisher, as the representative source. When reliability is equal, choose the source that holds the most of the content to be cited. Use the remaining sources only for cross-checking. Citing several sources for the same information gives the reader no more evidence to trace and only lengthens the source list and the footnotes.
 - Use quantitative data only from sources whose origin is clear and verifiable. For figures in news articles or blogs, confirm the original source and cite that source.
 - Cite primary sources that have editing and verification processes: government and public agency publications, reports of international organizations, academic papers, material from credible research and financial institutions, and official documentation of large open-source projects. Do not cite blogs, wikis, or anonymous boards with unclear sources.
 - Sources and notes cite only external material the reader can look up. Do not cite items such as the target RFP, input files, internal documents, the user's request, or the drafting process.
@@ -228,6 +229,7 @@ Work from large units to small units.
 - Are `+` items used only when two or more exist?
 - Does each item hold one sentence, and are the sentences of the body inside the format?
 - Does every quantitative data point have a basis and a source?
+- Is the same information cited with one representative source?
 - Does every number support a specific part of the message, fit the content of the whole text, and remain necessary for delivering the message?
 - Are meta commentary, empty modifiers, count announcements, formula-style notation, and negate-then-assert contrasts absent?
 - Are the skill name, rule names, and framework names absent from the output?

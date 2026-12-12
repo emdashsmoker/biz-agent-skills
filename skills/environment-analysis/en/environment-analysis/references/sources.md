@@ -128,6 +128,15 @@ Do not rate outlets by political leaning or camp. Judge only structural properti
 
 If every source collected is low quality, treat them as absent and do not write the claim. Leave the point as a gap in information, without asserting that it is false or absent in reality. If high-quality sources are needed, narrow the search to high-quality types and search again.
 
+### Choosing a representative source
+
+When several sources carry the same information, cite only one representative source. Citing several sources for the same information gives the reader no more evidence to trace and only lengthens the source list.
+
+- (Same information) Treat information as the same when its subject, reference date, and figure or content are all the same. Treat a document that re-cites or summarizes original data as a source that carries the same information as the original
+- (Selection rule) Choose the most reliable source as the representative source. Compare reliability by whether the source is primary data produced by its publisher and by its quality tier. When reliability is equal, choose the source that holds the most of the content to be cited
+- (One source per fact) Give one representative source for each fact. When one source holds several facts, cite that one source for all of them
+- (Remaining sources) Use them only as evidence for cross-checking and leave them out of the citations
+
 ### Non-disclosure and exceptions
 
 - Keep source tiers, exclusions, and the judging process out of the output. The output shows only sources that passed, in the usual citation format. If the user asks for the ratings, disclose them

@@ -117,6 +117,7 @@ Do not use a number declaration, because it can answer "So what does it mean?" a
 ## Citations
 
 - The format is `> Publisher or author (year), title (link)`
+- For sources that carry the same information, cite only the one chosen under the representative source rule in references/sources.md
 - For several sources, use separate `>` blocks with a blank line between them
 - Put the source of quantitative data right after the bullet group that contains it. Sources of qualitative statements can be gathered at the end of the section
 - Link to the full address of the page that carries the information
