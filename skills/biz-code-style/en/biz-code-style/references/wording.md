@@ -120,7 +120,7 @@ Use with care: -을 위한 기반을 마련 (lay the groundwork for, when specif
 
 Non-preferred structures: repeated contrast emphasis, self-posed questions, dramatic fragments, staccato short sentences, habitual lists of three, declarative definitions that line up known facts as "X is Y", tautology, number announcements, "X라는 Y" abstract repackaging, meta narration about the text itself or the writing process, sentences made only of stacked nouns ("디지털 산업의 집적도" the concentration of the digital industry over "디지털 산업 집적 지표" digital industry concentration index)
 
-Non-preferred symbols: em dashes, ellipses for dramatic pause (marking omissions in quotations is allowed), emphasis bold scattered through sentences, label colons such as "Conclusion:", semicolons used to avoid splitting sentences, slashes such as "cost/benefit", joining hyphens such as "short-mid term", middle dots outside official names ("기획·분석" planning·analysis)
+Non-preferred symbols: em dashes, ellipses for dramatic pause (marking omissions in quotations is allowed), emphasis bold scattered through sentences, label colons such as "Conclusion:", semicolons used to avoid splitting sentences, middle dots, slashes and joining hyphens ("기획·분석" planning·analysis, "cost/benefit", "short-mid term" and so on) that are neither official notation nor conventional notation in a document formally submitted outside the organization
 
 ## Checklist
 

@@ -1,2 +1,2 @@
-2e5ab8861b548e8eb657b4f0363562ed645d31a6ed06f7929a2b178cda878e34  logical-write-lite-en.skill
-338db470c579613663995a881c551dd71cf535ba143116c92d5f3145e204226c  logical-write-lite-ko.skill
+faff56e0a5f1e4b2748d376fd8e65ef1ed2a85419a89314afb6b4a715ade688e  logical-write-lite-en.skill
+a95b6ff56db7372401d22a05f20a47bc287436ccbc9ab8b77a1d752e39b5b819  logical-write-lite-ko.skill

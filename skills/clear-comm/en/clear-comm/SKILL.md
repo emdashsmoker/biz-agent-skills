@@ -92,7 +92,8 @@ Punctuation marks and symbols are part of the message the reader reads. Use a ma
 - (Quotation marks) Use quotation marks for text you copy or the reader must find letter for letter, such as a quote from the received message or a menu name on screen.
 - (Question marks) Use a question mark for a question you want the reader to answer.
 - (Exclamation marks) Avoid exclamation marks where possible. Show emphasis through the position of the main point and specific wording.
-- (Other symbols) Write out in words the colons, slashes, arrows, hyphens, and similar symbols that stand for a relationship or range inside a sentence. Keep times such as "2:00 p.m." and hyphenated words such as "two-step" as they are.
+- (Joining symbols) Joining symbols are the middle dot (·), the slash (/) and the joining hyphen (-) that list or link separate words, as in "기획·분석" [planning·analysis], "cost/benefit", "short-mid term" and so on. Treat joining symbols as characters that do not exist, and build words and sentences without them. The reason is that joining symbols are easily overused as a way to skip the relation between words. Write a list with commas or a conjunction, and write the relation between words out as a phrase or a sentence. Official notation, in which the original text of an official name contains a joining symbol, is written as in the original. Judge conservatively whether a notation is official, and write without joining symbols when the judgment is difficult. Typing a joining symbol takes keys the hand seldom reaches or a special character function, so joining symbols read as unnatural in a message that a person wrote directly.
+- (Other symbols) Write out in words the colons and arrows that stand for a relationship, the hyphens that stand for a range, and similar symbols inside a sentence. Keep times such as "2:00 p.m." and hyphenated words such as "two-step" as they are.
 
 ### Specificity
 
@@ -183,7 +184,7 @@ Apart from greetings and sentences of acknowledgment, thanks, or apology, do not
 - (Literal predicates) "serves as," "plays a crucial role," and, in Korean text, -로 기능한다 (functions as), 방어 가능하다 (defensible), 버그를 닫다 (close a bug), 양식을 채우다 (fill in a form). State the actual act
 - (Mixed speech levels in Korean text) Do not mix casual forms such as 응, 봤어, 됐어 (yeah, saw it, done) into a polite text. Keep one speech level throughout
 - (Repetition) sentences that repeat the same content in other words and sentences that re-summarize the body at the end
-- (Symbols) em dashes, middle dots outside official names, ellipses for dramatic effect, bold for emphasis inside sentences, emojis, exclamation marks, tildes at the end of a sentence, chat abbreviations such as "ㅎㅎ" or "lol"
+- (Symbols) em dashes, joining symbols outside official notation, ellipses for dramatic effect, bold for emphasis inside sentences, emojis, exclamation marks, tildes at the end of a sentence, chat abbreviations such as "ㅎㅎ" or "lol"
 
 ## Rhythm
 

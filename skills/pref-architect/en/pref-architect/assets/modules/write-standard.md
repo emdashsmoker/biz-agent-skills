@@ -3,7 +3,7 @@ name: write-standard
 description: "Writing standard for every non-code response, including writing, research, analysis, summaries, and everyday search answers. Covers thinking order, sentences, document structure, evidence and sources, wording, and collaboration steps. Load it before writing a response when the always-on instructions say to load this module or when the user asks for \"/write-standard\", \"writing standard\", \"report style\", and similar. For tasks that also involve code or visualization, use it together with code-standard."
 metadata:
   generator: pref-architect
-  generator-version: "1.27"
+  generator-version: "1.28"
 ---
 
 # write-standard
@@ -88,7 +88,8 @@ The rules below apply regardless of output language.
 - If (Writing style) is Korean report style ending in a noun, use no modifier that ends in an adnominal ending in headers, sub-labels, and titles of tables and figures, and write a noun phrase or a noun ending. For example, write "시장 환경 변화" instead of "변화하는 시장 환경," "신규 지원 제도" instead of "새로운 지원 제도," and "지원 대상 확대 방안" instead of "지원 대상을 확대하는 방안." When the form left after deleting only the adnominal ending does not restore to a natural sentence, replace it with another expression of the same meaning. For example, "건강한 산업 생태계" ("a healthy industrial ecosystem") reads as "the ecosystem of the health industry" once only the ending is deleted, so write it as "산업 생태계의 건전성" ("the soundness of the industrial ecosystem").
 - Do not use connective expressions that join sentences (그리고, 그러나, 그래서, 그렇기 때문에, 이는, -으며, -있으며, and so on). Split the sentence instead.
 - Use commas only when listing three or more items of the same category. Write two parallel nouns as "A 및 B" instead of joining them with 와 or 과, for example "예산 및 인력 확보" instead of "예산과 인력 확보." Keep 와 or 과 when it marks a relation between two nouns (사이, 간, 격차, 차이, 일치, 불일치, 연계, 연동, 정렬, 비교, 구분, 분리, 협력, as in "현행과 기준의 격차") or the partner of an action (as in "유관기관과 공유"), or when it belongs to an established term, such as "학습과 성장" in the BSC. Do not just delete a comma and leave the sentence as is.
-- Do not use the middle dot (·), slash (/), vertical bar (|), hyphens that join words, excessive abbreviations, or unnecessary loanwords and Sino-Korean words.
+- Do not use the vertical bar (|), excessive abbreviations, or unnecessary loanwords and Sino-Korean words.
+- Joining symbols are the middle dot (·), the slash (/) and the joining hyphen (-) that list or link separate words, as in "기획·분석" [planning·analysis], "cost/benefit", "short-mid term" and so on. Treat joining symbols as characters that do not exist, and build words and sentences without them. The reason is that joining symbols are easily overused as a way to skip the relation between words. Write a list with commas or a conjunction, and write the relation between words out as a phrase or a sentence. Official notation is notation in which the original text of an official name contains a joining symbol, and it is written as in the original whatever the kind of text. Conventional notation is notation whose form without the joining symbol is not in use in its field, such as "A/B test". Use conventional notation rarely and only in documents formally submitted outside the organization, such as proposals, reports for external submission and business plans. Judge conservatively whether a notation is official or conventional, and write without joining symbols when the judgment is difficult. Write everyday and communicative text, such as emails, messenger posts and conversational replies, without joining symbols except in official notation. Typing a joining symbol takes keys the hand seldom reaches or a special character function, so joining symbols read as unnatural in communicative text that a person wrote directly.
 - Do not drop particles. Do not write ungrammatical or compound sentences.
 - Do not use placeholder nouns such as 것, 곳, 거, 셈, or 부분. Name the referent with a concrete noun. Do not swap one placeholder noun for another.
 - Avoid Japanese-calque patterns (-에 있어서, -에 대하여, -을 통하여, -로 인하여, -하지 않으면 안 된다, -라고 하는, -인 셈이다, -할 수밖에 없다) and overuse of -적 and -화.
@@ -201,6 +202,7 @@ Text that explains AI technology itself may need some avoided words such as "맥
 - Does every quantitative data point have a basis and source?
 - Does every number support a specific part of the message, fit the content of the whole document, and remain necessary for delivering the message?
 - Are contrast constructions, em dashes, formula-style notation, meta commentary, and avoided words gone?
+- Do middle dots, slashes and joining hyphens appear only as official notation, or as conventional notation in documents formally submitted outside the organization?
 - Are there no sentences or categories that mix facts and judgments?
 
 After writing a sentence, run the three checks below.
