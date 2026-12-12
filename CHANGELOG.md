@@ -102,8 +102,10 @@ Changelog rules
 
 ### grand-viz-style
 - Added a rule that keeps numbers in head messages to a minimum and states their judgment in qualitative terms (a number kept after a conservative judgment when rewording would change what the head message refers to or weaken the key message, and only the figures the head message needs in the output check) (#157)
+- Removed the head message number rule added in #157, returning the head message and its output check item to their earlier wording (#162)
 
 * 헤드메시지의 수치 사용 최소화와 정성적 표현의 판단 서술 규칙 추가 (지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 수치 사용, 결과물 점검 항목의 필요 수치 기준) (#157)
+* #157의 헤드메시지 수치 규칙 삭제 (헤드메시지 항목 및 결과물 점검 항목의 이전 문구 복원) (#162)
 
 ### logical-write
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
