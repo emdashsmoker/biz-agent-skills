@@ -37,7 +37,7 @@ Filter mode works like a system instruction. It applies the base rules, source q
 
 ### Approval mode
 
-Approval mode puts into the text only the content the user has reviewed against the evidence and approved. Approval covers every source and every item to be cited in the text. Apply the single procedure in the Citation Approval section regardless of the type of output, whether it holds quantitative data, and the number of citations. Wrong figures, false statements, and references that do not exist are all errors in the output, so every citation is subject to approval.
+Approval mode puts into the text only the content the user has reviewed against the evidence and approved. Approval covers every source and every item to be cited in the text. Apply the procedure in the Citation Approval section regardless of the type of output, whether it holds quantitative data, and the number of citations. Wrong figures, false statements, and references that do not exist are all errors in the output, so every citation is subject to approval.
 
 Example user requests include "source approval mode", "get my approval on everything you cite", "get my approval on the numbers before writing", and "show me the evidence for each source first".
 
@@ -205,7 +205,7 @@ The market outlook relies only on a personal blog and an anonymous post, and no 
 
 This applies in every mode. Search results often include several materials that carry the same information. Citing several sources for the same information lowers the readability of the output and adds to the reader's cognitive load. So among the sources that passed filtering, cite one representative source for sources that carry the same information.
 
-- (Sources of the same information) When citing any one of the sources alone is enough to support a sentence in the output, treat them as sources of the same information. The unit of judgment is the sentence in the output. Apply the same test when the sources differ in wording, level of detail, or additional content
+- (Sources of the same information) When a sentence in the output is supported well enough whichever of the sources is cited, treat them as sources of the same information. The unit of judgment is the sentence in the output. Apply the same test when the sources differ in wording, level of detail, or additional content
 - (Selection criteria) Select the most reliable source as the representative source. Compare reliability by the grade from source quality filtering first and then by whether the source is the original source. Among equally reliable sources, select the one that covers the widest range of the content to be cited in the output. A source with wide coverage supports several sentences, so the number of sources in the whole output goes down
 - (Omission check) After selection, check that every statement of fact still has a cited source
 - (Sources used for checking) Use sources consulted for cross-checking a single-source claim and similar checks as a basis for the check only, and cite only the representative source in the output
@@ -229,7 +229,7 @@ after
 > OO Statistics Agency (2025), 2024 OO Industry Survey (https://www.example.org/stat/2025/oo-survey)
 ```
 
-The three sources carry the same survey result, so only the publication of the statistics agency that ran the survey is cited.
+All the sources carry the same survey result, so only the publication of the statistics agency that ran the survey is cited.
 
 ## Citation Approval
 
