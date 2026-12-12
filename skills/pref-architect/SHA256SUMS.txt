@@ -1,2 +1,2 @@
-28ed1a998218940dba092e9629315b629569bd2acdf9d6622d2ad96281578e40  pref-architect-en.skill
-8bf114db27629c5f3cc44c9e85dbe5a80f4cf8ea69d967ac8559b16b9bea647e  pref-architect-ko.skill
+828c6e717fb87b3ae91d258b45fa4904d1b355b0d5beff2ab9da304a1f5a9b83  pref-architect-en.skill
+a7addbc0a854fc96dde56c481bbfef9ea84ed64dc580a83ffce1d69d29f251fe  pref-architect-ko.skill
