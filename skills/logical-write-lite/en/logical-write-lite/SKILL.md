@@ -121,7 +121,7 @@ Order the sections from the external environment inward to the organization, the
 - Do not repeat generic labels unrelated to content, such as "Overview", "Background", "Status", "Conclusion". If the user specifies a template, follow it.
 - Name sibling headers with the same pattern and keep their length and information density similar. Example: "Global market trends" and "Regional market trends"
 - A keyword header announces the subject and the first sentence carries the judgment. A sentence header carries the message and the first sentence starts the evidence. If the header and the first sentence point at different subjects, rename the header or move the content.
-- Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
+- Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks). Write a header in qualitative terms first and keep numbers in it to a minimum. A number in a header is read before the content below and sets the direction of the message, so a number unrelated to the key message or a number announcement becomes noise. Use a number when deleting it or replacing it with a qualitative expression would change what the header refers to or weaken the key message (a number in an official name, a target year, a figure that carries the key message, etc.). For example, write "Demand survey results from 1,200 companies" as "Company demand survey results" or similar, and state the survey size in the body.
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - At the levels below a sentence header, do not repeat the content of the header. At the level directly below a keyword header, do not use the keyword of the header as the subject.
 
@@ -430,7 +430,7 @@ Meta commentary is any sentence about the text itself, the writing process, the 
 
 ## 17. Pre-output checklist
 - Is the flow visible from the headers alone, with one topic per header, and are headers, sub-labels, and titles of tables and figures free of modifiers that end in an adnominal ending?
-- Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
+- Does each header use only the symbols and numbers it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Is the conclusion in the title or first section, and is each section's first sentence its conclusion?
 - Is there one skeleton, and does a text covering environment analysis and strategy keep the outside-in order?
 - Does each unit have one message in judgment form, compressed by choosing at most 3-4 elements?

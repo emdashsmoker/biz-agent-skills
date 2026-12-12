@@ -111,6 +111,7 @@ The rules below apply regardless of output language.
 - Put one topic under one header. Do not bundle two or more topics in a header name, as in "X and Y" or "X/Y."
 - Choose either keyword-style or sentence-style header names and use one style throughout a document.
 - Aim to keep commas and other symbols in a header to a minimum. Use a symbol only when convention or grammar requires it (a parenthesized title that marks a level, a year in parentheses, or quotation marks).
+- Write a header in qualitative terms first and keep numbers in it to a minimum. A number in a header is read before the content below and sets the direction of the message, so a number unrelated to the key message or a number declaration becomes noise. Use a number when deleting it or replacing it with a qualitative expression would change what the header refers to or weaken the key message (a number in an official name, a target year, a figure that carries the key message, etc.). For example, write "Demand survey results from 1,200 companies" as "Company demand survey results" or similar, and state the survey size in the body.
 - State in a header the higher concept or direction that covers all its sub-items, and avoid listing the sub-items. State the concept clearly enough that the reader does not ask "So what does it mean?" or "Why can you say that?".
 - At the levels below a sentence-style header, do not repeat the content of the header. At the level directly below a keyword-style header, do not use the keyword of the header as the subject.
 - Use WWH (why, what, how) or SCQA (situation, complication, question, answer) according to (Document structure). Do not use the framework's name as a heading. Use a title that fits the content.
@@ -191,7 +192,7 @@ Text that explains AI technology itself may need some avoided words such as "맥
 
 - Can a third party understand and explain the flow, logic, and wording of this document easily and clearly?
 - Can a reader tell what follows from the header names alone?
-- Does each header use only the symbols it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
+- Does each header use only the symbols and numbers it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the header?
 - Does each sentence carry one message, with who, when, where, what, why, and how appearing once at most?
 - Do adjacent sentences start with different words and end with different words?
 - If (Bullet levels) is Two levels, does each bullet hold one sentence, and are the sentences of the body inside the format?
