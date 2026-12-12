@@ -32,37 +32,52 @@ Changelog rules
 ### biz-code-style
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
+- Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
+* 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
 
 ### biz-code-style-lite
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
+- Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
+* 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
+
+### clear-comm
+- Changed the symbol rule to restrict only tildes at the end of a sentence (other tildes such as those in ranges left outside the rule) (#159)
+
+* 기호 규칙의 물결표 제한 대상을 문장 끝의 물결표로 변경 (범위 표기 등 그 밖의 물결표는 제한 대상에서 제외) (#159)
 
 ### digest
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
+- Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
+* 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
 
 ### environment-analysis
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
+- Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
+* 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
 
 ### environment-analysis-lite
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
+- Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
+* 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
 
 ### five-forces
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
@@ -77,16 +92,20 @@ Changelog rules
 ### logical-write
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
+- Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact, with the output check item and the tilde row of the common notation table changed to match) (#159)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
+* 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인, 산출 전 점검 항목 및 공통 표기 표의 물결표 기준 동일 변경) (#159)
 
 ### logical-write-lite
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 - Added a rule that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
+- Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
+* 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
 
 ### pre-delivery-check
 - Added a criterion for numbers in titles to the necessity check (numbers in a title that are not needed deleted and the title reworded in qualitative terms, and a number kept after a conservative judgment when rewording would change what the title refers to or weaken the key message) (#157)
@@ -98,16 +117,25 @@ Changelog rules
 - Changed the metadata version of the skill from 1.23 to 1.24, with the generator-version set to 1.24 for the write-standard module (#156)
 - Added a rule to the write-standard module that keeps numbers in headers and parenthetical subtitles to a minimum and writes them in qualitative terms first (number announcements and numbers unrelated to the key message treated as noise, a number kept after a conservative judgment when removing it would change what the header refers to or weaken the key message, and only the symbols and numbers a header needs in the output check) (#157, #158)
 - Changed the metadata version of the skill from 1.24 to 1.26, with the generator-version set to 1.26 for the write-standard module (#157, #158)
+- Changed the tilde ban in the write-standard and code-standard modules to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
+- Changed the metadata version of the skill from 1.26 to 1.27, with the generator-version set to 1.27 for the write-standard and code-standard modules (#159)
 
 * write-standard 모듈에 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
 * 스킬의 metadata version을 1.23에서 1.24로 변경 (generator-version은 write-standard 모듈 1.24로 설정) (#156)
 * write-standard 모듈에 헤더와 괄호 소제목의 숫자 사용 최소화와 정성적 표현 우선 작성 규칙 추가 (핵심 메시지와 무관한 숫자 및 숫자 선언의 노이즈 판단, 지칭 대상 변경 또는 핵심 메시지 약화 시 보수적 판단에 따른 숫자 사용, 결과물 점검 항목의 기호 및 숫자 기준) (#157, #158)
 * 스킬의 metadata version을 1.24에서 1.26으로 변경 (generator-version은 write-standard 모듈 1.26으로 설정) (#157, #158)
+* write-standard 및 code-standard 모듈의 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
+* 스킬의 metadata version을 1.26에서 1.27로 변경 (generator-version은 write-standard 및 code-standard 모듈 1.27로 설정) (#159)
 
 ### rfp-strategy
 - Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
 
 * 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### skill-forge
+- Changed the tilde ban to a rule for tilde use (a tilde written so that it displays as a literal character by a backslash escape and so on, the strikethrough that two or more tildes in one paragraph or item can cause in Markdown given as the reason, and a check after writing that every tilde displays literally and that the syntax of Markdown, other markup languages and code is intact) (#159)
+
+* 물결표 금지 규칙을 물결표 사용 규칙으로 변경 (백슬래시 이스케이프 등을 통한 물결표의 문자 그대로 표시, 같은 문단이나 항목 안의 물결표 둘 이상에 따른 마크다운 취소선 표시 가능성, 작성 후 물결표의 표시 상태 및 마크다운, 그 밖의 마크업 언어, 코드 등의 문법 유지 여부 확인) (#159)
 
 ### source-check
 - Changed approval mode to approve every source and every cited item (the choice between quantitative data approval and approval of every citation by whether the output can still be corrected is removed, requests such as "get my approval on the numbers before writing" run the same citation approval, and filter mode stays the default) (#156)

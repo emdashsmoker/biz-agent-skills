@@ -203,7 +203,7 @@ These rules apply equally to simple-sentence mode and linking mode.
 - Do not write sentences made only of stacked nouns. Restore particles and endings: 디지털 산업 집적 지표 becomes 디지털 산업의 집적도 (the concentration of the digital industry), and 온전 세트 becomes 온전한 세트 (a complete set).
 - Keep grammar correct regardless of sentence mode, technicality, or plainness. Do not write ungrammatical sentences: omitted particles, subject-predicate agreement errors, modifiers with unclear targets, and so on.
 - Do not put a period at the end of a sentence. The Korean punctuation rules allow omitting the period after sentences that end in a noun.
-- Do not use the tilde (`~`), since Markdown may render it as strikethrough. Write ranges with a hyphen. Example: 3-5 years
+- When a tilde (`~`) is used, write it so that it displays as a literal character (escape it as `\~`, and so on). Two or more tildes in the same paragraph or item can make Markdown render the text between them as strikethrough. After writing, check that every tilde displays as a literal character and that the syntax of Markdown, other markup languages, code, and so on is intact.
 - Add thousands separators and units to numbers. Example: 1,000,000 or 1 million. Use only symbols that can be typed on a standard keyboard.
 
 ### Rhythm

@@ -51,7 +51,7 @@ These apply in both sentence modes.
 | Semicolons | Semicolons that join sentences | Delete and split the item |
 | Separator symbols | /, \|, ·, →, ←, ↑, ↓, vs ("cost/benefit") | Delete or write out as a sentence |
 | Joining hyphens | "cost-benefit", "short-mid term" | Write out as a sentence |
-| Tildes | Tildes in ranges | Replace with a hyphen (-) |
+| Tildes | Two or more tildes in the same paragraph or item | Display each as a literal character by escaping as `\~`, and so on |
 | Excessive abbreviations | Unneeded English abbreviations, informal short forms | Spell them out |
 | Unneeded loanwords and Sino-Korean words | Loanwords with a native equivalent | Use the native word |
 | Honorific endings | Korean -합니다, -입니다, -하세요 | Replace with noun-form endings |

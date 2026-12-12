@@ -1,2 +1,2 @@
-51f6cd852e2d326f3a3de1db6c337ac76147a1038604e7c4ca1d4edbaddbd6b4  biz-code-style-lite-en.skill
-fd2e34e38819bfd2308887cb1a943e235f4b1b00f3a76f486605962495430a87  biz-code-style-lite-ko.skill
+cab15fcae0014d3be74ee75f2a9f0bde94189d3a806d07ac469fa65455b3be33  biz-code-style-lite-en.skill
+683182093af17acb3a23e314605c2e940fd5e6abaebc2625c91637c5f6f1d04e  biz-code-style-lite-ko.skill
