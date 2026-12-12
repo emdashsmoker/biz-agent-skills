@@ -16,7 +16,7 @@ These rules apply to code comments, commit messages, log text, text inside chart
 - (Korean text) Use noun-ending bullet style (명사형 종결) and write verb endings where the flow calls for them. Make noun endings read as natural Korean ("목차명은 키워드 기반으로 재구성" over "목차명에는 키워드 기반 재구성으로 반영").
 - Do not write sentences made only of stacked nouns (write "연구 인프라 보유 여부", whether research infrastructure is in place, over "연구 기술 자원 역량 상태", research technology resource capability status).
 - Use periods only where needed. (recommended)
-- Write ranges with a tilde (`~`) or a hyphen (`-`). Two or more tildes in the same paragraph or item can make Markdown render the text between them as strikethrough, so write each tilde so that it displays as a literal character (escape it as `\~`, replace it with a hyphen, and so on). After writing, check that every tilde displays as a literal character and that the syntax of Markdown, other markup languages, code, and so on is intact.
+- When a tilde (`~`) is used, write it so that it displays as a literal character (escape it as `\~`, and so on). Two or more tildes in the same paragraph or item can make Markdown render the text between them as strikethrough. After writing, check that every tilde displays as a literal character and that the syntax of Markdown, other markup languages, code, and so on is intact.
 - (Korean text) Use only characters on the standard Korean 103 and 106 keyboards. (recommended)
 - Do not summarize, abbreviate, or alter nouns such as personal names, document titles, policy names, product names, and organization names. Use the full official name unless the user asks otherwise.
 

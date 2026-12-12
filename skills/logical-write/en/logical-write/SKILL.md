@@ -113,7 +113,7 @@ Work from large units to small units.
 - Subheadings under the same parent follow the same classification criterion. Within one group, give every item a subheading or give none a subheading.
 - Keep headings at the same level in one form: all keyword headings or all sentence headings.
 - Give each heading one topic. Split "Policy trends" and "Technology trends" into two headings and do not join two topics with "and", "with", or "/" as in "Policy and technology trends".
-- Write ranges with a tilde (`~`) or a hyphen (`-`). Two or more tildes in the same paragraph or item can make Markdown render the text between them as strikethrough, so write each tilde so that it displays as a literal character (escape it as `\~`, replace it with a hyphen, and so on). After writing, check that every tilde displays as a literal character and that the syntax of Markdown, other markup languages, code, and so on is intact.
+- When a tilde (`~`) is used, write it so that it displays as a literal character (escape it as `\~`, and so on). Two or more tildes in the same paragraph or item can make Markdown render the text between them as strikethrough. After writing, check that every tilde displays as a literal character and that the syntax of Markdown, other markup languages, code, and so on is intact.
 - Prefer characters you can type on a standard keyboard.
 
 ## Core rules
