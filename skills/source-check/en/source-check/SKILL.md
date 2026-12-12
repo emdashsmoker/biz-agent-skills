@@ -1,6 +1,6 @@
 ---
 name: source-check
-description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results, and filtering sources by quality. Filter mode, the default, applies the evidence limit and source quality filtering to the output without asking the user anything. When the user asks for an approval procedure, the skill switches to approval mode and uses quantitative data or every cited item only after the user approves them. Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "get my approval on the numbers before writing", "get my approval on everything you cite", "source approval mode", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
+description: A source-checking skill that reduces hallucination (facts generated without evidence) by answering only from user-provided files and web search results, filtering sources by quality, and using every source and cited item only after the user approves it. When several sources carry the same information, it consolidates them into the one most reliable representative source, which keeps the source list and footnotes short. Use this skill when the user asks for "/source-check", "check sources", "verify sources", "strict sourcing", "no hallucinations", "only use evidence-backed material", "check the numbers before writing", "verify the sources too", "verify the dates too", "trustworthy sources only", "exclude low-quality sources", "get my approval on the numbers before writing", "get my approval on everything you cite", "clean up duplicate sources", or explicitly demands source reliability and factual accuracy in reports, proposals, research, or analysis.
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -8,53 +8,21 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version was translated from the Korean original. It may behave differently from the original's intent.
 
-This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem by narrowing where evidence may come from and filtering sources by quality. When the user asks for an approval procedure, it uses only the content the user has reviewed against the evidence and approved.
+This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem by narrowing where evidence may come from, filtering sources by quality, and then using only the content the user has reviewed against the evidence and approved.
 
 Work follows this order.
 
-1. Set the mode
-2. Apply the base rules
-3. Filter the collected sources by quality
-4. In approval mode, run the user approval procedure
-5. Write the answer using only content that passed filtering and approval, then check the output
+1. Apply the base rules
+2. Filter the collected sources by quality
+3. Consolidate sources that carry the same information into one representative source
+4. Show the evidence for every source and item to be cited and get the user's approval
+5. Write the answer using only approved content, then check the output
 
-## Modes
-
-| Mode | When it runs | What applies |
-|---|---|---|
-| Filter mode | Default. Every case in which the user has not asked for an approval procedure | Base rules, source quality filtering |
-| Approval mode | The user asks for an approval procedure | Everything in filter mode, plus quantitative data approval or approval of every citation |
-
-Switch modes only at the user's request. Approval mode stays on until the user asks to return to filter mode.
-
-### Filter mode
-
-Filter mode works like a system instruction. It applies the base rules and source quality filtering directly to the output without asking the user anything.
-
-- The response consists of the output only. The mode name and the skill name are information outside the output, so leave them out of the response
-- Handle content whose evidence is not confirmed under the base rules and the handling by grade, without user approval
-
-### Approval mode
-
-Approval mode puts into the text only the content the user has reviewed against the evidence and approved. Apply one of the two approval scopes below.
-
-| Approval scope | What is approved | Example user requests |
-|---|---|---|
-| Quantitative data approval | Quantitative data to be used in the text | "get my approval on the numbers before writing", "confirm the quantitative data with me first", and so on |
-| Approval of every citation | Every source and every item to be cited in the text (quantitative data included) | "get my approval on everything you cite", "show me the evidence for each source first", and so on |
-
-When the user names an approval scope, apply that scope. If not, set the scope by whether the output can still be corrected.
-
-| Correctability | Criterion | Examples | Approval scope |
-|---|---|---|---|
-| Correctable | Output seen only by the author or an internal team, and can be discarded | Personal research notes, idea drafts, drafts for internal team review, routine status briefings, and so on | Quantitative data approval |
-| Hard to correct | Output already delivered or due to be delivered outside, with little chance to correct it | Reports sent to clients, bid proposals, audit evidence, published papers, official notices, court submissions, final reports, and so on | Approval of every citation |
-
-Once output leaves the team, wrong figures, false statements, and references that do not exist all cause harm. Only approval of every citation checks all three.
+Apply this order to every task in the same way, whatever the type of output and whether or not it holds quantitative data.
 
 ## Base Rules
 
-These apply in every mode. Narrowing where evidence may come from keeps facts the model built from memory out of the answer.
+Narrowing where evidence may come from keeps facts the model built from memory out of the answer.
 
 - Limit the basis of facts to files the user provided and the web searches run in this task
 - Do not fill in facts that neither source confirms with knowledge the model remembers from training. Here a fact means a statement that can be true or false, such as a figure, date, person's name, organization name, event, quotation, or bibliographic detail
@@ -81,7 +49,7 @@ This applies when citing a provision of a domestic or foreign rule that sets com
 
 ## Source Quality Filtering
 
-This applies in every mode. Search results mix in writing with no editorial process, promotional writing, and auto-generated writing. If you cite them, factual errors remain even with a citation attached. So before citing, sort every collected source into three grades (high quality, marginal, low quality) and handle each grade differently.
+Search results mix in writing with no editorial process, promotional writing, and auto-generated writing. If you cite them, factual errors remain even with a citation attached. So before citing, sort every collected source into three grades (high quality, marginal, low quality) and handle each grade differently.
 
 When the user asks you to check the sources in a text already written, apply the same criteria to the sources it cites. Replace low-quality sources with high-quality ones. If no replacement exists, delete the statements that rely only on that source.
 
@@ -212,49 +180,41 @@ after
 
 The market outlook relies only on a personal blog and an anonymous post, and no high-quality replacement exists, so the claim itself is deleted.
 
-## Quantitative Data Approval
+## Source Consolidation
 
-This applies to the quantitative data approval scope of approval mode. The scope that approves every citation handles the same approval through the quantitative data table in its own approval request. Errors in figures are hard to spot in a sentence and keep spreading once cited. So show the user a list of figures and get approval before putting them in the text.
+When several sources carry the same information, cite only one representative source. A citation is the path a reader follows to trace the basis of a fact. Citing several sources for the same information gives the reader no more evidence to trace and only lengthens the source list and the footnotes. Consolidate only sources that passed quality filtering.
+
+- (Same information) Treat information as the same when its subject, reference date, and figure or content are all the same. Treat a document that re-cites or summarizes original data as a source that carries the same information as the original
+- (Choosing the representative source) Among the sources that carry the same information, choose the most reliable one as the representative source. Compare reliability by whether the source is primary data produced by its publisher and by its source quality grade. When reliability is equal, choose the source that holds the most of the content to be cited
+- (One source per item of information) Give one representative source for each item of information to be cited. When one source holds several items to be cited, cite that one source for all of them. In the consolidated output, every cited item has a representative source and each item has exactly one source
+- (Remaining sources) Use the sources not chosen as representative only as evidence for cross-checking, and leave them out of the citations and the approval request
+- (Checking an existing text) When the user asks you to check the sources in a text already written, reduce several sources given for the same information to one representative source
+
+The organization names, titles, and URLs in this example are fictional values for illustration.
+
+(Example) Consolidate three sources that carry the same statistic into the original data
+
+```
+before
+- The domestic XX market was counted at N won in 2024
+> XX Statistics Agency (2025), 2024 XX Industry Statistics (https://www.example.org/stat/2024-xx)
+> XX Daily (2025), "XX market reaches N won" (https://news.example.com/article/456)
+> XX Association (2025), XX Industry Trends (https://www.example.net/brief/12)
+
+after
+- The domestic XX market was counted at N won in 2024
+> XX Statistics Agency (2025), 2024 XX Industry Statistics (https://www.example.org/stat/2024-xx)
+```
+
+The three sources carry the same statistic, so cite only the publication of the statistics agency that produced the original data. Use the news report and the association document only for cross-checking.
+
+## Citation Approval
+
+Language models sometimes invent references that do not exist, and sometimes give the wrong year or volume for real ones. Wrong figures, false statements, and references that do not exist all harm the readers of the output. All three errors are checked together only when every source and item to be cited is put up for approval. This procedure collects evidence for every source and item to be cited, shows it to the user, and uses only items the user has reviewed and approved.
 
 ### What needs approval
 
-- Every piece of information expressed as a number, such as figures, statistics, ratios, percentages, amounts, growth rates, rankings, counts, and sizes
-- Figures taken from user-provided files and figures taken from web search results alike
-
-### Approval procedure
-
-1. (Collect) Find quantitative data in the provided files and search results, and record the source's publisher, year, title, and URL
-2. (Request approval) Before writing the text, show the list in the format below
-3. (Apply) Put only approved data in the text. Replace data the user corrected with the figure the user gave. Leave rejected data out of the answer entirely
-
-```
-Quantitative data approval request
-
-I plan to use the quantitative data below in the answer. Please review and approve.
-
-| No. | Data item | Figure | Source |
-|---|---|---|---|
-| 1 | (item description) | (figure) | (Publisher (Year), Title) |
-| 2 | (item description) | (figure) | (Publisher (Year), Title) |
-
-- Approve: approve all, or approve by number (e.g., "approve 1 and 3")
-- Correct: give the number and the correct figure (e.g., "change 2 to 42%")
-- Reject: do not use that data
-```
-
-### Do not
-
-- Do not put unapproved quantitative data in the text
-- Do not slip unapproved figures in through wording such as "about", "roughly", or "estimated"
-- Do not describe figures as established fact while approval is pending
-
-## Approval of Every Citation
-
-This applies to the scope of approval mode that approves every citation. Language models sometimes invent references that do not exist, and sometimes give the wrong year or volume for real ones. This procedure collects evidence for every source and item to be cited, shows it to the user, and uses only items the user has reviewed and approved.
-
-### What needs approval
-
-- Every source cited in the answer and every item cited from each source, all of them regardless of count or importance
+- Every source cited in the answer after source consolidation and every item cited from each source, all of them regardless of count or importance
 - Qualitative content (definitions, claims, statements of fact) and quantitative data (figures, statistics, ratios, percentages, amounts, growth rates, rankings, counts, sizes, dates) alike
 - Content cited from user-provided files as well
 - Beyond approval, check quantitative data with code under the base rules
@@ -323,12 +283,10 @@ Citation approval request
 - Do not guess publication years. Write only years confirmed in the evidence
 - Show evidence in its original text. Do not summarize or rework it
 
-## Exceptions to the Approval Procedure
-
-These apply to both approval scopes of approval mode.
+## Exceptions to Approval
 
 - Information the user states directly in the conversation (e.g., "our revenue is 10 billion won") comes from the user and needs no approval
-- If the user explicitly allows it with phrases such as "skip approval", "skip confirmation", or "go ahead and use it", skip the approval procedure for that turn only
+- If the user explicitly allows it with phrases such as "skip approval", "skip confirmation", or "go ahead and use it", skip the approval procedure for that turn only, and keep applying the base rules, source quality filtering, and source consolidation
 - Apply the approval procedure again from the next turn
 
 ## Exceptions to Source Filtering
@@ -342,7 +300,6 @@ These apply to both approval scopes of approval mode.
 
 Before sending the answer, check the items below and fix anything that falls short.
 
-- (Filter mode) Does the response consist of the output only, with the mode name and the skill name left out?
 - Does every statement of fact rest on the provided files or this task's search results?
 - Was every calculated value computed with code? In an environment that cannot run code, did you give only the formula and inputs?
 - For every provision citation, were the rule name and provision number compared with those of the original provision, and were the key terms matched with code?
@@ -353,6 +310,6 @@ Before sending the answer, check the items below and fix anything that falls sho
 - Did you avoid citing figures from news reports as the sole basis without tracing the original source?
 - Did you avoid judging outlets by political leaning?
 - Did you avoid writing claims that rely only on low-quality sources?
+- Were sources that carry the same information consolidated into one representative source?
 - Are source grades and exclusions kept out of the output?
-- (Approval mode) Was every piece of quantitative data in the text approved?
-- (Approval of every citation) Did every cited item in the text go through evidence collection and approval?
+- Did every cited item and every piece of quantitative data in the text go through evidence collection and approval?
