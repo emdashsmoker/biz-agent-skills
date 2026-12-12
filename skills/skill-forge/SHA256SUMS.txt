@@ -1,2 +1,2 @@
-4bdd0c09f16a15acd280147dc3844d8cd36ceb48a643d688f60c45e0aabd948d  skill-forge-en.skill
-e5ae4d119c6569dcd7755b007af7ff0d29d83976558d720e552f630f1adbb317  skill-forge-ko.skill
+add9d795a7629ba9c1957d39650998edb79a3cf7b18e871527568c8cf9fb60ed  skill-forge-en.skill
+1ba470ffec4ce631b3a25b9533f59dc33477d1ccb4eae7f35d0ef0868d11e63e  skill-forge-ko.skill
