@@ -8,7 +8,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 > This English version was translated from the Korean original. It may behave differently from the original's intent.
 
-This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem by narrowing where evidence may come from and filtering sources by quality. It cites one representative source for sources that carry the same information, which keeps the output readable. When the user asks for an approval procedure, it uses only the content the user has reviewed against the evidence and approved.
+This skill limits the factual basis of an answer to files the user provided and web search results. Language models tend to produce plausible references that do not exist, wrong publication years, and wrong figures. These errors stay hidden until a reader looks up the original. This skill reduces the problem by narrowing where evidence may come from and filtering sources by quality. It cites one representative source for sources that carry the same information, which keeps the output readable and lowers the reader's cognitive load. When the user asks for an approval procedure, it uses only the content the user has reviewed against the evidence and approved.
 
 Work follows this order.
 
@@ -203,7 +203,7 @@ The market outlook relies only on a personal blog and an anonymous post, and no 
 
 ## Representative Source Selection
 
-This applies in every mode. Search results often include several materials that carry the same information. Citing several sources for the same information lengthens the source notes and lowers the readability of the output. So among the sources that passed filtering, cite one representative source for sources that carry the same information.
+This applies in every mode. Search results often include several materials that carry the same information. Citing several sources for the same information lowers the readability of the output and adds to the reader's cognitive load. So among the sources that passed filtering, cite one representative source for sources that carry the same information.
 
 - (Sources of the same information) These are sources that each support one statement in the output on their own. Sources of figures that differ in subject, reference date, scope, and so on, and sources that support different parts of a statement, are sources of different information, so cite each of them
 - (Selection criteria) Select the most reliable source as the representative source. Compare reliability by the grade from source quality filtering first and then by whether the source is the original source. Among equally reliable sources, select the one that covers the widest range of the content to be cited in the output. A source with wide coverage supports several statements, so the number of sources in the whole output goes down
