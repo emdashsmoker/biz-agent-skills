@@ -27,6 +27,67 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-12
+
+### biz-code-style
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### biz-code-style-lite
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### digest
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### environment-analysis
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### environment-analysis-lite
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### five-forces
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### logical-write
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### logical-write-lite
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### pref-architect
+- Added a rule to the write-standard module that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+- Changed the metadata version of the skill from 1.23 to 1.24, with the generator-version set to 1.24 for the write-standard module (#156)
+
+* write-standard 모듈에 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+* 스킬의 metadata version을 1.23에서 1.24로 변경 (generator-version은 write-standard 모듈 1.24로 설정) (#156)
+
+### rfp-strategy
+- Added a rule that cites one representative source when several sources carry the same information (sources of the same information when a sentence is supported well enough whichever of them is cited, the most reliable source selected first, and among equally reliable sources the one that covers the widest range of the cited content) (#156)
+
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 규칙 추가 (어느 출처를 표기해도 문장의 근거가 충분한 경우의 같은 정보 판단, 신뢰도가 가장 높은 출처의 선정, 신뢰도가 같은 경우 인용 내용의 수록 범위가 가장 넓은 출처의 선정) (#156)
+
+### source-check
+- Changed approval mode to approve every source and every cited item (the choice between quantitative data approval and approval of every citation by whether the output can still be corrected is removed, requests such as "get my approval on the numbers before writing" run the same citation approval, and filter mode stays the default) (#156)
+- Added representative source selection that cites one source when several sources carry the same information (sources of the same information when a sentence in the output is supported well enough whichever of them is cited, selection by filtering grade, original source and coverage of the cited content, selection without asking the user, only the selected sources in the approval request, and a matching item in the output check) (#156)
+
+* 승인 모드의 승인 대상을 인용할 모든 출처와 인용 내용으로 변경 (수정 가능성에 따른 정량 데이터 승인과 모든 인용 승인의 선택 삭제, "숫자는 승인받고 써줘" 등의 요청에 같은 인용 승인 절차 적용, 필터 모드의 기본값 유지) (#156)
+* 같은 정보의 출처에 대표 출처 1개만 표기하는 대표 출처 선정 절차 추가 (어느 출처를 표기해도 결과물 문장의 근거가 충분한 경우의 같은 정보 판단, 선별 등급과 원출처 여부 및 인용 내용의 수록 범위 순서의 선정, 사용자 질의 없는 선정, 승인 요청에 선정한 대표 출처만 제시, 결과물 점검의 대응 항목) (#156)
+
 ## 2026-12-11
 
 ### biz-code-style
