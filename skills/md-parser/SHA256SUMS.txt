@@ -1,2 +1,2 @@
 df461b20d16a3f64811567581f7b7ab262ce59ad877f1bd474324e950eba72eb  md-parser-en.skill
-6f9eed7957e37fd50bc35d66cec7eaff57e88fb3b238a87bcb8b5b48186c1d8f  md-parser-ko.skill
+a5866a3933d4c3f88ff83c4e9cbd6ff0d78a46cfaac19a5e3fa66089865d2e10  md-parser-ko.skill
