@@ -33,6 +33,9 @@ This program does not bundle any item below. It installs, downloads or calls the
 | markitdown | MIT | Optional |
 | python-hwpx | Apache-2.0 | Optional |
 | python-hwpx-automation | Apache-2.0 | Optional |
+| rhwp | MIT | Downloaded for HWP input |
+| pyhwp | AGPL-3.0-or-later | Optional, run as a separate process |
+| six | MIT | Optional, required by pyhwp |
 | fpdf2 | LGPL-3.0-only | Optional |
 | markdown-it-py | MIT | Optional |
 | fonttools | MIT | Optional |

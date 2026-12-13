@@ -20,7 +20,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 ## 입력 자료
 
-자료가 없으면 먼저 "과업지시서(RFP), 제안서, 착수보고서, 계약서와 참여 인력 서류 중 가진 자료를 올려 주세요"라고 요청한다. 문서를 직접 읽을 수 없는 환경에서는 `python scripts/to_md.py 파일들 -o inputs.md`로 텍스트를 먼저 뽑는다.
+자료가 없으면 먼저 "과업지시서(RFP), 제안서, 착수보고서, 계약서와 참여 인력 서류 중 가진 자료를 올려 주세요"라고 요청한다. 문서를 직접 읽을 수 없는 환경에서는 `python scripts/to_md.py 파일들 -o inputs.md`로 텍스트를 먼저 뽑는다. HWP 파일이 있으면 패키지 설치와 함께 "rhwp 확보" 절차로 rhwp를 확보한 뒤 to_md.py로 변환한다.
 
 | 자료 | 가져올 내용 |
 |---|---|
@@ -34,6 +34,22 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 - (기간, 금액, 인력의 기준) 계약 및 행정 서류를 따른다.
 - (과업 범위와 산출물의 기준) 과업지시서를 따른다.
 - (방법과 일정의 기준) 착수보고서를 따르고, 착수보고서가 없으면 제안서를 따른다.
+
+### rhwp 확보
+
+입력 자료에 HWP 파일이 있으면 패키지 설치 단계에서 rhwp(https://github.com/edwardkim/rhwp) 실행 파일을 확보한다. rhwp는 배포용 문서처럼 python-hwpx가 읽지 못하는 HWP를 HWPX로 바꾼다. 스크립트는 바꾼 HWPX의 표를 마크다운 표로 변환한다. 변환을 시작한 뒤에 확보하면 변환을 다시 실행해야 하므로 확보는 변환 전에 마친다.
+
+- 스크립트는 PATH, `~/.local/bin`, cargo 설치 폴더(기본 `~/.cargo/bin`) 순서로 rhwp를 찾는다. 세 위치 중 한 곳에 rhwp가 있으면 찾은 실행 파일을 `--version` 옵션으로 실행하여 작동을 확인하고 확보를 생략한다.
+- rhwp가 없으면 아래 순서로 확보한다. 앞 순서를 실제로 시도하여 실패한 경우에만 다음 순서로 넘어간다.
+    1. (릴리스 바이너리) 아래 단계는 각 목적을 기준으로 수행한다. 파일명과 주소는 최신 릴리스의 정보를 따른다. 아래 표기는 참고 예시다. 릴리스 정보는 실행 환경에서 접근할 수 있는 수단(GitHub 릴리스 페이지, GitHub API, `git ls-remote --tags --refs https://github.com/edwardkim/rhwp` 등)으로 확인한다.
+        - (릴리스 선택) 현재 플랫폼(OS, CPU)의 실행 파일이 포함된 최신 정식 릴리스를 선택한다. 자산은 `https://github.com/edwardkim/rhwp/releases/download/<태그>/<자산 파일명>` 같은 주소로 받는다.
+        - (자산 선택) 자산 파일명의 OS 표기(linux, macos, darwin, windows 등)와 CPU 표기(x86_64, amd64, aarch64, arm64 등)로 현재 플랫폼의 자산을 고른다(예: `rhwp-<태그>-linux-x86_64.tar.gz`). 현재 플랫폼의 자산이 없으면 2번 cargo 설치를 시도한다.
+        - (무결성 확인) 받은 파일의 SHA256 해시를 릴리스가 공개한 값(`SHA256SUMS.txt` 같은 체크섬 파일, 릴리스 페이지나 API의 해시 등)과 대조한다. macOS에서는 `sha256sum` 대신 `shasum -a 256`으로 해시를 계산한다. 대조할 값을 찾지 못하면 cargo 설치로 넘어간다. cargo는 crates.io가 공개한 체크섬으로 내려받은 패키지를 확인한다. cargo 설치도 할 수 없으면 체크섬 없이 받은 실행 파일의 사용 여부를 사용자에게 질의한다.
+        - (배치) 받은 파일이 압축 파일이면 해제한 뒤 rhwp 실행 파일을 `~/.local/bin`에 배치한다. 실행 파일 이름이 rhwp와 다르면 이름을 rhwp(Windows는 rhwp.exe)로 바꾼다. 스크립트는 이 위치와 이름으로 rhwp를 찾는다. 배치한 실행 파일은 `--version` 옵션으로 실행하여 작동을 확인한다.
+    2. (cargo 설치) cargo가 있고 설치된 Rust가 `cargo info rhwp`의 rust-version 값 이상이면 `cargo install rhwp --locked --bin rhwp`를 실행한다. 의존 패키지를 모두 컴파일하므로 릴리스 바이너리 수신보다 훨씬 오래 걸린다. 실행 환경에 명령 실행 시간 제한이 있으면 백그라운드 실행 기능을 사용한다.
+- 실행 환경의 권한 검사가 rhwp를 받거나 실행하는 명령을 거부하면 확보를 멈추고 사용자에게 rhwp 내려받기와 실행의 허용 여부를 질의한다.
+- rhwp를 확보하지 못하면 그 사실을 사용자에게 알리고 변환을 진행한다. python-hwpx가 읽지 못하는 HWP는 pyhwp로 변환된다. 이때 표와 그림의 내용이 빠진다.
+- 스크립트는 `rhwp export-hwpx <입력.hwp> <출력.hwpx>` 명령으로 HWPX 파일을 만든다. 변환 로그의 rhwp 오류 문구가 명령이나 옵션을 알 수 없다는 내용(`알 수 없는 명령`, `unknown command` 등)이면 `rhwp --help`에서 같은 기능의 명령을 찾는다. 찾은 명령에 맞추어 스크립트의 `RHWP_HWPX_COMMAND` 값이나 rhwp 호출부를 고친 뒤 변환을 재실행한다. 고친 내용은 최종 보고에 적는다.
 
 ## 작업 순서
 
@@ -174,6 +190,7 @@ python scripts/md2pdf.py overview.md -o overview.pdf
 ```
 
 - `check`, `md`, `csv`에는 추가 패키지가 필요 없다. `xlsx`에는 openpyxl, PDF에는 fpdf2와 markdown-it-py, 문서 변환에는 markitdown이 필요하다. HWPX 변환에는 python-hwpx와 python-hwpx-automation을 선택적으로 쓴다(`pip install "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9"`). 두 패키지는 공개 이름을 major 경계에서만 삭제하며 to_md.py의 동작은 하한 버전에서 확인했다. 두 패키지가 없거나 범위 밖이면 to_md.py가 `[WARN]` 줄을 출력하고 내장 XML 추출로 넘어가며 이때는 표가 마크다운 표로 나오지 않는다. 범위 안의 버전에서 변환이 python-hwpx 오류로 실패하면 하한 버전을 `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"`로 재설치하여 다시 실행한다. 실행 출력에 DeprecationWarning 줄이 보이면 작업을 계속하고 최종 보고에 그 문구를 그대로 적는다. 두 패키지로 변환한 결과는 마크다운 문법과 겹치는 본문 글자를 이스케이프로 표기하므로(`R&amp;D`, `3\~5`, `\- 항목`, `&lt;표 1&gt;` 등) 원문 글자로 읽는다.
+- HWP 변환은 python-hwpx-automation의 to_markdown, rhwp의 HWPX 변환, pyhwp 순서로 시도한다. 앞의 두 방법은 표를 마크다운 표로 남긴다. pyhwp는 `pip install --use-pep517 pyhwp six`로 설치한다. pyhwp는 실행에 six를 사용하지만 six를 의존 패키지로 함께 설치하지 않는다. pyhwp로 변환되면 to_md.py가 `[WARN]` 줄을 출력한다. 이때 표와 그림의 내용은 `<표>`, `<그림>`으로 대체된다. 로그에 `rhwp executable not found`가 보이면 "rhwp 확보" 절차를 다시 수행한 뒤 변환을 재실행한다. 그래도 표가 나오지 않으면 HWPX나 PDF로 저장한 파일을 요청한다.
 - XLSX는 WBS 시트 1개로 구성하고, M/M을 켜면 투입인력 시트 1개를 더한다. 글자색은 검정, 테두리는 얇은 실선이고 머리글에만 회색 바탕을 쓴다. 간트 머리글은 가로로 쓴다. 위 줄은 월마다 병합한 흰 바탕 칸에 "2026년 3월"처럼 월을 적고, 아래 줄에는 각 주 월요일의 날짜를 적는다. 간트 칸은 수식이라 날짜를 고치면 표시도 따라 바뀐다.
 - CSV는 한글이 깨지지 않도록 BOM이 붙은 UTF-8로 저장한다. 다른 PM 도구로 옮길 때 쓴다.
 - PDF 스크립트는 설치된 한글 글꼴을 자동으로 찾는다. 글꼴을 찾지 못하면 `--font 글꼴경로`를 지정한다.

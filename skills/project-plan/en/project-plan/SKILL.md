@@ -22,7 +22,7 @@ A plan with too many things to manage tends to get written once and never used, 
 
 ## Inputs
 
-If no documents are attached, first ask: "Please upload whatever you have among the RFP or statement of work, proposal, kickoff report, contract and staffing documents." When the environment cannot read a file directly, extract text first with `python scripts/to_md.py files -o inputs.md`.
+If no documents are attached, first ask: "Please upload whatever you have among the RFP or statement of work, proposal, kickoff report, contract and staffing documents." When the environment cannot read a file directly, extract text first with `python scripts/to_md.py files -o inputs.md`. If there are HWP files, obtain rhwp with the steps in "Obtaining rhwp" during package installation, then convert them with to_md.py.
 
 | Document | What to take from it |
 |---|---|
@@ -36,6 +36,22 @@ If no documents are attached, first ask: "Please upload whatever you have among 
 - (Source for period, amount and staffing) Contract and staffing documents
 - (Source for scope and deliverables) RFP or statement of work
 - (Source for method and schedule) Kickoff report. Without one, the proposal
+
+### Obtaining rhwp
+
+If the input documents include HWP files, obtain the rhwp (https://github.com/edwardkim/rhwp) executable during package installation. rhwp converts HWP files that python-hwpx cannot read, such as distribution documents, to HWPX. The script then writes the tables of that HWPX as Markdown tables. Obtaining rhwp after conversion has started means running the conversion again, so finish obtaining it before conversion.
+
+- The script looks for rhwp on PATH, in `~/.local/bin`, and in the cargo install folder (default `~/.cargo/bin`), in that order. If rhwp is in one of these three places, run the executable found with the `--version` option to confirm that it works, and skip obtaining it.
+- If rhwp is missing, obtain it in the order below. Move to the next step only after the previous step was actually tried and failed.
+    1. (Release binary) Carry out the steps below by their purpose. File names and addresses follow the latest release. The names shown below are examples for reference. Look up release information with whatever the environment can reach (the GitHub releases page, the GitHub API, `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`, and so on).
+        - (Release) Pick the latest stable release that includes an executable for the current platform (OS, CPU). Assets download from an address such as `https://github.com/edwardkim/rhwp/releases/download/<tag>/<asset file name>`.
+        - (Asset) Pick the asset for the current platform from the OS part (linux, macos, darwin, windows, and so on) and the CPU part (x86_64, amd64, aarch64, arm64, and so on) of the file name (for example, `rhwp-<tag>-linux-x86_64.tar.gz`). If no asset fits the current platform, try step 2, cargo install.
+        - (Integrity) Compare the SHA256 hash of the downloaded file with the value the release publishes (a checksum file such as `SHA256SUMS.txt`, a hash on the release page or in the API, and so on). On macOS, compute the hash with `shasum -a 256` in place of `sha256sum`. If no value to compare is found, move on to cargo install. cargo checks the packages it downloads against the checksums published by crates.io. If cargo install is not possible either, ask the user whether to use the executable without a checksum.
+        - (Placement) Extract the file if it is an archive and place the rhwp executable in `~/.local/bin`. If the executable has another name, rename it to rhwp (rhwp.exe on Windows). The scripts look for rhwp at this location and under this name. Run the placed executable with the `--version` option to confirm that it works.
+    2. (cargo install) If cargo is present and the installed Rust is at least the rust-version value of `cargo info rhwp`, run `cargo install rhwp --locked --bin rhwp`. This compiles every dependency, so it takes much longer than downloading the release binary. If the environment limits command run time, use its background execution feature.
+- If the permission check of the environment refuses a command that downloads or runs rhwp, stop obtaining it and ask the user whether rhwp may be downloaded and run.
+- If rhwp cannot be obtained, tell the user and continue the conversion. HWP files that python-hwpx cannot read are converted with pyhwp, which leaves out the content of tables and figures.
+- The scripts make the HWPX file with `rhwp export-hwpx <input.hwp> <output.hwpx>`. If the rhwp error text in the conversion log says that a command or option is unknown (`알 수 없는 명령`, `unknown command`, and so on), find the command with the same function in `rhwp --help`. Change the `RHWP_HWPX_COMMAND` value or the rhwp call in the script to match that command, then run the conversion again. Record the change in the final report.
 
 ## Steps
 
@@ -175,6 +191,7 @@ python scripts/md2pdf.py overview.md -o overview.pdf
 ```
 
 - `check`, `md` and `csv` need no packages. `xlsx` needs openpyxl, PDF needs fpdf2 and markdown-it-py, and document conversion needs markitdown. HWPX conversion optionally uses python-hwpx and python-hwpx-automation (`pip install "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9"`). Both packages remove public names only at a major boundary, and to_md.py was verified with the lower bounds. If the two packages are missing or outside the range, to_md.py prints a `[WARN]` line and falls back to built-in XML extraction, and tables then do not come out as Markdown tables. If conversion fails with a python-hwpx error while the installed versions are inside the range, reinstall the lower bounds with `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. If the output shows DeprecationWarning lines, continue the work and quote that text unchanged in the final report. Output converted with the two packages escapes body characters that overlap with Markdown syntax (`R&amp;D`, `3\~5`, `\- item`, `&lt;Table 1&gt;` and so on), so read them as the original characters
+- HWP conversion tries python-hwpx-automation to_markdown, then the HWPX conversion by rhwp, then pyhwp. The first two methods keep tables as Markdown tables. Install pyhwp with `pip install --use-pep517 pyhwp six`. pyhwp needs six to run but does not install six as a dependency. If pyhwp converts the file, to_md.py prints a `[WARN]` line. The content of tables and figures is then replaced by `<표>` and `<그림>`. If the log shows `rhwp executable not found`, rerun the steps in "Obtaining rhwp" and run the conversion again. If tables still do not come out, ask for a copy saved as HWPX or PDF.
 - The XLSX has one WBS sheet, plus one staffing sheet when M/M is on. Black text, thin borders and a gray header only. Gantt headers run horizontally. The upper row has one merged white cell per month, such as "Mar 2026", and the row below shows the Monday date of each week. Gantt cells are formulas, so the marks move when dates change
 - CSV is saved as UTF-8 with BOM so spreadsheet programs read non-English text correctly. Use it to move the plan into another PM tool
 - The PDF script finds an installed font. If none is found, pass `--font path/to/font`

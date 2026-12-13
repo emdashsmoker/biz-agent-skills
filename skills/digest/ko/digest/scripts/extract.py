@@ -7,9 +7,9 @@
     웹 주소(http, https)   httpx로 수신 후 웹페이지는 trafilatura로 본문 추출, 파일이면 파일 처리 경로로 전달
     자막 파일(.srt, .vtt)  시간 정보, 서식 태그, 연속 중복 줄 제거
     음성 및 영상 파일      faster-whisper 로컬 전사 (ffmpeg 우선, 미설치 시 PyAV 디코딩)
-    문서 파일              PDF는 markitdown과 pdfplumber, HWPX와 HWP는 python-hwpx와 python-hwpx-automation(HWP는 실패하면 rhwp, pyhwp, olefile 순), 그 외는 markitdown
+    문서 파일              PDF는 markitdown과 pdfplumber, HWPX와 HWP는 python-hwpx와 python-hwpx-automation(HWP는 실패하면 rhwp, pyhwp 순), 그 외는 markitdown
 
-HWP 대체 파서(parse_hwp_olefile) 고지
+한컴 공개 문서 고지
     본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
 
 사용 예
@@ -30,14 +30,12 @@ import json
 import os
 import re
 import shutil
-import struct
 import subprocess
 import sys
 import tempfile
 import time
 import traceback
 import zipfile
-import zlib
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -88,16 +86,14 @@ HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
     *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
 HWPX_FALLBACK_NOTE = "표가 마크다운 표로 나오지 않을 수 있음"
 HWP5TXT_TIMEOUT_SEC = 60
-# rhwp(https://github.com/edwardkim/rhwp)의 HWP -> HWPX 변환 명령. rhwp는 명령 이름이 바뀔 수 있으므로
-# 이 이름이 현 버전에 없으면 `rhwp --help`에서 같은 기능의 명령을 찾아 교체 (v0.9.2 확인)
+# rhwp(https://github.com/edwardkim/rhwp)의 HWP -> HWPX 변환 명령. 설치된 rhwp에 이 명령이 없으면
+# `rhwp --help`에서 같은 기능의 명령으로 교체
 RHWP_HWPX_COMMAND = "export-hwpx"
 RHWP_TIMEOUT_SEC = 300
 TRUNCATION_MARK = "\n\n[... 이하 생략 ...]"
 
-# HWP 5.0 레코드 규격 (한/글 문서 파일 형식 5.0 공개 문서 기준)
-HWPTAG_PARA_TEXT = 67        # HWPTAG_BEGIN(0x10) + 51
-HWP_EXTENDED_SIZE = 0xFFF    # 크기 필드가 이 값이면 뒤따르는 4바이트가 실제 크기
-HWP_COMPRESS_OFFSET = 36     # FileHeader 속성 필드 위치, 비트 0이 압축 여부
+# SKILL.md의 rhwp 확보 절차가 릴리스 바이너리를 두는 폴더. PATH에 없어도 이 폴더에서 찾음
+RHWP_LOCAL_BIN = Path.home() / ".local" / "bin"
 
 # ── 확장자 분류 ───────────────────────────────────────────────
 CAPTION_EXTS = {".srt", ".vtt"}
@@ -351,12 +347,13 @@ def parse_hwpx_xml(path):
 
 
 def find_rhwp():
-    """PATH의 rhwp, 없으면 cargo install이 실행 파일을 두는 폴더의 rhwp"""
+    """PATH의 rhwp, 없으면 RHWP_LOCAL_BIN과 cargo install이 실행 파일을 두는 폴더의 rhwp"""
     found = shutil.which("rhwp")
     if found:
         return found
     roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
-    for cand in (Path(root) / "bin" / name for root in roots if root for name in ("rhwp", "rhwp.exe")):
+    folders = [RHWP_LOCAL_BIN] + [Path(root) / "bin" for root in roots if root]
+    for cand in (folder / name for folder in folders for name in ("rhwp", "rhwp.exe")):
         if cand.is_file() and os.access(cand, os.X_OK):
             return str(cand)
     return None
@@ -377,82 +374,37 @@ def parse_hwp_rhwp(path):
     return text, "rhwp/export-hwpx", warnings
 
 
+def parse_hwp_pyhwp(path):
+    """pyhwp의 hwp5txt로 변환. 표와 그림은 <표>, <그림>으로 대체된다"""
+    # 현재 파이썬으로 hwp5txt를 실행하여 PATH 설정과 무관하게 같은 환경의 pyhwp를 사용
+    # hwp5txt는 UTF-8 바이트를 출력하므로 OS 기본 인코딩과 무관하게 UTF-8로 해독
+    cmd = [sys.executable, "-c", "import sys; from hwp5.hwp5txt import main; sys.exit(main())", str(path)]
+    result = subprocess.run(cmd, capture_output=True, encoding="utf-8", errors="replace",
+                            timeout=HWP5TXT_TIMEOUT_SEC)
+    if result.returncode != 0 or not result.stdout.strip():
+        raise RuntimeError(result.stderr.strip()[-200:] or "hwp5txt 출력 없음")
+    return result.stdout
+
+
 def parse_hwp(path):
-    """to_markdown, rhwp의 HWPX 변환, pyhwp(hwp5txt), olefile 레코드 파싱 순서로 시도.
+    """to_markdown, rhwp의 HWPX 변환, pyhwp(hwp5txt) 순서로 시도.
     python-hwpx는 HWP 5.0 파일도 열 수 있으므로 표를 마크다운 표로 내는 to_markdown을 먼저 시도"""
+    errors = []
     try:
         return hwpx_to_markdown(path), "python-hwpx-automation/to_markdown", []
     except Exception as exc:
+        errors.append(f"to_markdown: {exc}")
         print(f"[INFO] to_markdown 실패: {exc}", file=sys.stderr)
     try:
         return parse_hwp_rhwp(path)
     except Exception as exc:
+        errors.append(f"rhwp: {exc}")
         print(f"[INFO] rhwp 변환 실패: {exc}", file=sys.stderr)
     try:
-        result = subprocess.run(
-            ["hwp5txt", str(path)], capture_output=True, text=True, timeout=HWP5TXT_TIMEOUT_SEC,
-        )
-        if result.returncode != 0 or not result.stdout.strip():
-            raise RuntimeError(result.stderr.strip()[:200] or "hwp5txt 출력 없음")
-        return result.stdout, "pyhwp/hwp5txt", ["hwp_table_placeholder"]
+        return parse_hwp_pyhwp(path), "pyhwp/hwp5txt", ["hwp_table_placeholder"]
     except Exception as exc:
-        print(f"[INFO] pyhwp 실패, olefile 대체 경로 사용: {exc}", file=sys.stderr)
-        return parse_hwp_olefile(path), "olefile", ["hwp_olefile_fallback"]
-
-
-def clean_hwp_text(text):
-    # 문단 안의 제어 문자 영역이 한자 조각으로 복호화되는 현상을 줄이기 위해 연속 한자 2자 이상 제거
-    text = re.sub(r"[\x00-\x1f]", "", text)
-    text = re.sub(r"[\u4E00-\u9FFF]{2,}", "", text)
-    text = re.sub(
-        r"[^\u0020-\u007E\uAC00-\uD7AF\u3131-\u318E\u2000-\u206F\u00A0-\u00FF"
-        r"\u2010-\u2027\u2030-\u205E\u0100-\u024F\u2500-\u25FF·□■○●◦]+", "", text)
-    text = re.sub(r"^[^a-zA-Z0-9\uAC00-\uD7AF\u3131-\u318E(□■○●◦\-]+", "", text)
-    text = re.sub(r"[^a-zA-Z0-9\uAC00-\uD7AF\u3131-\u318E)□■○●◦.\-?!]+$", "", text)
-    return text.strip()
-
-
-def iter_hwp_para_texts(data):
-    """BodyText 레코드 열에서 문단 텍스트 레코드만 추출"""
-    i, size = 0, len(data)
-    while i + 4 <= size:
-        header = struct.unpack_from("<I", data, i)[0]
-        tag_id, rec_size = header & 0x3FF, (header >> 20) & 0xFFF
-        i += 4
-        if rec_size == HWP_EXTENDED_SIZE:
-            if i + 4 > size:
-                break
-            rec_size = struct.unpack_from("<I", data, i)[0]
-            i += 4
-        if tag_id == HWPTAG_PARA_TEXT:
-            yield data[i:min(i + rec_size, size)].decode("utf-16-le", errors="ignore")
-        i += rec_size
-
-
-def parse_hwp_olefile(path):
-    olefile = require("olefile", "olefile")
-    ole = olefile.OleFileIO(str(path))
-    try:
-        entries = ole.listdir()
-        if ["FileHeader"] not in entries:
-            raise ValueError("유효한 HWP 파일이 아님")
-        compressed = (ole.openstream("FileHeader").read()[HWP_COMPRESS_OFFSET] & 1) == 1
-        sections = sorted(
-            (e[1] for e in entries if e[0] == "BodyText"),
-            key=lambda name: int(name.replace("Section", "")),
-        )
-        texts = []
-        for name in sections:
-            data = ole.openstream(f"BodyText/{name}").read()
-            if compressed:
-                data = zlib.decompress(data, -15)
-            for raw in iter_hwp_para_texts(data):
-                text = clean_hwp_text(raw)
-                if len(text) > 1:
-                    texts.append(text)
-        return "\n\n".join(texts)
-    finally:
-        ole.close()
+        errors.append(f"pyhwp: {exc}")
+    raise RuntimeError(" / ".join(errors))
 
 
 def parse_document(path):

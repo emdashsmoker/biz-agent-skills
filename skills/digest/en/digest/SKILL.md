@@ -1,6 +1,6 @@
 ---
 name: digest
-description: Converts web addresses, documents (PDF, HWP, HWPX, DOCX, PPTX, XLSX and more), audio and video files, caption files (SRT, VTT), and pasted text into text, then organizes them into meeting minutes, briefings, reports, translations, or markdown conversions. Audio is transcribed locally with faster-whisper, web pages are extracted with trafilatura, and documents are converted with markitdown, pdfplumber, python-hwpx, and pyhwp. Use this skill whenever the user asks to write up meeting minutes, clean up a transcript, organize a recording, convert speech to text, clean up captions, summarize a video, summarize or translate a news article, translate a column, extract the body of a web page, convert a document to markdown, extract file contents, or write a report or briefing that combines several sources. Also use it whenever the user provides a file or link and asks for a summary, write-up, or translation, even without naming a format.
+description: Converts web addresses, documents (PDF, HWP, HWPX, DOCX, PPTX, XLSX and more), audio and video files, caption files (SRT, VTT), and pasted text into text, then organizes them into meeting minutes, briefings, reports, translations, or markdown conversions. Audio is transcribed locally with faster-whisper, web pages are extracted with trafilatura, and documents are converted with markitdown, pdfplumber, python-hwpx, rhwp, and pyhwp. Use this skill whenever the user asks to write up meeting minutes, clean up a transcript, organize a recording, convert speech to text, clean up captions, summarize a video, summarize or translate a news article, translate a column, extract the body of a web page, convert a document to markdown, extract file contents, or write a report or briefing that combines several sources. Also use it whenever the user provides a file or link and asks for a summary, write-up, or translation, even without naming a format.
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -24,7 +24,7 @@ The skill turns many kinds of input into text and then into writing a reader can
 
 1. Check the input. If a request arrives without input, briefly list the input types and output types available and ask for the input. For a meeting-minutes request, also list the grouping options (speaker, topic, time). Ask for the meeting name, date and time, and attendees at the same time.
 2. Choose the output type using the "Output types" section.
-3. Install the required packages. Do this before any other work.
+3. Install the required packages. If the input includes HWP files, also obtain rhwp with the steps in "Obtaining rhwp". Do this before any other work.
 4. Convert every input except pasted text with the script. Transcribe audio and video with the model the user selects in the "Choosing the transcription model" section.
 5. Read the conversion result files. Do not read the original document, caption, or audio files.
 6. Write in the format for the chosen output type.
@@ -55,26 +55,42 @@ Install only the packages for the input types at hand.
 | Web address | httpx, trafilatura |
 | PDF, DOCX, PPTX, XLSX and other documents | markitdown[pdf,docx,pptx,xlsx,xls], pdfplumber |
 | HWPX | `python-hwpx>=7.3.1,<8`, `python-hwpx-automation>=8.3.1,<9`, beautifulsoup4, lxml |
-| HWP | the same packages as HWPX, pyhwp, olefile |
+| HWP | the same packages as HWPX, pyhwp, six, the rhwp executable |
 | Audio, video | faster-whisper, `av<19` |
 | Captions | none |
 
 ```bash
-pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" beautifulsoup4 lxml olefile faster-whisper "av<19"
-pip install pyhwp
+pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" beautifulsoup4 lxml faster-whisper "av<19"
+pip install pyhwp six
 ```
 
 - On a personal computer, create a project virtual environment (venv, conda, or similar) and install there. Installing into the system Python can conflict with packages other programs use.
 - In a disposable isolated environment such as a cloud sandbox, rerun the install with `--break-system-packages` if an `externally-managed-environment` error occurs.
-- If pyhwp fails with a build error mentioning `install_layout`, retry with `SETUPTOOLS_USE_DISTUTILS=stdlib pip install pyhwp`. If it still fails, continue without pyhwp. HWP files then go through the olefile fallback.
+- pyhwp needs six to run but does not install six as a dependency. The install command therefore includes six.
+- If pyhwp fails with a build error mentioning `install_layout`, retry with `SETUPTOOLS_USE_DISTUTILS=stdlib pip install pyhwp six`. If it still fails, continue without pyhwp. The script then returns an `error` value for HWP files that both python-hwpx and rhwp fail on.
 - ffmpeg is optional. The script uses it for audio decoding when present and uses the decoder bundled with faster-whisper otherwise.
 - The decoder bundled with faster-whisper 1.2.1 does not work with PyAV 19 or later, so the install command keeps the `av<19` condition. If an error mentioning `metadata_errors` appears where ffmpeg is absent, reinstall PyAV with `pip install "av<19"` and try again.
 - Install python-hwpx and python-hwpx-automation within the ranges in the command above. Both packages remove public names only at a major boundary, and the script was verified with the lower bounds (python-hwpx 7.3.1, python-hwpx-automation 8.3.1). If an installed version is outside the range, the script prints a `[WARN]` line with the install command and continues with the next conversion path.
 - If HWPX conversion moves on to the next path because of a python-hwpx error while the installed versions are inside the range, reinstall the lower bounds with `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. If the second run also fails, fix only the failing call and record the fix in the final report.
 - If the output shows DeprecationWarning lines, continue the work and quote that text unchanged in the final report.
-- For HWP files, if the rhwp (https://github.com/edwardkim/rhwp) executable is on PATH or in the cargo install folder (default `~/.cargo/bin`), a document that to_markdown fails on is converted to HWPX with rhwp and then converted. rhwp is optional. Without it, the script continues with the pyhwp path.
 - Whisper models download from Hugging Face on the first transcription. Transcription cannot run where network access is restricted, so tell the user.
 - If the script returns a `missing_dependency` error, run the `install` command in the result and try again.
+
+### Obtaining rhwp
+
+If the input includes HWP files, obtain the rhwp (https://github.com/edwardkim/rhwp) executable during package installation. rhwp converts HWP files that python-hwpx cannot read, such as distribution documents, to HWPX. The script then writes the tables of that HWPX as Markdown tables. Obtaining rhwp after conversion has started means running the conversion again, so finish obtaining it before conversion.
+
+- The script looks for rhwp on PATH, in `~/.local/bin`, and in the cargo install folder (default `~/.cargo/bin`), in that order. If rhwp is in one of these three places, run the executable found with the `--version` option to confirm that it works, and skip obtaining it.
+- If rhwp is missing, obtain it in the order below. Move to the next step only after the previous step was actually tried and failed.
+    1. (Release binary) Carry out the steps below by their purpose. File names and addresses follow the latest release. The names shown below are examples for reference. Look up release information with whatever the environment can reach (the GitHub releases page, the GitHub API, `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`, and so on).
+        - (Release) Pick the latest stable release that includes an executable for the current platform (OS, CPU). Assets download from an address such as `https://github.com/edwardkim/rhwp/releases/download/<tag>/<asset file name>`.
+        - (Asset) Pick the asset for the current platform from the OS part (linux, macos, darwin, windows, and so on) and the CPU part (x86_64, amd64, aarch64, arm64, and so on) of the file name (for example, `rhwp-<tag>-linux-x86_64.tar.gz`). If no asset fits the current platform, try step 2, cargo install.
+        - (Integrity) Compare the SHA256 hash of the downloaded file with the value the release publishes (a checksum file such as `SHA256SUMS.txt`, a hash on the release page or in the API, and so on). On macOS, compute the hash with `shasum -a 256` in place of `sha256sum`. If no value to compare is found, move on to cargo install. cargo checks the packages it downloads against the checksums published by crates.io. If cargo install is not possible either, ask the user whether to use the executable without a checksum.
+        - (Placement) Extract the file if it is an archive and place the rhwp executable in `~/.local/bin`. If the executable has another name, rename it to rhwp (rhwp.exe on Windows). The scripts look for rhwp at this location and under this name. Run the placed executable with the `--version` option to confirm that it works.
+    2. (cargo install) If cargo is present and the installed Rust is at least the rust-version value of `cargo info rhwp`, run `cargo install rhwp --locked --bin rhwp`. This compiles every dependency, so it takes much longer than downloading the release binary. If the environment limits command run time, use its background execution feature.
+- If the permission check of the environment refuses a command that downloads or runs rhwp, stop obtaining it and ask the user whether rhwp may be downloaded and run.
+- If rhwp cannot be obtained, tell the user and continue the conversion. HWP files that python-hwpx cannot read are converted with pyhwp, which leaves out the content of tables and figures.
+- The scripts make the HWPX file with `rhwp export-hwpx <input.hwp> <output.hwpx>`. If the rhwp error text in the conversion log says that a command or option is unknown (`알 수 없는 명령`, `unknown command`, and so on), find the command with the same function in `rhwp --help`. Change the `RHWP_HWPX_COMMAND` value or the rhwp call in the script to match that command, then run the conversion again. Record the change in the final report.
 
 ## Input conversion
 
@@ -86,14 +102,14 @@ pip install pyhwp
 | File at a web address | Extensions below | Downloaded, then processed like a local file | Result for that file type |
 | PDF | .pdf | markitdown for body text, pdfplumber for tables | `(name)_parsed.md`, plus `(name)_tables.md` when tables exist |
 | HWPX | .hwpx | python-hwpx-automation to_markdown, then python-hwpx TextExtractor, then direct XML parsing | `(name)_parsed.md` |
-| HWP | .hwp | python-hwpx-automation to_markdown, then rhwp conversion to HWPX followed by the HWPX order, then pyhwp (hwp5txt) and olefile record parsing | `(name)_parsed.md` |
+| HWP | .hwp | python-hwpx-automation to_markdown, then rhwp conversion to HWPX followed by the HWPX order, then pyhwp (hwp5txt) | `(name)_parsed.md` |
 | Other documents | .docx .pptx .xlsx .xls .csv .json .xml .html .htm .txt .md .epub .zip | markitdown | `(name)_parsed.md` |
 | Images | .jpg .jpeg .png | markitdown (EXIF metadata only) | `(name)_parsed.md` |
 | Captions | .srt .vtt | Removes timing lines, markup tags, and consecutive duplicate lines | `(name)_captions.md` |
 | Audio, video | .ogg .opus .m4a .aac .mp3 .wav .flac .wma .webm .amr .mp4 .mkv .avi .mov | Local transcription with faster-whisper | `(name)_transcript.md` |
 | Legacy documents | .doc .ppt | No extraction engine | none |
 
-PDF body extraction loses the cell layout of tables, so read table content from `_tables.md`. The script cannot extract what an image shows. If the model can view images in the current environment, read the image directly. Notice for the HWP fallback parser: "본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다." (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
+PDF body extraction loses the cell layout of tables, so read table content from `_tables.md`. The script cannot extract what an image shows. If the model can view images in the current environment, read the image directly. Hancom specification notice: "본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다." (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
 
 ### Script usage
 
@@ -138,8 +154,7 @@ The script prints a JSON summary. Read the file in `output_path` (or `chunk_path
 | `encrypted` | Password-protected file | Ask for an unlocked copy |
 | `text_empty` | Almost no text (a scanned document, for example) | Tell the user optical character recognition (OCR) is needed |
 | `hwpx_table_fallback` | to_markdown failed and another path converted the file, so tables may not come out as Markdown tables | If the error text in the `[WARN]` line contains an install command, run it and retry. If a retry is not possible, tell the user how the table quality differs |
-| `hwp_table_placeholder` | pyhwp replaces table content with placeholders | If the to_markdown error text in the log contains an install command, run it and retry. If tables still do not come out, ask for the file saved as HWPX |
-| `hwp_olefile_fallback` | Fallback parser used, garbled characters possible | If garbled characters appear, ask for the file saved as HWPX |
+| `hwp_table_placeholder` | Converted with pyhwp (hwp5txt); the content of tables and figures is replaced by `<표>` and `<그림>` | If the to_markdown error text in the log contains an install command, run it and retry. If the log shows `rhwp executable not found`, run the steps in "Obtaining rhwp" again and retry. If tables still do not come out, ask for the file saved as HWPX |
 | `unsupported_extract` | Format cannot be extracted | List supported formats and ask for the file saved as docx, pptx, or similar |
 | `unsupported_content_type` | The address is neither a web page nor a supported file | Tell the user it cannot be accessed |
 | `failed` | Request or conversion failed (see `status_code`, `detail`) | Try another address or ask for the file |

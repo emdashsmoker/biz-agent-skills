@@ -1,6 +1,6 @@
 ---
 name: digest
-description: 웹 주소, 문서(PDF, HWP, HWPX, DOCX, PPTX, XLSX 등), 음성 및 영상 파일, 자막 파일(SRT, VTT), 붙여넣은 글을 텍스트로 변환한 뒤 회의록, 브리핑, 보고서, 번역본, 마크다운 변환본으로 정리하는 스킬. 음성은 faster-whisper로 로컬 전사하고 웹 페이지는 trafilatura로 본문을 추출하며 문서는 markitdown, pdfplumber, python-hwpx, pyhwp로 변환한다. 사용자가 회의록 정리, 녹취록 정리, 녹음 파일 정리, 음성 텍스트 변환, 자막 정리, 영상 내용 정리, 뉴스 기사 요약, 기사 번역, 칼럼 번역, 웹페이지 본문 추출, 문서의 마크다운 변환, 파일 내용 추출, 여러 자료를 종합한 보고서나 브리핑 작성을 요청하면 이 스킬을 사용할 것. 파일이나 링크를 제공하며 정리, 요약, 번역을 요청하면 형식을 별도로 지정하지 않아도 이 스킬을 사용할 것.
+description: 웹 주소, 문서(PDF, HWP, HWPX, DOCX, PPTX, XLSX 등), 음성 및 영상 파일, 자막 파일(SRT, VTT), 붙여넣은 글을 텍스트로 변환한 뒤 회의록, 브리핑, 보고서, 번역본, 마크다운 변환본으로 정리하는 스킬. 음성은 faster-whisper로 로컬 전사하고 웹 페이지는 trafilatura로 본문을 추출하며 문서는 markitdown, pdfplumber, python-hwpx, rhwp, pyhwp로 변환한다. 사용자가 회의록 정리, 녹취록 정리, 녹음 파일 정리, 음성 텍스트 변환, 자막 정리, 영상 내용 정리, 뉴스 기사 요약, 기사 번역, 칼럼 번역, 웹페이지 본문 추출, 문서의 마크다운 변환, 파일 내용 추출, 여러 자료를 종합한 보고서나 브리핑 작성을 요청하면 이 스킬을 사용할 것. 파일이나 링크를 제공하며 정리, 요약, 번역을 요청하면 형식을 별도로 지정하지 않아도 이 스킬을 사용할 것.
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -22,7 +22,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 1. 입력 자료를 확인한다. 자료 없이 요청만 받았다면 처리할 수 있는 자료 종류와 산출물 유형을 간단히 안내하고 자료를 요청한다. 회의록 요청이면 정리 기준(발언자, 주제, 시간)도 함께 안내한다. 회의명, 회의일시, 참석자도 이때 함께 묻는다.
 2. 산출물 유형을 정한다. 기준은 "산출물 유형" 절을 따른다.
-3. 필요한 패키지를 설치한다. 설치는 다른 작업보다 먼저 진행한다.
+3. 필요한 패키지를 설치한다. 입력에 HWP 파일이 있으면 "rhwp 확보" 절차로 rhwp도 함께 확보한다. 설치는 다른 작업보다 먼저 진행한다.
 4. 붙여넣은 글을 제외한 모든 입력 자료를 스크립트로 변환한다. 음성과 영상은 "전사 모델 선택" 절에 따라 사용자가 선택한 모델로 변환한다.
 5. 변환 결과 파일을 읽는다. 문서, 자막, 음성의 원본 파일은 읽지 않는다.
 6. 산출물 유형별 형식에 맞춰 작성한다.
@@ -53,26 +53,42 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 | 웹 주소 | httpx, trafilatura |
 | PDF, DOCX, PPTX, XLSX 등 문서 | markitdown[pdf,docx,pptx,xlsx,xls], pdfplumber |
 | HWPX | `python-hwpx>=7.3.1,<8`, `python-hwpx-automation>=8.3.1,<9`, beautifulsoup4, lxml |
-| HWP | HWPX와 같은 패키지, pyhwp, olefile |
+| HWP | HWPX와 같은 패키지, pyhwp, six, rhwp 실행 파일 |
 | 음성, 영상 | faster-whisper, `av<19` |
 | 자막 | 없음 |
 
 ```bash
-pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" beautifulsoup4 lxml olefile faster-whisper "av<19"
-pip install pyhwp
+pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" beautifulsoup4 lxml faster-whisper "av<19"
+pip install pyhwp six
 ```
 
 - 개인 컴퓨터에서는 프로젝트 전용 가상 환경(venv, conda 등)을 생성하여 그 안에 설치한다. 시스템 파이썬에 직접 설치하면 다른 프로그램이 사용하는 패키지와 충돌할 수 있다.
 - 일회용 격리 환경(클라우드 샌드박스 등)에서 `externally-managed-environment` 오류가 발생하면 `--break-system-packages` 옵션을 추가하여 다시 설치한다.
-- pyhwp 설치가 `install_layout` 관련 빌드 오류로 실패하면 `SETUPTOOLS_USE_DISTUTILS=stdlib pip install pyhwp`로 다시 시도한다. 재시도도 실패하면 pyhwp 없이 진행한다. HWP 파일은 olefile 대체 경로로 처리된다.
+- pyhwp는 실행에 six를 사용하지만 six를 의존 패키지로 함께 설치하지 않는다. 따라서 설치 명령에 six를 포함한다.
+- pyhwp 설치가 `install_layout` 관련 빌드 오류로 실패하면 `SETUPTOOLS_USE_DISTUTILS=stdlib pip install pyhwp six`로 다시 시도한다. 재시도도 실패하면 pyhwp 없이 진행한다. 이때 스크립트는 python-hwpx와 rhwp가 모두 실패한 HWP에 대해 `error` 값을 반환한다.
 - ffmpeg 설치는 선택 사항이다. 설치된 ffmpeg가 있으면 음성 디코딩에 우선 사용하고 없으면 faster-whisper에 포함된 디코더를 사용한다.
 - faster-whisper 1.2.1에 포함된 디코더는 PyAV 19 이상에서 작동하지 않는다. 따라서 설치 명령에 `av<19` 조건을 둔다. ffmpeg가 없는 환경에서 `metadata_errors` 관련 오류가 발생하면 `pip install "av<19"`로 PyAV를 다시 설치한 뒤 재시도한다.
 - python-hwpx와 python-hwpx-automation은 위 명령의 범위로 설치한다. 두 패키지는 공개 이름을 major 경계에서만 삭제하며 스크립트의 동작은 하한 버전(python-hwpx 7.3.1, python-hwpx-automation 8.3.1)에서 확인했다. 설치된 버전이 범위 밖이면 스크립트는 설치 명령을 담은 `[WARN]` 줄을 출력하고 다음 변환 경로로 진행한다.
 - 범위 안의 버전에서 HWPX 변환이 python-hwpx 오류로 다음 경로로 넘어가면 하한 버전을 `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"`로 재설치하여 다시 실행한다. 재실행도 실패하면 실패한 호출부만 수정하고 수정 내용을 최종 보고에 적는다.
 - 실행 출력에 DeprecationWarning 줄이 보이면 작업을 계속하고 최종 보고에 그 문구를 그대로 적는다.
-- HWP 파일은 rhwp(https://github.com/edwardkim/rhwp) 실행 파일이 PATH나 cargo 설치 폴더(기본 `~/.cargo/bin`)에 있으면 to_markdown이 실패한 문서를 rhwp로 HWPX로 바꾸어 변환한다. rhwp는 선택 사항이며 없으면 pyhwp 경로로 진행한다.
 - Whisper 모델은 첫 전사 때 Hugging Face에서 자동으로 내려받는다. 네트워크 접속이 제한된 환경에서는 전사를 진행할 수 없으므로 사용자에게 그 사실을 알린다.
 - 스크립트가 `missing_dependency` 오류를 반환하면 결과에 기재된 `install` 명령을 실행한 뒤 다시 시도한다.
+
+### rhwp 확보
+
+입력에 HWP 파일이 있으면 패키지 설치 단계에서 rhwp(https://github.com/edwardkim/rhwp) 실행 파일을 확보한다. rhwp는 배포용 문서처럼 python-hwpx가 읽지 못하는 HWP를 HWPX로 바꾼다. 스크립트는 바꾼 HWPX의 표를 마크다운 표로 변환한다. 변환을 시작한 뒤에 확보하면 변환을 다시 실행해야 하므로 확보는 변환 전에 마친다.
+
+- 스크립트는 PATH, `~/.local/bin`, cargo 설치 폴더(기본 `~/.cargo/bin`) 순서로 rhwp를 찾는다. 세 위치 중 한 곳에 rhwp가 있으면 찾은 실행 파일을 `--version` 옵션으로 실행하여 작동을 확인하고 확보를 생략한다.
+- rhwp가 없으면 아래 순서로 확보한다. 앞 순서를 실제로 시도하여 실패한 경우에만 다음 순서로 넘어간다.
+    1. (릴리스 바이너리) 아래 단계는 각 목적을 기준으로 수행한다. 파일명과 주소는 최신 릴리스의 정보를 따른다. 아래 표기는 참고 예시다. 릴리스 정보는 실행 환경에서 접근할 수 있는 수단(GitHub 릴리스 페이지, GitHub API, `git ls-remote --tags --refs https://github.com/edwardkim/rhwp` 등)으로 확인한다.
+        - (릴리스 선택) 현재 플랫폼(OS, CPU)의 실행 파일이 포함된 최신 정식 릴리스를 선택한다. 자산은 `https://github.com/edwardkim/rhwp/releases/download/<태그>/<자산 파일명>` 같은 주소로 받는다.
+        - (자산 선택) 자산 파일명의 OS 표기(linux, macos, darwin, windows 등)와 CPU 표기(x86_64, amd64, aarch64, arm64 등)로 현재 플랫폼의 자산을 고른다(예: `rhwp-<태그>-linux-x86_64.tar.gz`). 현재 플랫폼의 자산이 없으면 2번 cargo 설치를 시도한다.
+        - (무결성 확인) 받은 파일의 SHA256 해시를 릴리스가 공개한 값(`SHA256SUMS.txt` 같은 체크섬 파일, 릴리스 페이지나 API의 해시 등)과 대조한다. macOS에서는 `sha256sum` 대신 `shasum -a 256`으로 해시를 계산한다. 대조할 값을 찾지 못하면 cargo 설치로 넘어간다. cargo는 crates.io가 공개한 체크섬으로 내려받은 패키지를 확인한다. cargo 설치도 할 수 없으면 체크섬 없이 받은 실행 파일의 사용 여부를 사용자에게 질의한다.
+        - (배치) 받은 파일이 압축 파일이면 해제한 뒤 rhwp 실행 파일을 `~/.local/bin`에 배치한다. 실행 파일 이름이 rhwp와 다르면 이름을 rhwp(Windows는 rhwp.exe)로 바꾼다. 스크립트는 이 위치와 이름으로 rhwp를 찾는다. 배치한 실행 파일은 `--version` 옵션으로 실행하여 작동을 확인한다.
+    2. (cargo 설치) cargo가 있고 설치된 Rust가 `cargo info rhwp`의 rust-version 값 이상이면 `cargo install rhwp --locked --bin rhwp`를 실행한다. 의존 패키지를 모두 컴파일하므로 릴리스 바이너리 수신보다 훨씬 오래 걸린다. 실행 환경에 명령 실행 시간 제한이 있으면 백그라운드 실행 기능을 사용한다.
+- 실행 환경의 권한 검사가 rhwp를 받거나 실행하는 명령을 거부하면 확보를 멈추고 사용자에게 rhwp 내려받기와 실행의 허용 여부를 질의한다.
+- rhwp를 확보하지 못하면 그 사실을 사용자에게 알리고 변환을 진행한다. python-hwpx가 읽지 못하는 HWP는 pyhwp로 변환된다. 이때 표와 그림의 내용이 빠진다.
+- 스크립트는 `rhwp export-hwpx <입력.hwp> <출력.hwpx>` 명령으로 HWPX 파일을 만든다. 변환 로그의 rhwp 오류 문구가 명령이나 옵션을 알 수 없다는 내용(`알 수 없는 명령`, `unknown command` 등)이면 `rhwp --help`에서 같은 기능의 명령을 찾는다. 찾은 명령에 맞추어 스크립트의 `RHWP_HWPX_COMMAND` 값이나 rhwp 호출부를 고친 뒤 변환을 재실행한다. 고친 내용은 최종 보고에 적는다.
 
 ## 입력 변환
 
@@ -84,14 +100,14 @@ pip install pyhwp
 | 웹 주소의 파일 | 아래 확장자 | 내려받은 뒤 파일과 같은 방법으로 처리 | 파일 종류별 결과 |
 | PDF | .pdf | markitdown으로 본문 추출, pdfplumber로 표 추출 | `(이름)_parsed.md`, 표가 있으면 `(이름)_tables.md` |
 | HWPX | .hwpx | python-hwpx-automation to_markdown, 실패하면 python-hwpx TextExtractor, 다시 실패하면 XML 직접 파싱 | `(이름)_parsed.md` |
-| HWP | .hwp | python-hwpx-automation to_markdown, 실패하면 rhwp로 HWPX 변환 후 HWPX와 같은 순서, 다시 실패하면 pyhwp(hwp5txt), olefile 레코드 파싱 | `(이름)_parsed.md` |
+| HWP | .hwp | python-hwpx-automation to_markdown, 실패하면 rhwp로 HWPX 변환 후 HWPX와 같은 순서, 다시 실패하면 pyhwp(hwp5txt) | `(이름)_parsed.md` |
 | 그 밖의 문서 | .docx .pptx .xlsx .xls .csv .json .xml .html .htm .txt .md .epub .zip | markitdown | `(이름)_parsed.md` |
 | 이미지 | .jpg .jpeg .png | markitdown(EXIF 메타데이터만 추출) | `(이름)_parsed.md` |
 | 자막 | .srt .vtt | 시간 정보, 서식 태그, 연속 중복 줄 제거 | `(이름)_captions.md` |
 | 음성, 영상 | .ogg .opus .m4a .aac .mp3 .wav .flac .wma .webm .amr .mp4 .mkv .avi .mov | faster-whisper 로컬 전사 | `(이름)_transcript.md` |
 | 구형 문서 | .doc .ppt | 추출 엔진 없음 | 없음 |
 
-PDF 본문 추출은 표의 칸 구조를 보존하지 못한다. 표 내용은 `_tables.md`를 기준으로 읽는다. 이미지의 그림 내용은 스크립트가 추출하지 못한다. 모델이 이미지를 인식할 수 있는 환경이면 이미지를 직접 읽는다. HWP 대체 파서 고지: "본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다."
+PDF 본문 추출은 표의 칸 구조를 보존하지 못한다. 표 내용은 `_tables.md`를 기준으로 읽는다. 이미지의 그림 내용은 스크립트가 추출하지 못한다. 모델이 이미지를 인식할 수 있는 환경이면 이미지를 직접 읽는다. 한컴 공개 문서 고지: "본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다."
 
 ### 스크립트 사용법
 
@@ -136,8 +152,7 @@ python scripts/extract.py --clean
 | `encrypted` | 암호가 설정된 파일 | 암호를 해제한 파일을 요청 |
 | `text_empty` | 텍스트가 거의 없음(스캔 문서 등) | 광학 문자 인식(OCR)이 필요하다고 알림 |
 | `hwpx_table_fallback` | to_markdown이 실패하여 다른 경로로 변환, 표가 마크다운 표로 나오지 않을 수 있음 | `[WARN]` 줄의 오류 문구에 설치 명령이 있으면 실행 후 재시도. 재시도하지 못하면 표 품질의 차이를 사용자에게 알림 |
-| `hwp_table_placeholder` | pyhwp는 표 내용을 자리표시자로 대체 | 실행 로그의 to_markdown 오류 문구에 설치 명령이 있으면 실행 후 재시도. 그래도 표가 나오지 않으면 HWPX로 저장한 파일을 요청 |
-| `hwp_olefile_fallback` | 대체 파서 사용, 깨진 문자가 포함될 수 있음 | 깨진 문자가 확인되면 HWPX로 저장한 파일을 요청 |
+| `hwp_table_placeholder` | pyhwp(hwp5txt)로 변환, 표와 그림의 내용이 `<표>`, `<그림>`으로 대체됨 | 실행 로그의 to_markdown 오류 문구에 설치 명령이 있으면 실행 후 재시도. 로그에 `rhwp 실행 파일 없음`이 보이면 "rhwp 확보" 절차 재수행 후 재시도. 그래도 표가 나오지 않으면 HWPX로 저장한 파일을 요청 |
 | `unsupported_extract` | 추출할 수 없는 형식 | 지원 형식을 안내하고 docx, pptx 등으로 저장한 파일을 요청 |
 | `unsupported_content_type` | 웹 주소가 웹 페이지도 지원 파일도 아님 | 접근할 수 없다고 알림 |
 | `failed` | 요청이나 변환 실패(`status_code`, `detail` 참고) | 다른 주소를 시도하거나 파일 제출을 요청 |

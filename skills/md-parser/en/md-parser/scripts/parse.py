@@ -5,8 +5,8 @@ Engines
     PDF   markitdown (body) + pdfplumber (ruled tables, separate file only when tables exist)
     HWPX  python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> BeautifulSoup
           if shapes such as text boxes contain text, add the TextExtractor full text as a separate file
-    HWP   python-hwpx-automation to_markdown -> rhwp HWPX conversion, then the HWPX engines -> pyhwp hwp5txt -> direct olefile parsing
-          if the hwp5txt result contains <표> or <그림> placeholders, add the olefile full text as a separate file
+    HWP   python-hwpx-automation to_markdown -> rhwp HWPX conversion, then the HWPX engines -> pyhwp hwp5txt
+          if the hwp5txt result contains <표> or <그림> placeholders, print a [WARN] line
     Audio local faster-whisper transcription (ffmpeg first, PyAV decoding when ffmpeg is missing)
     Other markitdown
 
@@ -26,13 +26,11 @@ import json
 import os
 import re
 import shutil
-import struct
 import subprocess
 import sys
 import tempfile
 import time
 import zipfile
-import zlib
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable, Optional
@@ -44,10 +42,12 @@ DEFAULT_CHUNK_SIZE = 2000
 # A heading-based chunk larger than this multiple of the target size is split again by paragraph
 OVERSIZE_CHUNK_FACTOR = 1.5
 HWP5TXT_TIMEOUT_SEC = 60
-# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). rhwp command names can change, so
-# if this name is missing in the current version, find the command with the same function in `rhwp --help` and replace it (checked with v0.9.2)
+# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). If the installed rhwp has no such
+# command, replace it with the command of the same function in `rhwp --help`
 RHWP_HWPX_COMMAND = "export-hwpx"
 RHWP_TIMEOUT_SEC = 300
+# Folder where the rhwp setup steps in SKILL.md place the release binary. rhwp is found here even when it is not on PATH
+RHWP_LOCAL_BIN = Path.home() / ".local" / "bin"
 
 # Audio and video are transcribed on this machine with faster-whisper, so no audio data leaves the machine
 MEDIA_EXTENSIONS = {
@@ -68,16 +68,6 @@ HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
 HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
     *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
 HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
-
-# Constants from the published HWP 5.0 specification
-HWPTAG_PARA_TEXT = 67                 # HWPTAG_BEGIN(16) + 51
-HWP_RECORD_SIZE_EXTENDED = 0xFFF      # when the size field has this value, the next 4 bytes hold the real size
-HWP_FLAG_COMPRESSED = 0x1
-HWP_FLAG_PASSWORD = 0x2
-HWP_FLAG_DISTRIBUTION = 0x4
-HWP_CONTROL_WCHARS = 8                # WCHARs taken by inline and extended control characters
-HWP_SINGLE_WCHAR_CONTROLS = {0, 10, 13, 24, 25, 26, 27, 28, 29, 30, 31}
-HWP_CONTROL_TO_TEXT = {9: "\t", 10: "\n", 24: "-", 30: " ", 31: " "}
 
 # Transcription settings
 DEFAULT_MODEL = "tiny"
@@ -252,7 +242,7 @@ HWPX_ENGINES = [
 
 
 # ---------------------------------------------------------------------------
-# HWP: pyhwp -> direct olefile parsing
+# HWP: python-hwpx-automation -> rhwp -> pyhwp
 # ---------------------------------------------------------------------------
 def parse_hwp_pyhwp(filepath: str) -> str:
     # run hwp5txt with the current Python so the same environment's pyhwp is used regardless of PATH
@@ -266,70 +256,14 @@ def parse_hwp_pyhwp(filepath: str) -> str:
     return result.stdout
 
 
-def parse_hwp_olefile(filepath: str) -> str:
-    """Read paragraph text records in BodyText sections following the published HWP 5.0 structure"""
-    import olefile
-    with olefile.OleFileIO(filepath) as ole:
-        if not ole.exists("FileHeader"):
-            raise ValueError("not an HWP 5.0 document")
-        flags = struct.unpack_from("<I", ole.openstream("FileHeader").read(), 36)[0]
-        if flags & HWP_FLAG_PASSWORD:
-            raise ValueError("password-protected document")
-        if flags & HWP_FLAG_DISTRIBUTION:
-            raise ValueError("distribution document with an encrypted body")
-        sections = sorted(
-            (entry[1] for entry in ole.listdir() if entry[0] == "BodyText"),
-            key=lambda s: int(s.replace("Section", "")),
-        )
-        paragraphs = []
-        for section in sections:
-            data = ole.openstream(f"BodyText/{section}").read()
-            if flags & HWP_FLAG_COMPRESSED:
-                data = zlib.decompress(data, -15)
-            paragraphs.extend(read_para_texts(data))
-    return "\n\n".join(paragraphs)
-
-
-def read_para_texts(data: bytes) -> list:
-    """A record header holds a 10-bit tag, a 10-bit level, and a 12-bit size"""
-    paragraphs, pos = [], 0
-    while pos + 4 <= len(data):
-        header = struct.unpack_from("<I", data, pos)[0]
-        pos += 4
-        tag, size = header & 0x3FF, (header >> 20) & 0xFFF
-        if size == HWP_RECORD_SIZE_EXTENDED:
-            size = struct.unpack_from("<I", data, pos)[0]
-            pos += 4
-        if tag == HWPTAG_PARA_TEXT:
-            text = decode_para_text(data[pos:pos + size]).strip()
-            if text:
-                paragraphs.append(text)
-        pos += size
-    return paragraphs
-
-
-def decode_para_text(raw: bytes) -> str:
-    """Control characters (0-31) take 1 or 8 WCHARs depending on their type, so skip that many"""
-    codes = struct.unpack(f"<{len(raw) // 2}H", raw[:len(raw) // 2 * 2])
-    out, i = [], 0
-    while i < len(codes):
-        code = codes[i]
-        if code >= 32:
-            out.append(chr(code))
-            i += 1
-            continue
-        out.append(HWP_CONTROL_TO_TEXT.get(code, ""))
-        i += 1 if code in HWP_SINGLE_WCHAR_CONTROLS else HWP_CONTROL_WCHARS
-    return "".join(out)
-
-
 def find_rhwp() -> Optional[str]:
-    """rhwp on PATH, otherwise rhwp in the folder where cargo install places executables"""
+    """rhwp on PATH, otherwise rhwp in RHWP_LOCAL_BIN or in the folder where cargo install places executables"""
     found = shutil.which("rhwp")
     if found:
         return found
     roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
-    for cand in (Path(root) / "bin" / name for root in roots if root for name in ("rhwp", "rhwp.exe")):
+    folders = [RHWP_LOCAL_BIN] + [Path(root) / "bin" for root in roots if root]
+    for cand in (folder / name for folder in folders for name in ("rhwp", "rhwp.exe")):
         if cand.is_file() and os.access(cand, os.X_OK):
             return str(cand)
     return None
@@ -354,7 +288,6 @@ HWP_ENGINES = [
     ("python-hwpx-automation/to_markdown", parse_hwpx_to_markdown),
     ("rhwp/export-hwpx", parse_hwp_rhwp),
     ("pyhwp/hwp5txt", parse_hwp_pyhwp),
-    ("olefile", parse_hwp_olefile),
 ]
 
 
@@ -614,7 +547,7 @@ def write_md(path: Path, metadata: str, body: str) -> None:
 
 def write_extra_file(out_dir: Path, name: str, src: str, ext: str,
                      engine: str, producer: Callable[[], Optional[str]]) -> None:
-    """Write a supplementary file (PDF tables, HWP or HWPX full text) next to the body file only when it has content"""
+    """Write a supplementary file (PDF tables, HWPX full text) next to the body file only when it has content"""
     try:
         content = producer()
     except Exception as e:
@@ -726,7 +659,7 @@ def main() -> None:
     if fmt == "pdf":
         extras.append(("_tables.md", "pdfplumber", lambda: extract_pdf_tables(path)))
     if engine == "pyhwp/hwp5txt" and any(p in text for p in HWP5TXT_PLACEHOLDERS):
-        extras.append(("_fulltext.md", "olefile", lambda: parse_hwp_olefile(path)))
+        print("[WARN] converted with pyhwp/hwp5txt. The content of tables and figures is replaced by <표> and <그림>", file=sys.stderr)
     if engine == "python-hwpx-automation/to_markdown" and hwpx_has_shape_text(path):
         extras.append(("_fulltext.md", "python-hwpx/TextExtractor",
                        lambda: parse_hwpx_text_extractor(path)))

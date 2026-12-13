@@ -5,14 +5,14 @@ Convert document files to Markdown (.md).
 Engine mapping
     PDF  -> markitdown (body) + pdfplumber (tables, separate file only when tables exist)
     HWPX -> python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> BeautifulSoup XML parsing
-    HWP  -> pyhwp hwp5txt -> olefile binary parsing
+    HWP  -> python-hwpx-automation to_markdown -> rhwp HWPX conversion, then the HWPX path -> pyhwp hwp5txt
     Other -> markitdown
 
 Usage
     python parse.py <input file> <output file.md>
     python parse.py <input file> <output folder> --chunk [--chunk-size 2000]
 
-Notice for the HWP binary parsing path (_parse_hwp_olefile)
+Hancom specification notice
     본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
     (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
 """
@@ -20,10 +20,10 @@ Notice for the HWP binary parsing path (_parse_hwp_olefile)
 import argparse
 import os
 import re
-import struct
+import shutil
 import subprocess
 import sys
-import zlib
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
@@ -42,14 +42,12 @@ HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
     *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
 HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 
-# Values from the public HWP 5.0 file format document
-HWP_PROPERTY_OFFSET = 36           # offset of the properties field in FileHeader
-HWP_COMPRESSED_FLAG = 0x01         # bit 0 of properties: body is compressed
-HWPTAG_PARA_TEXT = 67              # HWPTAG_BEGIN(16) + 51, paragraph text record
-HWP_TAG_ID_MASK = 0x3FF            # lower 10 bits of record header: tag ID
-HWP_SIZE_SHIFT = 20                # upper 12 bits of record header: record size
-HWP_SIZE_MASK = 0xFFF
-HWP_RECORD_HEADER_BYTES = 4
+# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). If the installed rhwp has no such
+# command, replace it with the command of the same function in `rhwp --help`
+RHWP_HWPX_COMMAND = "export-hwpx"
+RHWP_TIMEOUT_SEC = 300
+# Folder where the rhwp setup steps in SKILL.md place the release binary. rhwp is found here even when it is not on PATH
+RHWP_LOCAL_BIN = Path.home() / ".local" / "bin"
 
 MARKITDOWN_FORMATS = {
     ".docx", ".doc", ".pptx", ".ppt", ".xlsx", ".xls",
@@ -196,95 +194,69 @@ def _parse_hwpx_xml(filepath: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# HWP: pyhwp by default, olefile parsing if pyhwp is missing or fails
+# HWP: to_markdown first, then rhwp HWPX conversion, then pyhwp
 # ---------------------------------------------------------------------------
 def parse_hwp(filepath: str) -> tuple:
-    try:
-        return _parse_hwp_pyhwp(filepath), "pyhwp/hwp5txt"
-    except Exception as e1:
-        print(f"[INFO] pyhwp failed: {e1}", file=sys.stderr)
-        print("[INFO] switching to olefile path", file=sys.stderr)
-        return _parse_hwp_olefile(filepath), "olefile"
+    """python-hwpx can also open HWP 5.0 files, so try to_markdown first because it writes tables as Markdown tables."""
+    engines = [
+        (hwpx_to_markdown, "python-hwpx-automation/to_markdown"),
+        (_parse_hwp_rhwp, "rhwp/export-hwpx"),
+        (_parse_hwp_pyhwp, "pyhwp/hwp5txt"),
+    ]
+    failures = []
+    for func, name in engines:
+        try:
+            text = func(filepath)
+        except Exception as e:
+            failures.append(f"{name} failed: {e}")
+            print(f"[INFO] {failures[-1]}", file=sys.stderr)
+            continue
+        if text and text.strip():
+            return text, name
+        failures.append(f"{name} returned no text")
+        print(f"[INFO] {failures[-1]}", file=sys.stderr)
+    raise RuntimeError(" / ".join(failures))
+
+
+def _find_rhwp() -> Optional[str]:
+    """rhwp on PATH, otherwise rhwp in RHWP_LOCAL_BIN or in the folder where cargo install places executables"""
+    found = shutil.which("rhwp")
+    if found:
+        return found
+    roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
+    folders = [RHWP_LOCAL_BIN] + [Path(root) / "bin" for root in roots if root]
+    for cand in (folder / name for folder in folders for name in ("rhwp", "rhwp.exe")):
+        if cand.is_file() and os.access(cand, os.X_OK):
+            return str(cand)
+    return None
+
+
+def _parse_hwp_rhwp(filepath: str) -> str:
+    """Convert HWP to HWPX with rhwp, then run the HWPX path. Tables come out as Markdown tables."""
+    rhwp = _find_rhwp()
+    if not rhwp:
+        raise RuntimeError("rhwp executable not found")
+    with tempfile.TemporaryDirectory() as tmp:
+        hwpx_path = Path(tmp) / (Path(filepath).stem + ".hwpx")
+        result = subprocess.run([rhwp, RHWP_HWPX_COMMAND, filepath, str(hwpx_path)],
+                                capture_output=True, text=True, timeout=RHWP_TIMEOUT_SEC)
+        if result.returncode != 0 or not hwpx_path.exists():
+            raise RuntimeError((result.stderr or result.stdout).strip()[-200:] or f"exit code {result.returncode}")
+        return parse_hwpx(str(hwpx_path))[0]
 
 
 def _parse_hwp_pyhwp(filepath: str) -> str:
     """Run pyhwp's hwp5txt as a separate process. Tables are replaced with <표>."""
-    result = subprocess.run(
-        ["hwp5txt", filepath], capture_output=True, text=True,
-        timeout=HWP5TXT_TIMEOUT_SEC,
-    )
+    # run hwp5txt with the current Python so the same environment's pyhwp is used regardless of PATH
+    # hwp5txt writes UTF-8 bytes, so decode as UTF-8 regardless of the OS default encoding
+    cmd = [sys.executable, "-c", "import sys; from hwp5.hwp5txt import main; sys.exit(main())", filepath]
+    result = subprocess.run(cmd, capture_output=True, encoding="utf-8", errors="replace",
+                            timeout=HWP5TXT_TIMEOUT_SEC)
     if result.returncode != 0:
-        raise RuntimeError(f"hwp5txt failed: {result.stderr.strip()}")
+        raise RuntimeError(f"hwp5txt failed: {result.stderr.strip()[-200:]}")
     if not result.stdout.strip():
         raise RuntimeError("hwp5txt returned empty output")
     return result.stdout
-
-
-def _parse_hwp_olefile(filepath: str) -> str:
-    """Read only paragraph text records, following the record layout in the public HWP 5.0 document.
-
-    Paragraphs inside tables use the same record, so table text is extracted too.
-    Inline object control characters can turn into garbage characters, so the text is cleaned below.
-    The cleaning also removes runs of two or more Chinese characters, so Hanja may drop out.
-    """
-    import olefile
-
-    f = olefile.OleFileIO(filepath)
-    try:
-        dirs = f.listdir()
-        if ["FileHeader"] not in dirs:
-            raise ValueError("not a valid HWP file")
-        header = f.openstream("FileHeader").read()
-        is_compressed = (header[HWP_PROPERTY_OFFSET] & HWP_COMPRESSED_FLAG) == HWP_COMPRESSED_FLAG
-        section_names = sorted(
-            [d[1] for d in dirs if d[0] == "BodyText"],
-            key=lambda x: int(x.replace("Section", "")),
-        )
-        all_texts = []
-        for sec_name in section_names:
-            data = f.openstream(f"BodyText/{sec_name}").read()
-            if is_compressed:
-                data = zlib.decompress(data, -15)  # raw deflate
-            all_texts.extend(_read_para_text_records(data))
-    finally:
-        f.close()
-    return "\n\n".join(all_texts)
-
-
-def _read_para_text_records(data: bytes) -> list:
-    texts = []
-    i, size = 0, len(data)
-    while i + HWP_RECORD_HEADER_BYTES <= size:
-        header = struct.unpack_from("<I", data, i)[0]
-        tag_id = header & HWP_TAG_ID_MASK
-        rec_len = (header >> HWP_SIZE_SHIFT) & HWP_SIZE_MASK
-        start = i + HWP_RECORD_HEADER_BYTES
-        if rec_len == HWP_SIZE_MASK:
-            # if the size field is at its maximum, the real size is in the next 4 bytes (long paragraphs)
-            if start + HWP_RECORD_HEADER_BYTES > size:
-                break
-            rec_len = struct.unpack_from("<I", data, start)[0]
-            start += HWP_RECORD_HEADER_BYTES
-        if tag_id == HWPTAG_PARA_TEXT:
-            raw = data[start:min(start + rec_len, size)].decode("utf-16-le", errors="ignore")
-            text = _clean_hwp_text(raw)
-            if len(text) > 1:
-                texts.append(text)
-        i = start + rec_len
-    return texts
-
-
-def _clean_hwp_text(text: str) -> str:
-    text = re.sub(r"[\x00-\x1f]", "", text)
-    text = re.sub(r"[\u4E00-\u9FFF]{2,}", "", text)
-    text = re.sub(
-        r"[^\u0020-\u007E\uAC00-\uD7AF\u3131-\u318E"
-        r"\u2000-\u206F\u00A0-\u00FF\u2010-\u2027"
-        r"\u2030-\u205E\u0100-\u024F\u2500-\u25FF"
-        r"\u00B7\u25A1\u25A0\u25CB\u25CF\u25E6]+", "", text)
-    text = re.sub(r"^[^a-zA-Z0-9\uAC00-\uD7AF\u3131-\u318E(\u25A1\u25A0\u25CB\u25CF\u25E6\-]+", "", text)
-    text = re.sub(r"[^a-zA-Z0-9\uAC00-\uD7AF\u3131-\u318E)\u25A1\u25A0\u25CB\u25CF\u25E6.\-?!]+$", "", text)
-    return text.strip()
 
 
 # ---------------------------------------------------------------------------

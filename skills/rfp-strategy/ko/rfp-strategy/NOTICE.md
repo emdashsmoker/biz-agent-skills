@@ -33,11 +33,11 @@ This program does not bundle any item below. It installs, downloads or calls the
 | python-hwpx | Apache-2.0 | Required |
 | python-hwpx-automation | Apache-2.0 | Required |
 | pdfplumber | MIT | Required |
-| olefile | BSD-2-Clause | Required |
+| rhwp | MIT | Downloaded for HWP input |
 | beautifulsoup4 | MIT | Required |
 | lxml | BSD-3-Clause | Required |
 | pyhwp | AGPL-3.0-or-later | Optional, run as a separate process |
-| six | MIT | Required |
+| six | MIT | Optional, required by pyhwp |
 
 ## HWP format notice
 

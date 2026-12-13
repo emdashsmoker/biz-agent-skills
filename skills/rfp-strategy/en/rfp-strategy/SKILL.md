@@ -50,10 +50,10 @@ If the request shows the mode, go straight to it. "Summarize this RFP" and "pull
 
 ## Converting input documents
 
-Convert the RFP and attachments to Markdown with scripts/parse.py before reading. Install the dependencies first.
+Convert the RFP and attachments to Markdown with scripts/parse.py before reading. Install the dependencies first. If the input includes HWP files, also obtain rhwp with the steps in "Obtaining rhwp".
 
 ```bash
-pip install "markitdown[all]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" pdfplumber olefile beautifulsoup4 lxml pyhwp six
+pip install "markitdown[all]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" pdfplumber beautifulsoup4 lxml pyhwp six
 python scripts/parse.py <input file> <output file.md>
 python scripts/parse.py <input file> <output folder> --chunk --chunk-size 2000
 ```
@@ -62,7 +62,7 @@ python scripts/parse.py <input file> <output folder> --chunk --chunk-size 2000
 |---|---|---|
 | PDF | markitdown (body), pdfplumber (tables) | None |
 | HWPX | python-hwpx-automation Markdown conversion (to_markdown) | python-hwpx text extraction, direct XML parsing |
-| HWP | pyhwp (hwp5txt) | olefile binary parsing |
+| HWP | python-hwpx-automation Markdown conversion (to_markdown) | rhwp conversion to HWPX followed by the HWPX path, pyhwp (hwp5txt) |
 | DOCX, PPTX, XLSX, HTML, CSV, JSON, XML, TXT, EPUB, ZIP, images, audio | markitdown | None |
 
 - PDF body text and tables are extracted separately. If tables exist, `<file name>_tables.md` is created as well. Scoring tables and submission lists usually sit in tables, so read both files.
@@ -71,13 +71,29 @@ python scripts/parse.py <input file> <output folder> --chunk --chunk-size 2000
 - If the Markdown conversion fails with a python-hwpx error while the installed versions are inside the range, reinstall the lower bounds with `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. If the second run also fails, fix only the failing call and record the fix in the final report.
 - If the output shows DeprecationWarning lines, continue the work and quote that text unchanged in the final report.
 - The Markdown conversion of HWPX escapes body characters that overlap with Markdown syntax (`R&amp;D`, `3\~5`, `\- item`, `&lt;Table 1&gt;` and so on). When reading the output, read each escape as the original character and write the original character in the analysis and in quotations.
-- pyhwp replaces HWP tables with `<표>`. If the table content matters, ask the user for an HWPX or PDF copy of the same document.
-- If pyhwp fails to install or run, the script switches to the olefile path. That path reads table text too, but some characters may break and Chinese characters may drop out.
+- pyhwp replaces HWP tables with `<표>`. If the engine of an HWP result is `pyhwp/hwp5txt` and the log shows `rhwp executable not found`, rerun the steps in "Obtaining rhwp" and run the conversion again. If tables still do not come out and the table content matters, ask the user for an HWPX or PDF copy of the same document.
+- pyhwp needs six to run but does not install six as a dependency. The install command therefore includes six.
 - An extracted character count of 0 usually means a scanned image PDF. Tell the user that OCR is needed.
 - For a password-protected file, ask for an unlocked copy.
 - Split long documents by heading with the `--chunk` option.
 
-Notice for the HWP binary parsing path: 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
+Hancom specification notice: 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
+
+### Obtaining rhwp
+
+If the input includes HWP files, obtain the rhwp (https://github.com/edwardkim/rhwp) executable during package installation. rhwp converts HWP files that python-hwpx cannot read, such as distribution documents, to HWPX. The script then writes the tables of that HWPX as Markdown tables. Obtaining rhwp after conversion has started means running the conversion again, so finish obtaining it before conversion.
+
+- The script looks for rhwp on PATH, in `~/.local/bin`, and in the cargo install folder (default `~/.cargo/bin`), in that order. If rhwp is in one of these three places, run the executable found with the `--version` option to confirm that it works, and skip obtaining it.
+- If rhwp is missing, obtain it in the order below. Move to the next step only after the previous step was actually tried and failed.
+    1. (Release binary) Carry out the steps below by their purpose. File names and addresses follow the latest release. The names shown below are examples for reference. Look up release information with whatever the environment can reach (the GitHub releases page, the GitHub API, `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`, and so on).
+        - (Release) Pick the latest stable release that includes an executable for the current platform (OS, CPU). Assets download from an address such as `https://github.com/edwardkim/rhwp/releases/download/<tag>/<asset file name>`.
+        - (Asset) Pick the asset for the current platform from the OS part (linux, macos, darwin, windows, and so on) and the CPU part (x86_64, amd64, aarch64, arm64, and so on) of the file name (for example, `rhwp-<tag>-linux-x86_64.tar.gz`). If no asset fits the current platform, try step 2, cargo install.
+        - (Integrity) Compare the SHA256 hash of the downloaded file with the value the release publishes (a checksum file such as `SHA256SUMS.txt`, a hash on the release page or in the API, and so on). On macOS, compute the hash with `shasum -a 256` in place of `sha256sum`. If no value to compare is found, move on to cargo install. cargo checks the packages it downloads against the checksums published by crates.io. If cargo install is not possible either, ask the user whether to use the executable without a checksum.
+        - (Placement) Extract the file if it is an archive and place the rhwp executable in `~/.local/bin`. If the executable has another name, rename it to rhwp (rhwp.exe on Windows). The scripts look for rhwp at this location and under this name. Run the placed executable with the `--version` option to confirm that it works.
+    2. (cargo install) If cargo is present and the installed Rust is at least the rust-version value of `cargo info rhwp`, run `cargo install rhwp --locked --bin rhwp`. This compiles every dependency, so it takes much longer than downloading the release binary. If the environment limits command run time, use its background execution feature.
+- If the permission check of the environment refuses a command that downloads or runs rhwp, stop obtaining it and ask the user whether rhwp may be downloaded and run.
+- If rhwp cannot be obtained, tell the user and continue the conversion. HWP files that python-hwpx cannot read are converted with pyhwp, which leaves out the content of tables and figures.
+- The scripts make the HWPX file with `rhwp export-hwpx <input.hwp> <output.hwpx>`. If the rhwp error text in the conversion log says that a command or option is unknown (`알 수 없는 명령`, `unknown command`, and so on), find the command with the same function in `rhwp --help`. Change the `RHWP_HWPX_COMMAND` value or the rhwp call in the script to match that command, then run the conversion again. Record the change in the final report.
 
 ## Analysis mode
 

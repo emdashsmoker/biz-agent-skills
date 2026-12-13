@@ -11,7 +11,7 @@ Usage:
 Formats:
     .md .txt          read as is
     .hwpx             python-hwpx-automation to_markdown if installed, otherwise built-in XML text extraction
-    .hwp              not converted; save the file as HWPX or PDF first
+    .hwp              python-hwpx-automation to_markdown -> rhwp HWPX conversion, then the .hwpx path -> pyhwp hwp5txt
     .pdf .docx .xlsx .pptx .html .csv   markitdown (pip install "markitdown[pdf,docx,xlsx,pptx]")
 """
 import argparse
@@ -19,6 +19,7 @@ import os
 import shutil
 import subprocess
 import sys
+import tempfile
 import zipfile
 import xml.etree.ElementTree as ET
 
@@ -32,6 +33,13 @@ HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
     *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
 HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 MARKITDOWN_TYPES = (".pdf", ".docx", ".xlsx", ".pptx", ".html", ".htm", ".csv")
+HWP5TXT_TIMEOUT_SEC = 60
+# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). If the installed rhwp has no such
+# command, replace it with the command of the same function in `rhwp --help`
+RHWP_HWPX_COMMAND = "export-hwpx"
+RHWP_TIMEOUT_SEC = 300
+# Folder where the rhwp setup steps in SKILL.md place the release binary; rhwp is found here even when it is not on PATH
+RHWP_LOCAL_BIN = os.path.join(os.path.expanduser("~"), ".local", "bin")
 
 
 def local(tag):
@@ -122,6 +130,63 @@ def hwpx_to_md(path):
         return hwpx_builtin(path)
 
 
+def find_rhwp():
+    """rhwp on PATH, otherwise rhwp in RHWP_LOCAL_BIN or in the folder where cargo install places executables."""
+    found = shutil.which("rhwp")
+    if found:
+        return found
+    roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
+    folders = [RHWP_LOCAL_BIN] + [os.path.join(root, "bin") for root in roots if root]
+    for cand in (os.path.join(folder, name) for folder in folders for name in ("rhwp", "rhwp.exe")):
+        if os.path.isfile(cand) and os.access(cand, os.X_OK):
+            return cand
+    return None
+
+
+def hwp_rhwp(path):
+    """Convert HWP to HWPX with rhwp, then run the HWPX conversion. Tables come out as Markdown tables."""
+    rhwp = find_rhwp()
+    if not rhwp:
+        raise RuntimeError("rhwp executable not found")
+    with tempfile.TemporaryDirectory() as tmp:
+        hwpx_path = os.path.join(tmp, os.path.splitext(os.path.basename(path))[0] + ".hwpx")
+        result = subprocess.run([rhwp, RHWP_HWPX_COMMAND, path, hwpx_path],
+                                capture_output=True, text=True, timeout=RHWP_TIMEOUT_SEC)
+        if result.returncode != 0 or not os.path.exists(hwpx_path):
+            raise RuntimeError((result.stderr or result.stdout).strip()[-200:] or f"exit code {result.returncode}")
+        return hwpx_to_md(hwpx_path)
+
+
+def hwp_pyhwp(path):
+    """Run pyhwp's hwp5txt with the current Python so the same environment's pyhwp is used regardless of PATH."""
+    # hwp5txt writes UTF-8 bytes, so decode as UTF-8 regardless of the OS default encoding
+    cmd = [sys.executable, "-c", "import sys; from hwp5.hwp5txt import main; sys.exit(main())", path]
+    result = subprocess.run(cmd, capture_output=True, encoding="utf-8", errors="replace",
+                            timeout=HWP5TXT_TIMEOUT_SEC)
+    if result.returncode != 0 or not result.stdout.strip():
+        raise RuntimeError(result.stderr.strip()[-200:] or "hwp5txt produced no output")
+    print("[WARN] converted with pyhwp hwp5txt; tables and figures are replaced by <표> and <그림>",
+          file=sys.stderr)
+    return result.stdout
+
+
+def hwp_to_md(path):
+    """Try to_markdown, rhwp HWPX conversion, then pyhwp.
+    python-hwpx also opens HWP 5.0 files, so to_markdown comes first because it writes tables as Markdown tables."""
+    errors = []
+    for name, convert_hwp in (("to_markdown", hwpx_to_markdown), ("rhwp", hwp_rhwp), ("pyhwp", hwp_pyhwp)):
+        try:
+            text = convert_hwp(path)
+        except Exception as exc:
+            errors.append(f"{name}: {exc}")
+            print(f"[INFO] {errors[-1]}", file=sys.stderr)
+            continue
+        if text.strip():
+            return text
+        errors.append(f"{name}: no text")
+    return "[HWP was not converted (" + " / ".join(errors) + "). Save the file as HWPX or PDF and run again.]"
+
+
 def markitdown_to_md(path):
     try:
         from markitdown import MarkItDown
@@ -138,7 +203,7 @@ def convert(path):
     if ext == ".hwpx":
         return hwpx_to_md(path)
     if ext == ".hwp":
-        return "[HWP is not converted. Save the file as HWPX or PDF and run again.]"
+        return hwp_to_md(path)
     if ext in MARKITDOWN_TYPES:
         text = markitdown_to_md(path)
         if not text.strip() and ext == ".pdf":

@@ -35,13 +35,13 @@ This program does not bundle any item below. It installs, downloads or calls the
 | pdfplumber | MIT | Required |
 | python-hwpx | Apache-2.0 | Required |
 | python-hwpx-automation | Apache-2.0 | Required |
-| rhwp | MIT | Optional, for HWP conversion |
+| rhwp | MIT | Downloaded for HWP input |
 | beautifulsoup4 | MIT | Required |
 | lxml | BSD-3-Clause | Required |
-| olefile | BSD-2-Clause | Required |
 | faster-whisper | MIT | Required |
 | Whisper models (Systran faster-whisper) | MIT | Downloaded on first transcription |
 | pyhwp | AGPL-3.0-or-later | Optional, run as a separate process |
+| six | MIT | Optional, required by pyhwp |
 | FFmpeg | LGPL-2.1-or-later (GPL-2.0-or-later for some builds) | Optional |
 
 ## HWP format notice

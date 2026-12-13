@@ -13,8 +13,8 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 변환 전에 한 번 설치한다.
 
 ```bash
-python -m pip install "markitdown[pdf,docx,pptx,xlsx,xls,outlook]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" olefile
-python -m pip install --use-pep517 pyhwp
+python -m pip install "markitdown[pdf,docx,pptx,xlsx,xls,outlook]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9"
+python -m pip install --use-pep517 pyhwp six
 ```
 
 음성이나 영상 파일을 변환하려면 전사 패키지를 추가로 설치한다.
@@ -25,12 +25,29 @@ python -m pip install faster-whisper "av<19"
 
 - 시스템 파이썬이 패키지 설치를 막으면 가상환경에 설치하거나 명령 끝에 `--break-system-packages`를 붙인다.
 - pyhwp는 소스 형태로만 배포된다. `--use-pep517`을 붙이면 일부 리눅스 배포판의 setuptools에서 생기는 빌드 오류를 피할 수 있다.
+- pyhwp는 실행에 six를 사용하지만 six를 의존 패키지로 함께 설치하지 않는다. 따라서 설치 명령에 six를 포함한다.
 - python-hwpx와 python-hwpx-automation은 위 명령의 범위로 설치한다. 두 패키지는 공개 이름을 major 경계에서만 삭제하며 스크립트의 동작은 하한 버전(python-hwpx 7.3.1, python-hwpx-automation 8.3.1)에서 확인했다. 설치된 버전이 범위 밖이면 스크립트는 설치 명령을 담은 `[WARN]` 줄을 출력하고 다음 엔진으로 변환한다.
 - 범위 안의 버전에서 HWPX나 HWP 변환이 python-hwpx 오류로 다음 엔진으로 넘어가면 하한 버전을 `python -m pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"`로 재설치하여 다시 실행한다. 재실행도 실패하면 실패한 호출부만 수정하고 수정 내용을 최종 보고에 적는다.
 - 실행 출력에 DeprecationWarning 줄이 보이면 작업을 계속하고 최종 보고에 그 문구를 그대로 적는다.
 - faster-whisper 1.2.1에 포함된 디코더는 PyAV 19에서 제거된 인자를 사용한다. 따라서 설치 명령에 `av<19` 조건을 둔다.
 - Whisper 모델은 첫 전사 때 Hugging Face에서 자동으로 내려받는다. 모델 내려받기에는 네트워크 접속이 필요하다. 접속이 제한된 환경이면 모델 내려받기가 불가능하다고 사용자에게 알린다.
 - 음성 디코딩에는 ffmpeg를 우선 사용한다. ffmpeg가 없으면 faster-whisper에 포함된 디코더를 사용한다. 이미지 메타데이터를 읽으려면 exiftool이 필요하다. exiftool이 없어도 다른 포맷은 정상적으로 변환된다.
+
+### rhwp 확보
+
+입력에 HWP 파일이 있거나 사용자가 HWP와 HWPX의 파일 변환을 요청하면 패키지 설치 단계에서 rhwp(https://github.com/edwardkim/rhwp) 실행 파일을 확보한다. rhwp는 배포용 문서처럼 python-hwpx가 읽지 못하는 HWP를 HWPX로 바꾼다. 스크립트는 바꾼 HWPX의 표를 마크다운 표로 변환한다. 변환을 시작한 뒤에 확보하면 변환을 다시 실행해야 하므로 확보는 변환 전에 마친다.
+
+- 스크립트는 PATH, `~/.local/bin`, cargo 설치 폴더(기본 `~/.cargo/bin`) 순서로 rhwp를 찾는다. 세 위치 중 한 곳에 rhwp가 있으면 찾은 실행 파일을 `--version` 옵션으로 실행하여 작동을 확인하고 확보를 생략한다.
+- rhwp가 없으면 아래 순서로 확보한다. 앞 순서를 실제로 시도하여 실패한 경우에만 다음 순서로 넘어간다.
+    1. (릴리스 바이너리) 아래 단계는 각 목적을 기준으로 수행한다. 파일명과 주소는 최신 릴리스의 정보를 따른다. 아래 표기는 참고 예시다. 릴리스 정보는 실행 환경에서 접근할 수 있는 수단(GitHub 릴리스 페이지, GitHub API, `git ls-remote --tags --refs https://github.com/edwardkim/rhwp` 등)으로 확인한다.
+        - (릴리스 선택) 현재 플랫폼(OS, CPU)의 실행 파일이 포함된 최신 정식 릴리스를 선택한다. 자산은 `https://github.com/edwardkim/rhwp/releases/download/<태그>/<자산 파일명>` 같은 주소로 받는다.
+        - (자산 선택) 자산 파일명의 OS 표기(linux, macos, darwin, windows 등)와 CPU 표기(x86_64, amd64, aarch64, arm64 등)로 현재 플랫폼의 자산을 고른다(예: `rhwp-<태그>-linux-x86_64.tar.gz`). 현재 플랫폼의 자산이 없으면 2번 cargo 설치를 시도한다.
+        - (무결성 확인) 받은 파일의 SHA256 해시를 릴리스가 공개한 값(`SHA256SUMS.txt` 같은 체크섬 파일, 릴리스 페이지나 API의 해시 등)과 대조한다. macOS에서는 `sha256sum` 대신 `shasum -a 256`으로 해시를 계산한다. 대조할 값을 찾지 못하면 cargo 설치로 넘어간다. cargo는 crates.io가 공개한 체크섬으로 내려받은 패키지를 확인한다. cargo 설치도 할 수 없으면 체크섬 없이 받은 실행 파일의 사용 여부를 사용자에게 질의한다.
+        - (배치) 받은 파일이 압축 파일이면 해제한 뒤 rhwp 실행 파일을 `~/.local/bin`에 배치한다. 실행 파일 이름이 rhwp와 다르면 이름을 rhwp(Windows는 rhwp.exe)로 바꾼다. 스크립트는 이 위치와 이름으로 rhwp를 찾는다. 배치한 실행 파일은 `--version` 옵션으로 실행하여 작동을 확인한다.
+    2. (cargo 설치) cargo가 있고 설치된 Rust가 `cargo info rhwp`의 rust-version 값 이상이면 `cargo install rhwp --locked --bin rhwp`를 실행한다. 의존 패키지를 모두 컴파일하므로 릴리스 바이너리 수신보다 훨씬 오래 걸린다. 실행 환경에 명령 실행 시간 제한이 있으면 백그라운드 실행 기능을 사용한다.
+- 실행 환경의 권한 검사가 rhwp를 받거나 실행하는 명령을 거부하면 확보를 멈추고 사용자에게 rhwp 내려받기와 실행의 허용 여부를 질의한다.
+- rhwp를 확보하지 못하면 그 사실을 사용자에게 알리고 변환을 진행한다. python-hwpx가 읽지 못하는 HWP는 pyhwp로 변환된다. 이때 표와 그림의 내용이 빠진다.
+- 스크립트는 `rhwp export-hwpx <입력.hwp> <출력.hwpx>` 명령으로 HWPX 파일을 만든다. 변환 로그의 rhwp 오류 문구가 명령이나 옵션을 알 수 없다는 내용(`알 수 없는 명령`, `unknown command` 등)이면 `rhwp --help`에서 같은 기능의 명령을 찾는다. 찾은 명령에 맞추어 스크립트의 `RHWP_HWPX_COMMAND` 값이나 rhwp 호출부를 고친 뒤 변환을 재실행한다. 고친 내용은 최종 보고에 적는다.
 
 ## 실행
 
@@ -54,7 +71,7 @@ python scripts/parse.py <입력 파일> <출력 폴더> --chunk --chunk-size 200
 |---|---|---|
 | `<원본 파일명>_parsed.md` 또는 `<원본 파일명>_chunk_001.md`부터 이어지는 파일 | 항상 | 본문 |
 | `<원본 파일명>_tables.md` | PDF에서 표가 감지될 때 | pdfplumber가 추출한 표 |
-| `<원본 파일명>_fulltext.md` | HWP 본문에 `<표>`나 `<그림>`이 남았을 때, HWPX에 글상자 같은 도형 안 글자가 있을 때 | 표 안 글자와 도형 안 글자를 포함한 전체 텍스트. 표 모양은 없다 |
+| `<원본 파일명>_fulltext.md` | HWPX에 글상자 같은 도형 안 글자가 있을 때 | 표 안 글자와 도형 안 글자를 포함한 전체 텍스트. 표 모양은 없다 |
 
 HWPX와 HWP의 to_markdown 엔진은 마크다운 문법과 겹치는 본문 글자를 이스케이프로 표기한다(`R&amp;D`, `3\~5`, `\- 항목`, `&lt;표 1&gt;` 등). 마크다운 뷰어에서는 원문 글자로 보인다. 후속 작업에서 변환 결과를 인용할 때는 이스케이프 표기를 원문 글자로 읽고 원문 글자로 적는다.
 
@@ -64,7 +81,7 @@ HWPX와 HWP의 to_markdown 엔진은 마크다운 문법과 겹치는 본문 글
 |---|---|---|
 | PDF (.pdf) | markitdown, 표 파일은 pdfplumber | 본문에서는 표 모양이 흐트러질 수 있으므로 표는 `_tables.md`에서 확인한다. pdfplumber는 선이 그어진 표를 기준으로 칸을 나누므로 선이 없는 표는 칸이 어긋날 수 있다 |
 | 한글 HWPX (.hwpx) | python-hwpx-automation to_markdown, python-hwpx TextExtractor, 섹션 XML 직접 읽기 | 표는 마크다운 표로 나온다. to_markdown 결과에 도형 안 글자가 빠질 수 있으므로 도형이 있는 문서는 전체 글자가 `_fulltext.md`에 담긴다. TextExtractor로 내려가면 표가 문단 글자로 나오고 XML 직접 읽기까지 내려가면 표가 본문 뒤에 모인다 |
-| 한글 HWP (.hwp) | python-hwpx-automation to_markdown, rhwp로 HWPX 변환 후 HWPX 엔진, pyhwp hwp5txt, olefile로 HWP 5.0 구조 직접 읽기 | 앞의 두 엔진은 표를 마크다운 표로 출력한다. rhwp 엔진은 rhwp 실행 파일이 있을 때만 사용된다. hwp5txt는 표와 도형을 `<표>`, `<그림>`으로 바꾸고 내용을 출력하지 않는다. 그 내용은 `_fulltext.md`에 담긴다. 배포용 문서는 olefile 직접 읽기로 읽을 수 없다 |
+| 한글 HWP (.hwp) | python-hwpx-automation to_markdown, rhwp로 HWPX 변환 후 HWPX 엔진, pyhwp hwp5txt | 앞의 두 엔진은 표를 마크다운 표로 출력한다. python-hwpx가 읽지 못하는 배포용 문서는 rhwp 엔진이 변환한다. rhwp 엔진은 rhwp 실행 파일이 있을 때만 사용된다. hwp5txt는 표와 도형을 `<표>`, `<그림>`으로 바꾸고 내용을 출력하지 않는다 |
 | 그 밖의 문서 (.docx .pptx .xlsx .xls .csv .html .htm .epub .ipynb .msg .rss .atom .txt .md .json .jsonl .xml .zip) | markitdown | 제목, 목록, 표, 링크가 마크다운 문법으로 바뀐다. 텍스트 파일은 공백 정리 외에는 원문을 그대로 옮긴다. ZIP은 안에 든 파일을 하나씩 변환한다 |
 | 이미지 (.jpg .jpeg .png) | markitdown | exiftool이 있으면 EXIF 메타데이터만 나온다. 그림 속 글자는 추출하지 않는다 |
 | 음성 및 영상 (.ogg .opus .m4a .aac .mp3 .wav .flac .wma .webm .amr .mp4 .mkv .avi .mov) | faster-whisper | 사용자 기기에서 전사한다. 결과는 전사 구간마다 한 문단으로 저장된다. 아래 "음성 전사" 절을 따른다 |
@@ -80,14 +97,11 @@ rhwp export-hwpx <입력.hwp> <출력.hwpx> --verify
 rhwp export-pdf <입력.hwp 또는 입력.hwpx> -o <출력.pdf>
 ```
 
-- rhwp는 명령 이름이 바뀔 수 있다. 위 이름이 없으면 `rhwp --help`에서 같은 기능의 명령을 찾아 사용한다(위 명령은 v0.9.2에서 확인).
+- 위 명령이 실행되지 않으면 `rhwp --help`에서 같은 기능의 명령을 찾아 사용한다.
 - `--verify`는 변환한 HWPX를 다시 읽어 원본과 내용 차이를 대조한다. 차이가 보고되면 사용자에게 그 내용을 알린다.
 - PDF는 rhwp가 문서를 다시 배치하여 그린 결과다. 한/글 프로그램의 PDF 내보내기와 줄바꿈, 쪽 경계, 글꼴이 다를 수 있고 일부 서식이 원본과 다르게 표시될 수 있다. PDF를 전달할 때 이 사실을 함께 알리고 제출용 PDF는 한/글 프로그램에서 저장하도록 안내한다.
 - 변환한 PDF는 쪽을 이미지로 열어 글자가 보이는지 확인한다. 문서 글꼴이 실행 환경에 없으면 글자가 빠진 쪽이 나올 수 있다. 이때는 글꼴을 설치하거나 `--font-path <글꼴 폴더>`를 지정하여 다시 변환한다.
-- rhwp 실행 파일은 PATH와 cargo 설치 폴더(기본 `~/.cargo/bin`)에서 찾는다. 없으면 아래 순서로 확보한다. 앞 순서를 실제로 시도하여 실패한 경우에만 다음 순서로 넘어간다.
-    1. (릴리스 바이너리) `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`로 최고 버전 태그를 확인한다. `https://github.com/edwardkim/rhwp/releases/download/<태그>/SHA256SUMS.txt`의 파일명 열에서 현재 플랫폼(OS, CPU)의 자산을 선택한다. 자산을 같은 경로에서 `curl -fL`로 받아 `sha256sum -c`로 대조한 뒤 압축을 해제하여 PATH에 배치한다.
-    2. (cargo 설치) cargo가 있고 설치된 Rust가 `cargo info rhwp`의 rust-version 값 이상이면 `cargo install rhwp --locked --bin rhwp`를 실행한다. 의존 패키지를 모두 컴파일하므로 릴리스 바이너리 수신보다 훨씬 오래 걸린다. 실행 환경에 명령 실행 시간 제한이 있으면 백그라운드 실행 기능을 사용한다.
-- 실행 환경의 권한 검사가 rhwp를 받거나 실행하는 명령을 거부하면 확보를 멈추고 사용자에게 rhwp 내려받기와 실행의 허용 여부를 질의한다.
+- rhwp 실행 파일은 "rhwp 확보" 절차로 확보한다. PATH에 rhwp가 없으면 `~/.local/bin/rhwp`처럼 찾은 위치의 전체 경로로 명령을 실행한다.
 - rhwp를 확보하지 못하면 그 사실을 알리고 한/글 프로그램에서 HWPX나 PDF로 저장한 파일을 요청한다.
 
 ## 음성 전사
@@ -156,14 +170,12 @@ Whisper는 크기가 다른 여러 모델로 제공된다. 모델이 클수록 �
 | `음성 전사 패키지 미설치`와 함께 설치 명령이 출력될 때 | 출력된 설치 명령을 실행한 뒤 다시 시도한다 |
 | `파싱 실패`와 함께 지원하지 않는다는 메시지 | 위 포맷 표를 근거로 변환 가능한 형식으로 저장한 파일을 요청한다 |
 | 암호가 걸린 파일 | 스크립트에는 암호 입력 기능이 없다. 암호를 해제한 사본을 요청한다 |
-| HWP 결과의 engine이 `pyhwp/hwp5txt`나 `olefile`인데 표의 행과 열 모양이 필요할 때 | `_fulltext.md`에는 표 안 글자만 있다. 실행 로그의 to_markdown 오류 문구에 설치 명령이 있으면 그 명령을 실행한 뒤 다시 변환한다. 그래도 표가 나오지 않으면 한/글 프로그램에서 HWPX로 저장한 파일을 요청한다 |
+| HWP 결과의 engine이 `pyhwp/hwp5txt`일 때 | 표와 그림의 내용이 빠져 있다. 실행 로그의 to_markdown 오류 문구에 설치 명령이 있으면 그 명령을 실행한 뒤 다시 변환한다. 로그에 `rhwp 실행 파일 없음`이 보이면 "rhwp 확보" 절차를 다시 수행한 뒤 변환을 재실행한다. 그래도 표가 나오지 않으면 한/글 프로그램에서 HWPX로 저장한 파일을 요청한다 |
 | HWPX 변환에서 `[WARN] ... 경로로 변환` 줄이 보일 때 | 1순위 엔진이 실패하여 표가 마크다운 표로 나오지 않았을 수 있다. 줄에 적힌 오류 문구에 설치 명령이 있으면 그 명령을 실행한 뒤 다시 변환한다. 다시 변환하지 못하면 사용한 엔진과 표 품질의 차이를 사용자에게 알린다 |
 | 엔진 전환 로그(`다음 엔진으로 전환`)가 보일 때 | 결과 파일의 engine 항목과 위 포맷 표의 결과 특성을 대조하여 품질 차이를 알린다 |
 
 결과 파일은 사용자가 내려받을 수 있는 위치에 저장한다. `_tables.md`나 `_fulltext.md`가 생기면 본문 파일과 함께 전달하고 각 파일의 용도를 한 줄로 설명한다.
 
 ## 한컴 공개 문서 고지
-
-HWP 직접 읽기 기능은 한컴이 공개한 HWP 5.0 문서 형식을 따른다.
 
 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
