@@ -7,23 +7,29 @@ Engines
           if shapes such as text boxes contain text, add the TextExtractor full text as a separate file
     HWP   pyhwp hwp5txt -> direct olefile parsing
           if the hwp5txt result contains <표> or <그림> placeholders, add the olefile full text as a separate file
+    Audio local faster-whisper transcription (ffmpeg first, PyAV decoding when ffmpeg is missing)
     Other markitdown
 
 Usage
     python parse.py <input file> <output.md>
     python parse.py <input file> <output folder> --chunk [--chunk-size 2000]
-    python parse.py <audio file or zip with audio> <output.md> --allow-audio-upload
+    python parse.py <audio or video file> --probe [--language en]
+    python parse.py <audio or video file> <output.md> --model small [--language en]
 
 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
 (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
 """
 
 import argparse
+import importlib
 import json
+import os
 import re
+import shutil
 import struct
 import subprocess
 import sys
+import time
 import zipfile
 import zlib
 from datetime import datetime, timezone
@@ -38,8 +44,11 @@ DEFAULT_CHUNK_SIZE = 2000
 OVERSIZE_CHUNK_FACTOR = 1.5
 HWP5TXT_TIMEOUT_SEC = 60
 
-# markitdown sends audio to a Google speech recognition service, so audio is never processed without user consent
-AUDIO_EXTENSIONS = {".wav", ".mp3", ".m4a", ".mp4"}
+# Audio and video are transcribed on this machine with faster-whisper, so no audio data leaves the machine
+MEDIA_EXTENSIONS = {
+    ".ogg", ".opus", ".m4a", ".aac", ".mp3", ".wav", ".flac",
+    ".wma", ".webm", ".amr", ".mp4", ".mkv", ".avi", ".mov",
+}
 
 # pyhwp hwp5txt replaces tables and shapes with these strings and omits their content
 HWP5TXT_PLACEHOLDERS = ("<표>", "<그림>")
@@ -58,6 +67,26 @@ HWP_CONTROL_WCHARS = 8                # WCHARs taken by inline and extended cont
 HWP_SINGLE_WCHAR_CONTROLS = {0, 10, 13, 24, 25, 26, 27, 28, 29, 30, 31}
 HWP_CONTROL_TO_TEXT = {9: "\t", 10: "\n", 24: "-", 30: " ", 31: " "}
 
+# Transcription settings
+DEFAULT_MODEL = "tiny"
+DEFAULT_BEAM_SIZE = 5
+# Parameters (millions) and relative speed (vs large) per Whisper model, as published in the OpenAI Whisper repository
+# --probe uses them to turn the measured time of the probe model into a time range for every other model
+#   lower bound: relative speed ratio. Measured on GPU, so on a CPU it gives the shortest expected time
+#   upper bound: parameter ratio. Assumes CPU compute grows with model size, so it gives the longest expected time
+MODEL_PARAMS_M = {"tiny": 39, "base": 74, "small": 244, "medium": 769, "large-v3": 1550}
+MODEL_RELATIVE_SPEED = {"tiny": 10, "base": 7, "small": 4, "medium": 2, "large-v3": 1}
+MODEL_CHOICES = list(MODEL_PARAMS_M)
+PROBE_MODEL = "tiny"         # fastest model to download and run, used to measure machine speed
+PROBE_SAMPLE_SEC = 60        # two Whisper windows (30 s each); shorter samples measure less steadily
+# Automatic language detection checks only the first 30 s by default, so silence at the start leads to a wrong language
+# Detection moves on 30 s at a time until a window passes probability 0.5; this is the maximum number of windows (first 5 minutes)
+LANGUAGE_DETECTION_SEGMENTS = 10
+SAMPLE_RATE = 16000          # Whisper input format (16 kHz mono)
+FFMPEG_TIMEOUT_SEC = 600
+# The PyAV decoder in faster-whisper 1.2.1 passes av.open the metadata_errors argument that PyAV 19 removed
+WHISPER_PIP_SPEC = 'faster-whisper "av<19"'
+
 
 # ---------------------------------------------------------------------------
 # Format detection
@@ -66,18 +95,18 @@ def detect_format(filepath: str) -> str:
     ext = Path(filepath).suffix.lower()
     if ext in (".pdf", ".hwp", ".hwpx"):
         return ext.lstrip(".")
+    if ext in MEDIA_EXTENSIONS:
+        return "media"
     # markitdown decides whether other formats are supported and raises an error if not
     return "markitdown"
 
 
-def contains_audio(filepath: str) -> bool:
+def zip_contains_media(filepath: str) -> bool:
+    # markitdown sends audio inside a zip to Google when SpeechRecognition is installed, so such audio is converted file by file
     path = Path(filepath)
-    if path.suffix.lower() in AUDIO_EXTENSIONS:
-        return True
-    # markitdown also converts files inside a zip, so audio inside a zip would be sent too
     if path.suffix.lower() == ".zip" and zipfile.is_zipfile(filepath):
         with zipfile.ZipFile(filepath) as zf:
-            return any(Path(n).suffix.lower() in AUDIO_EXTENSIONS for n in zf.namelist())
+            return any(Path(n).suffix.lower() in MEDIA_EXTENSIONS for n in zf.namelist())
     return False
 
 
@@ -268,6 +297,170 @@ HWP_ENGINES = [
 
 
 # ---------------------------------------------------------------------------
+# Audio and video: local faster-whisper transcription
+# ---------------------------------------------------------------------------
+class MissingDependency(Exception):
+    """A transcription package is missing. Kept as its own exception so the install command reaches the user unchanged"""
+
+
+def require(module_name: str, pip_spec: str):
+    try:
+        return importlib.import_module(module_name)
+    except ImportError as exc:
+        raise MissingDependency(pip_spec) from exc
+
+
+def format_duration(seconds: float) -> str:
+    h, m, s = int(seconds // 3600), int(seconds % 3600 // 60), int(seconds % 60)
+    return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
+
+
+def parse_time_arg(value: Optional[str]) -> Optional[float]:
+    """Convert '600', '10:00', '00:10:00', or '00:10:00.5' to seconds"""
+    if value is None:
+        return None
+    parts = [float(p) for p in value.replace(",", ".").split(":")]
+    seconds = 0.0
+    for part in parts:
+        seconds = seconds * 60 + part
+    return seconds
+
+
+def decode_audio(path: Path) -> tuple:
+    """Decode to 16 kHz mono PCM through an ffmpeg pipe when ffmpeg exists. Otherwise use the PyAV decoder bundled with faster-whisper"""
+    np = require("numpy", WHISPER_PIP_SPEC)
+    if shutil.which("ffmpeg"):
+        cmd = [
+            "ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(path),
+            "-f", "f32le", "-ar", str(SAMPLE_RATE), "-ac", "1", "-",
+        ]
+        result = subprocess.run(cmd, capture_output=True, timeout=FFMPEG_TIMEOUT_SEC)
+        if result.returncode != 0:
+            raise RuntimeError(
+                "ffmpeg decoding failed: " + result.stderr.decode("utf-8", errors="replace")[:500]
+            )
+        audio, decoder = np.frombuffer(result.stdout, dtype=np.float32), "ffmpeg"
+    else:
+        require("faster_whisper", WHISPER_PIP_SPEC)
+        from faster_whisper.audio import decode_audio as pyav_decode
+        audio, decoder = pyav_decode(str(path), sampling_rate=SAMPLE_RATE), "pyav"
+    if len(audio) == 0:
+        raise RuntimeError("decoded audio is empty (damaged file or no audio track)")
+    return audio, decoder
+
+
+def load_target_audio(path: Path, start: Optional[float], end: Optional[float]) -> tuple:
+    """Decode, then return only the --start to --end range"""
+    audio, decoder = decode_audio(path)
+    full_duration = len(audio) / SAMPLE_RATE
+    first = int((start or 0.0) * SAMPLE_RATE)
+    last = int(end * SAMPLE_RATE) if end is not None else len(audio)
+    print(f"[INFO] decoded: {path.name} {format_duration(full_duration)} ({decoder})", file=sys.stderr)
+    target = audio[first:last]
+    if len(target) == 0:
+        raise RuntimeError("the processing range is empty (check --start and --end)")
+    return target, full_duration, decoder
+
+
+def load_whisper(model_size: str):
+    require("faster_whisper", WHISPER_PIP_SPEC)
+    from faster_whisper import WhisperModel
+    return WhisperModel(model_size, device="cpu", compute_type="int8")
+
+
+def run_whisper(model, audio, language: Optional[str], beam_size: int) -> tuple:
+    """faster-whisper yields segments lazily, so the transcription only finishes once they are listed"""
+    options = {"beam_size": beam_size}
+    if language:
+        options["language"] = language
+    else:
+        options["language_detection_segments"] = LANGUAGE_DETECTION_SEGMENTS
+    segments, info = model.transcribe(audio, **options)
+    return list(segments), info
+
+
+def transcribe(path: Path, model_size: str, language: Optional[str], beam_size: int,
+               start: Optional[float], end: Optional[float], timestamps: bool) -> tuple:
+    audio, full_duration, decoder = load_target_audio(path, start, end)
+    segments, info = run_whisper(load_whisper(model_size), audio, language, beam_size)
+    offset = start or 0.0
+
+    lines = []
+    for seg in segments:
+        text = seg.text.strip()
+        if text:
+            lines.append(f"[{format_duration(offset + seg.start)}] {text}" if timestamps else text)
+    meta = {
+        "duration": format_duration(full_duration),
+        "language": info.language,
+        "language_probability": round(info.language_probability, 2),
+        "model": model_size,
+        "decoder": decoder,
+    }
+    return lines, meta
+
+
+def transcribe_to_markdown(filepath: str, args: argparse.Namespace) -> tuple:
+    """Separate segments with blank lines so each is a Markdown paragraph. Paragraphs keep segments apart when rendered and let --chunk split by paragraph"""
+    lines, meta = transcribe(Path(filepath), args.model, args.language, args.beam_size,
+                             args.start, args.end, args.timestamps)
+    return "\n\n".join(lines), "faster-whisper", meta
+
+
+def middle_sample(audio):
+    """Cut the probe sample from the middle of the range to avoid silence and small talk at the edges"""
+    size = min(len(audio), PROBE_SAMPLE_SEC * SAMPLE_RATE)
+    first = (len(audio) - size) // 2
+    return audio[first:first + size]
+
+
+def estimate_ranges(probe_model_sec: float) -> dict:
+    """Scale the probe model's expected time by model size ratios and return a time range per model"""
+    speed, params = MODEL_RELATIVE_SPEED[PROBE_MODEL], MODEL_PARAMS_M[PROBE_MODEL]
+    return {
+        model: {
+            "min": format_duration(probe_model_sec * speed / MODEL_RELATIVE_SPEED[model]),
+            "max": format_duration(probe_model_sec * MODEL_PARAMS_M[model] / params),
+        }
+        for model in MODEL_CHOICES
+    }
+
+
+def describe_machine() -> dict:
+    """CPU cores and total memory for the model choice guide. Memory is null on Windows, which lacks sysconf"""
+    try:
+        memory_gb = round(os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES") / 1024 ** 3, 1)
+    except (AttributeError, ValueError, OSError):
+        memory_gb = None
+    return {"cpu_count": os.cpu_count(), "memory_gb": memory_gb}
+
+
+def probe_media(path: Path, language: Optional[str], beam_size: int,
+                start: Optional[float], end: Optional[float]) -> dict:
+    """Transcribe a sample with the probe model to measure machine speed, then estimate each model's time"""
+    audio, full_duration, decoder = load_target_audio(path, start, end)
+    target_sec = len(audio) / SAMPLE_RATE
+    sample = middle_sample(audio)
+    sample_sec = len(sample) / SAMPLE_RATE
+    model = load_whisper(PROBE_MODEL)
+    began = time.perf_counter()  # model download and load time stay out of the measurement
+    _, info = run_whisper(model, sample, language, beam_size)
+    realtime_factor = (time.perf_counter() - began) / sample_sec
+    return {
+        "duration": format_duration(full_duration),
+        "target_duration": format_duration(target_sec),
+        "probe_model": PROBE_MODEL,
+        "sample_sec": round(sample_sec),
+        "realtime_factor": round(realtime_factor, 3),
+        "language": info.language,
+        "language_probability": round(info.language_probability, 2),
+        "decoder": decoder,
+        **describe_machine(),
+        "estimates": estimate_ranges(target_sec * realtime_factor),
+    }
+
+
+# ---------------------------------------------------------------------------
 # Markdown table conversion
 # ---------------------------------------------------------------------------
 def clean_cell(text: Optional[str]) -> str:
@@ -306,11 +499,15 @@ def postprocess(text: str) -> str:
 
 
 def build_metadata(source: str, fmt: str, engine: str, char_count: int,
-                   chunk_idx: Optional[int] = None, total: Optional[int] = None) -> str:
+                   chunk_idx: Optional[int] = None, total: Optional[int] = None,
+                   extra: Optional[dict] = None) -> str:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     # write as a JSON string so YAML stays valid even if the file name contains a colon
     lines = ["---", f"source: {json.dumps(source, ensure_ascii=False)}", f"format: {fmt}",
              f"parsed_at: {now}", f"engine: {engine}", f"char_count: {char_count}"]
+    # transcription details (duration, detected language, model and so on), written as JSON strings because times contain colons
+    for key, value in (extra or {}).items():
+        lines.append(f"{key}: {json.dumps(value, ensure_ascii=False)}")
     if chunk_idx is not None:
         lines.append(f"chunk: {chunk_idx}")
     if total is not None:
@@ -381,35 +578,69 @@ def parse(filepath: str, fmt: str) -> tuple:
     return parse_with_markitdown(filepath), "markitdown"
 
 
+def exit_with_error(error: Exception) -> None:
+    """Print the install command for a missing package or the cause of any other error, then exit"""
+    if isinstance(error, MissingDependency):
+        print(f"[ERROR] transcription package missing. Install command: python -m pip install {error}", file=sys.stderr)
+    else:
+        print(f"[ERROR] parsing failed: {error}", file=sys.stderr)
+    sys.exit(1)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Convert document files to Markdown")
     ap.add_argument("input", help="input file path")
-    ap.add_argument("output", help="output .md file path (output folder with --chunk)")
+    ap.add_argument("output", nargs="?",
+                    help="output .md file path (output folder with --chunk, omitted with --probe)")
     ap.add_argument("--chunk", action="store_true", help="split by headings and paragraphs")
     ap.add_argument("--chunk-size", type=int, default=DEFAULT_CHUNK_SIZE, help="target characters per chunk")
-    ap.add_argument("--allow-audio-upload", action="store_true",
-                    help="set only when the user agreed to send audio to an external speech recognition service")
+    ap.add_argument("--probe", action="store_true",
+                    help="estimate transcription time per model from a sample transcription (audio and video only)")
+    ap.add_argument("--model", default=DEFAULT_MODEL, choices=MODEL_CHOICES, help="Whisper model size")
+    ap.add_argument("--language", default=None, help="audio language code (e.g. ko, en). Detected automatically when omitted")
+    ap.add_argument("--beam-size", type=int, default=DEFAULT_BEAM_SIZE, help="beam search size")
+    ap.add_argument("--start", help="start time for audio (e.g. 00:10:00)")
+    ap.add_argument("--end", help="end time for audio (e.g. 00:25:00)")
+    ap.add_argument("--timestamps", action="store_true", help="prefix each transcript segment with a time")
     args = ap.parse_args()
+    try:
+        args.start, args.end = parse_time_arg(args.start), parse_time_arg(args.end)
+    except ValueError:
+        ap.error("invalid --start or --end format (e.g. 00:10:00)")
 
     src_path = Path(args.input)
     if not src_path.is_file():
         print(f"[ERROR] file not found: {args.input}", file=sys.stderr)
         sys.exit(1)
-    if contains_audio(args.input) and not args.allow_audio_upload:
-        print("[ERROR] audio conversion sends the audio to a Google speech recognition service. "
-              "Get the user's consent, then run again with --allow-audio-upload", file=sys.stderr)
+    if zip_contains_media(args.input):
+        print("[ERROR] the ZIP file contains audio or video. Extract it and convert each file separately", file=sys.stderr)
         sys.exit(2)
 
     fmt = detect_format(args.input)
+    if args.probe:
+        if fmt != "media":
+            ap.error("--probe works only with audio and video files")
+        try:
+            result = probe_media(src_path, args.language, args.beam_size, args.start, args.end)
+        except Exception as e:
+            exit_with_error(e)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return
+    if not args.output:
+        ap.error("output path required (may be omitted only with --probe)")
+
     src, stem = src_path.name, src_path.stem
     ext = src_path.suffix.lower().lstrip(".")
     print(f"[INFO] input: {src} | format: {fmt}")
 
+    media_meta = None
     try:
-        text, engine = parse(args.input, fmt)
+        if fmt == "media":
+            text, engine, media_meta = transcribe_to_markdown(args.input, args)
+        else:
+            text, engine = parse(args.input, fmt)
     except Exception as e:
-        print(f"[ERROR] parsing failed: {e}", file=sys.stderr)
-        sys.exit(1)
+        exit_with_error(e)
 
     text = postprocess(text)
     print(f"[INFO] engine: {engine} | characters: {len(text):,}")
@@ -421,11 +652,12 @@ def main() -> None:
         chunks = chunk_by_heading(text, args.chunk_size)
         print(f"[INFO] chunks: {len(chunks)}")
         for i, chunk in enumerate(chunks, 1):
-            meta = build_metadata(src, ext, engine, len(chunk), i, len(chunks))
+            meta = build_metadata(src, ext, engine, len(chunk), i, len(chunks), media_meta)
             write_md(out_dir / f"{stem}_chunk_{i:03d}.md", meta, chunk)
     else:
         out_dir = Path(args.output).parent
-        write_md(Path(args.output), build_metadata(src, ext, engine, len(text)), text)
+        meta = build_metadata(src, ext, engine, len(text), extra=media_meta)
+        write_md(Path(args.output), meta, text)
 
     path = args.input
     extras = []

@@ -68,6 +68,9 @@ MODEL_RELATIVE_SPEED = {"tiny": 10, "base": 7, "small": 4, "medium": 2, "large-v
 MODEL_CHOICES = list(MODEL_PARAMS_M)
 PROBE_MODEL = "tiny"         # 내려받기와 실행이 가장 빠른 모델로 기기 속도 측정
 PROBE_SAMPLE_SEC = 60        # Whisper 처리 단위(30초) 2개 분량. 짧으면 측정 편차가 커짐
+# 언어 자동 감지는 기본값으로 앞 30초만 확인하므로 녹음 앞부분이 무음이면 다른 언어로 감지됨
+# 감지 확률이 0.5를 넘는 구간이 나올 때까지 30초 단위로 이어서 확인하며 이 값은 확인할 최대 구간 수(앞 5분)
+LANGUAGE_DETECTION_SEGMENTS = 10
 
 # 매직넘버 대신 이름을 부여한 기준값
 CHUNK_OVERFLOW_RATIO = 1.5   # 제목 단위 청크가 기준의 1.5배를 넘으면 문단 단위로 다시 분할
@@ -473,6 +476,8 @@ def run_whisper(model, audio, language, beam_size):
     options = {"beam_size": beam_size}
     if language:
         options["language"] = language
+    else:
+        options["language_detection_segments"] = LANGUAGE_DETECTION_SEGMENTS
     segments, info = model.transcribe(audio, **options)
     return list(segments), info
 
