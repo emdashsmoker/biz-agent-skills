@@ -21,7 +21,7 @@ Compute relationship data between people, teams, organizations, companies or cou
 
 ## Setup
 
-Required packages are networkx, numpy, pandas, scipy and matplotlib. Excel input also needs openpyxl, and label overlap adjustment uses adjustText. Tested versions: NetworkX 3.6, pandas 3.0, numpy 2.4, scipy 1.17, matplotlib 3.10.
+Required packages are networkx, numpy, pandas, scipy and matplotlib. Excel input also needs openpyxl, and label overlap adjustment uses adjustText.
 
 ```bash
 pip install networkx numpy pandas scipy matplotlib openpyxl adjustText

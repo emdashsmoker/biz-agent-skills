@@ -107,7 +107,7 @@ rhwp export-pdf <input.hwp or input.hwpx> -o <output.pdf>
 
 - If the commands above do not run, find the command with the same function in `rhwp --help` and use it.
 - `--verify` reads the converted HWPX again and compares its content with the source. If differences are reported, tell the user about them.
-- When the user asks for PNG mode (a PNG-based PDF), make the page PNGs with the page PNG output command of rhwp (named `export-png` at the time of writing) and build a PDF that holds those PNGs in page order, one per page. Build the PDF with an image tool that the execution environment has (Pillow and so on).
+- When the user asks for PNG mode (a PNG-based PDF) for the PDF conversion of an HWP or HWPX file, make the page PNGs with the page PNG output command of rhwp (named `export-png` at the time of writing) and build a PDF that holds those PNGs in page order, one per page. Build the PDF with an image tool that the execution environment has (Pillow and so on).
     - Whether an rhwp executable has the page PNG output feature depends on its build configuration. If the command fails because the feature is missing, obtain an executable that has the feature in the route order of "Obtaining rhwp".
     - On a route that needs compiling, build with the build feature option that the official guidance requires for page PNG output. The example at the time of writing is `cargo install rhwp --locked --bin rhwp --features native-skia`. Check the option name in the official guidance at the time of obtaining.
     - If no executable with the feature can be obtained, tell the user and convert with `export-pdf`.

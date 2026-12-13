@@ -92,7 +92,7 @@ When attachments arrive, compare the platform tags in the file names and the act
 
 ### 4. Plan for size
 
-Each platform limits skill uploads. Per official documentation at the time of writing, the Claude API allows 30MB for all files combined after decompression. The OpenAI API allows 25MB after decompression and 500 files. On claude.ai, users have reported that a zip holding more than 200 files was refused. A dependency skill meant for several platforms targets 25MB or less after decompression and 200 files or fewer by default. When you can read the current official figures, those figures take precedence.
+Each platform limits skill uploads. Check the limits of each platform and the links to the official documentation in the Skill upload limits section of references/platforms.md. A dependency skill meant for several platforms targets 25MB or less after decompression and 200 files or fewer by default. When you can read the current official figures, those figures take precedence.
 
 The limit counts the size of the files inside the skill folder. An archive stored in the folder counts at its compressed size, so a higher compression ratio fits more. After assembly, measure the total folder size and the file count.
 
