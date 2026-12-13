@@ -1,2 +1,2 @@
-48b879f0db408aad6f524c8593608176b50ef624e5353148eabd0f4aa2ae59df  practical-calc-lite-en.skill
-f8bf97c09ba8011178643ae770b97044d75f1746731bde71e8b0b6939c3a0152  practical-calc-lite-ko.skill
+503c53a04c1f56b685fd8e1a709ccbc4dc42ef85e2c9ee7b075d5037e8f9cf05  practical-calc-lite-en.skill
+9688702164b80ec59c7c1bc72ba2f4fc12a05c74b908244be9a059694193201a  practical-calc-lite-ko.skill

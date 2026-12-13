@@ -239,7 +239,7 @@ A skill folder holds SKILL.md and subfolders created only when needed. The model
 
 - In the body, state the condition for reading or running each bundled file ("read references/table.md when building a table" gets read at the right moment, where "see references for details" does not)
 - Link reference files only one level deep from SKILL.md, and have per-variant reference files read only for their variant
-- Prefer standard libraries in scripts, and state needed dependencies in the body. For a program that the skill downloads and runs (an executable, an install script, and so on), name the official source in the body, and when the distributor publishes a checksum or a signature, place a step that compares the downloaded file against it before the run (a downloaded program runs with the user's rights in the user's execution environment)
+- Prefer standard libraries in scripts, and state needed dependencies in the body. For a program that the skill downloads and runs (an executable, an install script, and so on), name the official source in the body, and when the distributor publishes a checksum or a signature and it can be obtained, place a step that compares the downloaded file against it before the run (a downloaded program runs with the user's rights in the user's execution environment)
 - Have scripts take input as arguments and provide usage help and error messages that give the cause and the fix (a script that waits for interactive input halts the run)
 - Send script results to stdout and progress and warnings to stderr, and default to a summary when results are large (harnesses may omit part of a long output)
 - When improving an existing skill, keep the original name and folder name, and edit a copy in a writable location
