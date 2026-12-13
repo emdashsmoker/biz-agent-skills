@@ -4,7 +4,7 @@
 
 엔진 매핑
     PDF  -> markitdown(본문) + pdfplumber(표, 표가 있을 때만 별도 파일)
-    HWPX -> python-hwpx export_markdown -> TextExtractor -> BeautifulSoup XML 해석
+    HWPX -> python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> BeautifulSoup XML 해석
     HWP  -> pyhwp hwp5txt -> olefile 바이너리 해석
     기타 -> markitdown
 
@@ -33,6 +33,13 @@ from typing import Optional
 DEFAULT_CHUNK_SIZE = 2000          # 청크 기본 글자 수
 CHUNK_OVERSIZE_RATIO = 1.5         # 제목 단위 청크가 이 배수를 넘으면 문단 단위로 다시 나눔
 HWP5TXT_TIMEOUT_SEC = 60           # hwp5txt 실행 제한 시간
+# python-hwpx와 python-hwpx-automation의 지원 범위 (하한 이상, 상한 미만).
+# 두 패키지는 공개 이름을 major 경계에서만 삭제하므로 상한은 다음 major. 하한은 이 스크립트의 동작을 확인한 버전
+HWPX_VERSION_RANGE = ("7.3.1", "8")
+HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
+HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
+    *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
+HWPX_FALLBACK_NOTE = "표가 마크다운 표로 나오지 않을 수 있음"
 
 # HWP 5.0 공개 문서 기준 값
 HWP_PROPERTY_OFFSET = 36           # FileHeader 안의 속성 필드 위치
@@ -99,31 +106,56 @@ def parse_with_markitdown(filepath: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# HWPX: 표를 마크다운 표로 바로 만드는 export_markdown을 먼저 쓴다
+# HWPX: 표를 마크다운 표로 바로 만드는 to_markdown을 먼저 쓴다
 # ---------------------------------------------------------------------------
 def parse_hwpx(filepath: str) -> tuple:
     """앞 엔진이 오류를 내거나 빈 결과를 내면 다음 엔진으로 넘어간다."""
     engines = [
-        (_parse_hwpx_export_markdown, "python-hwpx/export_markdown"),
+        (hwpx_to_markdown, "python-hwpx-automation/to_markdown"),
         (_parse_hwpx_text_extractor, "python-hwpx/TextExtractor"),
     ]
+    failures, result = [], None
     for func, name in engines:
         try:
             text = func(filepath)
         except Exception as e:
-            print(f"[INFO] {name} 실패: {e}", file=sys.stderr)
+            failures.append(f"{name} 실패: {e}")
+            print(f"[INFO] {failures[-1]}", file=sys.stderr)
             continue
         if text and text.strip():
-            return text, name
-        print(f"[INFO] {name} 결과 없음", file=sys.stderr)
-    return _parse_hwpx_xml(filepath), "BeautifulSoup/XML"
+            result = (text, name)
+            break
+        failures.append(f"{name} 결과 없음")
+        print(f"[INFO] {failures[-1]}", file=sys.stderr)
+    if result is None:
+        result = (_parse_hwpx_xml(filepath), "BeautifulSoup/XML")
+    if failures:   # 1순위가 아닌 경로의 결과
+        print(f"[WARN] {result[1]} 경로로 변환 (1순위 {failures[0]}). {HWPX_FALLBACK_NOTE}", file=sys.stderr)
+    return result
 
 
-def _parse_hwpx_export_markdown(filepath: str) -> str:
-    from hwpx.tools.exporter import export_markdown
+def version_numbers(version):
+    return tuple(int(n) for n in version.split("+")[0].split(".") if n.isdigit())
 
-    with open(filepath, "rb") as f:
-        return export_markdown(f.read(), include_tables=True)
+
+def hwpx_version_supported(version):
+    """python-hwpx 버전이 HWPX_VERSION_RANGE 안인지 확인. 번호를 읽을 수 없는 버전 문자열은 판별하지 않고 통과"""
+    found = version_numbers(version)
+    low, high = (version_numbers(v) for v in HWPX_VERSION_RANGE)
+    return len(found) < 2 or low <= found < high
+
+
+def hwpx_to_markdown(path):
+    """표를 마크다운 표로 내는 1순위 경로"""
+    try:
+        import hwpx
+        if not hwpx_version_supported(hwpx.__version__):
+            raise ImportError(f"python-hwpx {hwpx.__version__}은 지원 범위 밖")
+        from hwpx_automation.markdown import to_markdown
+    except ImportError as exc:
+        # 설치 상태가 원인인 실패는 설치 명령을 붙여 알리고 다음 경로로 넘김
+        raise RuntimeError(f"{exc}. 설치 명령: pip install {HWPX_PIP_SPEC}") from exc
+    return to_markdown(str(path), include_tables=True)
 
 
 def _parse_hwpx_text_extractor(filepath: str) -> str:

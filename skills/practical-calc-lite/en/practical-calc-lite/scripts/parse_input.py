@@ -2,7 +2,7 @@
 
 Engines
   .pdf                       markitdown (text) + pdfplumber (tables, separate file if any)
-  .hwpx                      python-hwpx export_markdown -> TextExtractor -> raw XML text
+  .hwpx                      python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> raw XML text
   .hwp                       built-in HWP 5.0 reader (olefile); tables come out as plain paragraphs
   .docx .pptx .xlsx .xls .csv .json .xml .html .htm .txt .md .epub .zip   markitdown
 Only local files are accepted.
@@ -27,6 +27,14 @@ MARKITDOWN_EXTENSIONS = {".docx", ".pptx", ".xlsx", ".xls", ".csv", ".json", ".x
                          ".html", ".htm", ".txt", ".md", ".epub", ".zip"}
 CHUNK_SIZE_DEFAULT = 2000
 CHUNK_OVERFLOW_RATIO = 1.5
+# Supported range of python-hwpx and python-hwpx-automation (lower bound inclusive, upper bound exclusive).
+# Both packages remove public names only at a major boundary, so the upper bound is the next major.
+# The lower bound is the version this script was verified with.
+HWPX_VERSION_RANGE = ("7.3.1", "8")
+HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
+HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
+    *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
+HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 
 # HWP 5.0 binary constants (Hancom published format, revision 1.3)
 HWP_SIGNATURE = b"HWP Document File"
@@ -62,21 +70,48 @@ def parse_pdf_tables(path):
     return "\n\n".join(blocks) or None
 
 
+def version_numbers(version):
+    return tuple(int(n) for n in version.split("+")[0].split(".") if n.isdigit())
+
+
+def hwpx_version_supported(version):
+    """True if the python-hwpx version is inside HWPX_VERSION_RANGE. A version string without readable numbers passes unchecked."""
+    found = version_numbers(version)
+    low, high = (version_numbers(v) for v in HWPX_VERSION_RANGE)
+    return len(found) < 2 or low <= found < high
+
+
+def hwpx_to_markdown(path):
+    """First choice: the converter that writes tables as Markdown tables."""
+    try:
+        import hwpx
+        if not hwpx_version_supported(hwpx.__version__):
+            raise ImportError(f"python-hwpx {hwpx.__version__} is outside the supported range")
+        from hwpx_automation.markdown import to_markdown
+    except ImportError as exc:
+        # a failure caused by the installed packages carries the install command and moves on to the next engine
+        raise RuntimeError(f"{exc}. Install with: pip install {HWPX_PIP_SPEC}") from exc
+    return to_markdown(str(path), include_tables=True)
+
+
 def parse_hwpx(path):
     try:
-        from hwpx.tools.exporter import export_markdown
-        return export_markdown(path.read_bytes(), include_tables=True), "python-hwpx export_markdown"
-    except Exception as first:  # library API differences across versions
-        print(f"[INFO] export_markdown failed: {first}", file=sys.stderr)
+        return hwpx_to_markdown(path), "python-hwpx-automation to_markdown"
+    except Exception as first:  # packages missing, outside the supported range, or conversion error
+        first_error = first
     try:
         from hwpx.tools.text_extractor import TextExtractor
         with TextExtractor(str(path)) as extractor:
-            return extractor.extract_text(paragraph_separator="\n\n", skip_empty=True,
+            text = extractor.extract_text(paragraph_separator="\n\n", skip_empty=True,
                                           include_nested=True, object_behavior="skip",
-                                          preserve_breaks=True), "python-hwpx TextExtractor"
+                                          preserve_breaks=True)
+        engine = "python-hwpx TextExtractor"
     except Exception as second:
         print(f"[INFO] TextExtractor failed: {second}", file=sys.stderr)
-    return parse_hwpx_xml(path), "raw XML text"
+        text, engine = parse_hwpx_xml(path), "raw XML text"
+    print(f"[WARN] converted with {engine} (first choice to_markdown failed: {first_error}); {HWPX_FALLBACK_NOTE}",
+          file=sys.stderr)
+    return text, engine
 
 
 def parse_hwpx_xml(path):

@@ -54,13 +54,13 @@ Install only the packages for the input types at hand.
 |---|---|
 | Web address | httpx, trafilatura |
 | PDF, DOCX, PPTX, XLSX and other documents | markitdown[pdf,docx,pptx,xlsx,xls], pdfplumber |
-| HWPX | `python-hwpx==6.12.0`, beautifulsoup4, lxml |
-| HWP | pyhwp, olefile |
+| HWPX | `python-hwpx>=7.3.1,<8`, `python-hwpx-automation>=8.3.1,<9`, beautifulsoup4, lxml |
+| HWP | the same packages as HWPX, pyhwp, olefile |
 | Audio, video | faster-whisper, `av<19` |
 | Captions | none |
 
 ```bash
-pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx==6.12.0" beautifulsoup4 lxml olefile faster-whisper "av<19"
+pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" beautifulsoup4 lxml olefile faster-whisper "av<19"
 pip install pyhwp
 ```
 
@@ -69,7 +69,10 @@ pip install pyhwp
 - If pyhwp fails with a build error mentioning `install_layout`, retry with `SETUPTOOLS_USE_DISTUTILS=stdlib pip install pyhwp`. If it still fails, continue without pyhwp. HWP files then go through the olefile fallback.
 - ffmpeg is optional. The script uses it for audio decoding when present and uses the decoder bundled with faster-whisper otherwise.
 - The decoder bundled with faster-whisper 1.2.1 does not work with PyAV 19 or later, so the install command keeps the `av<19` condition. If an error mentioning `metadata_errors` appears where ffmpeg is absent, reinstall PyAV with `pip install "av<19"` and try again.
-- python-hwpx 7.0 moved the export_markdown function to a separate package. With 7.0 or later the TextExtractor path runs, and tables do not come out as Markdown tables. The install command therefore pins python-hwpx to 6.12.0. If another version is installed, reinstall it with `pip install "python-hwpx==6.12.0"`.
+- Install python-hwpx and python-hwpx-automation within the ranges in the command above. Both packages remove public names only at a major boundary, and the script was verified with the lower bounds (python-hwpx 7.3.1, python-hwpx-automation 8.3.1). If an installed version is outside the range, the script prints a `[WARN]` line with the install command and continues with the next conversion path.
+- If HWPX conversion moves on to the next path because of a python-hwpx error while the installed versions are inside the range, reinstall the lower bounds with `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. If the second run also fails, fix only the failing call and record the fix in the final report.
+- If the output shows DeprecationWarning lines, continue the work and quote that text unchanged in the final report.
+- For HWP files, if the rhwp (https://github.com/edwardkim/rhwp) executable is on PATH or in the cargo install folder (default `~/.cargo/bin`), a document that to_markdown fails on is converted to HWPX with rhwp and then converted. rhwp is optional. Without it, the script continues with the pyhwp path.
 - Whisper models download from Hugging Face on the first transcription. Transcription cannot run where network access is restricted, so tell the user.
 - If the script returns a `missing_dependency` error, run the `install` command in the result and try again.
 
@@ -82,8 +85,8 @@ pip install pyhwp
 | Web page | http, https address | trafilatura extracts body and metadata, simple HTML extraction on failure | `web_(address hash).md` |
 | File at a web address | Extensions below | Downloaded, then processed like a local file | Result for that file type |
 | PDF | .pdf | markitdown for body text, pdfplumber for tables | `(name)_parsed.md`, plus `(name)_tables.md` when tables exist |
-| HWPX | .hwpx | python-hwpx export_markdown, then TextExtractor, then direct XML parsing | `(name)_parsed.md` |
-| HWP | .hwp | pyhwp (hwp5txt), then olefile record parsing | `(name)_parsed.md` |
+| HWPX | .hwpx | python-hwpx-automation to_markdown, then python-hwpx TextExtractor, then direct XML parsing | `(name)_parsed.md` |
+| HWP | .hwp | python-hwpx-automation to_markdown, then rhwp conversion to HWPX followed by the HWPX order, then pyhwp (hwp5txt) and olefile record parsing | `(name)_parsed.md` |
 | Other documents | .docx .pptx .xlsx .xls .csv .json .xml .html .htm .txt .md .epub .zip | markitdown | `(name)_parsed.md` |
 | Images | .jpg .jpeg .png | markitdown (EXIF metadata only) | `(name)_parsed.md` |
 | Captions | .srt .vtt | Removes timing lines, markup tags, and consecutive duplicate lines | `(name)_captions.md` |
@@ -134,11 +137,14 @@ The script prints a JSON summary. Read the file in `output_path` (or `chunk_path
 | `missing_dependency` | Package not installed | Run the `install` command, then retry |
 | `encrypted` | Password-protected file | Ask for an unlocked copy |
 | `text_empty` | Almost no text (a scanned document, for example) | Tell the user optical character recognition (OCR) is needed |
-| `hwp_table_placeholder` | pyhwp replaces table content with placeholders | If table content matters, ask for the file saved as HWPX |
+| `hwpx_table_fallback` | to_markdown failed and another path converted the file, so tables may not come out as Markdown tables | If the error text in the `[WARN]` line contains an install command, run it and retry. If a retry is not possible, tell the user how the table quality differs |
+| `hwp_table_placeholder` | pyhwp replaces table content with placeholders | If the to_markdown error text in the log contains an install command, run it and retry. If tables still do not come out, ask for the file saved as HWPX |
 | `hwp_olefile_fallback` | Fallback parser used, garbled characters possible | If garbled characters appear, ask for the file saved as HWPX |
 | `unsupported_extract` | Format cannot be extracted | List supported formats and ask for the file saved as docx, pptx, or similar |
 | `unsupported_content_type` | The address is neither a web page nor a supported file | Tell the user it cannot be accessed |
 | `failed` | Request or conversion failed (see `status_code`, `detail`) | Try another address or ask for the file |
+
+The to_markdown output for HWPX and HWP escapes body characters that overlap with Markdown syntax (`R&amp;D`, `3\~5`, `\- item`, `&lt;Table 1&gt;` and so on). A Markdown viewer shows the original characters. When reading the output, read each escape as the original character and write the original character in the write-up.
 
 ### Web addresses
 

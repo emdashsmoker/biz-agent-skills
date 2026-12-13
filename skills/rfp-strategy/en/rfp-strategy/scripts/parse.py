@@ -4,7 +4,7 @@ Convert document files to Markdown (.md).
 
 Engine mapping
     PDF  -> markitdown (body) + pdfplumber (tables, separate file only when tables exist)
-    HWPX -> python-hwpx export_markdown -> TextExtractor -> BeautifulSoup XML parsing
+    HWPX -> python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> BeautifulSoup XML parsing
     HWP  -> pyhwp hwp5txt -> olefile binary parsing
     Other -> markitdown
 
@@ -34,6 +34,13 @@ from typing import Optional
 DEFAULT_CHUNK_SIZE = 2000          # default characters per chunk
 CHUNK_OVERSIZE_RATIO = 1.5         # re-split by paragraph when a heading chunk exceeds this multiple
 HWP5TXT_TIMEOUT_SEC = 60           # time limit for hwp5txt
+# Supported range of python-hwpx and python-hwpx-automation (lower bound inclusive, upper bound exclusive).
+# Both packages remove public names only at a major boundary, so the upper bound is the next major. The lower bound is the version this script was verified with
+HWPX_VERSION_RANGE = ("7.3.1", "8")
+HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
+HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
+    *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
+HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 
 # Values from the public HWP 5.0 file format document
 HWP_PROPERTY_OFFSET = 36           # offset of the properties field in FileHeader
@@ -100,31 +107,56 @@ def parse_with_markitdown(filepath: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# HWPX: try export_markdown first because it renders tables as Markdown tables
+# HWPX: try to_markdown first because it renders tables as Markdown tables
 # ---------------------------------------------------------------------------
 def parse_hwpx(filepath: str) -> tuple:
     """Move to the next engine when one raises an error or returns nothing."""
     engines = [
-        (_parse_hwpx_export_markdown, "python-hwpx/export_markdown"),
+        (hwpx_to_markdown, "python-hwpx-automation/to_markdown"),
         (_parse_hwpx_text_extractor, "python-hwpx/TextExtractor"),
     ]
+    failures, result = [], None
     for func, name in engines:
         try:
             text = func(filepath)
         except Exception as e:
-            print(f"[INFO] {name} failed: {e}", file=sys.stderr)
+            failures.append(f"{name} failed: {e}")
+            print(f"[INFO] {failures[-1]}", file=sys.stderr)
             continue
         if text and text.strip():
-            return text, name
-        print(f"[INFO] {name} returned no text", file=sys.stderr)
-    return _parse_hwpx_xml(filepath), "BeautifulSoup/XML"
+            result = (text, name)
+            break
+        failures.append(f"{name} returned no text")
+        print(f"[INFO] {failures[-1]}", file=sys.stderr)
+    if result is None:
+        result = (_parse_hwpx_xml(filepath), "BeautifulSoup/XML")
+    if failures:   # result of a path other than the first choice
+        print(f"[WARN] converted with {result[1]} (first choice {failures[0]}). {HWPX_FALLBACK_NOTE}", file=sys.stderr)
+    return result
 
 
-def _parse_hwpx_export_markdown(filepath: str) -> str:
-    from hwpx.tools.exporter import export_markdown
+def version_numbers(version):
+    return tuple(int(n) for n in version.split("+")[0].split(".") if n.isdigit())
 
-    with open(filepath, "rb") as f:
-        return export_markdown(f.read(), include_tables=True)
+
+def hwpx_version_supported(version):
+    """True if the python-hwpx version is inside HWPX_VERSION_RANGE. A version string without readable numbers passes unchecked"""
+    found = version_numbers(version)
+    low, high = (version_numbers(v) for v in HWPX_VERSION_RANGE)
+    return len(found) < 2 or low <= found < high
+
+
+def hwpx_to_markdown(path):
+    """First-choice path that writes tables as Markdown tables"""
+    try:
+        import hwpx
+        if not hwpx_version_supported(hwpx.__version__):
+            raise ImportError(f"python-hwpx {hwpx.__version__} is outside the supported range")
+        from hwpx_automation.markdown import to_markdown
+    except ImportError as exc:
+        # a failure caused by the installed packages carries the install command and moves on to the next path
+        raise RuntimeError(f"{exc}. Install with: pip install {HWPX_PIP_SPEC}") from exc
+    return to_markdown(str(path), include_tables=True)
 
 
 def _parse_hwpx_text_extractor(filepath: str) -> str:

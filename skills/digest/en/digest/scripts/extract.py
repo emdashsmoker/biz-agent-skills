@@ -7,7 +7,7 @@ Processing path by input type
     Web address (http, https)  fetched with httpx; web pages go to trafilatura, files go to the file path
     Caption file (.srt, .vtt)  timing lines, markup tags, and consecutive duplicate lines removed
     Audio and video files      local transcription with faster-whisper (ffmpeg first, PyAV decoding if absent)
-    Documents                  PDF via markitdown and pdfplumber, HWPX via python-hwpx, HWP via pyhwp and olefile, others via markitdown
+    Documents                  PDF via markitdown and pdfplumber, HWPX and HWP via python-hwpx and python-hwpx-automation (HWP falls back to rhwp, pyhwp, and olefile in that order), others via markitdown
 
 Notice for the HWP fallback parser (parse_hwp_olefile)
     본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
@@ -81,9 +81,18 @@ SAMPLE_RATE = 16000          # Whisper input format (16 kHz mono)
 FFMPEG_TIMEOUT_SEC = 600
 # The PyAV decoder in faster-whisper 1.2.1 passes av.open the metadata_errors argument that PyAV 19 removed
 PYAV_PIP_SPEC = '"av<19"'
-# python-hwpx 7.0 moved export_markdown to a separate package, which sends HWPX to a fallback path without Markdown tables
-HWPX_PIP_SPEC = '"python-hwpx==6.12.0"'
+# Supported range of python-hwpx and python-hwpx-automation (lower bound inclusive, upper bound exclusive).
+# Both packages remove public names only at a major boundary, so the upper bound is the next major. The lower bound is the version this script was verified with
+HWPX_VERSION_RANGE = ("7.3.1", "8")
+HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
+HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
+    *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
+HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 HWP5TXT_TIMEOUT_SEC = 60
+# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). rhwp command names can change, so
+# if this name is missing in the current version, find the command with the same function in `rhwp --help` and replace it (checked with v0.9.2)
+RHWP_HWPX_COMMAND = "export-hwpx"
+RHWP_TIMEOUT_SEC = 300
 TRUNCATION_MARK = "\n\n[... truncated ...]"
 
 # HWP 5.0 record layout (per the public HWP document file format 5.0 specification)
@@ -276,15 +285,37 @@ def extract_pdf_tables(path):
     return "\n\n".join(blocks) if blocks else None
 
 
+def version_numbers(version):
+    return tuple(int(n) for n in version.split("+")[0].split(".") if n.isdigit())
+
+
+def hwpx_version_supported(version):
+    """True if the python-hwpx version is inside HWPX_VERSION_RANGE. A version string without readable numbers passes unchecked"""
+    found = version_numbers(version)
+    low, high = (version_numbers(v) for v in HWPX_VERSION_RANGE)
+    return len(found) < 2 or low <= found < high
+
+
+def hwpx_to_markdown(path):
+    """First-choice path that writes tables as Markdown tables"""
+    try:
+        import hwpx
+        if not hwpx_version_supported(hwpx.__version__):
+            raise ImportError(f"python-hwpx {hwpx.__version__} is outside the supported range")
+        from hwpx_automation.markdown import to_markdown
+    except ImportError as exc:
+        # a failure caused by the installed packages carries the install command and moves on to the next path
+        raise RuntimeError(f"{exc}. Install with: pip install {HWPX_PIP_SPEC}") from exc
+    return to_markdown(str(path), include_tables=True)
+
+
 def parse_hwpx(path):
-    """Try export_markdown, then TextExtractor, then direct XML parsing"""
+    """Try to_markdown, then TextExtractor, then direct XML parsing"""
     require("hwpx", HWPX_PIP_SPEC)
     try:
-        from hwpx.tools.exporter import export_markdown
-        with open(path, "rb") as f:
-            return export_markdown(f.read(), include_tables=True), "python-hwpx/export_markdown", []
+        return hwpx_to_markdown(path), "python-hwpx-automation/to_markdown", []
     except Exception as exc:
-        print(f"[INFO] export_markdown failed: {exc}", file=sys.stderr)
+        first_error = exc
     try:
         from hwpx.tools.text_extractor import TextExtractor
         with TextExtractor(str(path)) as extractor:
@@ -292,10 +323,12 @@ def parse_hwpx(path):
                 paragraph_separator="\n\n", skip_empty=True, include_nested=True,
                 object_behavior="skip", preserve_breaks=True,
             )
-        return text, "python-hwpx/TextExtractor", []
+        engine = "python-hwpx/TextExtractor"
     except Exception as exc:
         print(f"[INFO] TextExtractor failed: {exc}", file=sys.stderr)
-    return parse_hwpx_xml(path), "beautifulsoup/xml", []
+        text, engine = parse_hwpx_xml(path), "beautifulsoup/xml"
+    print(f"[WARN] converted with {engine} (first choice to_markdown failed: {first_error}). {HWPX_FALLBACK_NOTE}", file=sys.stderr)
+    return text, engine, ["hwpx_table_fallback"]
 
 
 def parse_hwpx_xml(path):
@@ -318,8 +351,44 @@ def parse_hwpx_xml(path):
     return "\n\n".join(texts + tables)
 
 
+def find_rhwp():
+    """rhwp on PATH, otherwise rhwp in the folder where cargo install places executables"""
+    found = shutil.which("rhwp")
+    if found:
+        return found
+    roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
+    for cand in (Path(root) / "bin" / name for root in roots if root for name in ("rhwp", "rhwp.exe")):
+        if cand.is_file() and os.access(cand, os.X_OK):
+            return str(cand)
+    return None
+
+
+def parse_hwp_rhwp(path):
+    """Convert HWP to HWPX with rhwp, then process it in the HWPX conversion order. Tables come out as Markdown tables"""
+    rhwp = find_rhwp()
+    if not rhwp:
+        raise RuntimeError("rhwp executable not found")
+    with tempfile.TemporaryDirectory() as tmp:
+        hwpx_path = Path(tmp) / (Path(path).stem + ".hwpx")
+        result = subprocess.run([rhwp, RHWP_HWPX_COMMAND, str(path), str(hwpx_path)],
+                                capture_output=True, text=True, timeout=RHWP_TIMEOUT_SEC)
+        if result.returncode != 0 or not hwpx_path.exists():
+            raise RuntimeError((result.stderr or result.stdout).strip()[-200:] or f"exit code {result.returncode}")
+        text, _, warnings = parse_hwpx(hwpx_path)
+    return text, "rhwp/export-hwpx", warnings
+
+
 def parse_hwp(path):
-    """Use pyhwp (hwp5txt) first. Fall back to olefile record parsing on failure"""
+    """Try to_markdown, rhwp HWPX conversion, pyhwp (hwp5txt), then olefile record parsing.
+    python-hwpx can also open HWP 5.0 files, so try to_markdown first because it writes tables as Markdown tables"""
+    try:
+        return hwpx_to_markdown(path), "python-hwpx-automation/to_markdown", []
+    except Exception as exc:
+        print(f"[INFO] to_markdown failed: {exc}", file=sys.stderr)
+    try:
+        return parse_hwp_rhwp(path)
+    except Exception as exc:
+        print(f"[INFO] rhwp conversion failed: {exc}", file=sys.stderr)
     try:
         result = subprocess.run(
             ["hwp5txt", str(path)], capture_output=True, text=True, timeout=HWP5TXT_TIMEOUT_SEC,

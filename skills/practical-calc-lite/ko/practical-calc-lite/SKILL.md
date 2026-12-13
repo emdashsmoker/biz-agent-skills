@@ -22,10 +22,10 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 Python 3.9 이상에서 동작한다. 처음 한 번 아래 패키지를 설치한다.
 
 ```bash
-pip install "markitdown[pdf,docx,pptx,xlsx,xls]" "python-hwpx==6.12.0" olefile pandas openpyxl matplotlib
+pip install "markitdown[pdf,docx,pptx,xlsx,xls]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" olefile pandas openpyxl matplotlib
 ```
 
-python-hwpx는 6.12.0으로 고정한다. 7.0은 export_markdown 함수를 별도 패키지로 옮겼다. 7.0 이상에서는 표가 마크다운 표로 나오지 않는 텍스트 추출기가 쓰인다.
+python-hwpx와 python-hwpx-automation은 위 명령의 범위로 설치한다. 두 패키지는 공개 이름을 major 경계에서만 삭제하며 parse_input.py의 동작은 하한 버전(python-hwpx 7.3.1, python-hwpx-automation 8.3.1)에서 확인했다. 범위 안의 버전에서 HWPX의 마크다운 변환이 python-hwpx 오류로 실패하면 하한 버전을 `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"`로 재설치하여 다시 실행한다. 재실행도 실패하면 실패한 호출부만 수정하고 수정 내용을 최종 보고에 적는다. 실행 출력에 DeprecationWarning 줄이 보이면 작업을 계속하고 최종 보고에 그 문구를 그대로 적는다.
 
 모든 계산 스크립트는 같은 방식으로 실행한다.
 
@@ -62,7 +62,7 @@ python scripts/<도구>.py input.json --csv out_csv    # 보고서의 표를 CSV
 | 형식 | 처리 방법 |
 | --- | --- |
 | PDF | markitdown으로 본문을 뽑고 pdfplumber로 표를 찾아 `원본이름_tables.md` 로 따로 저장한다. 표가 없으면 표 파일을 만들지 않는다. |
-| HWPX | python-hwpx의 마크다운 변환을 먼저 쓰고, 실패하면 텍스트 추출기, 그다음 문서 XML의 글자를 직접 읽는다. |
+| HWPX | python-hwpx-automation의 마크다운 변환(to_markdown)을 먼저 사용하고 실패하면 python-hwpx의 텍스트 추출기, 그다음 문서 XML의 글자를 직접 읽는다. 뒤의 두 방법으로 변환되면 스크립트가 `[WARN]` 줄로 사용된 방법과 마크다운 변환의 오류 문구를 알리며 표가 마크다운 표로 나오지 않을 수 있다. 오류 문구에 설치 명령이 있으면 그 명령을 실행한 뒤 다시 변환한다. 마크다운 변환본은 마크다운 문법과 겹치는 본문 글자를 이스케이프로 표기하므로(`R&amp;D`, `3\~5`, `\- 항목`, `&lt;표 1&gt;` 등) 수치와 문구는 원문 글자로 읽는다. |
 | HWP | 스크립트에 들어 있는 HWP 5.0 판독기로 본문 문단을 읽는다. 표 안의 글자는 일반 문단으로 나온다. |
 | DOCX, PPTX, XLSX, XLS, CSV, JSON, XML, HTML, TXT, MD, EPUB, ZIP | markitdown으로 변환한다. |
 
