@@ -86,10 +86,11 @@ python scripts/<도구>.py input.json --csv out_csv    # 보고서의 표를 CSV
 - rhwp가 없으면 아래 원칙으로 확보한다. rhwp는 최신 정식 버전을 사용하므로 명령, 주소, 파일 이름은 특정 버전의 값으로 고정하지 않고 확보 시점의 공식 안내에서 확인한다.
     - (출처) rhwp 공식 저장소와 그 저장소가 안내하는 배포 경로를 사용한다. 이름이 같거나 비슷한 다른 패키지(라이브러리나 편집기 용도의 패키지 등)는 실행 파일의 확보 대상에서 제외한다.
     - (배포 상태 확인) 공식 저장소의 안내 문서, 릴리스, 패키지 등록 정보 등에서 그 시점의 최신 정식 버전과 배포 방식을 확인한다. 확인에는 실행 환경에서 접근할 수 있는 수단(웹 화면, 저장소 API, git 프로토콜 등)을 사용한다.
-    - (주소와 명령 예시) 실행 환경의 보안 검사는 문서에 명시되지 않은 주소의 접근을 거부하는 경우가 있으므로 접근할 주소를 구체적으로 적는다. 예시는 최신 릴리스 `https://github.com/edwardkim/rhwp/releases/latest`, 릴리스 자산 `https://github.com/edwardkim/rhwp/releases/download/<태그>/<파일명>`, 태그 조회 `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`, 저장소 API `https://api.github.com/repos/edwardkim/rhwp/releases/tags/<태그>`, 패키지 등록 정보 `https://crates.io/crates/rhwp`와 설치 명령 `cargo install rhwp --locked --bin rhwp` 등이다. 위 주소와 명령은 작성 시점의 값이며 공식 안내와 다르면 공식 안내를 따른다.
-    - (경로 선택) 현재 플랫폼(운영체제, CPU)에서 가능한 경로 중 소요 시간이 짧은 경로부터 시도한다. 경로의 예시는 사전 빌드 실행 파일 수신, 패키지 관리자 설치, 소스 빌드 등이다. 한 경로가 실패하면 원인을 확인하고 남은 경로를 실제로 시도한다.
+    - (주소와 명령 예시) 실행 환경의 보안 검사는 문서에 명시되지 않은 주소의 접근을 거부하는 경우가 있으므로 접근할 주소를 구체적으로 적는다. 예시는 최신 릴리스 `https://github.com/edwardkim/rhwp/releases/latest`, 릴리스 자산 `https://github.com/edwardkim/rhwp/releases/download/<태그>/<파일명>`, 태그 조회 `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`, 저장소 API `https://api.github.com/repos/edwardkim/rhwp/releases/tags/<태그>` 등이다. 위 주소와 명령은 작성 시점의 값이며 공식 안내와 다르면 공식 안내를 따른다.
+    - (경로 선택) 현재 플랫폼(운영체제, CPU)에서 가능한 경로 중 소요 시간이 짧은 경로부터 시도한다. 경로의 예시는 사전 빌드 실행 파일 수신, 패키지 관리자 설치(cargo 등), 소스 빌드 등이다. 한 경로가 실패하면 원인을 확인하고 남은 경로를 실제로 시도한다.
     - (무결성 확인) 배포처가 체크섬이나 서명(릴리스의 `SHA256SUMS.txt` 등)을 공개하면 받은 파일과 대조한다. 대조할 값이 없으면 내려받은 패키지를 자체 검증하는 경로(패키지 관리자 설치 등)를 먼저 시도한다. 그 경로도 쓸 수 없으면 검증 없이 받은 실행 파일의 사용 여부를 사용자에게 질의한다.
     - (배치) 실행 파일은 `~/.local/bin`에 rhwp(Windows는 rhwp.exe)라는 이름으로 둔다. 스크립트는 이 위치와 이름으로 rhwp를 찾는다. 배치한 실행 파일은 `--version` 옵션으로 실행하여 작동을 확인한다.
+    - (cargo 설치) cargo가 있고 설치된 Rust가 `cargo info rhwp`의 rust-version 값 이상이면 `cargo install rhwp --locked --bin rhwp`로 실행 파일을 설치한다. 실행 파일은 cargo 설치 폴더(기본 `~/.cargo/bin`)에 놓이며 스크립트가 이 폴더에서 rhwp를 찾는다. 명령과 옵션은 작성 시점의 값이며 공식 안내와 다르면 공식 안내를 따른다.
     - (컴파일이 필요한 경로) 패키지 관리자의 소스 설치와 소스 빌드는 실행 파일 수신보다 오래 걸린다. 실행 환경에 명령 실행 시간 제한이 있으면 백그라운드 실행 기능을 사용한다.
 - 실행 환경의 권한 검사가 rhwp를 받거나 실행하는 명령을 거부하면 확보를 멈추고 사용자에게 rhwp 내려받기와 실행의 허용 여부를 질의한다.
 - rhwp를 확보하지 못하면 그 사실을 사용자에게 알리고 변환을 진행한다. python-hwpx가 읽지 못하는 HWP는 pyhwp로 변환된다. 이때 표와 그림의 내용이 빠진다.
