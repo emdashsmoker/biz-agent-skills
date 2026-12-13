@@ -27,6 +27,34 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-13
+
+### digest
+- Fixed automatic language detection that read only the first 30 seconds of a recording by checking 30 seconds at a time up to the first five minutes until a window passes probability 0.5, so a near-silent opening no longer leads to another language (#163)
+- Added a step that passes the language detected by `--probe` with `--language` when its probability is above 0.5 (#163)
+- Added a note that the actual transcription time can exceed the `--probe` estimate (#163)
+
+* 언어 자동 감지의 녹음 앞 30초 한정 오류 수정 (감지 확률 0.5 초과 구간이 나올 때까지 앞 5분 범위의 30초 단위 추가 확인, 앞부분 무음 녹음의 다른 언어 감지 방지) (#163)
+* 감지 확률 0.5 초과 시 `--probe` 감지 언어의 `--language` 지정 단계 추가 (#163)
+* 실제 전사 시간의 `--probe` 예상 시간 초과 가능성 안내 추가 (#163)
+
+### md-parser
+- Changed audio transcription from the Google Web Speech API through markitdown to local faster-whisper transcription that keeps the audio on the user's machine and detects the language instead of fixing it to English (#163)
+- Added ogg, opus, aac, flac, wma, webm, amr, mkv, avi and mov to the audio and video formats (#163)
+- Added the `--probe`, `--model`, `--language`, `--beam-size`, `--start`, `--end` and `--timestamps` options and the transcription model choice steps based on the expected time per model (#163)
+- Changed audio output to one Markdown paragraph per transcript segment with duration, language, language_probability, model and decoder in the YAML header (#163)
+- Changed a ZIP file that contains audio or video to stop with exit code 2 so that each file is extracted and converted on its own (#163)
+- Removed the `--allow-audio-upload` option and the markitdown audio-transcription extra from the installation (#163)
+- Action needed: install faster-whisper and av<19 before converting audio and video (#163)
+
+* 음성 전사 방식을 markitdown의 Google 웹 음성 API 전송에서 faster-whisper 로컬 전사로 변경 (사용자 기기 안의 음성 처리, 영어 고정 대신 언어 자동 감지) (#163)
+* 음성 및 영상 형식에 ogg, opus, aac, flac, wma, webm, amr, mkv, avi, mov 추가 (#163)
+* `--probe`, `--model`, `--language`, `--beam-size`, `--start`, `--end`, `--timestamps` 옵션 및 모델별 예상 시간 기반 전사 모델 선택 절차 추가 (#163)
+* 음성 결과 형식을 전사 구간별 마크다운 문단으로 변경 (YAML 머리말의 duration, language, language_probability, model, decoder 기록) (#163)
+* 음성이나 영상이 든 ZIP 파일의 처리를 종료 코드 2 중단 후 파일별 변환 안내로 변경 (#163)
+* `--allow-audio-upload` 옵션 및 설치 명령의 markitdown audio-transcription 추가 기능 삭제 (#163)
+* 음성 및 영상 변환 시 faster-whisper 및 av<19 설치 필요 (#163)
+
 ## 2026-12-12
 
 ### biz-code-style
