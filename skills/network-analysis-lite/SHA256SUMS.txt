@@ -1,2 +1,2 @@
-d73185c624428b70b53f4acee340c14b86e685ee54b51929693a8642b294aaa9  network-analysis-lite-en.skill
-2be4047ed0a40551aadea04a191dcaac955da0990a2c3d24ae0c70797129eccd  network-analysis-lite-ko.skill
+de6da6c66f3216b1c9816b6d0ab998b47ab5ef09e469949622290991bee73041  network-analysis-lite-en.skill
+d39fcbafada09db18d372476a0de65f2bceded3d3865de2a8582a895854f51a1  network-analysis-lite-ko.skill
