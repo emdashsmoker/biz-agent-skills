@@ -69,6 +69,9 @@ MODEL_RELATIVE_SPEED = {"tiny": 10, "base": 7, "small": 4, "medium": 2, "large-v
 MODEL_CHOICES = list(MODEL_PARAMS_M)
 PROBE_MODEL = "tiny"         # fastest model to download and run, used to measure machine speed
 PROBE_SAMPLE_SEC = 60        # two Whisper windows (30 s each); shorter samples measure less steadily
+# Automatic language detection checks only the first 30 s by default, so silence at the start leads to a wrong language
+# Detection moves on 30 s at a time until a window passes probability 0.5; this is the maximum number of windows (first 5 minutes)
+LANGUAGE_DETECTION_SEGMENTS = 10
 
 # Named thresholds used across the script
 CHUNK_OVERFLOW_RATIO = 1.5   # heading chunks larger than 1.5x the target are split again by paragraph
@@ -474,6 +477,8 @@ def run_whisper(model, audio, language, beam_size):
     options = {"beam_size": beam_size}
     if language:
         options["language"] = language
+    else:
+        options["language_detection_segments"] = LANGUAGE_DETECTION_SEGMENTS
     segments, info = model.transcribe(audio, **options)
     return list(segments), info
 
