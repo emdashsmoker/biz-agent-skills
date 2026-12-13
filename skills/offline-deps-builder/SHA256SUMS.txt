@@ -1,2 +1,2 @@
-b8ac8072700b1c0516567b9699e66583b7ac234baaf67a4f1527c1bfb97466cb  offline-deps-builder-en.skill
-a082d5bf3efffefea724670e141d9afcc191dced4920a5a9eebf9def5998d3aa  offline-deps-builder-ko.skill
+357b18bd3e5e2305f0a0d37257b7e31b34e1360e19ef31d44dbd90fc30070ee3  offline-deps-builder-en.skill
+bb15df4d46194a630264b3cbfbb47bc8717e94afdbbb52964877f372f9889222  offline-deps-builder-ko.skill
