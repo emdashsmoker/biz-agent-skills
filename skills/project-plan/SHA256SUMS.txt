@@ -1,2 +1,2 @@
-7178b9f5039db2d6b75d1ddaf696b1eecdc3d3bda0581abad91371786c3320d3  project-plan-en.skill
-598d58d227339b66aa55ceb1ae0cbe23d551c352d90ff464d310b36b50821f28  project-plan-ko.skill
+ed39a9609ebc5054cc01075a811fb92d3f5a71bc46365e22d5b6774ef408a242  project-plan-en.skill
+a03433ef8efbfb6711bc7ac82963979513d1e8fe9895f63cef3bce528bc22ef6  project-plan-ko.skill

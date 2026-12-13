@@ -42,8 +42,8 @@ HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
     *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
 HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 
-# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). rhwp command names can change, so
-# if this name is missing in the current version, find the command with the same function in `rhwp --help` and replace it (checked with v0.9.2)
+# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). If the installed rhwp has no such
+# command, replace it with the command of the same function in `rhwp --help`
 RHWP_HWPX_COMMAND = "export-hwpx"
 RHWP_TIMEOUT_SEC = 300
 # Folder where the rhwp setup steps in SKILL.md place the release binary. rhwp is found here even when it is not on PATH

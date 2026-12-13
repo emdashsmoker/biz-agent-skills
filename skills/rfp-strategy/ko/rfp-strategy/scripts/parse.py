@@ -41,8 +41,8 @@ HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
     *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
 HWPX_FALLBACK_NOTE = "표가 마크다운 표로 나오지 않을 수 있음"
 
-# rhwp(https://github.com/edwardkim/rhwp)의 HWP -> HWPX 변환 명령. rhwp는 명령 이름이 바뀔 수 있으므로
-# 이 이름이 현 버전에 없으면 `rhwp --help`에서 같은 기능의 명령을 찾아 교체 (v0.9.2 확인)
+# rhwp(https://github.com/edwardkim/rhwp)의 HWP -> HWPX 변환 명령. 설치된 rhwp에 이 명령이 없으면
+# `rhwp --help`에서 같은 기능의 명령으로 교체
 RHWP_HWPX_COMMAND = "export-hwpx"
 RHWP_TIMEOUT_SEC = 300
 # SKILL.md의 rhwp 확보 절차가 릴리스 바이너리를 두는 폴더. PATH에 없어도 이 폴더에서 찾음

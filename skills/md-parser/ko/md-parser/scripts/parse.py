@@ -41,8 +41,8 @@ DEFAULT_CHUNK_SIZE = 2000
 # 제목 단위로 묶은 청크가 기준 크기의 이 배수를 넘으면 문단 단위로 다시 나눔
 OVERSIZE_CHUNK_FACTOR = 1.5
 HWP5TXT_TIMEOUT_SEC = 60
-# rhwp(https://github.com/edwardkim/rhwp)의 HWP -> HWPX 변환 명령. rhwp는 명령 이름이 바뀔 수 있으므로
-# 이 이름이 현 버전에 없으면 `rhwp --help`에서 같은 기능의 명령을 찾아 교체 (v0.9.2 확인)
+# rhwp(https://github.com/edwardkim/rhwp)의 HWP -> HWPX 변환 명령. 설치된 rhwp에 이 명령이 없으면
+# `rhwp --help`에서 같은 기능의 명령으로 교체
 RHWP_HWPX_COMMAND = "export-hwpx"
 RHWP_TIMEOUT_SEC = 300
 # SKILL.md의 rhwp 확보 절차가 릴리스 바이너리를 두는 폴더. PATH에 없어도 이 폴더에서 찾음
