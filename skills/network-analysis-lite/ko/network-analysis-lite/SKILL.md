@@ -19,7 +19,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 ## 실행 준비
 
-필수 패키지는 networkx, numpy, pandas, scipy, matplotlib이다. Excel 입력에는 openpyxl, 라벨 겹침 조정에는 adjustText가 추가로 쓰인다. 동작을 확인한 버전은 NetworkX 3.6, pandas 3.0, numpy 2.4, scipy 1.17, matplotlib 3.10이다.
+필수 패키지는 networkx, numpy, pandas, scipy, matplotlib이다. Excel 입력에는 openpyxl, 라벨 겹침 조정에는 adjustText가 추가로 쓰인다.
 
 ```bash
 pip install networkx numpy pandas scipy matplotlib openpyxl adjustText

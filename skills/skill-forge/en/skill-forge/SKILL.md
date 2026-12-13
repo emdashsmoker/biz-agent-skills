@@ -184,8 +184,8 @@ Every time the skill triggers, the body takes up context alongside the conversat
 - Write work-specific rules, cautions, and tool usage, and leave out general knowledge the model already has
 - Give each rule a short reason so the model judges unfamiliar situations by the rule's intent (reasons are followed more reliably than repeated emphasis)
 - State each instruction in the positive form (a positive instruction states the target state directly, so it is clear and applies as written to unfamiliar situations and other harnesses. A negative instruction lists what is prohibited case by case, so it is complex, the model has to infer the target state, and edge cases and maintenance burden grow)
-- For steps that tolerate varied results, give only the purpose and criteria, and for steps where a change in order causes errors, fix the commands and order (instructions that fix procedures and values in detail are only slightly more harness-neutral than code and can carry the same edge cases and maintenance load, so keep what is fixed to a minimum)
-- When several methods work, give one default and an exception path (listing equal options delays judgment and lowers consistency)
+- For steps that tolerate varied results, give only the purpose and criteria, and for steps where a change in order causes errors, fix the order (instructions that fix procedures and values in detail are only slightly more harness-neutral than code and can carry the same edge cases and maintenance load, so keep what is fixed to a minimum)
+- When several methods work, give a default and an exception path (listing equal options delays judgment and lowers consistency). For a command, give a default command, and describe the install methods, paths, and rights that differ by execution environment as the criteria for changing that command (the method differs by environment, and a system-level install can change the environment the user works in every day)
 - Write a procedure that works for every request of the same type (an instruction holding only one case's answer cannot be reused for other requests)
 - Give output formats as templates (models follow a concrete form more accurately than a prose description)
 - Keep work-specific facts the model tends to get wrong in the body as cautions
@@ -221,7 +221,7 @@ description: "{The skill's tasks}. {When to use it}. Use this skill whenever the
 - State judgment criteria as conditions a third party can apply with the same result (use quantities, order, and inclusion instead of adverbs people read differently)
 - Write in a concise, plain register, and include no unsupported claims
 - Write domain examples broadly enough that no specific organization or task shows, and mark each list of examples as open with "such as", "and so on", or '등' in Korean (an open list lets the model apply the same criteria to cases outside it)
-- Use wording limited to a specific product, harness, or operating system only when the user wants it, and describe install commands, paths, and rights that differ by environment through their purpose and criteria (the method differs by environment, and a system-level install can change the environment the user works in every day)
+- Use wording limited to a specific product, harness, or operating system only when the user wants it
 - Do not fix in the instructions date conditions that become wrong as time passes, or observations and measurements that can be reproduced only in a specific environment at a specific time (version-specific behavior, addresses, file names, error text, measured figures, and so on). Write them as steps that check the current state at run time
 - When a tilde (`~`) is used, write it in the way that fits the display format of the text (rendered Markdown, plain text, a document file, code, and so on) so that it displays as a literal character, and after writing check that the syntax of Markdown, other markup languages, code, and so on is intact (display formats handle the tilde differently, and in rendered Markdown two or more tildes in the same paragraph or item can make the text between them display as strikethrough)
 - In skills that produce outputs, instruct that the output must not reveal that a skill was applied or show the internal work process
@@ -239,7 +239,7 @@ A skill folder holds SKILL.md and subfolders created only when needed. The model
 
 - In the body, state the condition for reading or running each bundled file ("read references/table.md when building a table" gets read at the right moment, where "see references for details" does not)
 - Link reference files only one level deep from SKILL.md, and have per-variant reference files read only for their variant
-- Prefer standard libraries in scripts, and state needed dependencies in the body
+- Prefer standard libraries in scripts, and state needed dependencies in the body. For a program that the skill downloads and runs (an executable, an install script, and so on), name the official source in the body, and when the distributor publishes a checksum or a signature and it can be obtained, place a step that compares the downloaded file against it before the run (a downloaded program runs with the user's rights in the user's execution environment)
 - Have scripts take input as arguments and provide usage help and error messages that give the cause and the fix (a script that waits for interactive input halts the run)
 - Send script results to stdout and progress and warnings to stderr, and default to a summary when results are large (harnesses may omit part of a long output)
 - When improving an existing skill, keep the original name and folder name, and edit a copy in a writable location

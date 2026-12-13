@@ -105,7 +105,7 @@ rhwp export-pdf <입력.hwp 또는 입력.hwpx> -o <출력.pdf>
 
 - 위 명령이 실행되지 않으면 `rhwp --help`에서 같은 기능의 명령을 찾아 사용한다.
 - `--verify`는 변환한 HWPX를 다시 읽어 원본과 내용 차이를 대조한다. 차이가 보고되면 사용자에게 그 내용을 알린다.
-- 사용자가 PNG 모드(PNG 기반 PDF)를 요청하면 rhwp의 쪽 PNG 출력 명령(작성 시점의 이름은 `export-png`)으로 쪽 PNG를 만들고 그 PNG를 쪽 순서대로 한 쪽에 1장씩 담은 PDF를 만든다. PDF 구성에는 실행 환경에 있는 이미지 도구(Pillow 등)를 사용한다.
+- 사용자가 HWP나 HWPX의 PDF 변환에 PNG 모드(PNG 기반 PDF)를 요청하면 rhwp의 쪽 PNG 출력 명령(작성 시점의 이름은 `export-png`)으로 쪽 PNG를 만들고 그 PNG를 쪽 순서대로 한 쪽에 1장씩 담은 PDF를 만든다. PDF 구성에는 실행 환경에 있는 이미지 도구(Pillow 등)를 사용한다.
     - 쪽 PNG 출력 기능의 포함 여부는 rhwp 실행 파일의 빌드 구성에 따라 다르다. 명령이 기능 부재로 실패하면 이 기능을 갖춘 실행 파일을 "rhwp 확보"의 확보 순서대로 확보한다.
     - 컴파일이 필요한 경로는 공식 안내가 쪽 PNG 출력에 요구하는 빌드 기능 옵션을 추가하여 빌드한다. 작성 시점의 예시는 `cargo install rhwp --locked --bin rhwp --features native-skia`이며 옵션 이름은 확보 시점의 공식 안내에서 확인한다.
     - 이 기능을 갖춘 실행 파일을 확보하지 못하면 그 사실을 사용자에게 알리고 `export-pdf`로 변환한다.
