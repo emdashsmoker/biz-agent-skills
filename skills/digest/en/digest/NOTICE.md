@@ -29,20 +29,21 @@ This program does not bundle any item below. It installs, downloads or calls the
 
 | Item | License | Use |
 |---|---|---|
-| httpx | BSD-3-Clause | Required |
-| trafilatura | Apache-2.0 | Required |
 | markitdown | MIT | Required |
 | pdfplumber | MIT | Required |
 | python-hwpx | Apache-2.0 | Required |
 | python-hwpx-automation | Apache-2.0 | Required |
-| rhwp | MIT | Downloaded for HWP input |
+| httpx | BSD-3-Clause | Required |
+| trafilatura | Apache-2.0 | Required |
 | beautifulsoup4 | MIT | Required |
 | lxml | BSD-3-Clause | Required |
-| faster-whisper | MIT | Required |
+| rhwp | MIT | Downloaded for HWP input |
+| faster-whisper | MIT | Optional, for audio and video |
 | Whisper models (Systran faster-whisper) | MIT | Downloaded on first transcription |
 | pyhwp | AGPL-3.0-or-later | Optional, run as a separate process |
 | six | MIT | Optional, required by pyhwp |
 | FFmpeg | LGPL-2.1-or-later (GPL-2.0-or-later for some builds) | Optional |
+| ExifTool | Artistic-1.0-Perl or GPL-1.0-or-later | Optional |
 
 ## HWP format notice
 
