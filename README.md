@@ -231,7 +231,9 @@ Thanks to the developers and contributors of these projects.
 
 이 프로젝트들의 개발자와 기여자분들께 감사드립니다.
 
+- [rhwp](https://github.com/edwardkim/rhwp)
 - [python-hwpx](https://github.com/airmang/python-hwpx)
+- [python-hwpx-automation](https://github.com/airmang/python-hwpx-automation)
 - [pyhwp](https://github.com/mete0r/pyhwp)
 - [Owlready2](https://bitbucket.org/jibalamy/owlready2)
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
