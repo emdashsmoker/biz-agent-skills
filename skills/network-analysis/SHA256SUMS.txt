@@ -1,2 +1,2 @@
-914683004f3a173fef09276128b3b906e4e5e8fe342b1288fd340a5c31e435fd  network-analysis-en.skill
-8814f8a29bf8e4265b2cff244383483af66852ccb3d6bbd90d1fdddbd8281364  network-analysis-ko.skill
+bae10721adbb509608bedf1f0ba166b9c44fa7044b3ce188775be023618570e4  network-analysis-en.skill
+cb11dc52edf8d64422cd7747039ad3070561e1798e840894b0c6292e425550de  network-analysis-ko.skill

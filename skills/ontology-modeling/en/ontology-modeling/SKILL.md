@@ -165,11 +165,13 @@ Write the designed structure straight into the output. Definition lists, classif
 At the start of engine mode, run these three commands from the skill folder in order. The two scripts print the API list and the reference documents for this task, so read their output in full without head, tail or truncation.
 
 ```bash
-pip install owlready2        # on a protected system Python, use a virtual environment or add --break-system-packages
+pip install owlready2
 python scripts/extract_api.py
 python scripts/load_references.py
 ```
 
+- Install packages into an isolated environment for the work (a virtual environment, a conda environment, and so on). In a disposable execution environment that is discarded when the session ends, install directly in whatever way that environment allows
+- An install that changes the whole execution environment, such as an option that turns off the package protection of the system Python, the operating system package manager, or administrator rights, runs directly only in a disposable execution environment. In an environment that persists after the session, present what will be installed and the commands to the user and run them after the user allows it
 - Add the scripts folder to the import path and load the engine with `from onto_engine import *`
 - When the example code in a reference differs from the actual code in onto_engine.py, follow the actual code
 - The recommended size is up to 500 classes and 10,000 individuals. Larger ontologies work but take longer to build

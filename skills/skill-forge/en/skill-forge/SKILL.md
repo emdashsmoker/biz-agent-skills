@@ -137,7 +137,7 @@ Split the captured work process into steps and set the actor for each step. Step
 | User checkpoint | Steps such as setting direction, judging appropriateness, and sending externally that carry accountability for the result or are hard to undo | Where to ask for confirmation, what to show the user |
 
 - Make sequential steps the default process and add a branch only when processing differs by input type (a simpler process makes intermediate checks and error tracing easier)
-- Make model judgment the default actor, and use a script only for steps where instructions alone give inconsistent results or the same code would be rewritten every run (unneeded scripts add edge cases and maintenance load)
+- Make model judgment the default actor, and use a script only for steps where instructions alone give inconsistent results or the same code would be rewritten every run (newly added code and instructions can lead to new bugs and maintenance work. For stability and ease of maintenance, flexible model instructions are better than fixing behavior in code)
 - Check input material for gaps and format in the first step (a misread input spreads to every later step)
 - Handle numeric calculation by running code, and have unconfirmed facts checked with a tool or marked as unconfirmed
 - For steps that handle sensitive material, exclude sending it to external tools or add a pseudonymization step before them
@@ -184,7 +184,7 @@ Every time the skill triggers, the body takes up context alongside the conversat
 - Write work-specific rules, cautions, and tool usage, and leave out general knowledge the model already has
 - Give each rule a short reason so the model judges unfamiliar situations by the rule's intent (reasons are followed more reliably than repeated emphasis)
 - State each instruction in the positive form (a positive instruction states the target state directly, so it is clear and applies as written to unfamiliar situations and other harnesses. A negative instruction lists what is prohibited case by case, so it is complex, the model has to infer the target state, and edge cases and maintenance burden grow)
-- For steps that tolerate varied results, give only the purpose and criteria, and for steps where a change in order causes errors, fix the commands and order
+- For steps that tolerate varied results, give only the purpose and criteria, and for steps where a change in order causes errors, fix the commands and order (instructions that fix procedures and values in detail are only slightly more harness-neutral than code and can carry the same edge cases and maintenance load, so keep what is fixed to a minimum)
 - When several methods work, give one default and an exception path (listing equal options delays judgment and lowers consistency)
 - Write a procedure that works for every request of the same type (an instruction holding only one case's answer cannot be reused for other requests)
 - Give output formats as templates (models follow a concrete form more accurately than a prose description)
@@ -221,8 +221,8 @@ description: "{The skill's tasks}. {When to use it}. Use this skill whenever the
 - State judgment criteria as conditions a third party can apply with the same result (use quantities, order, and inclusion instead of adverbs people read differently)
 - Write in a concise, plain register, and include no unsupported claims
 - Write domain examples broadly enough that no specific organization or task shows, and mark each list of examples as open with "such as", "and so on", or '등' in Korean (an open list lets the model apply the same criteria to cases outside it)
-- Use wording that depends on a specific product or harness name only when the user wants it
-- Do not write date conditions that become wrong as time passes
+- Use wording limited to a specific product, harness, or operating system only when the user wants it, and describe install commands, paths, and rights that differ by environment through their purpose and criteria (the method differs by environment, and a system-level install can change the environment the user works in every day)
+- Do not fix in the instructions date conditions that become wrong as time passes, or observations and measurements that can be reproduced only in a specific environment at a specific time (version-specific behavior, addresses, file names, error text, measured figures, and so on). Write them as steps that check the current state at run time
 - When a tilde (`~`) is used, write it in the way that fits the display format of the text (rendered Markdown, plain text, a document file, code, and so on) so that it displays as a literal character, and after writing check that the syntax of Markdown, other markup languages, code, and so on is intact (display formats handle the tilde differently, and in rendered Markdown two or more tildes in the same paragraph or item can make the text between them display as strikethrough)
 - In skills that produce outputs, instruct that the output must not reveal that a skill was applied or show the internal work process
 

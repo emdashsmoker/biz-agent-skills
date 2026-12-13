@@ -28,7 +28,7 @@
 
 ## 글꼴 설정
 
-`setup_font()`가 NanumGothic Regular와 Bold를 등록한다. 그리기 함수는 호출 전에 설정이 없으면 자동으로 한 번 실행한다. 폰트가 없으면 DejaVu Sans로 대체하고 경고를 낸다. 이때 한글이 네모로 표시되므로 `fonts-nanum` 패키지를 설치한 뒤 다시 그린다. 설치가 허용된 격리 환경에서는 `setup_font(install_if_missing=True)`가 설치까지 수행한다.
+`setup_font()`가 NanumGothic Regular와 Bold를 등록한다. 그리기 함수는 호출 전에 설정이 없으면 자동으로 한 번 실행한다. 폰트가 없으면 DejaVu Sans로 대체하고 경고를 낸다. 이때 한글이 네모로 표시되므로 SKILL.md의 안내에 따라 NanumGothic을 설치한 뒤 다시 그린다.
 
 ## 함수 선택
 

@@ -17,7 +17,7 @@ Check the environment once before the first analysis.
 - Python 3 with `networkx` (3.x), `pandas`, `numpy`, `scipy` and `matplotlib`. Reading Excel files also needs `openpyxl`.
 - Add the skill's `scripts` folder to `sys.path` and import with `from nx_toolkit import *`.
 - `LANG` sets the language of table columns, captions and chart text. This edition sets it to `"en"`.
-- Labels in Latin script render with the default font. Korean node names need the NanumGothic font. Call `setup_font()` at the top of the code. In a disposable sandbox that allows system package installs, `setup_font(install_if_missing=True)` installs the font. Elsewhere, ask the user to install the `fonts-nanum` package.
+- Labels in Latin script render with the default font. Korean node names need the NanumGothic font. Call `setup_font()` at the top of the code. The script only looks for installed fonts. If the font is missing, install it from an operating system package (`fonts-nanum` on Debian-based systems and so on) or from the files of the font distributor. In a disposable execution environment that is discarded when the session ends, install it directly. In an environment that persists after the session, such as the user's computer, ask the user to install it.
 
 ```python
 import sys
