@@ -84,7 +84,11 @@ python scripts/<도구>.py input.json --csv out_csv    # 보고서의 표를 CSV
 
 - 스크립트는 PATH, `~/.local/bin`, cargo 설치 폴더(기본 `~/.cargo/bin`) 순서로 rhwp를 찾는다. 세 위치 중 한 곳에 rhwp가 있으면 찾은 실행 파일을 `--version` 옵션으로 실행하여 작동을 확인하고 확보를 생략한다.
 - rhwp가 없으면 아래 순서로 확보한다. 앞 순서를 실제로 시도하여 실패한 경우에만 다음 순서로 넘어간다.
-    1. (릴리스 바이너리) `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`로 가장 높은 버전의 태그를 확인한다. `https://github.com/edwardkim/rhwp/releases/download/<태그>/SHA256SUMS.txt`의 파일명 열에서 현재 플랫폼(OS, CPU)의 자산을 선택한다. 자산을 같은 경로에서 `curl -fL`로 받아 `sha256sum -c`(macOS는 `shasum -a 256 -c`)로 대조한다. 대조를 통과한 자산의 압축을 해제하고 rhwp 실행 파일을 `~/.local/bin`에 배치한다.
+    1. (릴리스 바이너리) 릴리스 구성(자산 파일명, 압축 형식, 체크섬 파일의 이름과 제공 여부 등)은 버전마다 바뀔 수 있다. 따라서 아래 이름과 경로는 v0.9.2에서 확인한 예시로 사용하고 각 단계는 목적을 기준으로 판단한다. 릴리스 정보는 실행 환경에서 접근할 수 있는 수단(GitHub 릴리스 페이지, GitHub API, `git ls-remote --tags --refs https://github.com/edwardkim/rhwp` 등)으로 확인한다.
+        - (릴리스 선택) 현재 플랫폼(OS, CPU)의 실행 파일이 포함된 최신 정식 릴리스를 선택한다. v0.9.2의 자산 주소는 `https://github.com/edwardkim/rhwp/releases/download/v0.9.2/<자산 파일명>` 형식이다.
+        - (자산 선택) 자산 파일명의 OS 표기(linux, macos, darwin, windows 등)와 CPU 표기(x86_64, amd64, aarch64, arm64 등)로 현재 플랫폼의 자산을 고른다. v0.9.2의 리눅스 x86_64 자산은 `rhwp-v0.9.2-linux-x86_64.tar.gz`이다. 현재 플랫폼의 자산이 없으면 2번 cargo 설치를 시도한다.
+        - (무결성 확인) 받은 파일의 SHA256 해시를 릴리스가 공개한 값과 대조한다. v0.9.2는 `SHA256SUMS.txt`로 해시를 공개한다. macOS에서는 `sha256sum` 대신 `shasum -a 256`으로 해시를 계산한다. 체크섬 파일, 릴리스 페이지, API 등에서 대조할 값을 찾지 못하면 cargo 설치로 넘어간다. cargo는 crates.io가 공개한 체크섬으로 내려받은 패키지를 확인한다. cargo 설치도 할 수 없으면 체크섬 없이 받은 실행 파일의 사용 여부를 사용자에게 질의한다.
+        - (배치) 받은 파일이 압축 파일이면 해제한 뒤 rhwp 실행 파일을 `~/.local/bin`에 배치한다. 실행 파일 이름이 rhwp와 다르면 이름을 rhwp(Windows는 rhwp.exe)로 바꾼다. 스크립트는 이 위치와 이름으로 rhwp를 찾는다. 배치한 실행 파일은 `--version` 옵션으로 실행하여 작동을 확인한다.
     2. (cargo 설치) cargo가 있고 설치된 Rust가 `cargo info rhwp`의 rust-version 값 이상이면 `cargo install rhwp --locked --bin rhwp`를 실행한다. 의존 패키지를 모두 컴파일하므로 릴리스 바이너리 수신보다 훨씬 오래 걸린다. 실행 환경에 명령 실행 시간 제한이 있으면 백그라운드 실행 기능을 사용한다.
 - 실행 환경의 권한 검사가 rhwp를 받거나 실행하는 명령을 거부하면 확보를 멈추고 사용자에게 rhwp 내려받기와 실행의 허용 여부를 질의한다.
 - rhwp를 확보하지 못하면 그 사실을 사용자에게 알리고 변환을 진행한다. python-hwpx가 읽지 못하는 HWP는 pyhwp로 변환된다. 이때 표와 그림의 내용이 빠진다.
