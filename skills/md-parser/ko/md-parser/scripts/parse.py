@@ -5,8 +5,8 @@
     PDF   markitdown(본문) + pdfplumber(선이 그어진 표, 표가 있을 때만 별도 파일)
     HWPX  python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> BeautifulSoup
           글상자 같은 도형 안 글자가 있으면 TextExtractor 전체 텍스트를 별도 파일로 추가
-    HWP   python-hwpx-automation to_markdown -> rhwp로 HWPX 변환 후 HWPX 엔진 -> pyhwp hwp5txt -> olefile 직접 파싱
-          hwp5txt 결과에 <표> 또는 <그림> 자리표시가 있으면 olefile 전체 텍스트를 별도 파일로 추가
+    HWP   python-hwpx-automation to_markdown -> rhwp로 HWPX 변환 후 HWPX 엔진 -> pyhwp hwp5txt
+          hwp5txt 결과에 <표> 또는 <그림> 자리표시가 있으면 [WARN] 줄 출력
     음성  faster-whisper 로컬 전사 (ffmpeg 우선, 미설치 시 PyAV 디코딩)
     기타  markitdown
 
@@ -25,13 +25,11 @@ import json
 import os
 import re
 import shutil
-import struct
 import subprocess
 import sys
 import tempfile
 import time
 import zipfile
-import zlib
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable, Optional
@@ -47,6 +45,8 @@ HWP5TXT_TIMEOUT_SEC = 60
 # 이 이름이 현 버전에 없으면 `rhwp --help`에서 같은 기능의 명령을 찾아 교체 (v0.9.2 확인)
 RHWP_HWPX_COMMAND = "export-hwpx"
 RHWP_TIMEOUT_SEC = 300
+# SKILL.md의 rhwp 확보 절차가 릴리스 바이너리를 두는 폴더. PATH에 없어도 이 폴더에서 찾음
+RHWP_LOCAL_BIN = Path.home() / ".local" / "bin"
 
 # 음성과 영상은 faster-whisper로 기기 안에서 전사하므로 음성 데이터가 외부로 전송되지 않음
 MEDIA_EXTENSIONS = {
@@ -67,16 +67,6 @@ HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
 HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
     *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
 HWPX_FALLBACK_NOTE = "표가 마크다운 표로 나오지 않을 수 있음"
-
-# HWP 5.0 공개 문서 기준 상수
-HWPTAG_PARA_TEXT = 67                 # HWPTAG_BEGIN(16) + 51
-HWP_RECORD_SIZE_EXTENDED = 0xFFF      # 크기 필드가 이 값이면 뒤따르는 4바이트가 실제 크기
-HWP_FLAG_COMPRESSED = 0x1
-HWP_FLAG_PASSWORD = 0x2
-HWP_FLAG_DISTRIBUTION = 0x4
-HWP_CONTROL_WCHARS = 8                # 인라인 및 확장 제어 문자가 차지하는 WCHAR 수
-HWP_SINGLE_WCHAR_CONTROLS = {0, 10, 13, 24, 25, 26, 27, 28, 29, 30, 31}
-HWP_CONTROL_TO_TEXT = {9: "\t", 10: "\n", 24: "-", 30: " ", 31: " "}
 
 # 음성 전사 설정
 DEFAULT_MODEL = "tiny"
@@ -251,7 +241,7 @@ HWPX_ENGINES = [
 
 
 # ---------------------------------------------------------------------------
-# HWP: pyhwp -> olefile 직접 파싱
+# HWP: python-hwpx-automation -> rhwp -> pyhwp
 # ---------------------------------------------------------------------------
 def parse_hwp_pyhwp(filepath: str) -> str:
     # 현재 파이썬으로 hwp5txt를 실행하여 PATH 설정과 무관하게 동일 환경의 pyhwp를 사용
@@ -265,70 +255,14 @@ def parse_hwp_pyhwp(filepath: str) -> str:
     return result.stdout
 
 
-def parse_hwp_olefile(filepath: str) -> str:
-    """BodyText 섹션의 문단 텍스트 레코드를 HWP 5.0 공개 문서 구조대로 읽음"""
-    import olefile
-    with olefile.OleFileIO(filepath) as ole:
-        if not ole.exists("FileHeader"):
-            raise ValueError("HWP 5.0 문서가 아님")
-        flags = struct.unpack_from("<I", ole.openstream("FileHeader").read(), 36)[0]
-        if flags & HWP_FLAG_PASSWORD:
-            raise ValueError("암호가 설정된 문서")
-        if flags & HWP_FLAG_DISTRIBUTION:
-            raise ValueError("배포용 문서라서 본문이 암호화되어 있음")
-        sections = sorted(
-            (entry[1] for entry in ole.listdir() if entry[0] == "BodyText"),
-            key=lambda s: int(s.replace("Section", "")),
-        )
-        paragraphs = []
-        for section in sections:
-            data = ole.openstream(f"BodyText/{section}").read()
-            if flags & HWP_FLAG_COMPRESSED:
-                data = zlib.decompress(data, -15)
-            paragraphs.extend(read_para_texts(data))
-    return "\n\n".join(paragraphs)
-
-
-def read_para_texts(data: bytes) -> list:
-    """레코드 헤더는 태그 10비트, 레벨 10비트, 크기 12비트로 구성"""
-    paragraphs, pos = [], 0
-    while pos + 4 <= len(data):
-        header = struct.unpack_from("<I", data, pos)[0]
-        pos += 4
-        tag, size = header & 0x3FF, (header >> 20) & 0xFFF
-        if size == HWP_RECORD_SIZE_EXTENDED:
-            size = struct.unpack_from("<I", data, pos)[0]
-            pos += 4
-        if tag == HWPTAG_PARA_TEXT:
-            text = decode_para_text(data[pos:pos + size]).strip()
-            if text:
-                paragraphs.append(text)
-        pos += size
-    return paragraphs
-
-
-def decode_para_text(raw: bytes) -> str:
-    """제어 문자(0-31)는 종류에 따라 1 또는 8 WCHAR를 차지하므로 그만큼 건너뜀"""
-    codes = struct.unpack(f"<{len(raw) // 2}H", raw[:len(raw) // 2 * 2])
-    out, i = [], 0
-    while i < len(codes):
-        code = codes[i]
-        if code >= 32:
-            out.append(chr(code))
-            i += 1
-            continue
-        out.append(HWP_CONTROL_TO_TEXT.get(code, ""))
-        i += 1 if code in HWP_SINGLE_WCHAR_CONTROLS else HWP_CONTROL_WCHARS
-    return "".join(out)
-
-
 def find_rhwp() -> Optional[str]:
-    """PATH의 rhwp, 없으면 cargo install이 실행 파일을 두는 폴더의 rhwp"""
+    """PATH의 rhwp, 없으면 RHWP_LOCAL_BIN과 cargo install이 실행 파일을 두는 폴더의 rhwp"""
     found = shutil.which("rhwp")
     if found:
         return found
     roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
-    for cand in (Path(root) / "bin" / name for root in roots if root for name in ("rhwp", "rhwp.exe")):
+    folders = [RHWP_LOCAL_BIN] + [Path(root) / "bin" for root in roots if root]
+    for cand in (folder / name for folder in folders for name in ("rhwp", "rhwp.exe")):
         if cand.is_file() and os.access(cand, os.X_OK):
             return str(cand)
     return None
@@ -353,7 +287,6 @@ HWP_ENGINES = [
     ("python-hwpx-automation/to_markdown", parse_hwpx_to_markdown),
     ("rhwp/export-hwpx", parse_hwp_rhwp),
     ("pyhwp/hwp5txt", parse_hwp_pyhwp),
-    ("olefile", parse_hwp_olefile),
 ]
 
 
@@ -613,7 +546,7 @@ def write_md(path: Path, metadata: str, body: str) -> None:
 
 def write_extra_file(out_dir: Path, name: str, src: str, ext: str,
                      engine: str, producer: Callable[[], Optional[str]]) -> None:
-    """본문 파일과 별도로 보조 파일(PDF 표, HWP와 HWPX 전체 텍스트)을 내용이 있을 때만 생성"""
+    """본문 파일과 별도로 보조 파일(PDF 표, HWPX 전체 텍스트)을 내용이 있을 때만 생성"""
     try:
         content = producer()
     except Exception as e:
@@ -725,7 +658,7 @@ def main() -> None:
     if fmt == "pdf":
         extras.append(("_tables.md", "pdfplumber", lambda: extract_pdf_tables(path)))
     if engine == "pyhwp/hwp5txt" and any(p in text for p in HWP5TXT_PLACEHOLDERS):
-        extras.append(("_fulltext.md", "olefile", lambda: parse_hwp_olefile(path)))
+        print("[WARN] pyhwp/hwp5txt 경로로 변환. 표와 그림의 내용이 <표>, <그림>으로 대체됨", file=sys.stderr)
     if engine == "python-hwpx-automation/to_markdown" and hwpx_has_shape_text(path):
         extras.append(("_fulltext.md", "python-hwpx/TextExtractor",
                        lambda: parse_hwpx_text_extractor(path)))

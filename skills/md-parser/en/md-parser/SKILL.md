@@ -15,8 +15,8 @@ This skill converts document, audio, and video files to Markdown. `scripts/parse
 Install once before converting.
 
 ```bash
-python -m pip install "markitdown[pdf,docx,pptx,xlsx,xls,outlook]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" olefile
-python -m pip install --use-pep517 pyhwp
+python -m pip install "markitdown[pdf,docx,pptx,xlsx,xls,outlook]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9"
+python -m pip install --use-pep517 pyhwp six
 ```
 
 To convert audio or video files, also install the transcription packages.
@@ -27,12 +27,24 @@ python -m pip install faster-whisper "av<19"
 
 - If the system Python blocks package installation, install into a virtual environment or add `--break-system-packages` to the command.
 - pyhwp is published as source only. `--use-pep517` avoids a build error that occurs with the setuptools shipped by some Linux distributions.
+- pyhwp needs six to run but does not install six as a dependency. The install command therefore includes six.
 - Install python-hwpx and python-hwpx-automation within the ranges in the command above. Both packages remove public names only at a major boundary, and the script was verified with the lower bounds (python-hwpx 7.3.1, python-hwpx-automation 8.3.1). If an installed version is outside the range, the script prints a `[WARN]` line with the install command and converts with the next engine.
 - If HWPX or HWP conversion moves on to the next engine because of a python-hwpx error while the installed versions are inside the range, reinstall the lower bounds with `python -m pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. If the second run also fails, fix only the failing call and record the fix in the final report.
 - If the output shows DeprecationWarning lines, continue the work and quote that text unchanged in the final report.
 - The decoder bundled with faster-whisper 1.2.1 uses an argument that PyAV 19 removed. The install command therefore pins `av<19`.
 - Whisper models are downloaded from Hugging Face on the first transcription. The download needs network access, so tell the user when the environment restricts it.
 - If ffmpeg is installed, it decodes the audio first. Without it, the decoder bundled with faster-whisper is used. Image metadata needs exiftool. Other formats convert normally without exiftool.
+
+### Obtaining rhwp
+
+If the input includes HWP files or the user asks to convert HWP or HWPX files, obtain the rhwp (https://github.com/edwardkim/rhwp) executable during package installation. rhwp converts HWP files that python-hwpx cannot read, such as distribution documents, to HWPX. The script then writes the tables of that HWPX as Markdown tables. Obtaining rhwp after conversion has started means running the conversion again, so finish obtaining it before conversion.
+
+- The script looks for rhwp on PATH, in `~/.local/bin`, and in the cargo install folder (default `~/.cargo/bin`), in that order. If rhwp is in one of these three places, run the executable found with the `--version` option to confirm that it works, and skip obtaining it.
+- If rhwp is missing, obtain it in the order below. Move to the next step only after the previous step was actually tried and failed.
+    1. (Release binary) Find the highest version tag with `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`. Pick the asset for the current platform (OS, CPU) from the file name column of `https://github.com/edwardkim/rhwp/releases/download/<tag>/SHA256SUMS.txt`. Download the asset from the same path with `curl -fL` and check it with `sha256sum -c` (`shasum -a 256 -c` on macOS). Extract the asset that passed the check and place the rhwp executable in `~/.local/bin`.
+    2. (cargo install) If cargo is present and the installed Rust is at least the rust-version value of `cargo info rhwp`, run `cargo install rhwp --locked --bin rhwp`. This compiles every dependency, so it takes much longer than downloading the release binary. If the environment limits command run time, use its background execution feature.
+- If the permission check of the environment refuses a command that downloads or runs rhwp, stop obtaining it and ask the user whether rhwp may be downloaded and run.
+- If rhwp cannot be obtained, tell the user and continue the conversion. HWP files that python-hwpx cannot read are converted with pyhwp, which leaves out the content of tables and figures.
 
 ## Running
 
@@ -56,7 +68,7 @@ Every output file starts with a YAML header. The fields are the source file name
 |---|---|---|
 | `<original file name>_parsed.md`, or files starting at `<original file name>_chunk_001.md` | Always | Body text |
 | `<original file name>_tables.md` | A PDF contains detected tables | Tables extracted by pdfplumber |
-| `<original file name>_fulltext.md` | An HWP body still contains `<표>` or `<그림>`, or an HWPX file has text inside shapes such as text boxes | Full text including text inside tables and shapes. Table layout is not kept |
+| `<original file name>_fulltext.md` | An HWPX file has text inside shapes such as text boxes | Full text including text inside tables and shapes. Table layout is not kept |
 
 The to_markdown engine for HWPX and HWP escapes body characters that overlap with Markdown syntax (`R&amp;D`, `3\~5`, `\- item`, `&lt;Table 1&gt;` and so on). A Markdown viewer shows the original characters. When later work quotes the conversion result, read each escape as the original character and write the original character.
 
@@ -66,7 +78,7 @@ The to_markdown engine for HWPX and HWP escapes body characters that overlap wit
 |---|---|---|
 | PDF (.pdf) | markitdown, pdfplumber for the table file | Table layout can break in the body text, so check tables in `_tables.md`. pdfplumber splits cells along ruled lines, so tables without lines can come out with misaligned cells |
 | Hangul HWPX (.hwpx) | python-hwpx-automation to_markdown, python-hwpx TextExtractor, direct reading of section XML | Tables come out as Markdown tables. The to_markdown result can miss text inside shapes, so for documents with shapes the full text goes to `_fulltext.md`. If the chain falls back to TextExtractor, tables come out as paragraph text. If it falls back to direct XML reading, tables are collected after the body text |
-| Hangul HWP (.hwp) | python-hwpx-automation to_markdown, rhwp conversion to HWPX followed by the HWPX engines, pyhwp hwp5txt, direct reading of the HWP 5.0 structure with olefile | The first two engines write tables as Markdown tables. The rhwp engine runs only when the rhwp executable is present. hwp5txt replaces tables and shapes with `<표>` (table) and `<그림>` (picture) and omits their content. That content goes to `_fulltext.md`. Direct olefile reading cannot read distribution documents |
+| Hangul HWP (.hwp) | python-hwpx-automation to_markdown, rhwp conversion to HWPX followed by the HWPX engines, pyhwp hwp5txt | The first two engines write tables as Markdown tables. python-hwpx cannot read distribution documents, so the rhwp engine converts them. The rhwp engine runs only when the rhwp executable is present. hwp5txt replaces tables and shapes with `<표>` (table) and `<그림>` (picture) and omits their content |
 | Other documents (.docx .pptx .xlsx .xls .csv .html .htm .epub .ipynb .msg .rss .atom .txt .md .json .jsonl .xml .zip) | markitdown | Headings, lists, tables, and links become Markdown syntax. Text files are copied as-is apart from whitespace cleanup. ZIP files have each contained file converted one by one |
 | Images (.jpg .jpeg .png) | markitdown | With exiftool installed, only EXIF metadata comes out. Text inside the image is not extracted |
 | Audio and video (.ogg .opus .m4a .aac .mp3 .wav .flac .wma .webm .amr .mp4 .mkv .avi .mov) | faster-whisper | Transcribed on the user's machine, one paragraph per transcript segment. Follow "Audio transcription" below |
@@ -86,10 +98,7 @@ rhwp export-pdf <input.hwp or input.hwpx> -o <output.pdf>
 - `--verify` reads the converted HWPX again and compares its content with the source. If differences are reported, tell the user about them.
 - The PDF is drawn by rhwp after it lays out the document again. Line breaks, page boundaries, and fonts can differ from the PDF export of the Hangul word processor, and some formatting can look different from the source. When delivering the PDF, tell the user this, and advise them to save the PDF for submission from the Hangul word processor.
 - Open the pages of the converted PDF as images and check that the text is visible. If the document fonts are missing from the environment, some pages can come out without text. In that case install the fonts or pass `--font-path <font folder>` and convert again.
-- Look for the rhwp executable on PATH and in the cargo install folder (default `~/.cargo/bin`). If it is missing, obtain it in the order below. Move to the next step only after the previous step was actually tried and failed.
-    1. (Release binary) Find the highest version tag with `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`. Pick the asset for the current platform (OS, CPU) from the file name column of `https://github.com/edwardkim/rhwp/releases/download/<tag>/SHA256SUMS.txt`. Download the asset from the same path with `curl -fL`, check it with `sha256sum -c`, extract it, and place it on PATH.
-    2. (cargo install) If cargo is present and the installed Rust is at least the rust-version value of `cargo info rhwp`, run `cargo install rhwp --locked --bin rhwp`. This compiles every dependency, so it takes much longer than downloading the release binary. If the environment limits command run time, use its background execution feature.
-- If the permission check of the environment refuses a command that downloads or runs rhwp, stop obtaining it and ask the user whether rhwp may be downloaded and run.
+- Obtain the rhwp executable with the steps in "Obtaining rhwp". If rhwp is not on PATH, run the commands with the full path of the location where it was found, such as `~/.local/bin/rhwp`.
 - If rhwp cannot be obtained, tell the user and ask for a copy saved as HWPX or PDF in the Hangul word processor.
 
 ## Audio transcription
@@ -158,15 +167,13 @@ Check the engine and character count in the `[INFO] engine: ... | characters: ..
 | `transcription package missing` with an install command | Run the printed install command, then try again |
 | `parsing failed` with a message that the format is unsupported | Use the format table above to ask for a copy saved in a convertible format |
 | Password-protected file | The script has no password option. Ask for a copy with the password removed |
-| The engine of an HWP result is `pyhwp/hwp5txt` or `olefile` and the rows and columns of tables are needed | `_fulltext.md` only holds the text inside tables. If the to_markdown error text in the log contains an install command, run it and convert again. If tables still do not come out, ask for a copy saved as HWPX in the Hangul word processor |
+| The engine of an HWP result is `pyhwp/hwp5txt` | The content of tables and figures is missing. If the to_markdown error text in the log contains an install command, run it and convert again. If the log shows `rhwp executable not found`, rerun the steps in "Obtaining rhwp" and run the conversion again. If tables still do not come out, ask for a copy saved as HWPX in the Hangul word processor |
 | An HWPX conversion shows a `[WARN] converted with ...` line | The first-choice engine failed, so tables may not have come out as Markdown tables. If the error text in the line contains an install command, run it and convert again. If converting again is not possible, tell the user which engine was used and how the table quality differs |
 | The log shows an engine switch (`switching to next engine`) | Compare the engine field of the output file with the result column of the format table and tell the user about any quality difference |
 
 Save the output files where the user can download them. If `_tables.md` or `_fulltext.md` is created, deliver it together with the body file and explain the purpose of each file in one line.
 
 ## Hancom specification notice
-
-Direct HWP reading follows the HWP 5.0 document format published by Hancom.
 
 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
 (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)

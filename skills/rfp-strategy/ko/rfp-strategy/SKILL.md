@@ -48,10 +48,10 @@ RFP를 읽고 입찰 여부와 제안 방향을 정하는 데 필요한 정보�
 
 ## 입력 문서 변환
 
-RFP와 첨부 문서는 scripts/parse.py로 마크다운으로 바꾼 뒤 읽는다. 의존 패키지 설치를 가장 먼저 수행한다.
+RFP와 첨부 문서는 scripts/parse.py로 마크다운으로 바꾼 뒤 읽는다. 의존 패키지 설치를 가장 먼저 수행한다. 입력에 HWP 파일이 있으면 "rhwp 확보" 절차로 rhwp도 함께 확보한다.
 
 ```bash
-pip install "markitdown[all]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" pdfplumber olefile beautifulsoup4 lxml pyhwp six
+pip install "markitdown[all]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" pdfplumber beautifulsoup4 lxml pyhwp six
 python scripts/parse.py <입력 파일> <출력 파일.md>
 python scripts/parse.py <입력 파일> <출력 폴더> --chunk --chunk-size 2000
 ```
@@ -60,7 +60,7 @@ python scripts/parse.py <입력 파일> <출력 폴더> --chunk --chunk-size 200
 |---|---|---|
 | PDF | markitdown(본문), pdfplumber(표) | 없음 |
 | HWPX | python-hwpx-automation 마크다운 변환(to_markdown) | python-hwpx 텍스트 추출, XML 직접 해석 |
-| HWP | pyhwp(hwp5txt) | olefile 바이너리 해석 |
+| HWP | python-hwpx-automation 마크다운 변환(to_markdown) | rhwp로 HWPX 변환 후 HWPX 경로, pyhwp(hwp5txt) |
 | DOCX, PPTX, XLSX, HTML, CSV, JSON, XML, TXT, EPUB, ZIP, 이미지, 오디오 | markitdown | 없음 |
 
 - PDF는 본문과 표를 따로 추출한다. 표가 있으면 `<파일명>_tables.md`가 함께 생긴다. 배점표와 제출 서류 목록은 대개 표에 있으므로 두 파일을 모두 읽는다.
@@ -69,13 +69,24 @@ python scripts/parse.py <입력 파일> <출력 폴더> --chunk --chunk-size 200
 - 범위 안의 버전에서 마크다운 변환이 python-hwpx 오류로 실패하면 하한 버전을 `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"`로 재설치하여 다시 실행한다. 재실행도 실패하면 실패한 호출부만 수정하고 수정 내용을 최종 보고에 적는다.
 - 실행 출력에 DeprecationWarning 줄이 보이면 작업을 계속하고 최종 보고에 그 문구를 그대로 적는다.
 - HWPX의 마크다운 변환본은 마크다운 문법과 겹치는 본문 글자를 이스케이프로 표기한다(`R&amp;D`, `3\~5`, `\- 항목`, `&lt;표 1&gt;` 등). 변환본을 읽을 때는 이스케이프 표기를 원문 글자로 읽고 분석 결과와 인용에는 원문 글자로 적는다.
-- pyhwp는 HWP의 표를 `<표>`로 대체한다. 표 내용이 필요하면 사용자에게 같은 문서의 HWPX나 PDF 파일을 요청한다.
-- pyhwp 설치나 실행이 실패하면 스크립트가 olefile 경로로 자동 전환한다. 이 경로는 표 내용까지 읽지만 일부 글자가 깨지거나 한자가 빠질 수 있다.
+- pyhwp는 HWP의 표를 `<표>`로 대체한다. HWP 결과의 엔진이 `pyhwp/hwp5txt`이고 로그에 `rhwp 실행 파일 없음`이 보이면 "rhwp 확보" 절차를 다시 수행한 뒤 변환을 재실행한다. 그래도 표가 나오지 않고 표 내용이 필요하면 사용자에게 같은 문서의 HWPX나 PDF 파일을 요청한다.
+- pyhwp는 실행에 six를 사용하지만 six를 의존 패키지로 함께 설치하지 않는다. 따라서 설치 명령에 six를 포함한다.
 - 추출 글자 수가 0이면 스캔 이미지 PDF일 가능성이 높다. 사용자에게 OCR이 필요하다고 알린다.
 - 암호가 걸린 파일은 암호를 푼 파일을 요청한다.
 - 긴 문서는 `--chunk` 옵션으로 제목 단위로 나눠 읽는다.
 
-HWP 바이너리 해석 경로 관련 표기: 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+한컴 공개 문서 고지: 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+
+### rhwp 확보
+
+입력에 HWP 파일이 있으면 패키지 설치 단계에서 rhwp(https://github.com/edwardkim/rhwp) 실행 파일을 확보한다. rhwp는 배포용 문서처럼 python-hwpx가 읽지 못하는 HWP를 HWPX로 바꾼다. 스크립트는 바꾼 HWPX의 표를 마크다운 표로 변환한다. 변환을 시작한 뒤에 확보하면 변환을 다시 실행해야 하므로 확보는 변환 전에 마친다.
+
+- 스크립트는 PATH, `~/.local/bin`, cargo 설치 폴더(기본 `~/.cargo/bin`) 순서로 rhwp를 찾는다. 세 위치 중 한 곳에 rhwp가 있으면 찾은 실행 파일을 `--version` 옵션으로 실행하여 작동을 확인하고 확보를 생략한다.
+- rhwp가 없으면 아래 순서로 확보한다. 앞 순서를 실제로 시도하여 실패한 경우에만 다음 순서로 넘어간다.
+    1. (릴리스 바이너리) `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`로 가장 높은 버전의 태그를 확인한다. `https://github.com/edwardkim/rhwp/releases/download/<태그>/SHA256SUMS.txt`의 파일명 열에서 현재 플랫폼(OS, CPU)의 자산을 선택한다. 자산을 같은 경로에서 `curl -fL`로 받아 `sha256sum -c`(macOS는 `shasum -a 256 -c`)로 대조한다. 대조를 통과한 자산의 압축을 해제하고 rhwp 실행 파일을 `~/.local/bin`에 배치한다.
+    2. (cargo 설치) cargo가 있고 설치된 Rust가 `cargo info rhwp`의 rust-version 값 이상이면 `cargo install rhwp --locked --bin rhwp`를 실행한다. 의존 패키지를 모두 컴파일하므로 릴리스 바이너리 수신보다 훨씬 오래 걸린다. 실행 환경에 명령 실행 시간 제한이 있으면 백그라운드 실행 기능을 사용한다.
+- 실행 환경의 권한 검사가 rhwp를 받거나 실행하는 명령을 거부하면 확보를 멈추고 사용자에게 rhwp 내려받기와 실행의 허용 여부를 질의한다.
+- rhwp를 확보하지 못하면 그 사실을 사용자에게 알리고 변환을 진행한다. python-hwpx가 읽지 못하는 HWP는 pyhwp로 변환된다. 이때 표와 그림의 내용이 빠진다.
 
 ## 분석 모드
 

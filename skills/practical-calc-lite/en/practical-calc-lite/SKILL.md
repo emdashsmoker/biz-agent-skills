@@ -24,8 +24,11 @@ Numbers in plans and reports are trustworthy only when someone else can rerun th
 Requires Python 3.9 or later. Install the packages once.
 
 ```bash
-pip install "markitdown[pdf,docx,pptx,xlsx,xls]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" olefile pandas openpyxl matplotlib
+pip install "markitdown[pdf,docx,pptx,xlsx,xls]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" pandas openpyxl matplotlib
+pip install --use-pep517 pyhwp six
 ```
+
+If the input documents include HWP files, also obtain rhwp with the steps in "Obtaining rhwp" during package installation. pyhwp needs six to run but does not install six as a dependency. The install command therefore includes six.
 
 Install python-hwpx and python-hwpx-automation within the ranges in the command above. Both packages remove public names only at a major boundary, and parse_input.py was verified with the lower bounds (python-hwpx 7.3.1, python-hwpx-automation 8.3.1). If the Markdown conversion of HWPX fails with a python-hwpx error while the installed versions are inside the range, reinstall the lower bounds with `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. If the second run also fails, fix only the failing call and record the fix in the final report. If the output shows DeprecationWarning lines, continue the work and quote that text unchanged in the final report.
 
@@ -65,17 +68,28 @@ Run `python scripts/parse_input.py input_file output.md`. For long documents, ad
 | --- | --- |
 | PDF | markitdown extracts the text and pdfplumber finds tables, saved separately as `sourcename_tables.md`. No table file is written when there are no tables. |
 | HWPX | python-hwpx-automation Markdown conversion (to_markdown) first. If that fails, the python-hwpx text extractor, then the text read directly from the document XML. When one of the last two methods converts the file, the script prints a `[WARN]` line with the method used and the error text of the Markdown conversion, and tables may not come out as Markdown tables. If the error text contains an install command, run it and convert again. The Markdown conversion escapes body characters that overlap with Markdown syntax (`R&amp;D`, `3\~5`, `\- item`, `&lt;Table 1&gt;` and so on), so read figures and wording as the original characters. |
-| HWP | The HWP 5.0 reader built into the script reads body paragraphs. Text inside tables comes out as ordinary paragraphs. |
+| HWP | python-hwpx-automation Markdown conversion (to_markdown) first. If that fails, rhwp converts the file to HWPX and the HWPX order follows. Both methods keep tables as Markdown tables. If both fail, pyhwp reads the body text, and the content of tables and figures is replaced by `<표>` and `<그림>`. |
 | DOCX, PPTX, XLSX, XLS, CSV, JSON, XML, HTML, TXT, MD, EPUB, ZIP | markitdown. |
 
 - Only local files are accepted. URLs are refused.
 - Scanned image PDFs yield no text. Tell the user OCR is needed first.
-- Password-protected HWP and distribution-locked HWP files cannot be read. Ask the user to save them as HWPX or PDF in Hancom Office.
-- If the row and column structure of HWP tables is needed, ask for an HWPX copy. HWPX conversion keeps tables as Markdown tables.
+- Password-protected HWP files cannot be read. Ask the user to save them as HWPX or PDF in Hancom Office.
+- If the engine of an HWP result is `pyhwp hwp5txt` and the log shows `rhwp executable not found`, rerun the steps in "Obtaining rhwp" and run the conversion again. If the row and column structure of tables still does not come out, ask for an HWPX copy.
 - Save DOC and PPT (legacy formats) as DOCX and PPTX before converting.
 - Image and audio files are not supported. Audio transcription sends the file to an external service, and images yield only metadata such as the shooting location.
 
-HWP reader notice: 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
+Hancom specification notice: 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
+
+### Obtaining rhwp
+
+If the input documents include HWP files, obtain the rhwp (https://github.com/edwardkim/rhwp) executable during package installation. rhwp converts HWP files that python-hwpx cannot read, such as distribution documents, to HWPX. The script then writes the tables of that HWPX as Markdown tables. Obtaining rhwp after conversion has started means running the conversion again, so finish obtaining it before conversion.
+
+- The script looks for rhwp on PATH, in `~/.local/bin`, and in the cargo install folder (default `~/.cargo/bin`), in that order. If rhwp is in one of these three places, run the executable found with the `--version` option to confirm that it works, and skip obtaining it.
+- If rhwp is missing, obtain it in the order below. Move to the next step only after the previous step was actually tried and failed.
+    1. (Release binary) Find the highest version tag with `git ls-remote --tags --refs https://github.com/edwardkim/rhwp`. Pick the asset for the current platform (OS, CPU) from the file name column of `https://github.com/edwardkim/rhwp/releases/download/<tag>/SHA256SUMS.txt`. Download the asset from the same path with `curl -fL` and check it with `sha256sum -c` (`shasum -a 256 -c` on macOS). Extract the asset that passed the check and place the rhwp executable in `~/.local/bin`.
+    2. (cargo install) If cargo is present and the installed Rust is at least the rust-version value of `cargo info rhwp`, run `cargo install rhwp --locked --bin rhwp`. This compiles every dependency, so it takes much longer than downloading the release binary. If the environment limits command run time, use its background execution feature.
+- If the permission check of the environment refuses a command that downloads or runs rhwp, stop obtaining it and ask the user whether rhwp may be downloaded and run.
+- If rhwp cannot be obtained, tell the user and continue the conversion. HWP files that python-hwpx cannot read are converted with pyhwp, which leaves out the content of tables and figures.
 
 ## Data preparation
 

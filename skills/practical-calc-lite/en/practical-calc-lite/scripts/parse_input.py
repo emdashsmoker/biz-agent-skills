@@ -3,11 +3,12 @@
 Engines
   .pdf                       markitdown (text) + pdfplumber (tables, separate file if any)
   .hwpx                      python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> raw XML text
-  .hwp                       built-in HWP 5.0 reader (olefile); tables come out as plain paragraphs
+  .hwp                       python-hwpx-automation to_markdown -> rhwp HWPX conversion, then the .hwpx engines
+                             -> pyhwp hwp5txt (tables become <표>)
   .docx .pptx .xlsx .xls .csv .json .xml .html .htm .txt .md .epub .zip   markitdown
 Only local files are accepted.
 
-HWP reader notice: 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+Hancom specification notice: 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
 (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
 
 Usage
@@ -16,10 +17,12 @@ Usage
 """
 
 import argparse
+import os
 import re
-import struct
+import shutil
+import subprocess
 import sys
-import zlib
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -36,15 +39,13 @@ HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
     *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
 HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 
-# HWP 5.0 binary constants (Hancom published format, revision 1.3)
-HWP_SIGNATURE = b"HWP Document File"
-HWP_PROPERTY_OFFSET = 36
-HWP_FLAG_COMPRESSED, HWP_FLAG_PASSWORD, HWP_FLAG_DISTRIBUTION = 0x1, 0x2, 0x4
-HWPTAG_PARA_TEXT = 67
-RECORD_SIZE_EXTENDED = 0xFFF
-CONTROL_CHAR_SIZE_1 = {0, 10, 13, 24, 25, 26, 27, 28, 29, 30, 31}   # 1 WCHAR
-CONTROL_WIDE_SIZE = 8                                               # inline/extended: 8 WCHAR
-CONTROL_TEXT = {9: "\t", 10: "\n", 24: "-", 30: " ", 31: " "}
+HWP5TXT_TIMEOUT_SEC = 60
+# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). rhwp command names can change, so if this
+# name is missing in the current version, find the command with the same function in `rhwp --help` (checked with v0.9.2)
+RHWP_HWPX_COMMAND = "export-hwpx"
+RHWP_TIMEOUT_SEC = 300
+# Folder where the rhwp setup steps in SKILL.md place the release binary; rhwp is found here even when it is not on PATH
+RHWP_LOCAL_BIN = Path.home() / ".local" / "bin"
 
 
 class ParseError(RuntimeError):
@@ -135,63 +136,63 @@ def parse_hwpx_xml(path):
     return "\n\n".join(texts)
 
 
-def decode_para_text(payload):
-    """Decode one PARA_TEXT record, skipping inline and extended control characters."""
-    out, i, count = [], 0, len(payload) // 2
-    while i < count:
-        code = struct.unpack_from("<H", payload, i * 2)[0]
-        if code >= 32:
-            out.append(chr(code))
-            i += 1
-        elif code in CONTROL_CHAR_SIZE_1:
-            out.append(CONTROL_TEXT.get(code, ""))
-            i += 1
-        else:
-            out.append(CONTROL_TEXT.get(code, ""))
-            i += CONTROL_WIDE_SIZE
-    return "".join(out).strip()
+def find_rhwp():
+    """rhwp on PATH, otherwise rhwp in RHWP_LOCAL_BIN or in the folder where cargo install places executables."""
+    found = shutil.which("rhwp")
+    if found:
+        return found
+    roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
+    folders = [RHWP_LOCAL_BIN] + [Path(root) / "bin" for root in roots if root]
+    for cand in (folder / name for folder in folders for name in ("rhwp", "rhwp.exe")):
+        if cand.is_file() and os.access(cand, os.X_OK):
+            return str(cand)
+    return None
 
 
-def iter_records(data):
-    """Yield (tag_id, payload) from a decompressed BodyText section stream."""
-    pos = 0
-    while pos + 4 <= len(data):
-        header = struct.unpack_from("<I", data, pos)[0]
-        pos += 4
-        tag, size = header & 0x3FF, (header >> 20) & 0xFFF
-        if size == RECORD_SIZE_EXTENDED:
-            size = struct.unpack_from("<I", data, pos)[0]
-            pos += 4
-        yield tag, data[pos:pos + size]
-        pos += size
+def parse_hwp_rhwp(path):
+    """Convert HWP to HWPX with rhwp, then run the .hwpx engines. Tables come out as Markdown tables."""
+    rhwp = find_rhwp()
+    if not rhwp:
+        raise ParseError("rhwp executable not found")
+    with tempfile.TemporaryDirectory() as tmp:
+        hwpx_path = Path(tmp) / (path.stem + ".hwpx")
+        result = subprocess.run([rhwp, RHWP_HWPX_COMMAND, str(path), str(hwpx_path)],
+                                capture_output=True, text=True, timeout=RHWP_TIMEOUT_SEC)
+        if result.returncode != 0 or not hwpx_path.exists():
+            raise ParseError((result.stderr or result.stdout).strip()[-200:] or f"exit code {result.returncode}")
+        return parse_hwpx(hwpx_path)[0]
+
+
+def parse_hwp_pyhwp(path):
+    """Run pyhwp's hwp5txt with the current Python so the same environment's pyhwp is used regardless of PATH."""
+    # hwp5txt writes UTF-8 bytes, so decode as UTF-8 regardless of the OS default encoding
+    cmd = [sys.executable, "-c", "import sys; from hwp5.hwp5txt import main; sys.exit(main())", str(path)]
+    result = subprocess.run(cmd, capture_output=True, encoding="utf-8", errors="replace",
+                            timeout=HWP5TXT_TIMEOUT_SEC)
+    if result.returncode != 0 or not result.stdout.strip():
+        raise ParseError(result.stderr.strip()[-200:] or "hwp5txt produced no output")
+    print("[WARN] converted with pyhwp hwp5txt; tables and figures are replaced by <표> and <그림>",
+          file=sys.stderr)
+    return result.stdout
 
 
 def parse_hwp(path):
-    import olefile
-    if not olefile.isOleFile(str(path)):
-        raise ParseError("not an HWP 5.0 file (HWP 3.x and older are not supported)")
-    with olefile.OleFileIO(str(path)) as ole:
-        header = ole.openstream("FileHeader").read()
-        if not header.startswith(HWP_SIGNATURE):
-            raise ParseError("FileHeader signature is not 'HWP Document File'")
-        flags = struct.unpack_from("<I", header, HWP_PROPERTY_OFFSET)[0]
-        if flags & HWP_FLAG_PASSWORD:
-            raise ParseError("password-protected HWP; save an unprotected copy first")
-        if flags & HWP_FLAG_DISTRIBUTION:
-            raise ParseError("distribution-locked HWP; save as HWPX or PDF first")
-        sections = sorted((e for e in ole.listdir() if len(e) == 2 and e[0] == "BodyText"),
-                          key=lambda e: int(re.sub(r"\D", "", e[1]) or 0))
-        paragraphs = []
-        for entry in sections:
-            data = ole.openstream("/".join(entry)).read()
-            if flags & HWP_FLAG_COMPRESSED:
-                data = zlib.decompress(data, -15)
-            for tag, payload in iter_records(data):
-                if tag == HWPTAG_PARA_TEXT:
-                    text = decode_para_text(payload)
-                    if text:
-                        paragraphs.append(text)
-    return "\n\n".join(paragraphs)
+    """Try to_markdown, rhwp HWPX conversion, then pyhwp.
+    python-hwpx also opens HWP 5.0 files, so to_markdown comes first because it writes tables as Markdown tables."""
+    errors = []
+    for engine, convert_hwp in (("python-hwpx-automation to_markdown", hwpx_to_markdown),
+                                ("rhwp export-hwpx", parse_hwp_rhwp),
+                                ("pyhwp hwp5txt", parse_hwp_pyhwp)):
+        try:
+            text = convert_hwp(path)
+        except Exception as exc:
+            errors.append(f"{engine}: {exc}")
+            print(f"[INFO] {errors[-1]}", file=sys.stderr)
+            continue
+        if text.strip():
+            return text, engine
+        errors.append(f"{engine}: no text")
+    raise ParseError(" / ".join(errors))
 
 
 # ---------------------------------------------------------------- helpers
@@ -264,7 +265,8 @@ def convert(path):
         text, engine = parse_hwpx(path)
         return text, engine, None
     if ext == ".hwp":
-        return parse_hwp(path), "HWP 5.0 reader (olefile)", None
+        text, engine = parse_hwp(path)
+        return text, engine, None
     if ext in MARKITDOWN_EXTENSIONS:
         return parse_markitdown(path), "markitdown", None
     raise ParseError(f"unsupported extension '{ext}'. Supported: .pdf .hwp .hwpx "
