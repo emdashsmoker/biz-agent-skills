@@ -15,6 +15,8 @@ Turn relationship data into a graph, compute the measures, and present the matri
 Check the environment once before the first analysis.
 
 - Python 3 with `networkx` (3.x), `pandas`, `numpy`, `scipy` and `matplotlib`. Reading Excel files also needs `openpyxl`.
+- Before installing, check the versions of the packages that the execution environment already has. Use a package that meets the requirements as it is and skip installing it.
+- Leave an existing package that does not meet the requirements as it is, and install the required version in an isolated environment for the work (a virtual environment, a conda environment, and so on). The same rule applies in a disposable execution environment. Replacing the existing version can break other work that depends on it.
 - Add the skill's `scripts` folder to `sys.path` and import with `from nx_toolkit import *`.
 - `LANG` sets the language of table columns, captions and chart text. This edition sets it to `"en"`.
 - Labels in Latin script render with the default font. Korean node names need the NanumGothic font. Call `setup_font()` at the top of the code. The script only looks for installed fonts. If the font is missing, install it from an operating system package (`fonts-nanum` on Debian-based systems and so on) or from the files of the font distributor. In a disposable execution environment that is discarded when the session ends, install it directly. In an environment that persists after the session, such as the user's computer, ask the user to install it.

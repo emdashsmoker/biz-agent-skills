@@ -1,2 +1,2 @@
-70f645d8b2c579461d5322f751c16c6bb1546437677dcc686fbf768d880c3f53  practical-calc-en.skill
-20ccb31b4c6b23e52ce2a14f31a029b325189189c755a07fec315e2f0fc2e6e7  practical-calc-ko.skill
+94e0a6b9e115d42eecac3075410cbc151cff0c7a6a4eff5a4194c6444da748b2  practical-calc-en.skill
+40533c0a307a32cf9471897d5d32985d7f30f4bf082d07c17e6c8568871e6ea5  practical-calc-ko.skill

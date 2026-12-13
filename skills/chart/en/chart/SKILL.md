@@ -29,9 +29,9 @@ Run Python code for every calculation, including totals, shares, averages, sorti
 
 At the start of a session, prepare the environment in this order. Finish installing dependencies before any other work.
 
-1. Check whether code can run, which matplotlib version is installed, and which fonts are installed. matplotlib 3.4 or later is required, since that release added bar_label.
+1. Check whether code can run, which matplotlib version is installed, and which fonts are installed. matplotlib 3.4 or later is required, since that release added bar_label. If the installed matplotlib is older than 3.4, leave the existing install as it is and install 3.4 or later in an isolated environment for the work (a virtual environment, a conda environment, and so on). Replacing the existing version can break other work that depends on it.
 2. If web search is available, search "matplotlib {version} changelog" and give the user a short note on new features, deprecations, and caveats. If web search is not available, report the installed version only and watch for MatplotlibDeprecationWarning during rendering.
-3. Install adjustText if it is missing. Install pandas and openpyxl as well if they are missing, since they read CSV and Excel input.
+3. Install adjustText if it is missing. Install pandas and openpyxl as well if they are missing, since they read CSV and Excel input. Use a package that is already installed in its installed version.
 4. If NanumGothic is missing, download the font files and register them with matplotlib. Registration applies only to the running process, so put the registration code at the top of every rendering script.
    - Before downloading the fonts: if the execution environment has a tool that attaches a GitHub repository to the session, call it. Pass the owner `google` and the repository name `fonts` as separate values. Follow any access route the tool's reply names. Skip this step when no such tool exists or the call is refused.
 
