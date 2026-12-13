@@ -27,7 +27,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 세션을 시작하면 아래 순서로 환경을 준비한다. 의존성 설치는 다른 작업보다 먼저 끝낸다.
 
-1. 코드 실행 가능 여부, matplotlib 버전, 설치된 폰트를 확인한다. matplotlib은 bar_label 함수가 추가된 3.4 이상이 필요하다. 설치된 matplotlib이 3.4 미만이면 3.4 이상을 설치한다. 세션 뒤에도 유지되는 환경에서는 기존 설치를 그대로 유지하고 작업 전용 격리 환경(가상환경, conda 환경 등)에 설치한다. 기존 버전을 교체하면 그 버전에 의존하는 다른 작업이 실패할 수 있다. 일회용 실행 환경에서는 기존 설치를 바로 교체한다.
+1. 코드 실행 가능 여부, matplotlib 버전, 설치된 폰트를 확인한다. matplotlib은 bar_label 함수가 추가된 3.4 이상이 필요하다. 설치된 matplotlib이 3.4 미만이면 3.4 이상을 설치한다. 세션 뒤에도 유지되는 환경에서는 기존 설치를 그대로 유지하고 작업 전용 격리 환경(가상환경, conda 환경 등)에 설치한다. 기존 버전을 교체하면 그 버전에 의존하는 다른 작업이 실패할 수 있다.
 2. 웹 검색을 쓸 수 있으면 "matplotlib {버전} changelog"를 검색해 새 기능, 폐기 예정 기능, 유의 사항을 사용자에게 짧게 안내한다. 웹 검색을 쓸 수 없으면 설치 버전만 안내하고 렌더링 중 나오는 MatplotlibDeprecationWarning을 확인한다.
 3. adjustText가 없으면 설치한다. CSV와 엑셀 입력을 읽는 pandas와 openpyxl도 없으면 설치한다. 이미 설치된 패키지는 설치된 버전을 그대로 사용한다.
 4. NanumGothic이 없으면 폰트 파일을 받아 matplotlib에 등록한다. 등록은 실행 중인 프로세스에만 적용되므로 렌더링 코드마다 등록 코드를 앞에 둔다.
