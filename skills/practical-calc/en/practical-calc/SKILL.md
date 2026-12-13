@@ -81,5 +81,7 @@ When the user wants the tables as files, or the tables run long, create an XLSX 
 
 - Python 3.9 or later with numpy and pandas. Charts also need matplotlib, and XLSX input and export need openpyxl.
 - Install with `pip install numpy pandas matplotlib openpyxl`.
+- Before installing, check the versions of the packages that the execution environment already has. Use a package that meets the requirements as it is and skip installing it.
+- In an environment that persists after the session (a personal desktop, a container environment that stays in use while a service is maintained, and so on), leave an existing package that does not meet the requirements as it is and install the required version in an isolated environment for the work (a virtual environment, a conda environment, and so on). Replacing the existing version can break other work that depends on it.
 - Charts use the NanumGothic font, which covers Latin and Hangul text. Without it the script prints a notice and falls back to the default font.
 - Versions used for verification at the time of writing: Python 3.11, numpy 2.4, pandas 3.0, matplotlib 3.10.

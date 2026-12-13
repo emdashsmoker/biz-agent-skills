@@ -52,6 +52,7 @@ Apply the environment management rules when working on the user's own computer (
 - At the start of a session, list existing virtual environments and ask the user whether to reuse one or create a new one.
 - Do not touch the base environment or the system interpreter. Create a project-specific environment.
 - Follow the package manager the project already uses (conda, venv with pip, uv, Poetry, and so on) and install packages only inside the project environment. If none is set, use the language's standard tool (venv and pip for Python) and tell the user.
+- When a package or program already installed in the execution environment meets the requirements of the work (version range, required features, and so on), use it as it is. Leave an existing install that does not meet them as it is and install the required version in the project environment. Replacing the existing version can break other work that depends on it.
 - When using conda, Anaconda's defaults channel is subject to paid terms for organizations above a certain size. Before using that channel, check whether the terms apply to the user's organization. The conda-forge channel is free for anyone to use.
 - In environments that ask for tool permissions, ask the user at project start whether to allow batch permissions (shell, web tools, package manager, and so on) scoped to the project folder.
 - Do not change global permissions or global settings. If a global change is needed, get the user's permission first.

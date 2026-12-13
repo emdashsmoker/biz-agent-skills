@@ -170,7 +170,9 @@ python scripts/extract_api.py
 python scripts/load_references.py
 ```
 
-- Install packages into an isolated environment for the work (a virtual environment, a conda environment, and so on). In a disposable execution environment that is discarded when the session ends, install directly in whatever way that environment allows
+- Before installing, check for an owlready2 that the execution environment already has. Use an existing install as it is and skip installing when the engine works with it
+- In an environment that persists after the session (a personal desktop, a container environment that stays in use while a service is maintained, and so on), leave an existing install that the engine does not work with as it is and install the required version in an isolated environment for the work (a virtual environment, a conda environment, and so on). Replacing the existing version can break other work that depends on it
+- Install new packages into an isolated environment for the work (a virtual environment, a conda environment, and so on). In a disposable execution environment that is discarded when the session ends, install directly in whatever way that environment allows
 - An install that changes the whole execution environment, such as an option that turns off the package protection of the system Python, the operating system package manager, or administrator rights, runs directly only in a disposable execution environment. In an environment that persists after the session, present what will be installed and the commands to the user and run them after the user allows it
 - Add the scripts folder to the import path and load the engine with `from onto_engine import *`
 - When the example code in a reference differs from the actual code in onto_engine.py, follow the actual code
