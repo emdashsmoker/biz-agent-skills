@@ -20,7 +20,6 @@ messages may not carry the original intent exactly.
 
 import math
 import os
-import subprocess
 import warnings
 
 import matplotlib.font_manager as fm
@@ -48,7 +47,6 @@ STRATEGY_AGGREGATED_MAX = 500
 LAYOUT_SEED = 42                  # fixed seed keeps layouts reproducible
 COMMUNITY_SEED = 42
 SAVE_DPI = 150
-FONT_INSTALL_TIMEOUT_SEC = 120
 
 PALETTE = {
     "primary": "#8FB8D4",        # node fill
@@ -292,27 +290,18 @@ def _ensure_font():
         setup_font()
 
 
-def setup_font(install_if_missing=False):
+def setup_font():
     """
     Register NanumGothic so Korean labels render. Latin text also renders.
 
-    install_if_missing=True runs `apt-get install fonts-nanum`. Use it only in a
-    disposable sandbox where installing system packages is allowed.
+    Only looks for an installed font. How a font is installed differs by
+    operating system and needs the user's consent on a persistent machine,
+    so installing is left to the caller.
     Returns True when NanumGothic is active, False when DejaVu Sans is used.
     """
     global _FONT_READY
     _FONT_READY = True
     regular, bold = _find_nanum_fonts()
-    if regular is None and install_if_missing:
-        try:
-            subprocess.run(["apt-get", "install", "-y", "fonts-nanum"],
-                           check=False, capture_output=True,
-                           timeout=FONT_INSTALL_TIMEOUT_SEC)
-            subprocess.run(["fc-cache", "-f"], check=False, capture_output=True,
-                           timeout=FONT_INSTALL_TIMEOUT_SEC)
-            regular, bold = _find_nanum_fonts()
-        except (OSError, subprocess.SubprocessError):
-            regular = None
 
     if regular:
         fm.fontManager.addfont(regular)
@@ -324,8 +313,8 @@ def setup_font(install_if_missing=False):
     else:
         plt.rcParams["font.family"] = "DejaVu Sans"
         warnings.warn("NanumGothic not found. Korean characters may not render; "
-                      "install the fonts-nanum package or call "
-                      "setup_font(install_if_missing=True) in a sandbox.")
+                      "install NanumGothic (for example the fonts-nanum package "
+                      "on Debian-based systems) and call setup_font() again.")
     plt.rcParams["axes.unicode_minus"] = False
     return regular is not None
 

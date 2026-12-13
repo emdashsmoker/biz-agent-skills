@@ -36,4 +36,4 @@ This program does not bundle any item below. It installs, downloads or calls the
 | matplotlib | Matplotlib License (PSF-based) | Required |
 | openpyxl | MIT | Optional |
 | adjustText | MIT | Optional |
-| NanumGothic | OFL-1.1 | Installed if missing (fonts-nanum) |
+| NanumGothic | OFL-1.1 | Used when installed |

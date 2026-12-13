@@ -27,7 +27,7 @@ Required packages are networkx, numpy, pandas, scipy and matplotlib. Excel input
 pip install networkx numpy pandas scipy matplotlib openpyxl adjustText
 ```
 
-Where the system Python is protected, use a virtual environment or add `--break-system-packages`.
+Install packages into an isolated environment for the work (a virtual environment, a conda environment, and so on). In a disposable execution environment that is discarded when the session ends, install directly in whatever way that environment allows. An install that changes the whole execution environment, such as an option that turns off the package protection of the system Python, the operating system package manager, or administrator rights, runs directly only in a disposable execution environment. In an environment that persists after the session, present what will be installed and the commands to the user and run them after the user allows it.
 
 Korean, Chinese or Japanese labels need an installed CJK font such as NanumGothic or Noto Sans CJK. The script only looks for installed fonts and never installs one, because font installation needs administrator rights. Without a matching font it warns and falls back to the default font, and CJK characters may then appear as boxes.
 

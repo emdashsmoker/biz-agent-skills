@@ -163,11 +163,13 @@ world, onto = create_world(
 엔진 모드를 시작할 때 스킬 폴더에서 아래 세 명령을 순서대로 실행한다. 두 스크립트의 출력은 이번 작업에서 쓸 API 목록과 참조 문서이므로 head, tail, 잘라내기 없이 끝까지 읽는다.
 
 ```bash
-pip install owlready2        # 시스템 Python이 보호된 환경이면 가상환경을 쓰거나 --break-system-packages를 붙인다
+pip install owlready2
 python scripts/extract_api.py
 python scripts/load_references.py
 ```
 
+- 패키지는 작업 전용 격리 환경(가상환경, conda 환경 등)에 설치한다. 세션이 끝나면 폐기되는 일회용 실행 환경에서는 그 환경이 허용하는 방법으로 바로 설치한다
+- 시스템 Python의 패키지 보호 해제 옵션, 운영체제 패키지 관리자, 관리자 권한처럼 실행 환경 전체를 바꾸는 설치는 일회용 실행 환경에서만 바로 수행한다. 세션 뒤에도 유지되는 환경에서는 설치 대상과 명령을 사용자에게 제시하고 허락을 받은 뒤 수행한다
 - 코드는 scripts 폴더를 import 경로에 추가한 뒤 `from onto_engine import *`로 불러온다
 - 참조 문서의 예시 코드와 onto_engine.py의 실제 코드가 다르면 실제 코드를 따른다
 - 권장 규모는 클래스 500개, 개체 10,000개 이내다. 넘어도 동작하지만 구축 시간이 늘어난다

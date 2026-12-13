@@ -30,7 +30,7 @@ Covers colors, fonts, function choice, layout and file saving for charts. Color 
 
 ## Font setup
 
-`setup_font()` registers NanumGothic Regular and Bold. Drawing functions run it once on their own if it has not been called. Without the font, it falls back to DejaVu Sans and warns. Korean text then shows as boxes, so install the `fonts-nanum` package and draw again. In a disposable sandbox that allows installs, `setup_font(install_if_missing=True)` also installs the font.
+`setup_font()` registers NanumGothic Regular and Bold. Drawing functions run it once on their own if it has not been called. Without the font, it falls back to DejaVu Sans and warns. Korean text then shows as boxes, so install NanumGothic as SKILL.md describes and draw again.
 
 ## Choosing a function
 

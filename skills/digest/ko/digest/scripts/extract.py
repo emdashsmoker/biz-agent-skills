@@ -92,7 +92,7 @@ RHWP_HWPX_COMMAND = "export-hwpx"
 RHWP_TIMEOUT_SEC = 300
 TRUNCATION_MARK = "\n\n[... 이하 생략 ...]"
 
-# SKILL.md의 rhwp 확보 절차가 릴리스 바이너리를 두는 폴더. PATH에 없어도 이 폴더에서 찾음
+# SKILL.md의 rhwp 확보 절차가 확보한 실행 파일을 두는 폴더. PATH에 없어도 이 폴더에서 찾음
 RHWP_LOCAL_BIN = Path.home() / ".local" / "bin"
 
 # ── 확장자 분류 ───────────────────────────────────────────────

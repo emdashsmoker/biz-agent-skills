@@ -44,7 +44,7 @@ HWP5TXT_TIMEOUT_SEC = 60
 # command, replace it with the command of the same function in `rhwp --help`
 RHWP_HWPX_COMMAND = "export-hwpx"
 RHWP_TIMEOUT_SEC = 300
-# Folder where the rhwp setup steps in SKILL.md place the release binary; rhwp is found here even when it is not on PATH
+# Folder where the rhwp setup steps in SKILL.md place the obtained executable; rhwp is found here even when it is not on PATH
 RHWP_LOCAL_BIN = Path.home() / ".local" / "bin"
 
 
