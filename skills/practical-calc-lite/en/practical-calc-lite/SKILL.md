@@ -24,10 +24,10 @@ Numbers in plans and reports are trustworthy only when someone else can rerun th
 Requires Python 3.9 or later. Install the packages once.
 
 ```bash
-pip install "markitdown[pdf,docx,pptx,xlsx,xls]" "python-hwpx==6.12.0" olefile pandas openpyxl matplotlib
+pip install "markitdown[pdf,docx,pptx,xlsx,xls]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" olefile pandas openpyxl matplotlib
 ```
 
-python-hwpx is pinned to 6.12.0. Version 7.0 moved the export_markdown function to a separate package. With 7.0 or later the text extractor runs, and tables do not come out as Markdown tables.
+Install python-hwpx and python-hwpx-automation within the ranges in the command above. Both packages remove public names only at a major boundary, and parse_input.py was verified with the lower bounds (python-hwpx 7.3.1, python-hwpx-automation 8.3.1). If the Markdown conversion of HWPX fails with a python-hwpx error while the installed versions are inside the range, reinstall the lower bounds with `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. If the second run also fails, fix only the failing call and record the fix in the final report. If the output shows DeprecationWarning lines, continue the work and quote that text unchanged in the final report.
 
 Every calculator runs the same way.
 
@@ -64,7 +64,7 @@ Run `python scripts/parse_input.py input_file output.md`. For long documents, ad
 | Format | Method |
 | --- | --- |
 | PDF | markitdown extracts the text and pdfplumber finds tables, saved separately as `sourcename_tables.md`. No table file is written when there are no tables. |
-| HWPX | python-hwpx Markdown export first; if that fails, its text extractor; then the text read directly from the document XML. |
+| HWPX | python-hwpx-automation Markdown conversion (to_markdown) first. If that fails, the python-hwpx text extractor, then the text read directly from the document XML. When one of the last two methods converts the file, the script prints a `[WARN]` line with the method used and the error text of the Markdown conversion, and tables may not come out as Markdown tables. If the error text contains an install command, run it and convert again. The Markdown conversion escapes body characters that overlap with Markdown syntax (`R&amp;D`, `3\~5`, `\- item`, `&lt;Table 1&gt;` and so on), so read figures and wording as the original characters. |
 | HWP | The HWP 5.0 reader built into the script reads body paragraphs. Text inside tables comes out as ordinary paragraphs. |
 | DOCX, PPTX, XLSX, XLS, CSV, JSON, XML, HTML, TXT, MD, EPUB, ZIP | markitdown. |
 

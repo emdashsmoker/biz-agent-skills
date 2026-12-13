@@ -52,13 +52,13 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 |---|---|
 | 웹 주소 | httpx, trafilatura |
 | PDF, DOCX, PPTX, XLSX 등 문서 | markitdown[pdf,docx,pptx,xlsx,xls], pdfplumber |
-| HWPX | `python-hwpx==6.12.0`, beautifulsoup4, lxml |
-| HWP | pyhwp, olefile |
+| HWPX | `python-hwpx>=7.3.1,<8`, `python-hwpx-automation>=8.3.1,<9`, beautifulsoup4, lxml |
+| HWP | HWPX와 같은 패키지, pyhwp, olefile |
 | 음성, 영상 | faster-whisper, `av<19` |
 | 자막 | 없음 |
 
 ```bash
-pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx==6.12.0" beautifulsoup4 lxml olefile faster-whisper "av<19"
+pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" beautifulsoup4 lxml olefile faster-whisper "av<19"
 pip install pyhwp
 ```
 
@@ -67,7 +67,10 @@ pip install pyhwp
 - pyhwp 설치가 `install_layout` 관련 빌드 오류로 실패하면 `SETUPTOOLS_USE_DISTUTILS=stdlib pip install pyhwp`로 다시 시도한다. 재시도도 실패하면 pyhwp 없이 진행한다. HWP 파일은 olefile 대체 경로로 처리된다.
 - ffmpeg 설치는 선택 사항이다. 설치된 ffmpeg가 있으면 음성 디코딩에 우선 사용하고 없으면 faster-whisper에 포함된 디코더를 사용한다.
 - faster-whisper 1.2.1에 포함된 디코더는 PyAV 19 이상에서 작동하지 않는다. 따라서 설치 명령에 `av<19` 조건을 둔다. ffmpeg가 없는 환경에서 `metadata_errors` 관련 오류가 발생하면 `pip install "av<19"`로 PyAV를 다시 설치한 뒤 재시도한다.
-- python-hwpx 7.0은 export_markdown 함수를 별도 패키지로 옮겼다. 7.0 이상에서는 표가 마크다운 표로 나오지 않는 TextExtractor 경로가 쓰인다. 따라서 설치 명령에서 python-hwpx를 6.12.0으로 고정한다. 다른 버전이 설치되어 있으면 `pip install "python-hwpx==6.12.0"`으로 다시 설치한다.
+- python-hwpx와 python-hwpx-automation은 위 명령의 범위로 설치한다. 두 패키지는 공개 이름을 major 경계에서만 삭제하며 스크립트의 동작은 하한 버전(python-hwpx 7.3.1, python-hwpx-automation 8.3.1)에서 확인했다. 설치된 버전이 범위 밖이면 스크립트는 설치 명령을 담은 `[WARN]` 줄을 출력하고 다음 변환 경로로 진행한다.
+- 범위 안의 버전에서 HWPX 변환이 python-hwpx 오류로 다음 경로로 넘어가면 하한 버전을 `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"`로 재설치하여 다시 실행한다. 재실행도 실패하면 실패한 호출부만 수정하고 수정 내용을 최종 보고에 적는다.
+- 실행 출력에 DeprecationWarning 줄이 보이면 작업을 계속하고 최종 보고에 그 문구를 그대로 적는다.
+- HWP 파일은 rhwp(https://github.com/edwardkim/rhwp) 실행 파일이 PATH나 cargo 설치 폴더(기본 `~/.cargo/bin`)에 있으면 to_markdown이 실패한 문서를 rhwp로 HWPX로 바꾸어 변환한다. rhwp는 선택 사항이며 없으면 pyhwp 경로로 진행한다.
 - Whisper 모델은 첫 전사 때 Hugging Face에서 자동으로 내려받는다. 네트워크 접속이 제한된 환경에서는 전사를 진행할 수 없으므로 사용자에게 그 사실을 알린다.
 - 스크립트가 `missing_dependency` 오류를 반환하면 결과에 기재된 `install` 명령을 실행한 뒤 다시 시도한다.
 
@@ -80,8 +83,8 @@ pip install pyhwp
 | 웹 페이지 | http, https 주소 | trafilatura로 본문과 메타데이터 추출, 실패하면 단순 HTML 추출 | `web_(주소 해시).md` |
 | 웹 주소의 파일 | 아래 확장자 | 내려받은 뒤 파일과 같은 방법으로 처리 | 파일 종류별 결과 |
 | PDF | .pdf | markitdown으로 본문 추출, pdfplumber로 표 추출 | `(이름)_parsed.md`, 표가 있으면 `(이름)_tables.md` |
-| HWPX | .hwpx | python-hwpx export_markdown, 실패하면 TextExtractor, 다시 실패하면 XML 직접 파싱 | `(이름)_parsed.md` |
-| HWP | .hwp | pyhwp(hwp5txt), 실패하면 olefile 레코드 파싱 | `(이름)_parsed.md` |
+| HWPX | .hwpx | python-hwpx-automation to_markdown, 실패하면 python-hwpx TextExtractor, 다시 실패하면 XML 직접 파싱 | `(이름)_parsed.md` |
+| HWP | .hwp | python-hwpx-automation to_markdown, 실패하면 rhwp로 HWPX 변환 후 HWPX와 같은 순서, 다시 실패하면 pyhwp(hwp5txt), olefile 레코드 파싱 | `(이름)_parsed.md` |
 | 그 밖의 문서 | .docx .pptx .xlsx .xls .csv .json .xml .html .htm .txt .md .epub .zip | markitdown | `(이름)_parsed.md` |
 | 이미지 | .jpg .jpeg .png | markitdown(EXIF 메타데이터만 추출) | `(이름)_parsed.md` |
 | 자막 | .srt .vtt | 시간 정보, 서식 태그, 연속 중복 줄 제거 | `(이름)_captions.md` |
@@ -132,11 +135,14 @@ python scripts/extract.py --clean
 | `missing_dependency` | 패키지 미설치 | `install` 명령 실행 후 재시도 |
 | `encrypted` | 암호가 설정된 파일 | 암호를 해제한 파일을 요청 |
 | `text_empty` | 텍스트가 거의 없음(스캔 문서 등) | 광학 문자 인식(OCR)이 필요하다고 알림 |
-| `hwp_table_placeholder` | pyhwp는 표 내용을 자리표시자로 대체 | 표 내용이 필요하면 HWPX로 저장한 파일을 요청 |
+| `hwpx_table_fallback` | to_markdown이 실패하여 다른 경로로 변환, 표가 마크다운 표로 나오지 않을 수 있음 | `[WARN]` 줄의 오류 문구에 설치 명령이 있으면 실행 후 재시도. 재시도하지 못하면 표 품질의 차이를 사용자에게 알림 |
+| `hwp_table_placeholder` | pyhwp는 표 내용을 자리표시자로 대체 | 실행 로그의 to_markdown 오류 문구에 설치 명령이 있으면 실행 후 재시도. 그래도 표가 나오지 않으면 HWPX로 저장한 파일을 요청 |
 | `hwp_olefile_fallback` | 대체 파서 사용, 깨진 문자가 포함될 수 있음 | 깨진 문자가 확인되면 HWPX로 저장한 파일을 요청 |
 | `unsupported_extract` | 추출할 수 없는 형식 | 지원 형식을 안내하고 docx, pptx 등으로 저장한 파일을 요청 |
 | `unsupported_content_type` | 웹 주소가 웹 페이지도 지원 파일도 아님 | 접근할 수 없다고 알림 |
 | `failed` | 요청이나 변환 실패(`status_code`, `detail` 참고) | 다른 주소를 시도하거나 파일 제출을 요청 |
+
+HWPX와 HWP의 to_markdown 변환본은 마크다운 문법과 겹치는 본문 글자를 이스케이프로 표기한다(`R&amp;D`, `3\~5`, `\- 항목`, `&lt;표 1&gt;` 등). 마크다운 뷰어에서는 원문 글자로 보인다. 변환본을 읽을 때는 이스케이프 표기를 원문 글자로 읽고 정리 결과에는 원문 글자로 적는다.
 
 ### 웹 주소
 

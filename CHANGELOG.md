@@ -33,10 +33,22 @@ Changelog rules
 - Fixed automatic language detection that read only the first 30 seconds of a recording by checking 30 seconds at a time up to the first five minutes until a window passes probability 0.5, so a near-silent opening no longer leads to another language (#163)
 - Added a step that passes the language detected by `--probe` with `--language` when its probability is above 0.5 (#163)
 - Added a note that the actual transcription time can exceed the `--probe` estimate (#163)
+- Changed the python-hwpx requirement from the 6.12.0 pin to the range `"python-hwpx>=7.3.1,<8"` with `"python-hwpx-automation>=8.3.1,<9"` (HWPX converted with to_markdown of python-hwpx-automation first, the earlier second and third paths kept, a version outside the range reported in one `[WARN]` line before the next path is used) (#164)
+- Added a `[WARN]` line when an HWPX result comes from a later path (the path used, the first-choice error, and a note that tables may not come out as Markdown tables, and the warning code `hwpx_table_fallback` in the result) (#164)
+- Changed the HWPX conversion output to the escaped form that to_markdown writes for characters overlapping with Markdown syntax (`R&amp;D`, `3\~5` and the like, with a step that reads them as the original characters) (#164)
+- Added steps for an HWPX conversion that fails with a python-hwpx error and for DeprecationWarning lines in the run output (reinstall of the lower-bound versions before a rerun, a fix limited to the failing call, the warning text quoted in the final report) (#164)
+- Added HWP conversion with to_markdown first and through an rhwp conversion to HWPX when an rhwp executable is present (tables written as Markdown tables, pyhwp and olefile kept as the later paths) (#164)
+- Action needed: install `"python-hwpx>=7.3.1,<8"` and `"python-hwpx-automation>=8.3.1,<9"` before converting HWPX (#164)
 
 * 언어 자동 감지의 녹음 앞 30초 한정 오류 수정 (감지 확률 0.5 초과 구간이 나올 때까지 앞 5분 범위의 30초 단위 추가 확인, 앞부분 무음 녹음의 다른 언어 감지 방지) (#163)
 * 감지 확률 0.5 초과 시 `--probe` 감지 언어의 `--language` 지정 단계 추가 (#163)
 * 실제 전사 시간의 `--probe` 예상 시간 초과 가능성 안내 추가 (#163)
+* python-hwpx 요구 버전을 6.12.0 고정에서 `"python-hwpx>=7.3.1,<8"`과 `"python-hwpx-automation>=8.3.1,<9"` 범위로 변경 (python-hwpx-automation의 to_markdown을 HWPX 변환 1순위로 적용, 기존 2순위와 3순위 변환 방법 유지, 범위 밖 버전에서 `[WARN]` 줄 출력 후 다음 변환 방법으로 진행) (#164)
+* 1순위 외 변환 방법으로 변환한 HWPX 결과의 `[WARN]` 줄 출력 추가 (사용된 변환 방법, 1순위의 오류 문구, Markdown 표 미출력 가능성 안내, 결과의 경고 코드 `hwpx_table_fallback`) (#164)
+* HWPX 변환 결과의 Markdown 문법 중복 글자를 to_markdown의 이스케이프 표기로 변경 (`R&amp;D`, `3\~5` 등, 원문 글자로 읽는 단계 추가) (#164)
+* python-hwpx 오류에 따른 HWPX 변환 실패와 실행 출력의 DeprecationWarning 줄에 대한 대응 단계 추가 (하한 버전 재설치 후 재실행, 실패한 호출부 한정 수정, 경고 문구의 최종 보고 기재) (#164)
+* HWP 변환에 to_markdown 직접 변환과 rhwp의 HWPX 변환 변환 방법 추가 (표의 Markdown 표 출력, rhwp 실행 파일이 있을 때 적용, pyhwp와 olefile 변환 방법 유지) (#164)
+* HWPX 변환 전 `"python-hwpx>=7.3.1,<8"` 및 `"python-hwpx-automation>=8.3.1,<9"` 설치 필요 (#164)
 
 ### md-parser
 - Changed audio transcription from the Google Web Speech API through markitdown to local faster-whisper transcription that keeps the audio on the user's machine and detects the language instead of fixing it to English (#163)
@@ -46,6 +58,13 @@ Changelog rules
 - Changed a ZIP file that contains audio or video to stop with exit code 2 so that each file is extracted and converted on its own (#163)
 - Removed the `--allow-audio-upload` option and the markitdown audio-transcription extra from the installation (#163)
 - Action needed: install faster-whisper and av<19 before converting audio and video (#163)
+- Changed the python-hwpx requirement from the 6.12.0 pin to the range `"python-hwpx>=7.3.1,<8"` with `"python-hwpx-automation>=8.3.1,<9"` (HWPX converted with to_markdown of python-hwpx-automation first, the earlier second and third engines kept, a version outside the range reported in one `[WARN]` line before the next engine is used) (#164)
+- Added a `[WARN]` line when an HWPX result comes from a later engine (the engine used, the first-choice error, and a note that tables may not come out as Markdown tables) (#164)
+- Changed the HWPX conversion output to the escaped form that to_markdown writes for characters overlapping with Markdown syntax (`R&amp;D`, `3\~5` and the like, with a step that reads them as the original characters) (#164)
+- Added steps for an HWPX conversion that fails with a python-hwpx error and for DeprecationWarning lines in the run output (reinstall of the lower-bound versions before a rerun, a fix limited to the failing call, the warning text quoted in the final report) (#164)
+- Added HWP conversion with to_markdown first and through an rhwp conversion to HWPX when an rhwp executable is present (tables written as Markdown tables, pyhwp and olefile kept as the later engines) (#164)
+- Added a section on converting HWP to HWPX and HWP or HWPX to PDF with rhwp (a note that the PDF can differ from the PDF export of the Hangul program, a check of the rendered pages, and rhwp taken from an existing executable, the release binary or cargo install in that order) (#164)
+- Action needed: install `"python-hwpx>=7.3.1,<8"` and `"python-hwpx-automation>=8.3.1,<9"` before converting HWPX (#164)
 
 * 음성 전사 방식을 markitdown의 Google 웹 음성 API 전송에서 faster-whisper 로컬 전사로 변경 (사용자 기기 안의 음성 처리, 영어 고정 대신 언어 자동 감지) (#163)
 * 음성 및 영상 형식에 ogg, opus, aac, flac, wma, webm, amr, mkv, avi, mov 추가 (#163)
@@ -54,6 +73,52 @@ Changelog rules
 * 음성이나 영상이 든 ZIP 파일의 처리를 종료 코드 2 중단 후 파일별 변환 안내로 변경 (#163)
 * `--allow-audio-upload` 옵션 및 설치 명령의 markitdown audio-transcription 추가 기능 삭제 (#163)
 * 음성 및 영상 변환 시 faster-whisper 및 av<19 설치 필요 (#163)
+* python-hwpx 요구 버전을 6.12.0 고정에서 `"python-hwpx>=7.3.1,<8"`과 `"python-hwpx-automation>=8.3.1,<9"` 범위로 변경 (python-hwpx-automation의 to_markdown을 HWPX 변환 1순위로 적용, 기존 2순위와 3순위 엔진 유지, 범위 밖 버전에서 `[WARN]` 줄 출력 후 다음 엔진으로 진행) (#164)
+* 1순위 외 엔진으로 변환한 HWPX 결과의 `[WARN]` 줄 출력 추가 (사용된 엔진, 1순위의 오류 문구, Markdown 표 미출력 가능성 안내) (#164)
+* HWPX 변환 결과의 Markdown 문법 중복 글자를 to_markdown의 이스케이프 표기로 변경 (`R&amp;D`, `3\~5` 등, 원문 글자로 읽는 단계 추가) (#164)
+* python-hwpx 오류에 따른 HWPX 변환 실패와 실행 출력의 DeprecationWarning 줄에 대한 대응 단계 추가 (하한 버전 재설치 후 재실행, 실패한 호출부 한정 수정, 경고 문구의 최종 보고 기재) (#164)
+* HWP 변환에 to_markdown 직접 변환과 rhwp의 HWPX 변환 엔진 추가 (표의 Markdown 표 출력, rhwp 실행 파일이 있을 때 적용, pyhwp와 olefile 엔진 유지) (#164)
+* rhwp를 사용한 HWP의 HWPX 변환과 HWP 및 HWPX의 PDF 변환 절 추가 (한/글 PDF 내보내기와의 차이 안내, 변환한 쪽의 글자 표시 확인, 기존 실행 파일과 릴리스 바이너리와 cargo 설치 순서의 rhwp 확보) (#164)
+* HWPX 변환 전 `"python-hwpx>=7.3.1,<8"` 및 `"python-hwpx-automation>=8.3.1,<9"` 설치 필요 (#164)
+
+### practical-calc-lite
+- Changed the python-hwpx requirement from the 6.12.0 pin to the range `"python-hwpx>=7.3.1,<8"` with `"python-hwpx-automation>=8.3.1,<9"` (HWPX converted with to_markdown of python-hwpx-automation first, the earlier second and third paths kept, a version outside the range reported in one `[WARN]` line before the next path is used) (#164)
+- Added a `[WARN]` line when an HWPX result comes from a later path (the path used, the first-choice error, and a note that tables may not come out as Markdown tables) (#164)
+- Changed the HWPX conversion output to the escaped form that to_markdown writes for characters overlapping with Markdown syntax (`R&amp;D`, `3\~5` and the like, with a step that reads them as the original characters) (#164)
+- Added steps for an HWPX conversion that fails with a python-hwpx error and for DeprecationWarning lines in the run output (reinstall of the lower-bound versions before a rerun, a fix limited to the failing call, the warning text quoted in the final report) (#164)
+- Action needed: install `"python-hwpx>=7.3.1,<8"` and `"python-hwpx-automation>=8.3.1,<9"` before converting HWPX (#164)
+
+* python-hwpx 요구 버전을 6.12.0 고정에서 `"python-hwpx>=7.3.1,<8"`과 `"python-hwpx-automation>=8.3.1,<9"` 범위로 변경 (python-hwpx-automation의 to_markdown을 HWPX 변환 1순위로 적용, 기존 2순위와 3순위 변환 방법 유지, 범위 밖 버전에서 `[WARN]` 줄 출력 후 다음 변환 방법으로 진행) (#164)
+* 1순위 외 변환 방법으로 변환한 HWPX 결과의 `[WARN]` 줄 출력 추가 (사용된 변환 방법, 1순위의 오류 문구, Markdown 표 미출력 가능성 안내) (#164)
+* HWPX 변환 결과의 Markdown 문법 중복 글자를 to_markdown의 이스케이프 표기로 변경 (`R&amp;D`, `3\~5` 등, 원문 글자로 읽는 단계 추가) (#164)
+* python-hwpx 오류에 따른 HWPX 변환 실패와 실행 출력의 DeprecationWarning 줄에 대한 대응 단계 추가 (하한 버전 재설치 후 재실행, 실패한 호출부 한정 수정, 경고 문구의 최종 보고 기재) (#164)
+* HWPX 변환 전 `"python-hwpx>=7.3.1,<8"` 및 `"python-hwpx-automation>=8.3.1,<9"` 설치 필요 (#164)
+
+### project-plan
+- Changed the python-hwpx requirement from the 6.12.0 pin to the range `"python-hwpx>=7.3.1,<8"` with `"python-hwpx-automation>=8.3.1,<9"` (HWPX converted with to_markdown of python-hwpx-automation first, the earlier second and third paths kept, a version outside the range reported in one `[WARN]` line before the next path is used) (#164)
+- Added a `[WARN]` line when an HWPX result comes from a later path (the path used, the first-choice error, and a note that tables may not come out as Markdown tables) (#164)
+- Changed the HWPX conversion output to the escaped form that to_markdown writes for characters overlapping with Markdown syntax (`R&amp;D`, `3\~5` and the like, with a step that reads them as the original characters) (#164)
+- Added steps for an HWPX conversion that fails with a python-hwpx error and for DeprecationWarning lines in the run output (reinstall of the lower-bound versions before a rerun, a fix limited to the failing call, the warning text quoted in the final report) (#164)
+- Action needed: install `"python-hwpx>=7.3.1,<8"` and `"python-hwpx-automation>=8.3.1,<9"` before converting HWPX (#164)
+
+* python-hwpx 요구 버전을 6.12.0 고정에서 `"python-hwpx>=7.3.1,<8"`과 `"python-hwpx-automation>=8.3.1,<9"` 범위로 변경 (python-hwpx-automation의 to_markdown을 HWPX 변환 1순위로 적용, 기존 2순위와 3순위 변환 방법 유지, 범위 밖 버전에서 `[WARN]` 줄 출력 후 다음 변환 방법으로 진행) (#164)
+* 1순위 외 변환 방법으로 변환한 HWPX 결과의 `[WARN]` 줄 출력 추가 (사용된 변환 방법, 1순위의 오류 문구, Markdown 표 미출력 가능성 안내) (#164)
+* HWPX 변환 결과의 Markdown 문법 중복 글자를 to_markdown의 이스케이프 표기로 변경 (`R&amp;D`, `3\~5` 등, 원문 글자로 읽는 단계 추가) (#164)
+* python-hwpx 오류에 따른 HWPX 변환 실패와 실행 출력의 DeprecationWarning 줄에 대한 대응 단계 추가 (하한 버전 재설치 후 재실행, 실패한 호출부 한정 수정, 경고 문구의 최종 보고 기재) (#164)
+* HWPX 변환 전 `"python-hwpx>=7.3.1,<8"` 및 `"python-hwpx-automation>=8.3.1,<9"` 설치 필요 (#164)
+
+### rfp-strategy
+- Changed the python-hwpx requirement from the 6.12.0 pin to the range `"python-hwpx>=7.3.1,<8"` with `"python-hwpx-automation>=8.3.1,<9"` (HWPX converted with to_markdown of python-hwpx-automation first, the earlier second and third paths kept, a version outside the range reported in one `[WARN]` line before the next path is used) (#164)
+- Added a `[WARN]` line when an HWPX result comes from a later path (the path used, the first-choice error, and a note that tables may not come out as Markdown tables) (#164)
+- Changed the HWPX conversion output to the escaped form that to_markdown writes for characters overlapping with Markdown syntax (`R&amp;D`, `3\~5` and the like, with a step that reads them as the original characters) (#164)
+- Added steps for an HWPX conversion that fails with a python-hwpx error and for DeprecationWarning lines in the run output (reinstall of the lower-bound versions before a rerun, a fix limited to the failing call, the warning text quoted in the final report) (#164)
+- Action needed: install `"python-hwpx>=7.3.1,<8"` and `"python-hwpx-automation>=8.3.1,<9"` before converting HWPX (#164)
+
+* python-hwpx 요구 버전을 6.12.0 고정에서 `"python-hwpx>=7.3.1,<8"`과 `"python-hwpx-automation>=8.3.1,<9"` 범위로 변경 (python-hwpx-automation의 to_markdown을 HWPX 변환 1순위로 적용, 기존 2순위와 3순위 변환 방법 유지, 범위 밖 버전에서 `[WARN]` 줄 출력 후 다음 변환 방법으로 진행) (#164)
+* 1순위 외 변환 방법으로 변환한 HWPX 결과의 `[WARN]` 줄 출력 추가 (사용된 변환 방법, 1순위의 오류 문구, Markdown 표 미출력 가능성 안내) (#164)
+* HWPX 변환 결과의 Markdown 문법 중복 글자를 to_markdown의 이스케이프 표기로 변경 (`R&amp;D`, `3\~5` 등, 원문 글자로 읽는 단계 추가) (#164)
+* python-hwpx 오류에 따른 HWPX 변환 실패와 실행 출력의 DeprecationWarning 줄에 대한 대응 단계 추가 (하한 버전 재설치 후 재실행, 실패한 호출부 한정 수정, 경고 문구의 최종 보고 기재) (#164)
+* HWPX 변환 전 `"python-hwpx>=7.3.1,<8"` 및 `"python-hwpx-automation>=8.3.1,<9"` 설치 필요 (#164)
 
 ## 2026-12-12
 

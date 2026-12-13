@@ -3,9 +3,9 @@
 
 Engines
     PDF   markitdown (body) + pdfplumber (ruled tables, separate file only when tables exist)
-    HWPX  python-hwpx export_markdown -> TextExtractor -> BeautifulSoup
+    HWPX  python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> BeautifulSoup
           if shapes such as text boxes contain text, add the TextExtractor full text as a separate file
-    HWP   pyhwp hwp5txt -> direct olefile parsing
+    HWP   python-hwpx-automation to_markdown -> rhwp HWPX conversion, then the HWPX engines -> pyhwp hwp5txt -> direct olefile parsing
           if the hwp5txt result contains <표> or <그림> placeholders, add the olefile full text as a separate file
     Audio local faster-whisper transcription (ffmpeg first, PyAV decoding when ffmpeg is missing)
     Other markitdown
@@ -29,6 +29,7 @@ import shutil
 import struct
 import subprocess
 import sys
+import tempfile
 import time
 import zipfile
 import zlib
@@ -43,6 +44,10 @@ DEFAULT_CHUNK_SIZE = 2000
 # A heading-based chunk larger than this multiple of the target size is split again by paragraph
 OVERSIZE_CHUNK_FACTOR = 1.5
 HWP5TXT_TIMEOUT_SEC = 60
+# HWP -> HWPX conversion command of rhwp (https://github.com/edwardkim/rhwp). rhwp command names can change, so
+# if this name is missing in the current version, find the command with the same function in `rhwp --help` and replace it (checked with v0.9.2)
+RHWP_HWPX_COMMAND = "export-hwpx"
+RHWP_TIMEOUT_SEC = 300
 
 # Audio and video are transcribed on this machine with faster-whisper, so no audio data leaves the machine
 MEDIA_EXTENSIONS = {
@@ -54,8 +59,15 @@ MEDIA_EXTENSIONS = {
 HWP5TXT_PLACEHOLDERS = ("<표>", "<그림>")
 
 HWPX_SECTION_PATTERN = r"Contents/section\d+\.xml"
-# python-hwpx export_markdown does not output this element (text inside shapes)
+# The first-choice result can miss this element (text inside shapes), so this element decides whether to add the full text file
 HWPX_SHAPE_TEXT_TAG = b"drawText"
+# Supported range of python-hwpx and python-hwpx-automation (lower bound inclusive, upper bound exclusive).
+# Both packages remove public names only at a major boundary, so the upper bound is the next major. The lower bound is the version this script was verified with
+HWPX_VERSION_RANGE = ("7.3.1", "8")
+HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
+HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
+    *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
+HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 
 # Constants from the published HWP 5.0 specification
 HWPTAG_PARA_TEXT = 67                 # HWPTAG_BEGIN(16) + 51
@@ -113,12 +125,15 @@ def zip_contains_media(filepath: str) -> bool:
 # ---------------------------------------------------------------------------
 # Engine chain: an empty result also counts as a failure and moves on to the next engine
 # ---------------------------------------------------------------------------
-def run_engine_chain(filepath: str, engines: list) -> tuple:
+def run_engine_chain(filepath: str, engines: list, fallback_note: str = "") -> tuple:
+    """Try the engines in order. With fallback_note, print a [WARN] line when an engine other than the first choice produced the result"""
     errors, raised = [], False
     for name, engine in engines:
         try:
             text = engine(filepath)
             if text and text.strip():
+                if errors and fallback_note:
+                    print(f"[WARN] converted with {name} (first choice {errors[0]}). {fallback_note}", file=sys.stderr)
                 return text, name
             errors.append(f"{name}: empty result")
         except Exception as e:
@@ -157,12 +172,30 @@ def extract_pdf_tables(filepath: str) -> Optional[str]:
 
 
 # ---------------------------------------------------------------------------
-# HWPX: python-hwpx -> BeautifulSoup
+# HWPX: python-hwpx-automation -> python-hwpx -> BeautifulSoup
 # ---------------------------------------------------------------------------
-def parse_hwpx_export_markdown(filepath: str) -> str:
-    from hwpx.tools.exporter import export_markdown
-    with open(filepath, "rb") as f:
-        return export_markdown(f.read(), include_tables=True)
+def version_numbers(version: str) -> tuple:
+    return tuple(int(n) for n in version.split("+")[0].split(".") if n.isdigit())
+
+
+def hwpx_version_supported(version: str) -> bool:
+    """True if the python-hwpx version is inside HWPX_VERSION_RANGE. A version string without readable numbers passes unchecked"""
+    found = version_numbers(version)
+    low, high = (version_numbers(v) for v in HWPX_VERSION_RANGE)
+    return len(found) < 2 or low <= found < high
+
+
+def parse_hwpx_to_markdown(filepath: str) -> str:
+    """First-choice path that writes tables as Markdown tables"""
+    try:
+        import hwpx
+        if not hwpx_version_supported(hwpx.__version__):
+            raise ImportError(f"python-hwpx {hwpx.__version__} is outside the supported range")
+        from hwpx_automation.markdown import to_markdown
+    except ImportError as e:
+        # a failure caused by the installed packages carries the install command and moves on to the next path
+        raise RuntimeError(f"{e}. Install with: pip install {HWPX_PIP_SPEC}") from e
+    return to_markdown(filepath, include_tables=True)
 
 
 def parse_hwpx_text_extractor(filepath: str) -> str:
@@ -212,7 +245,7 @@ def hwpx_has_shape_text(filepath: str) -> bool:
 
 
 HWPX_ENGINES = [
-    ("python-hwpx/export_markdown", parse_hwpx_export_markdown),
+    ("python-hwpx-automation/to_markdown", parse_hwpx_to_markdown),
     ("python-hwpx/TextExtractor", parse_hwpx_text_extractor),
     ("BeautifulSoup/XML", parse_hwpx_xml),
 ]
@@ -290,7 +323,36 @@ def decode_para_text(raw: bytes) -> str:
     return "".join(out)
 
 
+def find_rhwp() -> Optional[str]:
+    """rhwp on PATH, otherwise rhwp in the folder where cargo install places executables"""
+    found = shutil.which("rhwp")
+    if found:
+        return found
+    roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
+    for cand in (Path(root) / "bin" / name for root in roots if root for name in ("rhwp", "rhwp.exe")):
+        if cand.is_file() and os.access(cand, os.X_OK):
+            return str(cand)
+    return None
+
+
+def parse_hwp_rhwp(filepath: str) -> str:
+    """Convert HWP to HWPX with rhwp, then run the HWPX engines in order. Tables come out as Markdown tables"""
+    rhwp = find_rhwp()
+    if not rhwp:
+        raise RuntimeError("rhwp executable not found")
+    with tempfile.TemporaryDirectory() as tmp:
+        hwpx_path = Path(tmp) / (Path(filepath).stem + ".hwpx")
+        result = subprocess.run([rhwp, RHWP_HWPX_COMMAND, filepath, str(hwpx_path)],
+                                capture_output=True, text=True, timeout=RHWP_TIMEOUT_SEC)
+        if result.returncode != 0 or not hwpx_path.exists():
+            raise RuntimeError((result.stderr or result.stdout).strip()[-200:] or f"exit code {result.returncode}")
+        return run_engine_chain(str(hwpx_path), HWPX_ENGINES)[0]
+
+
+# python-hwpx can also open HWP 5.0 files, so try to_markdown first because it writes tables as Markdown tables
 HWP_ENGINES = [
+    ("python-hwpx-automation/to_markdown", parse_hwpx_to_markdown),
+    ("rhwp/export-hwpx", parse_hwp_rhwp),
     ("pyhwp/hwp5txt", parse_hwp_pyhwp),
     ("olefile", parse_hwp_olefile),
 ]
@@ -572,7 +634,7 @@ def parse(filepath: str, fmt: str) -> tuple:
     if fmt == "pdf":
         return parse_with_markitdown(filepath), "markitdown"
     if fmt == "hwpx":
-        return run_engine_chain(filepath, HWPX_ENGINES)
+        return run_engine_chain(filepath, HWPX_ENGINES, HWPX_FALLBACK_NOTE)
     if fmt == "hwp":
         return run_engine_chain(filepath, HWP_ENGINES)
     return parse_with_markitdown(filepath), "markitdown"
@@ -665,7 +727,7 @@ def main() -> None:
         extras.append(("_tables.md", "pdfplumber", lambda: extract_pdf_tables(path)))
     if engine == "pyhwp/hwp5txt" and any(p in text for p in HWP5TXT_PLACEHOLDERS):
         extras.append(("_fulltext.md", "olefile", lambda: parse_hwp_olefile(path)))
-    if engine == "python-hwpx/export_markdown" and hwpx_has_shape_text(path):
+    if engine == "python-hwpx-automation/to_markdown" and hwpx_has_shape_text(path):
         extras.append(("_fulltext.md", "python-hwpx/TextExtractor",
                        lambda: parse_hwpx_text_extractor(path)))
     for suffix, extra_engine, producer in extras:

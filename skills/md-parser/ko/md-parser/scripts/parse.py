@@ -3,9 +3,9 @@
 
 엔진
     PDF   markitdown(본문) + pdfplumber(선이 그어진 표, 표가 있을 때만 별도 파일)
-    HWPX  python-hwpx export_markdown -> TextExtractor -> BeautifulSoup
+    HWPX  python-hwpx-automation to_markdown -> python-hwpx TextExtractor -> BeautifulSoup
           글상자 같은 도형 안 글자가 있으면 TextExtractor 전체 텍스트를 별도 파일로 추가
-    HWP   pyhwp hwp5txt -> olefile 직접 파싱
+    HWP   python-hwpx-automation to_markdown -> rhwp로 HWPX 변환 후 HWPX 엔진 -> pyhwp hwp5txt -> olefile 직접 파싱
           hwp5txt 결과에 <표> 또는 <그림> 자리표시가 있으면 olefile 전체 텍스트를 별도 파일로 추가
     음성  faster-whisper 로컬 전사 (ffmpeg 우선, 미설치 시 PyAV 디코딩)
     기타  markitdown
@@ -28,6 +28,7 @@ import shutil
 import struct
 import subprocess
 import sys
+import tempfile
 import time
 import zipfile
 import zlib
@@ -42,6 +43,10 @@ DEFAULT_CHUNK_SIZE = 2000
 # 제목 단위로 묶은 청크가 기준 크기의 이 배수를 넘으면 문단 단위로 다시 나눔
 OVERSIZE_CHUNK_FACTOR = 1.5
 HWP5TXT_TIMEOUT_SEC = 60
+# rhwp(https://github.com/edwardkim/rhwp)의 HWP -> HWPX 변환 명령. rhwp는 명령 이름이 바뀔 수 있으므로
+# 이 이름이 현 버전에 없으면 `rhwp --help`에서 같은 기능의 명령을 찾아 교체 (v0.9.2 확인)
+RHWP_HWPX_COMMAND = "export-hwpx"
+RHWP_TIMEOUT_SEC = 300
 
 # 음성과 영상은 faster-whisper로 기기 안에서 전사하므로 음성 데이터가 외부로 전송되지 않음
 MEDIA_EXTENSIONS = {
@@ -53,8 +58,15 @@ MEDIA_EXTENSIONS = {
 HWP5TXT_PLACEHOLDERS = ("<표>", "<그림>")
 
 HWPX_SECTION_PATTERN = r"Contents/section\d+\.xml"
-# python-hwpx export_markdown은 이 요소(도형 안 글자)를 출력하지 않음
+# 1순위 변환 결과에 이 요소(도형 안 글자)가 빠질 수 있어 전체 텍스트 파일의 추가 여부를 이 요소로 확인
 HWPX_SHAPE_TEXT_TAG = b"drawText"
+# python-hwpx와 python-hwpx-automation의 지원 범위 (하한 이상, 상한 미만).
+# 두 패키지는 공개 이름을 major 경계에서만 삭제하므로 상한은 다음 major. 하한은 이 스크립트의 동작을 확인한 버전
+HWPX_VERSION_RANGE = ("7.3.1", "8")
+HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
+HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
+    *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
+HWPX_FALLBACK_NOTE = "표가 마크다운 표로 나오지 않을 수 있음"
 
 # HWP 5.0 공개 문서 기준 상수
 HWPTAG_PARA_TEXT = 67                 # HWPTAG_BEGIN(16) + 51
@@ -112,12 +124,15 @@ def zip_contains_media(filepath: str) -> bool:
 # ---------------------------------------------------------------------------
 # 엔진 연쇄 실행: 빈 결과도 실패로 보고 다음 엔진으로 넘어감
 # ---------------------------------------------------------------------------
-def run_engine_chain(filepath: str, engines: list) -> tuple:
+def run_engine_chain(filepath: str, engines: list, fallback_note: str = "") -> tuple:
+    """엔진을 순서대로 시도. fallback_note가 있으면 1순위가 아닌 엔진의 결과에 [WARN] 줄을 출력"""
     errors, raised = [], False
     for name, engine in engines:
         try:
             text = engine(filepath)
             if text and text.strip():
+                if errors and fallback_note:
+                    print(f"[WARN] {name} 경로로 변환 (1순위 {errors[0]}). {fallback_note}", file=sys.stderr)
                 return text, name
             errors.append(f"{name}: 빈 결과")
         except Exception as e:
@@ -156,12 +171,30 @@ def extract_pdf_tables(filepath: str) -> Optional[str]:
 
 
 # ---------------------------------------------------------------------------
-# HWPX: python-hwpx -> BeautifulSoup
+# HWPX: python-hwpx-automation -> python-hwpx -> BeautifulSoup
 # ---------------------------------------------------------------------------
-def parse_hwpx_export_markdown(filepath: str) -> str:
-    from hwpx.tools.exporter import export_markdown
-    with open(filepath, "rb") as f:
-        return export_markdown(f.read(), include_tables=True)
+def version_numbers(version: str) -> tuple:
+    return tuple(int(n) for n in version.split("+")[0].split(".") if n.isdigit())
+
+
+def hwpx_version_supported(version: str) -> bool:
+    """python-hwpx 버전이 HWPX_VERSION_RANGE 안인지 확인. 번호를 읽을 수 없는 버전 문자열은 판별하지 않고 통과"""
+    found = version_numbers(version)
+    low, high = (version_numbers(v) for v in HWPX_VERSION_RANGE)
+    return len(found) < 2 or low <= found < high
+
+
+def parse_hwpx_to_markdown(filepath: str) -> str:
+    """표를 마크다운 표로 내는 1순위 경로"""
+    try:
+        import hwpx
+        if not hwpx_version_supported(hwpx.__version__):
+            raise ImportError(f"python-hwpx {hwpx.__version__}은 지원 범위 밖")
+        from hwpx_automation.markdown import to_markdown
+    except ImportError as e:
+        # 설치 상태가 원인인 실패는 설치 명령을 붙여 알리고 다음 경로로 넘김
+        raise RuntimeError(f"{e}. 설치 명령: pip install {HWPX_PIP_SPEC}") from e
+    return to_markdown(filepath, include_tables=True)
 
 
 def parse_hwpx_text_extractor(filepath: str) -> str:
@@ -211,7 +244,7 @@ def hwpx_has_shape_text(filepath: str) -> bool:
 
 
 HWPX_ENGINES = [
-    ("python-hwpx/export_markdown", parse_hwpx_export_markdown),
+    ("python-hwpx-automation/to_markdown", parse_hwpx_to_markdown),
     ("python-hwpx/TextExtractor", parse_hwpx_text_extractor),
     ("BeautifulSoup/XML", parse_hwpx_xml),
 ]
@@ -289,7 +322,36 @@ def decode_para_text(raw: bytes) -> str:
     return "".join(out)
 
 
+def find_rhwp() -> Optional[str]:
+    """PATH의 rhwp, 없으면 cargo install이 실행 파일을 두는 폴더의 rhwp"""
+    found = shutil.which("rhwp")
+    if found:
+        return found
+    roots = (os.environ.get("CARGO_INSTALL_ROOT"), os.environ.get("CARGO_HOME"), os.path.expanduser("~/.cargo"))
+    for cand in (Path(root) / "bin" / name for root in roots if root for name in ("rhwp", "rhwp.exe")):
+        if cand.is_file() and os.access(cand, os.X_OK):
+            return str(cand)
+    return None
+
+
+def parse_hwp_rhwp(filepath: str) -> str:
+    """rhwp로 HWP를 HWPX로 바꾼 뒤 HWPX 엔진 순서로 변환. 표가 마크다운 표로 나온다"""
+    rhwp = find_rhwp()
+    if not rhwp:
+        raise RuntimeError("rhwp 실행 파일 없음")
+    with tempfile.TemporaryDirectory() as tmp:
+        hwpx_path = Path(tmp) / (Path(filepath).stem + ".hwpx")
+        result = subprocess.run([rhwp, RHWP_HWPX_COMMAND, filepath, str(hwpx_path)],
+                                capture_output=True, text=True, timeout=RHWP_TIMEOUT_SEC)
+        if result.returncode != 0 or not hwpx_path.exists():
+            raise RuntimeError((result.stderr or result.stdout).strip()[-200:] or f"종료 코드 {result.returncode}")
+        return run_engine_chain(str(hwpx_path), HWPX_ENGINES)[0]
+
+
+# python-hwpx는 HWP 5.0 파일도 열 수 있으므로 표를 마크다운 표로 내는 to_markdown을 먼저 시도
 HWP_ENGINES = [
+    ("python-hwpx-automation/to_markdown", parse_hwpx_to_markdown),
+    ("rhwp/export-hwpx", parse_hwp_rhwp),
     ("pyhwp/hwp5txt", parse_hwp_pyhwp),
     ("olefile", parse_hwp_olefile),
 ]
@@ -571,7 +633,7 @@ def parse(filepath: str, fmt: str) -> tuple:
     if fmt == "pdf":
         return parse_with_markitdown(filepath), "markitdown"
     if fmt == "hwpx":
-        return run_engine_chain(filepath, HWPX_ENGINES)
+        return run_engine_chain(filepath, HWPX_ENGINES, HWPX_FALLBACK_NOTE)
     if fmt == "hwp":
         return run_engine_chain(filepath, HWP_ENGINES)
     return parse_with_markitdown(filepath), "markitdown"
@@ -664,7 +726,7 @@ def main() -> None:
         extras.append(("_tables.md", "pdfplumber", lambda: extract_pdf_tables(path)))
     if engine == "pyhwp/hwp5txt" and any(p in text for p in HWP5TXT_PLACEHOLDERS):
         extras.append(("_fulltext.md", "olefile", lambda: parse_hwp_olefile(path)))
-    if engine == "python-hwpx/export_markdown" and hwpx_has_shape_text(path):
+    if engine == "python-hwpx-automation/to_markdown" and hwpx_has_shape_text(path):
         extras.append(("_fulltext.md", "python-hwpx/TextExtractor",
                        lambda: parse_hwpx_text_extractor(path)))
     for suffix, extra_engine, producer in extras:

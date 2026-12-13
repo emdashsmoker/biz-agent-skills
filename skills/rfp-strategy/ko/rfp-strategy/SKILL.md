@@ -51,7 +51,7 @@ RFP를 읽고 입찰 여부와 제안 방향을 정하는 데 필요한 정보�
 RFP와 첨부 문서는 scripts/parse.py로 마크다운으로 바꾼 뒤 읽는다. 의존 패키지 설치를 가장 먼저 수행한다.
 
 ```bash
-pip install "markitdown[all]" "python-hwpx==6.12.0" pdfplumber olefile beautifulsoup4 lxml pyhwp six
+pip install "markitdown[all]" "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" pdfplumber olefile beautifulsoup4 lxml pyhwp six
 python scripts/parse.py <입력 파일> <출력 파일.md>
 python scripts/parse.py <입력 파일> <출력 폴더> --chunk --chunk-size 2000
 ```
@@ -59,12 +59,16 @@ python scripts/parse.py <입력 파일> <출력 폴더> --chunk --chunk-size 200
 | 형식 | 변환 엔진 | 실패 시 대체 경로 |
 |---|---|---|
 | PDF | markitdown(본문), pdfplumber(표) | 없음 |
-| HWPX | python-hwpx 마크다운 변환 | python-hwpx 텍스트 추출, XML 직접 해석 |
+| HWPX | python-hwpx-automation 마크다운 변환(to_markdown) | python-hwpx 텍스트 추출, XML 직접 해석 |
 | HWP | pyhwp(hwp5txt) | olefile 바이너리 해석 |
 | DOCX, PPTX, XLSX, HTML, CSV, JSON, XML, TXT, EPUB, ZIP, 이미지, 오디오 | markitdown | 없음 |
 
 - PDF는 본문과 표를 따로 추출한다. 표가 있으면 `<파일명>_tables.md`가 함께 생긴다. 배점표와 제출 서류 목록은 대개 표에 있으므로 두 파일을 모두 읽는다.
-- python-hwpx는 6.12.0으로 고정한다. 7.0은 마크다운 변환 함수(export_markdown)를 별도 패키지로 옮겼다. 7.0 이상에서는 표가 마크다운 표로 나오지 않는 텍스트 추출 경로가 쓰인다.
+- python-hwpx와 python-hwpx-automation은 위 명령의 범위로 설치한다. 두 패키지는 공개 이름을 major 경계에서만 삭제하며 스크립트의 동작은 하한 버전(python-hwpx 7.3.1, python-hwpx-automation 8.3.1)에서 확인했다.
+- HWPX가 대체 경로로 변환되면 스크립트가 `[WARN]` 줄로 사용된 경로와 마크다운 변환의 오류 문구를 출력한다. 이 경로에서는 표가 마크다운 표로 나오지 않을 수 있다. 오류 문구에 설치 명령이 있으면 그 명령을 실행한 뒤 다시 변환한다.
+- 범위 안의 버전에서 마크다운 변환이 python-hwpx 오류로 실패하면 하한 버전을 `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"`로 재설치하여 다시 실행한다. 재실행도 실패하면 실패한 호출부만 수정하고 수정 내용을 최종 보고에 적는다.
+- 실행 출력에 DeprecationWarning 줄이 보이면 작업을 계속하고 최종 보고에 그 문구를 그대로 적는다.
+- HWPX의 마크다운 변환본은 마크다운 문법과 겹치는 본문 글자를 이스케이프로 표기한다(`R&amp;D`, `3\~5`, `\- 항목`, `&lt;표 1&gt;` 등). 변환본을 읽을 때는 이스케이프 표기를 원문 글자로 읽고 분석 결과와 인용에는 원문 글자로 적는다.
 - pyhwp는 HWP의 표를 `<표>`로 대체한다. 표 내용이 필요하면 사용자에게 같은 문서의 HWPX나 PDF 파일을 요청한다.
 - pyhwp 설치나 실행이 실패하면 스크립트가 olefile 경로로 자동 전환한다. 이 경로는 표 내용까지 읽지만 일부 글자가 깨지거나 한자가 빠질 수 있다.
 - 추출 글자 수가 0이면 스캔 이미지 PDF일 가능성이 높다. 사용자에게 OCR이 필요하다고 알린다.

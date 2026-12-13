@@ -31,6 +31,7 @@ This program does not bundle any item below. It installs, downloads or calls the
 |---|---|---|
 | markitdown | MIT | Required |
 | python-hwpx | Apache-2.0 | Required |
+| python-hwpx-automation | Apache-2.0 | Required |
 | pdfplumber | MIT | Required |
 | olefile | BSD-2-Clause | Required |
 | beautifulsoup4 | MIT | Required |

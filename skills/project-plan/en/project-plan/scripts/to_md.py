@@ -10,7 +10,7 @@ Usage:
 
 Formats:
     .md .txt          read as is
-    .hwpx             python-hwpx 6.12.0 if installed, otherwise built-in XML text extraction
+    .hwpx             python-hwpx-automation to_markdown if installed, otherwise built-in XML text extraction
     .hwp              not converted; save the file as HWPX or PDF first
     .pdf .docx .xlsx .pptx .html .csv   markitdown (pip install "markitdown[pdf,docx,xlsx,pptx]")
 """
@@ -23,6 +23,14 @@ import zipfile
 import xml.etree.ElementTree as ET
 
 TEXT_TYPES = (".md", ".txt")
+# Supported range of python-hwpx and python-hwpx-automation (lower bound inclusive, upper bound exclusive).
+# Both packages remove public names only at a major boundary, so the upper bound is the next major.
+# The lower bound is the version this script was verified with.
+HWPX_VERSION_RANGE = ("7.3.1", "8")
+HWPX_AUTOMATION_VERSION_RANGE = ("8.3.1", "9")
+HWPX_PIP_SPEC = '"python-hwpx>={},<{}" "python-hwpx-automation>={},<{}"'.format(
+    *HWPX_VERSION_RANGE, *HWPX_AUTOMATION_VERSION_RANGE)
+HWPX_FALLBACK_NOTE = "tables may not come out as Markdown tables"
 MARKITDOWN_TYPES = (".pdf", ".docx", ".xlsx", ".pptx", ".html", ".htm", ".csv")
 
 
@@ -81,12 +89,36 @@ def hwpx_builtin(path):
     return "\n".join(out)
 
 
+def version_numbers(version):
+    return tuple(int(n) for n in version.split("+")[0].split(".") if n.isdigit())
+
+
+def hwpx_version_supported(version):
+    """True if the python-hwpx version is inside HWPX_VERSION_RANGE. A version string without readable numbers passes unchecked."""
+    found = version_numbers(version)
+    low, high = (version_numbers(v) for v in HWPX_VERSION_RANGE)
+    return len(found) < 2 or low <= found < high
+
+
+def hwpx_to_markdown(path):
+    """First choice: the converter that writes tables as Markdown tables."""
+    try:
+        import hwpx
+        if not hwpx_version_supported(hwpx.__version__):
+            raise ImportError(f"python-hwpx {hwpx.__version__} is outside the supported range")
+        from hwpx_automation.markdown import to_markdown
+    except ImportError as exc:
+        # a failure caused by the installed packages carries the install command and moves on to the next engine
+        raise RuntimeError(f"{exc}. Install with: pip install {HWPX_PIP_SPEC}") from exc
+    return to_markdown(str(path), include_tables=True)
+
+
 def hwpx_to_md(path):
     try:
-        from hwpx.tools.exporter import export_markdown
-        with open(path, "rb") as f:
-            return export_markdown(f.read(), include_tables=True)
-    except Exception:  # library missing or API changed: fall back to plain XML reading
+        return hwpx_to_markdown(path)
+    except Exception as first:  # packages missing, outside the supported range, or conversion error
+        print(f"[WARN] converted with built-in XML text extraction (first choice to_markdown failed: {first}); "
+              f"{HWPX_FALLBACK_NOTE}", file=sys.stderr)
         return hwpx_builtin(path)
 
 
