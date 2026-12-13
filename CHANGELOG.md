@@ -31,13 +31,22 @@ Changelog rules
 
 ### biz-code-style
 - Added authoring principles for prompts, instructions and code that connect to an LLM (new code and instructions as a source of bugs and maintenance work, wording not limited to one execution environment or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
+- Added a rule that uses the packages and programs the execution environment already has when they meet the requirements of the work (an unfit existing install kept and the required version installed in the project environment) (#167)
 
 * LLM 연계 프롬프트, 지침, 코드의 작성 원칙 추가 (새 코드와 지침의 버그 및 유지보수 소요, 특정 실행 환경와 운영체제에 한정되지 않는 서술, 특정 시점과 환경의 관찰 및 실측의 실행 시점 확인 절차 서술, 세부까지 고정한 지침의 코드 고정과 유사한 부담) (#166)
+* 실행 환경의 기존 패키지와 프로그램 우선 사용 규칙 추가 (요구 조건 미충족 설치의 유지와 프로젝트 전용 환경 설치) (#167)
 
 ### biz-code-style-lite
 - Added authoring principles for prompts, instructions and code that connect to an LLM (new code and instructions as a source of bugs and maintenance work, wording not limited to one execution tool or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
+- Added a rule that uses the packages and programs the execution environment already has when they meet the requirements of the work (an unfit existing install kept and the required version installed in the project environment) (#167)
 
 * LLM 연계 프롬프트, 지침, 코드의 작성 원칙 추가 (새 코드와 지침의 버그 및 유지보수 소요, 특정 실행 도구와 운영체제에 한정되지 않는 서술, 특정 시점과 환경의 관찰 및 실측의 실행 시점 확인 절차 서술, 세부까지 고정한 지침의 코드 고정과 유사한 부담) (#166)
+* 실행 환경의 기존 패키지와 프로그램 우선 사용 규칙 추가 (요구 조건 미충족 설치의 유지와 프로젝트 전용 환경 설치) (#167)
+
+### chart
+- Added a rule that uses the packages the execution environment already has when they meet the requirements (an unfit existing package kept and the required version installed in an isolated environment on a machine that persists) (#167)
+
+* 실행 환경의 기존 패키지 우선 사용 규칙 추가 (세션 뒤에도 유지되는 환경의 요구 조건 미충족 패키지 유지와 격리 환경 설치) (#167)
 
 ### digest
 - Fixed automatic language detection that read only the first 30 seconds of a recording by checking 30 seconds at a time up to the first five minutes until a window passes probability 0.5, so a near-silent opening no longer leads to another language (#163)
@@ -58,6 +67,8 @@ Changelog rules
 - Changed the install guide to say where to install by execution environment (the `--break-system-packages` advice removed, an isolated environment for the work, a system-level install run directly only in a disposable environment and after the user's consent on a machine that persists) (#166)
 - Changed the rhwp setup step from the release binary and cargo order to principles (official origin, check of the current distribution, route choice by time needed, integrity and placement, with example addresses and a cargo install item) (#166)
 - Added a rule that builds rhwp with the default profile and chooses a faster profile from the package manifest when the user asks for a fast build (#166)
+- Changed the order for obtaining rhwp to a fixed order (the prebuilt executable of the official release first, then a package manager install, then a source build, with the release route counted as failed only after the tag lookup over the git protocol and the direct asset download) (#167)
+- Changed the install guide to use the packages and programs the execution environment already has when they meet the requirements (a working existing rhwp used whatever its version, an unfit existing install kept and the required version installed in an isolated environment on a machine that persists) (#167)
 
 * 언어 자동 감지의 녹음 앞 30초 한정 오류 수정 (감지 확률 0.5 초과 구간이 나올 때까지 앞 5분 범위의 30초 단위 추가 확인, 앞부분 무음 녹음의 다른 언어 감지 방지) (#163)
 * 감지 확률 0.5 초과 시 `--probe` 감지 언어의 `--language` 지정 단계 추가 (#163)
@@ -77,6 +88,8 @@ Changelog rules
 * 설치 안내를 실행 환경별 설치 위치 기준으로 변경 (`--break-system-packages` 안내 삭제, 작업 전용 격리 환경 설치, 시스템 단위 설치의 일회용 환경 한정 즉시 수행, 세션 뒤에도 유지되는 환경의 사용자 허락 후 수행) (#166)
 * rhwp 확보 절차를 릴리스 바이너리와 cargo 설치 순서에서 확보 원칙으로 변경 (공식 출처, 배포 상태 확인, 소요 시간 기준의 경로 선택, 무결성, 배치, 주소 예시와 cargo 설치 항목) (#166)
 * rhwp의 기본 프로파일 빌드와 사용자 요청 시 매니페스트의 빠른 빌드 프로파일 선택 규칙 추가 (#166)
+* rhwp 확보 순서를 고정 순서로 변경 (공식 릴리스의 사전 빌드 실행 파일, 패키지 관리자 설치, 소스 빌드 순, 태그 조회와 자산 직접 수신 이후의 릴리스 경로 실패 판단) (#167)
+* 설치 안내를 실행 환경의 기존 패키지와 프로그램 우선 사용 기준으로 변경 (작동하는 기존 rhwp의 버전 무관 사용, 세션 뒤에도 유지되는 환경의 요구 조건 미충족 설치 유지와 격리 환경 설치) (#167)
 
 ### md-parser
 - Changed audio transcription from the Google Web Speech API through markitdown to local faster-whisper transcription that keeps the audio on the user's machine and detects the language instead of fixing it to English (#163)
@@ -102,6 +115,9 @@ Changelog rules
 - Changed the install guide to say where to install by execution environment (the `--break-system-packages` advice removed, an isolated environment for the work, a system-level install run directly only in a disposable environment and after the user's consent on a machine that persists) (#166)
 - Changed the rhwp setup step from the release binary and cargo order to principles (official origin, check of the current distribution, route choice by time needed, integrity and placement, with example addresses and a cargo install item) (#166)
 - Added a rule that builds rhwp with the default profile and chooses a faster profile from the package manifest when the user asks for a fast build (#166)
+- Changed the order for obtaining rhwp to a fixed order (the prebuilt executable of the official release first, then a package manager install, then a source build, with the release route counted as failed only after the tag lookup over the git protocol and the direct asset download) (#167)
+- Changed the install guide to use the packages and programs the execution environment already has when they meet the requirements (a working existing rhwp used whatever its version, an unfit existing install kept and the required version installed in an isolated environment on a machine that persists) (#167)
+- Added a step that builds a PDF from the page PNG output of rhwp when the user asks for PNG mode (#167)
 
 * 음성 전사 방식을 markitdown의 Google 웹 음성 API 전송에서 faster-whisper 로컬 전사로 변경 (사용자 기기 안의 음성 처리, 영어 고정 대신 언어 자동 감지) (#163)
 * 음성 및 영상 형식에 ogg, opus, aac, flac, wma, webm, amr, mkv, avi, mov 추가 (#163)
@@ -126,23 +142,37 @@ Changelog rules
 * 설치 안내를 실행 환경별 설치 위치 기준으로 변경 (`--break-system-packages` 안내 삭제, 작업 전용 격리 환경 설치, 시스템 단위 설치의 일회용 환경 한정 즉시 수행, 세션 뒤에도 유지되는 환경의 사용자 허락 후 수행) (#166)
 * rhwp 확보 절차를 릴리스 바이너리와 cargo 설치 순서에서 확보 원칙으로 변경 (공식 출처, 배포 상태 확인, 소요 시간 기준의 경로 선택, 무결성, 배치, 주소 예시와 cargo 설치 항목) (#166)
 * rhwp의 기본 프로파일 빌드와 사용자 요청 시 매니페스트의 빠른 빌드 프로파일 선택 규칙 추가 (#166)
+* rhwp 확보 순서를 고정 순서로 변경 (공식 릴리스의 사전 빌드 실행 파일, 패키지 관리자 설치, 소스 빌드 순, 태그 조회와 자산 직접 수신 이후의 릴리스 경로 실패 판단) (#167)
+* 설치 안내를 실행 환경의 기존 패키지와 프로그램 우선 사용 기준으로 변경 (작동하는 기존 rhwp의 버전 무관 사용, 세션 뒤에도 유지되는 환경의 요구 조건 미충족 설치 유지와 격리 환경 설치) (#167)
+* 사용자의 PNG 모드 요청 시 rhwp 쪽 PNG 출력으로 PDF를 구성하는 단계 추가 (#167)
 
 ### network-analysis
 - Changed `setup_font()` to only look for an installed font (the `install_if_missing` argument and the apt-get call removed, with a guide on installing NanumGothic by execution environment) (#166)
 - Action needed: remove the `install_if_missing` argument from existing calls to `setup_font()` (#166)
+- Added a rule that uses the packages the execution environment already has when they meet the requirements (an unfit existing package kept and the required version installed in an isolated environment on a machine that persists) (#167)
 
 * `setup_font()`를 설치된 글꼴의 탐색 전용으로 변경 (`install_if_missing` 인자와 apt-get 호출 삭제, 실행 환경별 NanumGothic 설치 안내 추가) (#166)
 * 기존 `setup_font()` 호출의 `install_if_missing` 인자 삭제 필요 (#166)
+* 실행 환경의 기존 패키지 우선 사용 규칙 추가 (세션 뒤에도 유지되는 환경의 요구 조건 미충족 패키지 유지와 격리 환경 설치) (#167)
 
 ### network-analysis-lite
 - Changed the install guide to say where to install by execution environment (the `--break-system-packages` advice removed, an isolated environment for the work, a system-level install run directly only in a disposable environment and after the user's consent on a machine that persists) (#166)
+- Added a rule that uses the packages the execution environment already has when they meet the requirements (an unfit existing package kept and the required version installed in an isolated environment on a machine that persists) (#167)
 
 * 설치 안내를 실행 환경별 설치 위치 기준으로 변경 (`--break-system-packages` 안내 삭제, 작업 전용 격리 환경 설치, 시스템 단위 설치의 일회용 환경 한정 즉시 수행, 세션 뒤에도 유지되는 환경의 사용자 허락 후 수행) (#166)
+* 실행 환경의 기존 패키지 우선 사용 규칙 추가 (세션 뒤에도 유지되는 환경의 요구 조건 미충족 패키지 유지와 격리 환경 설치) (#167)
 
 ### ontology-modeling
 - Changed the install guide to say where to install by execution environment (the `--break-system-packages` advice removed, an isolated environment for the work, a system-level install run directly only in a disposable environment and after the user's consent on a machine that persists) (#166)
+- Added a rule that uses the packages the execution environment already has when they meet the requirements (an unfit existing package kept and the required version installed in an isolated environment on a machine that persists) (#167)
 
 * 설치 안내를 실행 환경별 설치 위치 기준으로 변경 (`--break-system-packages` 안내 삭제, 작업 전용 격리 환경 설치, 시스템 단위 설치의 일회용 환경 한정 즉시 수행, 세션 뒤에도 유지되는 환경의 사용자 허락 후 수행) (#166)
+* 실행 환경의 기존 패키지 우선 사용 규칙 추가 (세션 뒤에도 유지되는 환경의 요구 조건 미충족 패키지 유지와 격리 환경 설치) (#167)
+
+### practical-calc
+- Added a rule that uses the packages the execution environment already has when they meet the requirements (an unfit existing package kept and the required version installed in an isolated environment on a machine that persists) (#167)
+
+* 실행 환경의 기존 패키지 우선 사용 규칙 추가 (세션 뒤에도 유지되는 환경의 요구 조건 미충족 패키지 유지와 격리 환경 설치) (#167)
 
 ### practical-calc-lite
 - Changed the python-hwpx requirement from the 6.12.0 pin to the range `"python-hwpx>=7.3.1,<8"` with `"python-hwpx-automation>=8.3.1,<9"` (HWPX converted with to_markdown of python-hwpx-automation first, the earlier second and third paths kept, a version outside the range reported in one `[WARN]` line before the next path is used) (#164)
@@ -156,6 +186,8 @@ Changelog rules
 - Action needed: install pyhwp and six with `pip install --use-pep517 pyhwp six` before converting HWP (#165)
 - Changed the rhwp setup step from the release binary and cargo order to principles (official origin, check of the current distribution, route choice by time needed, integrity and placement, with example addresses and a cargo install item) (#166)
 - Added a rule that builds rhwp with the default profile and chooses a faster profile from the package manifest when the user asks for a fast build (#166)
+- Changed the order for obtaining rhwp to a fixed order (the prebuilt executable of the official release first, then a package manager install, then a source build, with the release route counted as failed only after the tag lookup over the git protocol and the direct asset download) (#167)
+- Changed the install guide to use the packages and programs the execution environment already has when they meet the requirements (a working existing rhwp used whatever its version, an unfit existing install kept and the required version installed in an isolated environment on a machine that persists) (#167)
 
 * python-hwpx 요구 버전을 6.12.0 고정에서 `"python-hwpx>=7.3.1,<8"`과 `"python-hwpx-automation>=8.3.1,<9"` 범위로 변경 (python-hwpx-automation의 to_markdown을 HWPX 변환 1순위로 적용, 기존 2순위와 3순위 변환 방법 유지, 범위 밖 버전에서 `[WARN]` 줄 출력 후 다음 변환 방법으로 진행) (#164)
 * 1순위 외 변환 방법으로 변환한 HWPX 결과의 `[WARN]` 줄 출력 추가 (사용된 변환 방법, 1순위의 오류 문구, Markdown 표 미출력 가능성 안내) (#164)
@@ -168,6 +200,8 @@ Changelog rules
 * HWP 변환 전 `pip install --use-pep517 pyhwp six`로 pyhwp 및 six 설치 필요 (#165)
 * rhwp 확보 절차를 릴리스 바이너리와 cargo 설치 순서에서 확보 원칙으로 변경 (공식 출처, 배포 상태 확인, 소요 시간 기준의 경로 선택, 무결성, 배치, 주소 예시와 cargo 설치 항목) (#166)
 * rhwp의 기본 프로파일 빌드와 사용자 요청 시 매니페스트의 빠른 빌드 프로파일 선택 규칙 추가 (#166)
+* rhwp 확보 순서를 고정 순서로 변경 (공식 릴리스의 사전 빌드 실행 파일, 패키지 관리자 설치, 소스 빌드 순, 태그 조회와 자산 직접 수신 이후의 릴리스 경로 실패 판단) (#167)
+* 설치 안내를 실행 환경의 기존 패키지와 프로그램 우선 사용 기준으로 변경 (작동하는 기존 rhwp의 버전 무관 사용, 세션 뒤에도 유지되는 환경의 요구 조건 미충족 설치 유지와 격리 환경 설치) (#167)
 
 ### pref-architect
 - Added authoring principles for always-on instructions and modules, in the design principles and the code-standard module (new code and instructions as a source of bugs and maintenance work, wording not limited to one tool or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
@@ -188,6 +222,8 @@ Changelog rules
 - Action needed: install pyhwp and six with `pip install --use-pep517 pyhwp six` before converting HWP (#165)
 - Changed the rhwp setup step from the release binary and cargo order to principles (official origin, check of the current distribution, route choice by time needed, integrity and placement, with example addresses and a cargo install item) (#166)
 - Added a rule that builds rhwp with the default profile and chooses a faster profile from the package manifest when the user asks for a fast build (#166)
+- Changed the order for obtaining rhwp to a fixed order (the prebuilt executable of the official release first, then a package manager install, then a source build, with the release route counted as failed only after the tag lookup over the git protocol and the direct asset download) (#167)
+- Changed the install guide to use the packages and programs the execution environment already has when they meet the requirements (a working existing rhwp used whatever its version, an unfit existing install kept and the required version installed in an isolated environment on a machine that persists) (#167)
 
 * python-hwpx 요구 버전을 6.12.0 고정에서 `"python-hwpx>=7.3.1,<8"`과 `"python-hwpx-automation>=8.3.1,<9"` 범위로 변경 (python-hwpx-automation의 to_markdown을 HWPX 변환 1순위로 적용, 기존 2순위와 3순위 변환 방법 유지, 범위 밖 버전에서 `[WARN]` 줄 출력 후 다음 변환 방법으로 진행) (#164)
 * 1순위 외 변환 방법으로 변환한 HWPX 결과의 `[WARN]` 줄 출력 추가 (사용된 변환 방법, 1순위의 오류 문구, Markdown 표 미출력 가능성 안내) (#164)
@@ -200,6 +236,8 @@ Changelog rules
 * HWP 변환 전 `pip install --use-pep517 pyhwp six`로 pyhwp 및 six 설치 필요 (#165)
 * rhwp 확보 절차를 릴리스 바이너리와 cargo 설치 순서에서 확보 원칙으로 변경 (공식 출처, 배포 상태 확인, 소요 시간 기준의 경로 선택, 무결성, 배치, 주소 예시와 cargo 설치 항목) (#166)
 * rhwp의 기본 프로파일 빌드와 사용자 요청 시 매니페스트의 빠른 빌드 프로파일 선택 규칙 추가 (#166)
+* rhwp 확보 순서를 고정 순서로 변경 (공식 릴리스의 사전 빌드 실행 파일, 패키지 관리자 설치, 소스 빌드 순, 태그 조회와 자산 직접 수신 이후의 릴리스 경로 실패 판단) (#167)
+* 설치 안내를 실행 환경의 기존 패키지와 프로그램 우선 사용 기준으로 변경 (작동하는 기존 rhwp의 버전 무관 사용, 세션 뒤에도 유지되는 환경의 요구 조건 미충족 설치 유지와 격리 환경 설치) (#167)
 
 ### rfp-strategy
 - Changed the python-hwpx requirement from the 6.12.0 pin to the range `"python-hwpx>=7.3.1,<8"` with `"python-hwpx-automation>=8.3.1,<9"` (HWPX converted with to_markdown of python-hwpx-automation first, the earlier second and third paths kept, a version outside the range reported in one `[WARN]` line before the next path is used) (#164)
@@ -213,6 +251,8 @@ Changelog rules
 - Added a step for an unknown rhwp command or option (the command with the same function looked up in `rhwp --help`, and `RHWP_HWPX_COMMAND` or the rhwp call in the script fixed) (#165)
 - Changed the rhwp setup step from the release binary and cargo order to principles (official origin, check of the current distribution, route choice by time needed, integrity and placement, with example addresses and a cargo install item) (#166)
 - Added a rule that builds rhwp with the default profile and chooses a faster profile from the package manifest when the user asks for a fast build (#166)
+- Changed the order for obtaining rhwp to a fixed order (the prebuilt executable of the official release first, then a package manager install, then a source build, with the release route counted as failed only after the tag lookup over the git protocol and the direct asset download) (#167)
+- Changed the install guide to use the packages and programs the execution environment already has when they meet the requirements (a working existing rhwp used whatever its version, an unfit existing install kept and the required version installed in an isolated environment on a machine that persists) (#167)
 
 * python-hwpx 요구 버전을 6.12.0 고정에서 `"python-hwpx>=7.3.1,<8"`과 `"python-hwpx-automation>=8.3.1,<9"` 범위로 변경 (python-hwpx-automation의 to_markdown을 HWPX 변환 1순위로 적용, 기존 2순위와 3순위 변환 방법 유지, 범위 밖 버전에서 `[WARN]` 줄 출력 후 다음 변환 방법으로 진행) (#164)
 * 1순위 외 변환 방법으로 변환한 HWPX 결과의 `[WARN]` 줄 출력 추가 (사용된 변환 방법, 1순위의 오류 문구, Markdown 표 미출력 가능성 안내) (#164)
@@ -225,6 +265,8 @@ Changelog rules
 * rhwp의 알 수 없는 명령 또는 옵션 오류에 대한 대응 단계 추가 (`rhwp --help`의 같은 기능 명령 탐색, 스크립트의 `RHWP_HWPX_COMMAND` 값 또는 rhwp 호출부 수정) (#165)
 * rhwp 확보 절차를 릴리스 바이너리와 cargo 설치 순서에서 확보 원칙으로 변경 (공식 출처, 배포 상태 확인, 소요 시간 기준의 경로 선택, 무결성, 배치, 주소 예시와 cargo 설치 항목) (#166)
 * rhwp의 기본 프로파일 빌드와 사용자 요청 시 매니페스트의 빠른 빌드 프로파일 선택 규칙 추가 (#166)
+* rhwp 확보 순서를 고정 순서로 변경 (공식 릴리스의 사전 빌드 실행 파일, 패키지 관리자 설치, 소스 빌드 순, 태그 조회와 자산 직접 수신 이후의 릴리스 경로 실패 판단) (#167)
+* 설치 안내를 실행 환경의 기존 패키지와 프로그램 우선 사용 기준으로 변경 (작동하는 기존 rhwp의 버전 무관 사용, 세션 뒤에도 유지되는 환경의 요구 조건 미충족 설치 유지와 격리 환경 설치) (#167)
 
 ### skill-forge
 - Added authoring principles for skills and agent instructions (new code and instructions as a source of bugs and maintenance work, wording not limited to one harness or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
