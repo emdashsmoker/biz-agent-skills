@@ -118,6 +118,7 @@ Changelog rules
 - Changed the order for obtaining rhwp to a fixed order (the prebuilt executable of the official release first, then a package manager install, then a source build, with the release route counted as failed only after the tag lookup over the git protocol and the direct asset download) (#167)
 - Changed the install guide to use the packages and programs the execution environment already has when they meet the requirements (a working existing rhwp used whatever its version, an unfit existing install kept and the required version installed in an isolated environment on a machine that persists) (#167)
 - Added a step that builds a PDF from the page PNG output of rhwp when the user asks for PNG mode (#167)
+- Fixed the PNG mode sentence that could be read as a mode for other input formats (the PDF conversion of an HWP or HWPX file named as its target) (#168)
 
 * 음성 전사 방식을 markitdown의 Google 웹 음성 API 전송에서 faster-whisper 로컬 전사로 변경 (사용자 기기 안의 음성 처리, 영어 고정 대신 언어 자동 감지) (#163)
 * 음성 및 영상 형식에 ogg, opus, aac, flac, wma, webm, amr, mkv, avi, mov 추가 (#163)
@@ -145,6 +146,7 @@ Changelog rules
 * rhwp 확보 순서를 고정 순서로 변경 (공식 릴리스의 사전 빌드 실행 파일, 패키지 관리자 설치, 소스 빌드 순, 태그 조회와 자산 직접 수신 이후의 릴리스 경로 실패 판단) (#167)
 * 설치 안내를 실행 환경의 기존 패키지와 프로그램 우선 사용 기준으로 변경 (작동하는 기존 rhwp의 버전 무관 사용, 세션 뒤에도 유지되는 환경의 요구 조건 미충족 설치 유지와 격리 환경 설치) (#167)
 * 사용자의 PNG 모드 요청 시 rhwp 쪽 PNG 출력으로 PDF를 구성하는 단계 추가 (#167)
+* 다른 입력 형식의 처리 방식으로 읽힐 수 있는 PNG 모드 문장 수정 (적용 대상을 HWP와 HWPX의 PDF 변환으로 명시) (#168)
 
 ### network-analysis
 - Changed `setup_font()` to only look for an installed font (the `install_if_missing` argument and the apt-get call removed, with a guide on installing NanumGothic by execution environment) (#166)
@@ -158,9 +160,18 @@ Changelog rules
 ### network-analysis-lite
 - Changed the install guide to say where to install by execution environment (the `--break-system-packages` advice removed, an isolated environment for the work, a system-level install run directly only in a disposable environment and after the user's consent on a machine that persists) (#166)
 - Added a rule that uses the packages the execution environment already has when they meet the requirements (an unfit existing package kept and the required version installed in an isolated environment on a machine that persists) (#167)
+- Removed the list of tested package versions from the setup section (#168)
 
 * 설치 안내를 실행 환경별 설치 위치 기준으로 변경 (`--break-system-packages` 안내 삭제, 작업 전용 격리 환경 설치, 시스템 단위 설치의 일회용 환경 한정 즉시 수행, 세션 뒤에도 유지되는 환경의 사용자 허락 후 수행) (#166)
 * 실행 환경의 기존 패키지 우선 사용 규칙 추가 (세션 뒤에도 유지되는 환경의 요구 조건 미충족 패키지 유지와 격리 환경 설치) (#167)
+* 실행 준비 절의 동작 확인 버전 목록 삭제 (#168)
+
+### offline-deps-builder
+- Changed the rule on looking for another channel to apply to a channel blocked by the network policy (#168)
+- Added a rule for a download command refused by the permission check of the execution environment (no further attempt to get the same file through another channel, and a question to the user about allowing it) (#168)
+
+* 다른 획득 경로의 탐색 조건을 네트워크 정책에 따른 경로 실패로 변경 (#168)
+* 실행 환경의 권한 검사가 거부한 내려받기 명령의 처리 규칙 추가 (같은 파일의 다른 경로 수신 중단, 사용자에게 허용 여부 질의) (#168)
 
 ### ontology-modeling
 - Changed the install guide to say where to install by execution environment (the `--break-system-packages` advice removed, an isolated environment for the work, a system-level install run directly only in a disposable environment and after the user's consent on a machine that persists) (#166)
@@ -270,8 +281,12 @@ Changelog rules
 
 ### skill-forge
 - Added authoring principles for skills and agent instructions (new code and instructions as a source of bugs and maintenance work, wording not limited to one harness or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
+- Changed the authoring rules so that commands are handled in the default-value rule only (a default command with the criteria for changing it by execution environment, in place of fixing commands and of describing install commands by purpose and criteria) (#168)
+- Added an authoring rule for a program that a skill downloads and runs (the official source named, and the file compared with the published checksum or signature before the run when that value can be obtained) (#168)
 
 * 스킬과 에이전트 지침의 작성 원칙 추가 (새 코드와 지침의 버그 및 유지보수 소요, 특정 하네스와 운영체제에 한정되지 않는 서술, 특정 시점과 환경의 관찰 및 실측의 실행 시점 확인 절차 서술, 세부까지 고정한 지침의 코드 고정과 유사한 부담) (#166)
+* 작성 규칙의 명령 서술 위치를 기본값 규칙으로 변경 (기본 명령과 실행 환경별 변경 기준 제시, 명령 고정 지시와 설치 명령의 목적 및 판단 기준 서술 지시 삭제) (#168)
+* 스킬이 내려받아 실행하는 프로그램의 작성 규칙 추가 (공식 출처 지정, 공개된 체크섬이나 서명의 확보 시 실행 전 대조) (#168)
 
 ## 2026-12-12
 
