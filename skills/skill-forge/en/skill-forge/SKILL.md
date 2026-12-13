@@ -137,7 +137,7 @@ Split the captured work process into steps and set the actor for each step. Step
 | User checkpoint | Steps such as setting direction, judging appropriateness, and sending externally that carry accountability for the result or are hard to undo | Where to ask for confirmation, what to show the user |
 
 - Make sequential steps the default process and add a branch only when processing differs by input type (a simpler process makes intermediate checks and error tracing easier)
-- Make model judgment the default actor, and use a script only for steps where instructions alone give inconsistent results or the same code would be rewritten every run (newly added code and instructions can lead to new bugs and maintenance work. For stability and ease of maintenance, flexible model instructions are better than fixing behavior in code)
+- Make model judgment the default actor, and use a script only for steps where instructions alone give inconsistent results or the same code would be rewritten every run (newly added code and instructions can lead to bugs, maintenance work, and dependence on a specific harness. For stability and ease of maintenance, flexible model instructions are better than fixing behavior in code)
 - Check input material for gaps and format in the first step (a misread input spreads to every later step)
 - Handle numeric calculation by running code, and have unconfirmed facts checked with a tool or marked as unconfirmed
 - For steps that handle sensitive material, exclude sending it to external tools or add a pseudonymization step before them

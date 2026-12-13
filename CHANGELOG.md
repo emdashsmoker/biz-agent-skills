@@ -32,16 +32,20 @@ Changelog rules
 ### biz-code-style
 - Added authoring principles for prompts, instructions and code that connect to an LLM (new code and instructions as a source of bugs and maintenance work, wording not limited to one execution environment or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
 - Added a rule that uses the packages and programs the execution environment already has when they meet the requirements of the work (an unfit existing install kept and the required version installed in the project environment) (#167)
+- Added dependence on a specific execution environment to the costs of new code and instructions named in the authoring principles (#169)
 
 * LLM 연계 프롬프트, 지침, 코드의 작성 원칙 추가 (새 코드와 지침의 버그 및 유지보수 소요, 특정 실행 환경와 운영체제에 한정되지 않는 서술, 특정 시점과 환경의 관찰 및 실측의 실행 시점 확인 절차 서술, 세부까지 고정한 지침의 코드 고정과 유사한 부담) (#166)
 * 실행 환경의 기존 패키지와 프로그램 우선 사용 규칙 추가 (요구 조건 미충족 설치의 유지와 프로젝트 전용 환경 설치) (#167)
+* 작성 원칙에서 새 코드와 지침의 비용 항목에 특정 실행 환경 의존성 추가 (#169)
 
 ### biz-code-style-lite
 - Added authoring principles for prompts, instructions and code that connect to an LLM (new code and instructions as a source of bugs and maintenance work, wording not limited to one execution tool or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
 - Added a rule that uses the packages and programs the execution environment already has when they meet the requirements of the work (an unfit existing install kept and the required version installed in the project environment) (#167)
+- Added dependence on a specific execution tool to the costs of new code and instructions named in the authoring principles (#169)
 
 * LLM 연계 프롬프트, 지침, 코드의 작성 원칙 추가 (새 코드와 지침의 버그 및 유지보수 소요, 특정 실행 도구와 운영체제에 한정되지 않는 서술, 특정 시점과 환경의 관찰 및 실측의 실행 시점 확인 절차 서술, 세부까지 고정한 지침의 코드 고정과 유사한 부담) (#166)
 * 실행 환경의 기존 패키지와 프로그램 우선 사용 규칙 추가 (요구 조건 미충족 설치의 유지와 프로젝트 전용 환경 설치) (#167)
+* 작성 원칙에서 새 코드와 지침의 비용 항목에 특정 실행 도구 의존성 추가 (#169)
 
 ### chart
 - Added a rule that uses the packages the execution environment already has when they meet the requirements (an unfit existing package kept and the required version installed in an isolated environment on a machine that persists) (#167)
@@ -217,9 +221,11 @@ Changelog rules
 ### pref-architect
 - Added authoring principles for always-on instructions and modules, in the design principles and the code-standard module (new code and instructions as a source of bugs and maintenance work, wording not limited to one tool or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
 - Changed the install line of the code-standard module to say where to install by execution environment (the `--break-system-packages` example removed) (#166)
+- Added dependence on a specific tool to the costs of new code and instructions named in the design principles and the code-standard module (#169)
 
 * 설계 원칙과 code-standard 모듈에 상시 지침 및 모듈의 작성 원칙 추가 (새 코드와 지침의 버그 및 유지보수 소요, 특정 도구와 운영체제에 한정되지 않는 서술, 특정 시점과 환경의 관찰 및 실측의 실행 시점 확인 절차 서술, 세부까지 고정한 지침의 코드 고정과 유사한 부담) (#166)
 * code-standard 모듈의 설치 문장을 실행 환경별 설치 위치 기준으로 변경 (`--break-system-packages` 예시 삭제) (#166)
+* 설계 원칙과 code-standard 모듈에서 새 코드와 지침의 비용 항목에 특정 도구 의존성 추가 (#169)
 
 ### project-plan
 - Changed the python-hwpx requirement from the 6.12.0 pin to the range `"python-hwpx>=7.3.1,<8"` with `"python-hwpx-automation>=8.3.1,<9"` (HWPX converted with to_markdown of python-hwpx-automation first, the earlier second and third paths kept, a version outside the range reported in one `[WARN]` line before the next path is used) (#164)
@@ -283,10 +289,12 @@ Changelog rules
 - Added authoring principles for skills and agent instructions (new code and instructions as a source of bugs and maintenance work, wording not limited to one harness or operating system, observations and measurements tied to one environment at one time written as run-time checks, instructions fixed in detail carrying a burden like that of code) (#166)
 - Changed the authoring rules so that commands are handled in the default-value rule only (a default command with the criteria for changing it by execution environment, in place of fixing commands and of describing install commands by purpose and criteria) (#168)
 - Added an authoring rule for a program that a skill downloads and runs (the official source named, and the file compared with the published checksum or signature before the run when that value can be obtained) (#168)
+- Added dependence on a specific harness to the costs of new code and instructions named in the authoring principles (#169)
 
 * 스킬과 에이전트 지침의 작성 원칙 추가 (새 코드와 지침의 버그 및 유지보수 소요, 특정 하네스와 운영체제에 한정되지 않는 서술, 특정 시점과 환경의 관찰 및 실측의 실행 시점 확인 절차 서술, 세부까지 고정한 지침의 코드 고정과 유사한 부담) (#166)
 * 작성 규칙의 명령 서술 위치를 기본값 규칙으로 변경 (기본 명령과 실행 환경별 변경 기준 제시, 명령 고정 지시와 설치 명령의 목적 및 판단 기준 서술 지시 삭제) (#168)
 * 스킬이 내려받아 실행하는 프로그램의 작성 규칙 추가 (공식 출처 지정, 공개된 체크섬이나 서명의 확보 시 실행 전 대조) (#168)
+* 작성 원칙에서 새 코드와 지침의 비용 항목에 특정 하네스 의존성 추가 (#169)
 
 ## 2026-12-12
 
