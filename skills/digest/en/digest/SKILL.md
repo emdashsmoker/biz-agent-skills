@@ -8,7 +8,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 
 This English version was translated from the Korean original. It may behave differently from what the original intends.
 
-The skill turns many kinds of input into text and then into writing a reader can use without further editing. `scripts/extract.py` handles conversion and the model handles the writing. Save the conversion result to a file first, then read that file and write. Reading the raw input directly lets noise such as timing lines, markup tags, repeated lines, and so on leak into the result.
+The skill turns many kinds of input into text and then into writing a reader can use without further editing. `scripts/parse.py` handles conversion and the model handles the writing. Save the conversion result to a file first, then read that file and write. Reading the raw input directly lets noise such as timing lines, markup tags, repeated lines, and so on leak into the result.
 
 ## Terms
 
@@ -26,7 +26,7 @@ The skill turns many kinds of input into text and then into writing a reader can
 2. Choose the output type using the "Output types" section.
 3. Install the required packages. If the input includes HWP files, also obtain rhwp with the steps in "Obtaining rhwp". Do this before any other work.
 4. Convert every input except pasted text with the script. Transcribe audio and video with the model the user selects in the "Choosing the transcription model" section.
-5. Read the conversion result files. Do not read the original document, caption, or audio files.
+5. Read the conversion result files. Read the original files directly only in the cases that the "Input conversion" section sets.
 6. Write in the format for the chosen output type.
 7. Go through the "Pre-delivery check" section, then deliver. Output write-ups and translations as a chat reply, and save them as a markdown file when the user wants a file. Deliver conversions as files.
 
@@ -48,35 +48,34 @@ Handle a summary request as a write-up following rows 3 to 5. When the request s
 
 ## Installation
 
-Install only the packages for the input types at hand.
+Install only the packages that the input types need. Install before converting.
 
 | Input type | Packages |
 |---|---|
 | Web address | httpx, trafilatura |
-| PDF, DOCX, PPTX, XLSX and other documents | markitdown[pdf,docx,pptx,xlsx,xls], pdfplumber |
+| PDF, office documents, and so on | `markitdown[pdf,docx,pptx,xlsx,xls,outlook]`, pdfplumber |
 | HWPX | `python-hwpx>=7.3.1,<8`, `python-hwpx-automation>=8.3.1,<9`, beautifulsoup4, lxml |
-| HWP | the same packages as HWPX, pyhwp, six, the rhwp executable |
+| HWP | The HWPX packages, pyhwp, six, the rhwp executable |
 | Audio, video | faster-whisper, `av<19` |
 | Captions | none |
 
 ```bash
-pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" beautifulsoup4 lxml faster-whisper "av<19"
-pip install pyhwp six
+python -m pip install httpx trafilatura "markitdown[pdf,docx,pptx,xlsx,xls,outlook]" pdfplumber "python-hwpx>=7.3.1,<8" "python-hwpx-automation>=8.3.1,<9" beautifulsoup4 lxml
+python -m pip install --use-pep517 pyhwp six
+python -m pip install faster-whisper "av<19"
 ```
 
-- Before installing, check the version and operation of the packages and programs that the execution environment already has. Use an install that meets the conditions of the command above (version range and so on) as it is and skip installing it.
+- Before installing, check the version and operation of the packages and programs that the execution environment already has. Use an install that meets the conditions of the commands above (version range and so on) as it is and skip installing it.
 - In an environment that persists after the session (a personal desktop, a container environment that stays in use while a service is maintained, and so on), leave an existing install that does not meet the conditions as it is and install the required version in an isolated environment for the work (a virtual environment, a conda environment, and so on). Replacing the existing version can break other work that depends on it.
-- To install new packages on a personal computer, create a project virtual environment (venv, conda, or similar) and install there. Installing into the system Python can conflict with packages other programs use.
-- In a disposable execution environment that is discarded when the session ends, such as a cloud sandbox, install directly in whatever way that environment allows. An install that changes the whole execution environment, such as an option that turns off the package protection of the system Python, the operating system package manager, or administrator rights, runs directly only in a disposable execution environment. In an environment that persists after the session, present what will be installed and the commands to the user and run them after the user allows it.
+- Install new packages into an isolated environment for the work (a virtual environment, a conda environment, and so on). In a disposable execution environment that is discarded when the session ends, install directly in whatever way that environment allows. An install that changes the whole execution environment, such as an option that turns off the package protection of the system Python, the operating system package manager, or administrator rights, runs directly only in a disposable execution environment. In an environment that persists after the session, present what will be installed and the commands to the user and run them after the user allows it.
+- pyhwp is published as source only. `--use-pep517` avoids a build error that occurs with the setuptools shipped by some Linux distributions. If the install fails with a build error about `install_layout`, set the environment variable `SETUPTOOLS_USE_DISTUTILS` to `stdlib` and install again. If that also fails, continue without pyhwp. HWP files that python-hwpx and rhwp cannot convert then end with the `failed` error.
 - pyhwp needs six to run but does not install six as a dependency. The install command therefore includes six.
-- If pyhwp fails with a build error mentioning `install_layout`, retry with `SETUPTOOLS_USE_DISTUTILS=stdlib pip install pyhwp six`. If it still fails, continue without pyhwp. The script then returns an `error` value for HWP files that both python-hwpx and rhwp fail on.
-- ffmpeg is optional. The script uses it for audio decoding when present and uses the decoder bundled with faster-whisper otherwise.
-- The decoder bundled with faster-whisper 1.2.1 does not work with PyAV 19 or later, so the install command keeps the `av<19` condition. If an error mentioning `metadata_errors` appears where ffmpeg is absent, reinstall PyAV with `pip install "av<19"` and try again.
-- Install python-hwpx and python-hwpx-automation within the ranges in the command above. Both packages remove public names only at a major boundary, and the script was verified with the lower bounds (python-hwpx 7.3.1, python-hwpx-automation 8.3.1). If an installed version is outside the range, the script prints a `[WARN]` line with the install command and continues with the next conversion path.
-- If HWPX conversion moves on to the next path because of a python-hwpx error while the installed versions are inside the range, install the lower bounds with `pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. In an environment that persists after the session, change the version of a package that was already there only inside an isolated environment. If the second run also fails, fix only the failing call and record the fix in the final report.
+- Install python-hwpx and python-hwpx-automation within the ranges in the command above. Both packages remove public names only at a major boundary, and the script was verified with the lower bounds (python-hwpx 7.3.1, python-hwpx-automation 8.3.1). If an installed version is outside the range, the script prints a `[WARN]` line with the install command and converts with the next path.
+- If HWPX or HWP conversion moves on to the next path because of a python-hwpx error while the installed versions are inside the range, install the lower bounds with `python -m pip install "python-hwpx==7.3.1" "python-hwpx-automation==8.3.1"` and run again. In an environment that persists after the session, change the version of a package that was already there only inside an isolated environment. If the second run also fails, fix only the failing call and record the fix in the final report.
 - If the output shows DeprecationWarning lines, continue the work and quote that text unchanged in the final report.
-- Whisper models download from Hugging Face on the first transcription. Transcription cannot run where network access is restricted, so tell the user.
-- If the script returns a `missing_dependency` error, run the `install` command in the result and try again.
+- The decoder bundled with faster-whisper 1.2.1 uses an argument that PyAV 19 removed. The install command therefore pins `av<19`. If an error about `metadata_errors` appears in an environment without ffmpeg, reinstall PyAV with the `av<19` condition and run the script again.
+- Whisper models are downloaded from Hugging Face on the first transcription. The download needs network access. If the environment restricts network access, tell the user that the model cannot be downloaded.
+- If ffmpeg is installed, it decodes the audio first. Without it, the decoder bundled with faster-whisper is used. Image metadata needs exiftool. Other formats convert normally without exiftool.
 
 ### Obtaining rhwp
 
@@ -106,121 +105,137 @@ If the input includes HWP files, obtain the rhwp (https://github.com/edwardkim/r
 
 ### Processing by input type
 
-| Input | Extensions | Method | Result file |
+| Input | Extensions | Processing order | Result |
 |---|---|---|---|
-| Web page | http, https address | trafilatura extracts body and metadata, simple HTML extraction on failure | `web_(address hash).md` |
-| File at a web address | Extensions below | Downloaded, then processed like a local file | Result for that file type |
-| PDF | .pdf | markitdown for body text, pdfplumber for tables | `(name)_parsed.md`, plus `(name)_tables.md` when tables exist |
-| HWPX | .hwpx | python-hwpx-automation to_markdown, then python-hwpx TextExtractor, then direct XML parsing | `(name)_parsed.md` |
-| HWP | .hwp | python-hwpx-automation to_markdown, then rhwp conversion to HWPX followed by the HWPX order, then pyhwp (hwp5txt) | `(name)_parsed.md` |
-| Other documents | .docx .pptx .xlsx .xls .csv .json .xml .html .htm .txt .md .epub .zip | markitdown | `(name)_parsed.md` |
-| Images | .jpg .jpeg .png | markitdown (EXIF metadata only) | `(name)_parsed.md` |
-| Captions | .srt .vtt | Removes timing lines, markup tags, and consecutive duplicate lines | `(name)_captions.md` |
-| Audio, video | .ogg .opus .m4a .aac .mp3 .wav .flac .wma .webm .amr .mp4 .mkv .avi .mov | Local transcription with faster-whisper | `(name)_transcript.md` |
-| Legacy documents | .doc .ppt | No extraction engine | none |
+| Web page | http, https address | trafilatura body extraction, simple HTML extraction on failure | Headings, lists, and tables of the body come out as Markdown syntax. Pages behind a login or subscription yield only their public part |
+| File at a web address | An address that ends in an extension below or answers in that format | Downloaded, then processed in the same order as a local file of that extension | Same as the result for that file type |
+| PDF | .pdf | markitdown, pdfplumber for the table file | Table layout can break in the body text, so check tables in the `tables_path` file. pdfplumber splits cells along ruled lines, so tables without lines can come out with misaligned cells |
+| HWPX | .hwpx | python-hwpx-automation to_markdown, python-hwpx TextExtractor, direct reading of section XML | Tables come out as Markdown tables. The to_markdown result can miss text inside shapes, so for documents with shapes the full text goes to the `fulltext_path` file. If the chain falls back to TextExtractor, tables come out as paragraph text. If it falls back to direct XML reading, tables are collected after the body text |
+| HWP | .hwp | python-hwpx-automation to_markdown, rhwp conversion to HWPX followed by the HWPX order, pyhwp hwp5txt | The first two paths write tables as Markdown tables. python-hwpx cannot read distribution documents, so the rhwp path converts them. The rhwp path runs only when the rhwp executable is present. hwp5txt replaces tables and shapes with `<표>` (table) and `<그림>` (picture) and omits their content |
+| Other documents | .docx .pptx .xlsx .xls .csv .html .htm .epub .ipynb .msg .rss .atom .txt .md .json .jsonl .xml .zip | markitdown | Headings, lists, tables, and links become Markdown syntax. Text files are copied as-is apart from whitespace cleanup. ZIP files have each contained file converted one by one |
+| Images | .jpg .jpeg .png | markitdown | With exiftool installed, EXIF metadata comes out |
+| Captions | .srt .vtt | Removes timing lines, markup tags, and consecutive duplicate lines | Caption sentences remain, one paragraph per cue |
+| Audio and video | .ogg .opus .m4a .aac .mp3 .wav .flac .wma .webm .amr .mp4 .mkv .avi .mov | faster-whisper | Transcribed on the user's machine, one paragraph per transcript segment |
 
-PDF body extraction loses the cell layout of tables, so read table content from `_tables.md`. The script cannot extract what an image shows. If the model can view images in the current environment, read the image directly. Hancom specification notice: "본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다." (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
+- For legacy Word (.doc), legacy PowerPoint (.ppt), .gif, or .webp, ask the user for a copy saved as .docx, .pptx, or .png.
+- When the execution environment can read images, the model reads the text of images and scanned PDFs directly from the image or the page and writes it out.
+- Hancom specification notice: "본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다." (This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
 
 ### Script usage
 
-`scripts/extract.py` in the examples is a path relative to this skill's folder. Results are saved to the folder in the `DIGEST_WORK_DIR` environment variable, which defaults to `digest_work` under the current folder. Run the script once per input.
+Run the script once per input. Output files are saved in the `--out-dir` folder, which defaults to the subfolder `parsed` of the current folder. If an output file with the same name already exists, the new file is saved with a number added to the end of its name.
 
 ```bash
-python scripts/extract.py report.pdf
-python scripts/extract.py "https://example.com/news/123" --max-chars 50000
-python scripts/extract.py meeting.m4a --probe
-python scripts/extract.py meeting.m4a --model small --language en
-python scripts/extract.py lecture.vtt --start 00:10:00 --end 00:25:00
-python scripts/extract.py report.pdf --chunk --chunk-size 2000
-python scripts/extract.py "https://example.com/files/plan.hwpx" --download
-python scripts/extract.py --bundle
-python scripts/extract.py --clean
+python scripts/parse.py <input file or web address> --out-dir <output folder>
+python scripts/parse.py <input file> --out-dir <output folder> --chunk --chunk-size 2000
+python scripts/parse.py <audio or video file> --probe
+python scripts/parse.py <audio or video file> --out-dir <output folder> --model small --language en
+python scripts/parse.py <caption file> --out-dir <output folder> --start 00:10:00 --end 00:25:00
 ```
 
 | Option | Default | Purpose |
 |---|---|---|
-| `--out-dir` | `digest_work` | Output folder |
-| `--max-chars` | 0 (no limit) | Maximum characters of result text. Text beyond the limit is cut, and a truncation mark is added at the end |
+| `--out-dir` | `parsed` | Output folder |
+| `--chunk`, `--chunk-size` | off, 2000 | Creates chunk files split at heading and paragraph boundaries |
 | `--timeout` | 15 | Web request timeout in seconds |
-| `--download` | off | Keep the original file of a web address in the `downloads` folder |
-| `--chunk`, `--chunk-size` | off, 2000 | Split a document into heading-based chunk files |
-| `--start`, `--end` | whole file | Range for captions and audio (for example 00:10:00) |
-| `--timestamps` | off | Prefix each caption or transcript line with a time |
-| `--probe` | off | Estimate transcription time per model on this machine from a sample transcription |
+| `--start`, `--end` | whole input | Processing range for captions and audio (e.g. 00:10:00) |
+| `--timestamps` | off | Prefixes caption and transcript segments with a time |
+| `--probe` | off | Estimates the transcription time of each model on this machine from a sample transcription |
 | `--model` | tiny | Whisper model size |
-| `--language` | auto-detect | Audio language code (for example ko, en, and so on) |
-| `--beam-size` | 5 | Beam search size for transcription |
-| `--bundle` | off | Bundle files in the `downloads` folder into one ZIP |
-| `--clean` | off | Delete files in the `downloads` folder |
-| `DIGEST_ACCEPT_LANGUAGE` environment variable | English first | Preferred language sent with web requests |
+| `--language` | detected automatically | Audio language code (e.g. ko, en) |
+| `--beam-size` | 5 | Beam search size |
+
+- Use `--chunk` when the user asks for chunks or splitting. The target size is 2,000 characters unless the user sets one.
+- Chunks are split at headings (#) first. Pieces larger than 1.5 times the target size are split again at paragraph boundaries.
 
 ### Reading the result
 
-The script prints a JSON summary. Read the file in `output_path` (or `chunk_paths`, `tables_path`). If `truncated` is true, tell the user the rest of the input was not reflected. Handle `warnings` and `error` values as follows.
+The script prints a JSON summary of the result. The body is the file in `output_path`, or the files in `chunk_paths` with `--chunk`. If the summary has one of the paths below, use that file as well.
 
-| Value | Meaning | Action |
+| Key | Created when | Content |
 |---|---|---|
-| `missing_dependency` | Package not installed | Run the `install` command, then retry |
-| `encrypted` | Password-protected file | Ask for an unlocked copy |
-| `text_empty` | Almost no text (a scanned document, for example) | Tell the user optical character recognition (OCR) is needed |
-| `hwpx_table_fallback` | to_markdown failed and another path converted the file, so tables may not come out as Markdown tables | If the error text in the `[WARN]` line contains an install command, run it and retry. If a retry is not possible, tell the user how the table quality differs |
-| `hwp_table_placeholder` | Converted with pyhwp (hwp5txt); the content of tables and figures is replaced by `<표>` and `<그림>` | If the to_markdown error text in the log contains an install command, run it and retry. If the log shows `rhwp executable not found`, run the steps in "Obtaining rhwp" again and retry. If tables still do not come out, ask for the file saved as HWPX |
-| `unsupported_extract` | Format cannot be extracted | List supported formats and ask for the file saved as docx, pptx, or similar |
-| `unsupported_content_type` | The address is neither a web page nor a supported file | Tell the user it cannot be accessed |
-| `failed` | Request or conversion failed (see `status_code`, `detail`) | Try another address or ask for the file |
+| `tables_path` | A PDF contains detected tables | Tables extracted by pdfplumber |
+| `fulltext_path` | An HWPX file has text inside shapes such as text boxes | Full text including text inside tables and shapes. Table layout is not kept |
 
-The to_markdown output for HWPX and HWP escapes body characters that overlap with Markdown syntax (`R&amp;D`, `3\~5`, `\- item`, `&lt;Table 1&gt;` and so on). A Markdown viewer shows the original characters. When reading the output, read each escape as the original character and write the original character in the write-up.
+Every output file starts with a YAML header. The basic fields are the source (source), the extension (format), the engine used (engine), the conversion time (parsed_at), and the character count (char_count). The results below add fields.
+
+| Result | Added fields |
+|---|---|
+| Chunk files | chunk number (chunk), total number of chunks (total_chunks) |
+| Web pages | title (title), author (author), publication date (date), site (site) |
+| Captions | number of cues (cue_count) |
+| Audio and video | full length (duration), detected language (language), language detection probability (language_probability), transcription model (model), decoder (decoder) |
+
+The to_markdown result for HWPX and HWP escapes body characters that overlap with Markdown syntax (`R&amp;D`, `3\~5`, `\- item`, `&lt;Table 1&gt;` and so on). A Markdown viewer shows the original characters. When reading or quoting the result, read each escape as the original character and write the original character.
+
+Handle the `warnings` and `error` values of the summary with the table below.
+
+| Value | Meaning | Response |
+|---|---|---|
+| `missing_dependency` | A package is missing | Install the packages with the `install` command in the result, then run the script again |
+| `encrypted` | Password-protected file | Ask for a copy with the password removed |
+| `zip_media` | The ZIP contains audio or video files | Extract the archive, run the script on each file, and use the output files together. Where a speech recognition package is installed, markitdown sends audio inside a ZIP to an external speech recognition service |
+| `text_empty` | The result has almost no text | Documents and images are likely scans. When the environment can read images, read the pages or images directly and write out the text. In an environment that cannot read images, tell the user that a text recognition (OCR) tool is needed. For audio and captions, the range likely has no speech or the file has no audio track, so ask the user to check the `--start` and `--end` values and the source file |
+| `hwpx_table_fallback` | to_markdown failed and another path converted the file. Tables may not come out as Markdown tables | If the error text in the `[WARN]` line contains an install command, run it and convert again. If converting again is not possible, tell the user which engine was used and how the table quality differs |
+| `hwp_table_placeholder` | Converted with pyhwp (hwp5txt). The content of tables and figures is replaced by `<표>` and `<그림>` | If the to_markdown error text in the log contains an install command, run it and convert again. If the log shows `rhwp executable not found`, rerun the steps in "Obtaining rhwp" and convert again. If tables still do not come out, ask for a copy saved as HWPX in the Hangul word processor |
+| `unsupported_extract` | A format with no text extraction | Ask for a copy saved in a format from the "Processing by input type" table |
+| `unsupported_content_type` | The web address answers in a format outside web pages and supported files | Tell the user that the content of the address cannot be read |
+| `failed` | The request or conversion failed (see `status_code` and `detail`) | Tell the user the cause in `detail` and ask for another address or the file |
+
+If the log shows a `switching to the next engine` line, compare the `engine` of the summary with the result column of the "Processing by input type" table and tell the user about any quality difference.
 
 ### Web addresses
 
 - Fetch with the script first. If network limits in the environment keep the script from reaching the address, use the web reading tool the environment provides. If there is none, ask the user for the file or the text.
 - The skill has no search function. Addresses come from the user or from separate web search results.
 - Pages behind a login or subscription yield only their publicly visible content. If the body is missing, ask the user to supply it.
-- For document addresses, extract the text and do not keep the original. Use `--download` only when the user asks to keep files or when the task collects documents found through web search.
-- Bundle three or more downloaded files with `--bundle` before delivery, and deliver two or fewer one by one. Before starting a second download task in the same conversation, clear earlier files with `--clean`.
+- For document addresses, extract the text only. If the user asks to keep the originals or the task collects documents found through web search, add `--download` to keep the originals in the `downloads` folder of the output folder.
+- Bundle three or more downloaded files with `python scripts/parse.py --bundle --out-dir <output folder>` before delivery, and deliver two or fewer one by one. Before starting a second collection task in the same conversation, run `--clean` on that output folder to delete the earlier files.
 
 ### Audio and video
 
-- The script decodes the input to 16 kHz mono and transcribes on the CPU with int8 precision. It saves one line per segment without times. Add `--timestamps` for time-based minutes or when the user asks for times.
-- When the user wants only part of a recording, process that range with `--start` and `--end`. Pass `--language` when the language is known. Without `--language`, the script detects the language 30 seconds at a time from the start of the recording. A long silence at the start can lead to a wrong language.
+Audio and video files are transcribed with the Whisper models published by OpenAI. The script decodes the file to 16 kHz mono and transcribes it in int8 on the CPU of the user's machine. The audio therefore stays on the user's machine.
+
+- If the user asks for times, add `--timestamps`. If the user asks for one part only, process that range with `--start` and `--end`.
+- Once the audio language is known, set it with `--language`. Without `--language`, the script detects the language 30 seconds at a time from the start of the recording. A long silence at the start can lead to a wrong language.
 - Choose the transcription model by following the "Choosing the transcription model" section.
 
 ### Choosing the transcription model
 
-The transcription model is a speech recognition model that turns speech into text. The skill runs the Whisper model published by OpenAI on the user's machine, so the audio never leaves the machine. Whisper comes in several sizes. Larger models recognize speech more accurately but take longer and use more memory. The same model can take very different times on different machines. So measure the processing speed on the machine that will transcribe first. The user then compares time and accuracy from the result and selects a model. If the user specified a model in the request, skip these steps and transcribe with that model.
+Whisper comes in several model sizes. Larger models recognize speech more accurately and take more time and memory. The same model can take very different times on different machines. Measure the processing speed on the machine that will transcribe first. The user then compares time and accuracy from the measurement and chooses a model. If the user named a model in the request, skip the steps below and transcribe with that model.
 
-1. Run a probe with `--probe`. Set `--start`, `--end`, `--language`, and `--beam-size` to the same values as the real transcription. The script transcribes 60 seconds from the middle of the range with tiny to measure the processing speed. The expected time range per model calculated from the result is recorded in `estimates`.
-2. Determine the recommended model by the following criteria.
-    - Decide first how much recognition accuracy the output needs. For example, a write-up corrects recognition errors from the surrounding sentences during writing, so it needs less accuracy than a conversion, which delivers the transcript as it is.
-    - Judge how hard the recording is to recognize from confirmed facts only. Confirmed facts are the recording conditions the user described (noise, number of speakers, share of technical terms) and the language detection result of the probe (`language`, `language_probability`).
-    - Recommend the model with the shortest expected time among those that meet the needed accuracy and the recognition difficulty. Move up to a larger model one step at a time, and only when a confirmed fact calls for it.
-    - If the recommended model's expected time is long, also present the next smaller model as an alternative.
-3. Inform the user in this order: an explanation of the transcription model, the machine specs (`cpu_count`, `memory_gb`), the length of the processing range (`target_duration`), the expected time per model, and the recommended model with the reason. The explanation covers, in two or three sentences, what the model does, how model size relates to accuracy, time, and memory, the download of a model used for the first time, and the fact that the audio never leaves the machine. Skip the explanation if the user says they already know the transcription model. Present the expected time per model in a table with model, expected time, and recognition accuracy columns. Write the expected time as the `min`-`max` range from `estimates`.
-4. Ask the user to select a model. Do not start transcribing before the user selects one.
-5. Transcribe with the selected model in `--model`. If the probe's `language_probability` is above 0.5, also pass the probe's `language` in `--language`.
+1. Run a probe with `--probe`. Give `--start`, `--end`, `--language`, and `--beam-size` the same values as the real transcription. The script transcribes 60 seconds from the middle of the range with tiny to measure the speed. The expected time range per model, calculated from the measurement, is written to `estimates`.
+2. Pick a recommended model with the criteria below.
+    - First set the accuracy the result needs. A reader who uses the transcript as it is needs high accuracy. Use that corrects misrecognized words from the surrounding sentences, such as summarizing or analyzing, needs only lower accuracy.
+    - Judge how hard the recording is to recognize from confirmed facts. Confirmed facts are the recording conditions the user stated (noise, number of speakers, share of technical terms) and the language detection result of the probe (`language`, `language_probability`).
+    - Recommend the model with the shortest expected time among the models that meet the required accuracy and the recognition difficulty. Move up to a larger model one step at a time, only when confirmed facts call for it.
+    - If the expected time of the recommended model is long, also offer the next smaller model as an alternative.
+3. Explain to the user in this order: what a transcription model is, the machine specs (`cpu_count`, `memory_gb`), the length of the processing range (`target_duration`), a table of expected times per model, and the recommended model with the reason. Explain the transcription model in two or three sentences. Cover the role of the model, the change with model size (accuracy, transcription time, memory use), the download of a model used for the first time, and the processing of the audio on the user's machine. Skip the explanation if the user says they already know transcription models. Present the expected times as a table with the columns model, expected time, and recognition accuracy. Write each expected time as the `min`-`max` range from `estimates`.
+4. Ask the user to choose a model. Start the transcription after the user chooses.
+5. Transcribe with the chosen model set in `--model`. If the probe's `language_probability` is above 0.5, also set the probe's `language` with `--language`.
 
 | Model | Parameters | Relative speed (vs large) | Peak memory (measured) | Recognition accuracy (relative grade) |
 |---|---|---|---|---|
-| tiny | about 39M | about 10x | about 0.4 GB | Lowest |
-| base | about 74M | about 7x | about 0.5 GB | Low |
-| small | about 244M | about 4x | about 1.2 GB | Medium |
-| medium | about 769M | about 2x | about 3.3 GB | High |
-| large-v3 | about 1,550M | 1x | about 5.5 GB | Highest |
+| tiny | about 39 million | about 10x | about 0.4 GB | lowest |
+| base | about 74 million | about 7x | about 0.5 GB | low |
+| small | about 244 million | about 4x | about 1.2 GB | medium |
+| medium | about 769 million | about 2x | about 3.3 GB | high |
+| large-v3 | about 1,550 million | 1x | about 5.5 GB | highest |
 
-- The relative speed was measured on a GPU. Judge CPU transcription time by the `--probe` result.
-- The accuracy grade is the relative order among models. Actual recognition quality varies widely with the language and the recording conditions.
-- The expected time does not include model download time or load time. A model used for the first time adds its download time. The actual transcription time can exceed the estimate depending on the recording conditions.
-- Exclude models whose peak memory exceeds `memory_gb` from the options. For a model whose peak memory is close to `memory_gb`, inform the user that it may fail for lack of memory. If `memory_gb` is null, inform the user that memory could not be checked.
-- With several audio files, run a probe for each file. Calculate the total expected time per model with code and present it at once.
-- If the environment limits how long a command may run, compare that limit with the upper bound of the selected model's expected time. If the upper bound is longer, transcribe with the environment's background execution feature. If there is no such feature, split the processing range with `--start` and `--end` into parts shorter than the limit and transcribe them in turn.
+- The relative speeds were measured on GPU. Judge CPU transcription time from the `--probe` result.
+- The accuracy grades are the relative order of the models. Actual recognition quality varies widely with the language and the recording conditions.
+- The expected times cover transcription only. A model used for the first time adds its download time. The actual transcription time can exceed the estimate depending on the recording conditions.
+- Remove models whose peak memory exceeds `memory_gb` from the choices. When presenting a model whose peak memory is close to `memory_gb`, also mention that it may fail for lack of memory. If `memory_gb` is null, say that the memory could not be checked.
+- For several audio files, run a probe on each file. Calculate the total expected time per model with code and present it at once.
+- If the environment limits command run time, compare the limit with the upper bound of the chosen model's expected time. If the upper bound is longer, transcribe with the environment's background execution feature. Without one, split the processing range with `--start` and `--end` into parts shorter than the limit and transcribe them one by one.
 
-> OpenAI(2022), Whisper model sizes, parameters, and relative speed(https://github.com/openai/whisper)
+> OpenAI (2022), Parameters and relative speed per Whisper model size (https://github.com/openai/whisper)
 
-> (Peak memory test setup) faster-whisper 1.2.1, CPU int8, beam size 5, 250 seconds of Zeroth Korean test audio(https://huggingface.co/datasets/Bingsu/zeroth-korean)
+> (Peak memory measurement conditions) faster-whisper 1.2.1, CPU int8, beam size 5, 250 seconds of Zeroth Korean test audio (https://huggingface.co/datasets/Bingsu/zeroth-korean)
 
 ### Caption files
 
-- Clean the caption file with the script and read only the cleaned `_captions.md`. Auto-generated captions sometimes repeat one sentence across several cues, so the script drops a line identical to the line before it.
+- Clean caption files with the script. Auto-generated captions sometimes repeat one sentence across several cues, so the script drops a line identical to the line before it.
 - When the user wants only a certain time span, extract that span with `--start` and `--end`.
 
 ### Video platform addresses
@@ -239,11 +254,20 @@ Explain how to obtain captions only when the user asks. Follow this order when e
 4. Guide the user through the most useful method in steps they can follow themselves. When choosing, put official and lawful routes first. Judge usefulness by whether it runs in the user's environment, whether it yields captions in the needed language, and how few steps it takes.
 5. Explain the risks that come with the method thoroughly.
 6. Ask the user whether to carry out the method. If the user wants it, carry it out in the current environment. If the environment cannot run it, guide the user to run it themselves. Either way, obtain caption files as .srt or .vtt.
-7. Once the captions are obtained, continue from step 2 of the workflow. If the user already asked for an output, follow that request.
+7. Once the captions are obtained, convert that caption file and continue with the work the user first asked for.
+
+### Environments that cannot run the script
+
+If Python cannot run or the required packages cannot be installed, convert with the features that the execution environment provides.
+
+- When the environment can read documents or images directly, the model reads the content in source order and writes headings, lists, and tables in Markdown syntax.
+- For web addresses, follow the web reading tool route in "Web addresses".
+- For audio and video, ask the user for a caption file or a transcript.
+- When saving a conversion result to a file, add the same YAML header as the script output and write the method used in the `engine` field. In an environment that cannot save files, put the result in the chat reply.
 
 ### Reading limits
 
-Set a per-input character limit with `--max-chars` so the conversion results read in one task stay within the model's context window. The input count is the number of inputs read in one task. If the user sets a limit, use it.
+Set a per-input character limit with `--max-chars` so the conversion results read in one task stay within the model's context window. The input count is the number of inputs read in one task. If the user sets a limit, use it. If `truncated` in the result summary is true, tell the user that the later part was left out.
 
 | Inputs | Limit per input (for a 1M-token context window) |
 |---|---|
@@ -272,7 +296,7 @@ These principles apply to meeting minutes, briefings, and reports.
 
 ## Meeting minutes
 
-Group by speaker, topic, or time. If the user names no grouping, group by topic. For a recording, finish transcription, correct the transcript, and treat it as the meeting transcript.
+Group by speaker, topic, or time. If the user names no grouping, group by topic. For a recording, finish transcription, correct the transcript, and treat it as the meeting transcript. Convert recordings and caption files for time-based grouping with `--timestamps`.
 
 Before you start writing, check whether the meeting name, date and time, and attendees appear in the transcript or the user's description. Ask the user about the unconfirmed fields in a single question. When asking for the meeting name, also suggest a name based on the main agenda. Leave out the line for any field the user asks to omit or does not know. When grouping by speaker or naming owners in the next steps, if the transcript labels speakers without names (for example "Speaker 1"), ask in the same question for each speaker's name. If the user prefers not to say, keep the transcript labels.
 
@@ -366,8 +390,8 @@ Translate into the language the user names. Without one, translate into the user
 ## Conversion
 
 - Run the script without `--max-chars` and deliver the result files through the environment's file delivery method. In the chat reply, list only the files and their character counts.
-- For PDFs, include `_tables.md` only when tables exist.
-- When the user asks for chunks or splitting, use `--chunk`. The target size is 2,000 characters unless the user sets one.
+- If the result summary has `tables_path` or `fulltext_path`, deliver that file together with the body file.
+- When the user asks for chunks or splitting, use `--chunk`.
 
 ## Writing style
 
@@ -408,7 +432,7 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 ## Pre-delivery check
 
 - Does the output type match the request and the "Output types" section?
-- Was the writing based on the conversion result files?
+- Was the writing based on the conversion results?
 - Was audio transcribed with the model the user selected or specified?
 - Did the model guidance include the explanation of the model and the reason for the recommendation?
 - Is every topic in the input reflected?

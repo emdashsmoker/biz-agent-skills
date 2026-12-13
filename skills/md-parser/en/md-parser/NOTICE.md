@@ -33,6 +33,10 @@ This program does not bundle any item below. It installs, downloads or calls the
 | pdfplumber | MIT | Required |
 | python-hwpx | Apache-2.0 | Required |
 | python-hwpx-automation | Apache-2.0 | Required |
+| httpx | BSD-3-Clause | Required |
+| trafilatura | Apache-2.0 | Required |
+| beautifulsoup4 | MIT | Required |
+| lxml | BSD-3-Clause | Required |
 | rhwp | MIT | Downloaded for HWP input and for HWP to HWPX and PDF conversion |
 | faster-whisper | MIT | Optional, for audio and video |
 | Whisper models (Systran faster-whisper) | MIT | Downloaded on first transcription |

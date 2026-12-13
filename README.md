@@ -23,7 +23,7 @@ A skill whose name ends in `-lite` is a lite edition: the same function with sho
 - [`five-forces`](skills/five-forces/): Analyzes the competition in an industry with Michael Porter's Five Forces framework.
 - [`source-check`](skills/source-check/): Answers only from the files you provide and from searched sources that pass a quality filter.
 - [`digest`](skills/digest/): Turns web pages, documents, audio and video into minutes, briefings, reports or translations. [Samples](skills/digest/demo/en/)
-- [`md-parser`](skills/md-parser/): Converts PDF, HWP, HWPX, Office files and more into Markdown.
+- [`md-parser`](skills/md-parser/): Converts PDF, HWP, HWPX, Office files, web pages, captions and more into Markdown.
 
 ### Analysis and visualization
 
@@ -131,7 +131,7 @@ Each skill carries its own `LICENSE` and `NOTICE.md`. Under the output exception
 - [`five-forces`](skills/five-forces/): 마이클 포터의 5-Forces 프레임워크로 산업의 경쟁환경을 분석합니다.
 - [`source-check`](skills/source-check/): 사용자가 제공한 파일과 품질 기준을 통과한 검색 출처만으로 답합니다.
 - [`digest`](skills/digest/): 웹 페이지, 문서, 음성, 영상을 회의록, 브리핑, 보고서, 번역문으로 정리합니다. [예시](skills/digest/demo/ko/)
-- [`md-parser`](skills/md-parser/): PDF, HWP, HWPX, 오피스 파일 등을 마크다운으로 변환합니다.
+- [`md-parser`](skills/md-parser/): PDF, HWP, HWPX, 오피스 파일, 웹 페이지, 자막 등을 마크다운으로 변환합니다.
 
 ### 분석 및 시각화
 
