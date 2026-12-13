@@ -47,6 +47,7 @@ python -m pip install faster-whisper "av<19"
     2. (cargo 설치) cargo가 있고 설치된 Rust가 `cargo info rhwp`의 rust-version 값 이상이면 `cargo install rhwp --locked --bin rhwp`를 실행한다. 의존 패키지를 모두 컴파일하므로 릴리스 바이너리 수신보다 훨씬 오래 걸린다. 실행 환경에 명령 실행 시간 제한이 있으면 백그라운드 실행 기능을 사용한다.
 - 실행 환경의 권한 검사가 rhwp를 받거나 실행하는 명령을 거부하면 확보를 멈추고 사용자에게 rhwp 내려받기와 실행의 허용 여부를 질의한다.
 - rhwp를 확보하지 못하면 그 사실을 사용자에게 알리고 변환을 진행한다. python-hwpx가 읽지 못하는 HWP는 pyhwp로 변환된다. 이때 표와 그림의 내용이 빠진다.
+- rhwp는 명령 이름과 인자 형식이 버전마다 바뀔 수 있다. 스크립트는 v0.9.2에서 확인한 `rhwp export-hwpx <입력.hwp> <출력.hwpx>` 명령으로 HWPX 파일을 만든다. 변환 로그의 rhwp 오류 문구가 명령이나 옵션을 알 수 없다는 내용(`알 수 없는 명령`, `unknown command` 등)이면 `rhwp --help`에서 같은 기능의 명령을 찾는다. 찾은 명령에 맞추어 스크립트의 `RHWP_HWPX_COMMAND` 값이나 rhwp 호출부를 고친 뒤 변환을 재실행한다. 고친 내용은 최종 보고에 적는다.
 
 ## 실행
 
