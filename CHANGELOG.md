@@ -27,6 +27,18 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-16
+
+### methodical-work
+- Added the methodical-work skill that settles the task conditions (purpose, definitions, scope, criteria, premises and completion criteria) first, checks the output of each stage against evidence such as execution results or source text, and reviews the output before delivery (#173)
+
+* 작업 조건의 선행 확정과 단계별 산출물 확인을 위한 작업 지침 스킬 추가 (목적, 정의, 범위, 기준, 전제, 완료 기준의 확정, 실행 결과와 원문 등 확인 자료와 산출물의 대조, 전달 전 산출물 검토 포함) (#173)
+
+### paper-trail
+- Added the paper-trail skill that finds literature, original document files, images and video lists on the web for planning, consulting, policy and academic research and keeps them as files with a collection list of sources, including tracing of reports, statistics and papers cited by secondary sources back to the originals (#173)
+
+* 기획, 컨설팅, 정책 및 학술 리서치용 웹 자료 수집 스킬 추가 (문헌, 원본 문서 파일, 이미지, 동영상 목록의 파일 및 출처 기록 확보, 2차 자료가 인용한 보고서, 통계, 논문의 원문 추적 포함) (#173)
+
 ## 2026-12-13
 
 ### biz-code-style
