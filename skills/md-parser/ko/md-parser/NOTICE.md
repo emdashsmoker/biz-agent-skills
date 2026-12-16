@@ -40,6 +40,7 @@ This program does not bundle any item below. It installs, downloads or calls the
 | rhwp | MIT | Downloaded for HWP input and for HWP to HWPX and PDF conversion |
 | faster-whisper | MIT | Optional, for audio and video |
 | Whisper models (Systran faster-whisper) | MIT | Downloaded on first transcription |
+| PyAV | BSD-3-Clause | Optional, required by faster-whisper |
 | pyhwp | AGPL-3.0-or-later | Optional, run as a separate process |
 | six | MIT | Optional, required by pyhwp |
 | FFmpeg | LGPL-2.1-or-later (GPL-2.0-or-later for some builds) | Optional |
