@@ -41,3 +41,9 @@ This program does not bundle any item below. It installs, downloads or calls the
 | fonttools | MIT | Optional |
 | NanumGothic | OFL-1.1 | Used if installed |
 | Noto Sans CJK | OFL-1.1 | Used if installed |
+
+## HWP format notice
+
+본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+
+(This product was developed with reference to the HWP document file (.hwp) specification published by Hancom.)
