@@ -30,9 +30,9 @@ Changelog rules
 ## 2026-12-17
 
 ### paper-trail
-- Removed the paper-trail skill, since the web search tools of LLM services and browser automation tools such as Playwright now cover its source collection (#174)
+- Removed the paper-trail skill for its low usefulness relative to its policy sensitivity (#174)
 
-* paper-trail 스킬 삭제 (LLM 서비스의 웹검색 도구와 Playwright 등 브라우저 자동화 도구로 대체) (#174)
+* paper-trail 스킬 삭제 (정책적 민감성 대비 낮은 활용도) (#174)
 
 ## 2026-12-16
 
