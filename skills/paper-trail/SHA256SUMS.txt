@@ -1,2 +1,0 @@
-b6b608c73e0eb0f3212f8ef0442ca0c4faf0854c0ad651350e19a3713cba62b5  paper-trail-en.skill
-ffc33dab31d5f1a4965f1ec2aec92009463fd4ceb57aa570e967c40982750b8b  paper-trail-ko.skill

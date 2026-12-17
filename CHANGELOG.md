@@ -27,6 +27,13 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-17
+
+### paper-trail
+- Removed the paper-trail skill, since the web search tools of LLM services and browser automation tools such as Playwright now cover its source collection (#174)
+
+* paper-trail 스킬 삭제 (LLM 서비스의 웹검색 도구와 Playwright 등 브라우저 자동화 도구로 대체) (#174)
+
 ## 2026-12-16
 
 ### methodical-work
