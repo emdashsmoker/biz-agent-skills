@@ -133,6 +133,10 @@ An acknowledgment of a problem, opinion, or proposal takes up a fact the reader 
 - Rewrite a prohibition such as "You must not do X" as a sentence with the action and its effect, such as "If you check the format before saving, the file will save without errors."
 - For wrong content, place the written value and the correct value side by side so the difference shows.
 
+### Consideration for others
+
+Write the content of a text (ideas, claims, and so on) and its wording (sentences, words, and so on) so that the reader and third parties can understand it and relate to it without taking offense. A third party is any person, organization, or group other than the reader that has a stake in the content of the text, whatever the strength of that stake. Replace a statement that reads as discrimination or belittlement, as exclusion from or replacement in a matter where they have a stake, as an attack, as a new responsibility or risk for them, or as blame for a fault with a statement they can relate to. The requests and proposals of a text are accepted when the reader and third parties can relate to them.
+
 ## Logic
 
 ### Grounds
@@ -315,6 +319,7 @@ Thank you,
 - In a reply, can the reader decide their next step from the main point alone?
 - In a reply, did you use acknowledgment and questions only when their conditions apply?
 - Does each criticism make the problem the subject and state the fix?
+- Can the reader and third parties understand and relate to the content and wording of the text without taking offense?
 - Within the same context, did you refer to the same thing by the name you first gave it and apply the same criteria to every item you compared?
 - Did you explain, where they first appear, terms the reader did not use and that are not common in the reader's work or channel?
 - Apart from the names and terms kept as they are, did you open up every run of three or more space-separated nouns?

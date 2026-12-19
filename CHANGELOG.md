@@ -27,6 +27,30 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-19
+
+### clear-comm
+- Added a rule that writes the content and wording of a text so that the reader and third parties with a stake in the content can understand it and relate to it without taking offense (statements that read as discrimination or belittlement, exclusion from or replacement in a matter where they have a stake, an attack, a new responsibility or risk, or blame for a fault replaced with statements they can relate to, with a checklist item) (#176)
+
+* 상대 및 글의 내용에 이해관계가 있는 제3자의 불쾌감 없는 이해와 공감을 위한 내용 및 표현 작성 규칙 추가 (차별이나 비하, 특정 이해관계에서의 배제나 대체, 공격, 기존에 없던 책임이나 위험의 발생, 잘못의 추궁 등으로 읽히는 서술의 대체 포함, 체크리스트 항목 추가) (#176)
+
+### logical-write
+- Added a rule that writes the content and wording of a text so that readers, counterparts and third parties with a stake in the content can understand it and relate to it without taking offense (statements that read as discrimination or belittlement, exclusion from or replacement in a matter where they have a stake, an attack, a new responsibility or risk, or blame for a fault replaced with statements they can relate to) (#176)
+
+* 독자, 상대방, 글의 내용에 이해관계가 있는 제3자의 불쾌감 없는 이해와 공감을 위한 내용 및 표현 작성 규칙 추가 (차별이나 비하, 특정 이해관계에서의 배제나 대체, 공격, 기존에 없던 책임이나 위험의 발생, 잘못의 추궁 등으로 읽히는 서술의 대체 포함) (#176)
+
+### logical-write-lite
+- Added a rule that writes the content and wording of a text so that readers, counterparts and third parties with a stake in the content can understand it and relate to it without taking offense (statements that read as discrimination or belittlement, exclusion from or replacement in a matter where they have a stake, an attack, a new responsibility or risk, or blame for a fault replaced with statements they can relate to, in place of the sentence on blaming expressions) (#176)
+
+* 독자, 상대방, 글의 내용에 이해관계가 있는 제3자의 불쾌감 없는 이해와 공감을 위한 내용 및 표현 작성 규칙 추가 (차별이나 비하, 특정 이해관계에서의 배제나 대체, 공격, 기존에 없던 책임이나 위험의 발생, 잘못의 추궁 등으로 읽히는 서술의 대체 포함, 상대를 탓하는 표현에 관한 기존 문장 대체) (#176)
+
+### pref-architect
+- Added a rule to the write-standard module that writes the content and wording of a text so that readers, counterparts and third parties with a stake in the content can understand it and relate to it without taking offense (statements that read as discrimination or belittlement, exclusion from or replacement in a matter where they have a stake, an attack, a new responsibility or risk, or blame for a fault replaced with statements they can relate to) (#176)
+- Changed the metadata version of the skill from 1.29 to 1.30, with the generator-version set to 1.30 for the write-standard module (#176)
+
+* write-standard 모듈에 독자, 상대방, 글의 내용에 이해관계가 있는 제3자의 불쾌감 없는 이해와 공감을 위한 내용 및 표현 작성 규칙 추가 (차별이나 비하, 특정 이해관계에서의 배제나 대체, 공격, 기존에 없던 책임이나 위험의 발생, 잘못의 추궁 등으로 읽히는 서술의 대체 포함) (#176)
+* 스킬의 metadata version을 1.29에서 1.30으로 변경 (generator-version은 write-standard 모듈 1.30으로 설정) (#176)
+
 ## 2026-12-17
 
 ### paper-trail
