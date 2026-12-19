@@ -1,2 +1,2 @@
-363e7b5c7dadfb08c0f7934f01fb884ee170e59336df00031ea37c49c4aca499  logical-write-en.skill
-4b6186d14e99b5d0aacbeb45ca196eb4594c0fd3138963930fe76cfefac253e1  logical-write-ko.skill
+f58e944f2dca3ff33abb55b91b25c0271dc716d27b0435696744f31d517e0c0c  logical-write-en.skill
+012a4cb299982c4e1745239a4a9d632b566052ee415d5646556c242554d86dc4  logical-write-ko.skill
