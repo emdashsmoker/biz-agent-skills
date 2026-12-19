@@ -135,7 +135,7 @@ An acknowledgment of a problem, opinion, or proposal takes up a fact the reader 
 
 ### Consideration for others
 
-Write the content of a text (ideas, claims, and so on) and its wording (sentences, words, and so on) so that the reader and third parties can understand it and relate to it without taking offense. A third party is any person, organization, or group other than the reader, whatever the strength of its stake. Replace a statement that reads as discrimination or belittlement, as exclusion from or replacement in a matter where they have a stake, as an attack, as a new responsibility or risk for them, or as blame for a fault with a statement they can relate to. The requests and proposals of a text are accepted when the reader and third parties can relate to them.
+Write the content of a text (ideas, claims, and so on) and its wording (sentences, words, and so on) so that the reader and third parties can understand it and relate to it without taking offense. A third party is any person, organization, or group other than the reader that has a stake in the content of the text, whatever the strength of that stake. Replace a statement that reads as discrimination or belittlement, as exclusion from or replacement in a matter where they have a stake, as an attack, as a new responsibility or risk for them, or as blame for a fault with a statement they can relate to. The requests and proposals of a text are accepted when the reader and third parties can relate to them.
 
 ## Logic
 
