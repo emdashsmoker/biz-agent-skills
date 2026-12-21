@@ -38,6 +38,7 @@ A skill whose name ends in `-lite` is a lite edition: the same function with sho
 - [`chart`](skills/chart/): Settles the message first, then builds static report charts with matplotlib. [Samples](skills/chart/demo/en/)
 - [`biz-code-style`](skills/biz-code-style/): Sets how coding, analysis and chart work runs and how the outputs look. [Samples](skills/biz-code-style/demo/en/)
 - [`biz-code-style-lite`](skills/biz-code-style-lite/): Lite edition of `biz-code-style`.
+- [`biz-code-explainer`](skills/biz-code-explainer/): Explains source code from a business point of view with process and architecture diagrams, and checks every element against the lines of code it stands for. [Samples](skills/biz-code-explainer/demo/en/)
 - [`grand-viz-style`](skills/grand-viz-style/): Sets the visual direction for rich, formal slides at large project briefings, policy announcements and vision ceremonies of Korean public institutions and large corporations. [Samples](skills/grand-viz-style/demo/en/)
 
 ### Planning
@@ -147,6 +148,7 @@ Each skill carries its own `LICENSE` and `NOTICE.md`. Under the output exception
 - [`chart`](skills/chart/): 전달할 메시지를 먼저 확정한 뒤 matplotlib으로 보고서용 정적 차트를 작성합니다. [예시](skills/chart/demo/ko/)
 - [`biz-code-style`](skills/biz-code-style/): 코딩, 데이터 분석, 차트 작업의 진행 방식과 산출물 스타일을 정합니다. [예시](skills/biz-code-style/demo/ko/)
 - [`biz-code-style-lite`](skills/biz-code-style-lite/): `biz-code-style`의 경량판입니다.
+- [`biz-code-explainer`](skills/biz-code-explainer/): 소스 코드를 업무 관점에서 프로세스 도식과 아키텍처 도식으로 해설하고 도식의 모든 요소를 코드 위치와 대조합니다. [예시](skills/biz-code-explainer/demo/ko/)
 - [`grand-viz-style`](skills/grand-viz-style/): 국내 공공기관과 대기업의 대형 사업 설명회, 정책 발표, 비전 선포식에 맞는 풍부하고 격식 있는 장표의 시각화 방향을 정합니다. [예시](skills/grand-viz-style/demo/ko/)
 
 ### 기획
