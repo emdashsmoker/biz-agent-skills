@@ -27,6 +27,13 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-21
+
+### biz-code-explainer
+- Added the biz-code-explainer skill that explains source code from a business point of view with process and architecture diagrams and checks every element of a diagram against the lines of code it stands for (HTML, SVG and PPTX output) (#177)
+
+* 소스 코드를 업무 관점의 프로세스 도식과 아키텍처 도식으로 해설하고 도식의 모든 요소를 코드 위치와 대조하는 biz-code-explainer 스킬 추가 (HTML, SVG, PPTX 산출 지원) (#177)
+
 ## 2026-12-19
 
 ### clear-comm
