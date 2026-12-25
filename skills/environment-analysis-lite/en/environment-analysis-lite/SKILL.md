@@ -483,7 +483,7 @@ An implication is a conclusion that groups several facts and condenses what they
 
 ## Pre-Delivery Checks
 
-Confirm each item below by code or by comparison with source text. If any item fails, fix that part and check again. Finally, reread the output as a critical reviewer. Fix or report only weaknesses that are confirmed, and do not invent weaknesses that are not.
+Confirm each item below by code or by comparison with source text. If any item fails, fix that part and check again. Finally, reread the output as a critical reviewer. For each confirmed weakness, set a target state in the positive form and fix the output to match it. State the target state with each weakness you report to the user. Do not invent weaknesses that are not confirmed.
 
 - The work performed matches the requested scope, with no unrequested modules
 - Every fact has a fact ID and a source, every public source URL is a full path, and database extracts have their conditions and extraction date in the evidence register

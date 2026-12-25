@@ -250,6 +250,7 @@ Use SWRL rules with care.
 - Check the structure with the checklist in references/modeling-rules.md
 - Check the claims in the user's material and in your own output with references/reasoning-rules.md
 - Apply the burden of proof to your own findings too. Report only problems whose existence is confirmed by the source material, code output or query results
+- With each finding, give the location, the current state and the target state in the positive form. Write the target state as a sentence that directly states the state to reach. For example, write "no isolated items" as "every item is linked to another item by a relation". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state
 
 ### Engine mode analysis routes
 
@@ -328,6 +329,7 @@ After the analysis, save the output of export_tbox_markdown separately as the TB
 - Are there no unlinked items or empty categories, or is the reason for each confirmed?
 - In engine mode, were the agreement checkpoints kept?
 - In engine mode, are missing-entry candidates and violations reported separately?
+- Does each finding state a target state in the positive form?
 - Is the report free of meta commentary, principle names, self-justification and unrequested counterexamples?
 - Was analysis jargon turned into plain factual statements?
 

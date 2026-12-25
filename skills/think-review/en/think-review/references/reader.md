@@ -143,7 +143,7 @@ Step 2 is the explanation block. Keep terms that would change meaning if replace
 When asked for a diagnosis, write the following.
 
 - One line naming the reader and what they do with the text
-- Findings: which question above each falls under, location, problem, and improved sentence
+- Findings: which question above each falls under, location, problem, target state in the positive form, and improved sentence
 - Jargon table: term, treatment (removed, plain word, explanation block), and the new wording
 
 ## When applying

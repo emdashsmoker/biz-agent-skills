@@ -29,10 +29,144 @@ Changelog rules
 
 ## 2026-12-25
 
+### biz-code-style
+- Added a rule that has instructions delegating a review ask for a target state in the positive form with each finding (#179)
+- Changed the self-review to set a target state in the positive form for each weakness (#179)
+
+* 검토를 위임하는 지시의 지적 사항별 긍정형 목표 상태 기재 규칙 추가 (#179)
+* 자체 검토의 약점별 처리를 긍정형 목표 상태에 맞춘 수정으로 변경 (#179)
+
+### biz-code-style-lite
+- Added a rule that has instructions delegating a review ask for a target state in the positive form with each finding (#179)
+- Changed the self-review to set a target state in the positive form for each weakness (#179)
+
+* 검토를 위임하는 지시의 지적 사항별 긍정형 목표 상태 기재 규칙 추가 (#179)
+* 자체 검토의 약점별 처리를 긍정형 목표 상태에 맞춘 수정으로 변경 (#179)
+
+### clear-comm
+- Changed the criticism rule to state the fix in the positive form (the action the reader can take and the state the work is to reach) (#179)
+
+* 비판의 고칠 방향을 긍정형 서술로 변경 (상대가 할 행동과 작업물이 도달할 상태를 제시) (#179)
+
+### environment-analysis
+- Changed the review report of an existing analysis to give the location, the current state and a target state in the positive form for each failed item (items that share a target state merged) (#179)
+
+* 기존 분석 점검 보고의 미통과 항목별 기재 내용을 위치, 현재 상태, 긍정형 목표 상태로 변경 (목표 상태가 동일한 항목은 통합) (#179)
+
+### environment-analysis-lite
+- Changed the self-review to set a target state in the positive form for each weakness (#179)
+
+* 자체 검토의 약점별 처리를 긍정형 목표 상태에 맞춘 수정으로 변경 (#179)
+
+### ground-up-thinking
+- Added a target state in the positive form to the content of review results (#179)
+
+* 점검 결과의 작성 항목에 긍정형 목표 상태 추가 (#179)
+
+### lean-work
+- Changed the short diagnosis of revised output to describe the content after the change in the positive form (#179)
+
+* 교정 결과의 진단 요지를 변경 후 내용의 긍정형 설명으로 변경 (#179)
+
+### logical-write
+- Changed the diagnosis report to give the location, the current state and a target state in the positive form for each failed item (#179)
+- Added a rule that sets a target state in the positive form for each place before revising it (#179)
+
+* 진단 보고의 미통과 항목별 기재 내용을 위치, 현재 상태, 긍정형 목표 상태로 변경 (#179)
+* 교정할 위치별 긍정형 목표 상태의 우선 설정 규칙 추가 (#179)
+
+### logical-write-lite
+- Changed the diagnosis report to give the location, the current state and a target state in the positive form for each failed item (#179)
+- Added a rule that sets a target state in the positive form for each place before revising it (#179)
+
+* 진단 보고의 미통과 항목별 기재 내용을 위치, 현재 상태, 긍정형 목표 상태로 변경 (#179)
+* 교정할 위치별 긍정형 목표 상태의 우선 설정 규칙 추가 (#179)
+
+### long-task-ledger
+- Added a target state in the positive form to the FAIL report (derived from the pass condition of the failed cell) (#179)
+- Changed the self-review to set a target state in the positive form for each weakness (#179)
+
+* FAIL 보고에 긍정형 목표 상태 추가 (미통과 칸의 통과 조건에서 도출) (#179)
+* 자체 검토의 약점별 처리를 긍정형 목표 상태에 맞춘 수정으로 변경 (#179)
+
+### methodical-work
+- Added a target state for each defect to the review (set before the fix, and stated in the result report for a defect that cannot be fixed) (#179)
+
+* 검토 절차에 결함별 목표 상태 추가 (수정 전에 설정, 수정할 수 없는 결함은 결과 보고에 기재) (#179)
+
+### no-meta-commentary
+- Added a rule that sets a target state in the positive form for each sentence before correcting it (a sentence without information for the reader deleted) (#179)
+
+* 교정할 문장별 긍정형 목표 상태의 우선 설정 규칙 추가 (전달할 정보가 원문에 없는 문장은 삭제) (#179)
+
+### no-meta-commentary-lite
+- Added a rule that sets a target state in the positive form for each sentence before correcting it (a sentence without information for the reader deleted) (#179)
+
+* 교정할 문장별 긍정형 목표 상태의 우선 설정 규칙 추가 (전달할 정보가 원문에 없는 문장은 삭제) (#179)
+
+### onto-mece
+- Changed the review findings to give the location, the current state and a target state in the positive form with each problem (#179)
+
+* 구조 검토 결과의 문제별 기재 내용을 위치, 현재 상태, 긍정형 목표 상태로 변경 (#179)
+
+### ontology-modeling
+- Changed the review findings to give the location, the current state and a target state in the positive form with each problem (#179)
+
+* 구조 검토 결과의 문제별 기재 내용을 위치, 현재 상태, 긍정형 목표 상태로 변경 (#179)
+
+### pre-delivery-check
+- Changed the defect list of review mode to give a target state in the positive form with each suggested fix (defects that share a target state merged into one row) (#179)
+- Added a rule to finalize mode that sets a target state in the positive form for each defect before the fix (#179)
+
+* 검토 모드의 결함 목록을 긍정형 목표 상태와 수정 제안의 병기 형식으로 변경 (목표 상태가 동일한 결함은 한 행으로 통합) (#179)
+* 탈고 모드의 결함별 긍정형 목표 상태 우선 설정 규칙 추가 (#179)
+
+### pref-architect
+- Added a rule to the code-standard module that has instructions delegating a review ask for a target state in the positive form with each finding (#179)
+- Changed the self-review of the staged-work module to set a target state in the positive form for each weakness (#179)
+
+* code-standard 모듈에 검토를 위임하는 지시의 지적 사항별 긍정형 목표 상태 기재 규칙 추가 (#179)
+* staged-work 모듈의 자기 검토 약점별 처리를 긍정형 목표 상태에 맞춘 수정으로 변경 (#179)
+
+### project-plan
+- Added a target state in the positive form to each finding of an existing WBS review (#179)
+
+* 기존 WBS 검토 결과의 항목별 기재 내용에 긍정형 목표 상태 추가 (#179)
+
 ### skill-forge
 - Added a rule that writes instructions and review findings for other agents as target states in the positive form (a target state that directly states the state to reach, a missing or negative-form target state replaced with one derived from the purpose and completion criteria in the design, findings that share a target state fixed together, and matching checklist items) (#178)
 
 * 다른 에이전트에 대한 지시와 검토 지적 사항의 긍정형 목표 상태 서술 규칙 추가 (도달할 상태를 직접 나타내는 목표 상태 서술, 누락되거나 부정형으로 기재된 목표 상태를 설계안의 목적과 완료 확인 기준에서 다시 도출, 목표 상태가 동일한 지적 사항의 일괄 수정, 점검 항목 추가) (#178)
+
+### slop-proof
+- Added a rule that sets a target state in the positive form for each expression before fixing it (an expression deleted when the original lacks the information the target state needs) (#179)
+
+* 수정할 표현별 긍정형 목표 상태의 우선 설정 규칙 추가 (목표 상태에 필요한 정보가 원문에 없는 표현은 삭제) (#179)
+
+### strategy-builder
+- Added a target state in the positive form to the violation report of the step checks (derived from the check conditions of the step) (#179)
+
+* 단계별 점검의 위반 보고에 긍정형 목표 상태 추가 (해당 단계의 점검 조건에서 도출) (#179)
+
+### think-review
+- Changed the improvement column of the findings table to give a target state in the positive form with each improvement (findings that share a target state merged) (#179)
+
+* 검토 결과 표의 개선 열을 긍정형 목표 상태와 개선 내용의 병기 형식으로 변경 (목표 상태가 동일한 발견 사항은 통합) (#179)
+
+### think-review-lite
+- Changed the improvement column of the findings table to give a target state in the positive form with each improvement (findings that share a target state merged) (#179)
+
+* 검토 결과 표의 개선 열을 긍정형 목표 상태와 개선 내용의 병기 형식으로 변경 (목표 상태가 동일한 발견 사항은 통합) (#179)
+
+### tidy-grammar
+- Added the form that conforms to the standard to the items that need confirmation in the correction summary (#179)
+
+* 교정 요약의 확인 필요 항목에 규범에 부합하는 형태 추가 (#179)
+
+### tidy-grammar-lite
+- Added the form that conforms to the standard to the items that need confirmation in the correction summary (#179)
+
+* 교정 요약의 확인 필요 항목에 규범에 부합하는 형태 추가 (#179)
 
 ## 2026-12-21
 

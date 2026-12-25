@@ -128,7 +128,7 @@ An acknowledgment of a problem, opinion, or proposal takes up a fact the reader 
 ### Criticism
 
 - Make the problem the subject. Write "This table is missing the base year."
-- After naming the problem, state the fix or an alternative as an action the reader can take. Write the fix as an action that removes the cause of the problem.
+- After naming the problem, state the fix or an alternative as an action the reader can take. Write the fix as an action that resolves the cause of the problem, and show in the positive form the state the work is to reach. For example, write "Please make sure the base year is not missing" as "Please add the base year to the table title." A fix in the negative form shows only the state to resolve, so the reader has to infer the action to take.
 - If the reader cannot tell why a problem needs fixing from the problem alone, add one sentence on how it affects the reader's purpose.
 - Rewrite a prohibition such as "You must not do X" as a sentence with the action and its effect, such as "If you check the format before saving, the file will save without errors."
 - For wrong content, place the written value and the correct value side by side so the difference shows.
@@ -319,6 +319,7 @@ Thank you,
 - In a reply, can the reader decide their next step from the main point alone?
 - In a reply, did you use acknowledgment and questions only when their conditions apply?
 - Does each criticism make the problem the subject and state the fix?
+- Is the fix in each criticism stated in the positive form?
 - Can the reader and third parties understand and relate to the content and wording of the text without taking offense?
 - Within the same context, did you refer to the same thing by the name you first gave it and apply the same criteria to every item you compared?
 - Did you explain, where they first appear, terms the reader did not use and that are not common in the reader's work or channel?

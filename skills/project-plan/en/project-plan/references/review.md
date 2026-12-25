@@ -2,7 +2,7 @@
 
 The order to follow when reviewing a WBS or schedule the user already made. Items 1-4 make the schedule itself wrong, so if any of them applies, report and fix it before looking at the rest. From item 5 on, the defects concern completeness.
 
-For each finding, write the location (row number or task name), the defect and the fix in one line each. If the table can be moved into plan.json, add the `plan.py check` result.
+For each finding, write the location (row number or task name), the defect, the target state in the positive form and the fix in one line each. Write the target state as a sentence that directly states the state the revised schedule is to reach. For example, for the defect "no buffer", write the target state as "one buffer row sits between the last task row and the contract end date". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. If the table can be moved into plan.json, add the `plan.py check` result.
 
 ## 1. No buffer and no deadline check
 

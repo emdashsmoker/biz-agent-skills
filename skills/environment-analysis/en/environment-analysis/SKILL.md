@@ -208,9 +208,9 @@ When the user asks for a review of an environment analysis that already exists, 
 | Figures | Each figure has a source and reference date and matches a recheck in code |
 | Sentences | The text passes the writing check in references/writing.md |
 
-- Report the result per item as pass or fail, with the location of each failure and a direction for improvement. If the order needs rearranging, include a proposed arrangement
+- Report the result per item as pass or fail. For each failure, give the location, the current state, and the target state in the positive form. Merge items that share a target state into one. If the order needs rearranging, include a proposed arrangement
 - Replace low-quality sources with high-quality ones. If no replacement exists, mark the claims that rely only on that source for deletion
-- The review evaluates the material under review, so point out problems in concrete terms. Describe the structural problem directly, as in "the conclusion is missing from the start of the section", without naming thinking frameworks
+- The review evaluates the material under review, so describe the current state in concrete terms. Write the target state as a sentence that directly states the state to reach. For example, for the current state "the conclusion is in the last paragraph of the section", write the target state as "the first sentence of the section presents the conclusion". Describe both states through the structure of the material in place of the names of thinking frameworks. A target state in the negative form ("no missing conclusion" and so on) shows only the state to resolve, so it is equivalent to providing no target state
 - If the user wants a revised version, deliver it along with the review
 
 ## Handing over to later analysis

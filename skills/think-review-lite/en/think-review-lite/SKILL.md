@@ -284,19 +284,19 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 (Review basis) Purpose, reader, and the standard applied. Include when inferred or when a general quality standard was used
 
 ## Revisions
-| Severity | Location | Problem and grounds | Direction for improvement |
+| Severity | Location | Problem and grounds | Target state and direction for improvement |
 |---|---|---|---|
 
 ## Needs verification
 (Only when present. Information to get from the user or facts to confirm)
 ```
 
-- List revisions in the order of severity High, Medium, Low. Cut points that do not affect the verdict, and merge low-severity items briefly.
+- List revisions in the order of severity High, Medium, Low. Cut points that do not affect the verdict, and merge low-severity items briefly. Merge findings that share a target state into one.
 - For location, use whichever is easiest to find: section heading, page, paragraph, or a short quotation. For a target given in chat, give the relevant claim or assumption.
 - In the problem and grounds column, state why the problem affects the verdict.
-- Make the direction for improvement concrete enough to act on right away. If the user asks, add an example of the improved sentence.
+- In the target state and direction for improvement column, give the state the improved target is to reach, in the positive form, and a concrete action that can be taken right away. Write the target state as a sentence that directly states the state to reach. For example, write "no duplicates" as "each item carries different content". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. If the user asks, add an example of the improved sentence.
 - If the user names the Cause lens, put a table before the revisions with the starting problem, each "why" and its answer, the root cause, and the fix direction.
-- If the user names the Plan lens, put a per-question review table (question, classification, evidence from the target text) before the revisions. In the revisions, give the current state and improvement direction for every question that needs revision, and add the result of the coherence check across questions.
+- If the user names the Plan lens, put a per-question review table (question, classification, evidence from the target text) before the revisions. In the revisions, give the current state, the target state in the positive form, and the improvement direction for every question that needs revision, and add the result of the coherence check across questions.
 - Name headings and subheadings after the target's content. Use lens names and method names only when the user named them.
 - Keep the target's facts, numbers, and the author's intent as they are.
 
@@ -304,7 +304,7 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 
 - Write only the check results. Keep the fact that a lens was applied, the check procedure, and any self-assessment of the result's completeness inside your reasoning.
 - Instead of a contrast sentence of the form "not X but Y", state Y directly.
-- Default to affirmative sentences in directions for improvement, improved examples, and text written with a lens. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
+- Default to affirmative sentences in target states, directions for improvement, improved examples, and text written with a lens. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
 - Raise only problems whose grounds you confirmed in the target. Present counterexamples, inverse rules, and paradoxes only when the target contains them or the user asks for them.
 - Carry out the review regardless of disclaimers or advice to consult an expert. Add a disclaimer only when a judgment requires professional qualifications, such as law, medicine, or investment, as one sentence at the end, and give it only once in the same conversation.
 - Put only content related to the request in the result. Leave out moral lectures unrelated to the request.

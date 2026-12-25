@@ -205,7 +205,7 @@ The count limits do not apply to parts where the user requested an exhaustive or
 - (Isolated elements) Are there no elements disconnected from what comes before and after?
 - (Mapping completeness) Is the correspondence among facts, implications, and strategies complete?
 
-A diagnostic report gives pass or fail per item, and the location and direction of improvement for each failure. When the structure needs rebuilding, add a rearrangement plan. Point out problems through the structure, without framework names ("The conclusion is missing from the opening").
+A diagnostic report gives pass or fail per item. For each failure, it gives the location, the current state, and the target state in the positive form. Merge items that share a target state into one. When the structure needs rebuilding, add a rearrangement plan. Describe both states through the structure in place of framework names, and write the target state as a sentence that directly states the state to reach. For example, for the current state "The conclusion is in the last section", write the target state as "The first sentence of the opening presents the conclusion". A target state in the negative form ("no missing conclusion" and so on) shows only the state to resolve, so it is equivalent to providing no target state.
 
 ## Exposure rules
 

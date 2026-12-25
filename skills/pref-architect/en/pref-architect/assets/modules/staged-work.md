@@ -3,7 +3,7 @@ name: staged-work
 description: "Procedure for large tasks that span several steps, files, sources, or sessions: plan the stages, check each stage, and review before delivery. Load it before starting work when the always-on instructions say to load this module or when the user asks for \"/staged-work\", \"be thorough\", \"be systematic\", \"verify step by step\", and similar. Do not use it for simple requests that finish in one pass."
 metadata:
   generator: pref-architect
-  generator-version: "1.6"
+  generator-version: "1.31"
 ---
 
 # staged-work
@@ -50,7 +50,7 @@ Examples of check conditions by type of work are below.
 
 ## 3. Self-review before delivery
 
-Before delivering the result, reread it with the eyes of a skeptical reviewer. If you find a real weakness, fix it or tell the user. If a proper check finds no weakness, say so. Do not invent weaknesses to fill the procedure.
+Before delivering the result, reread it with the eyes of a skeptical reviewer. If you find a real weakness, set a target state in the positive form for it and fix the result to match it. State the target state with each weakness you report to the user. For example, write "no missing sources" as "each figure has its source". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. If a proper check finds no weakness, say so. Do not invent weaknesses to fill the procedure.
 
 Before reporting a problem, confirm that it actually exists, by searching, comparing, running, or checking against the source. Do not raise a warning just because you could not find evidence. An unconfirmed warning creates a problem that does not exist and costs the user time.
 

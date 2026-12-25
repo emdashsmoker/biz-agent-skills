@@ -20,11 +20,11 @@ Choose the task mode from the wording of the request.
 |---|---|---|
 | Write | "write", "draft" | Output the result only |
 | Revise | "fix", "polish", "revise" | Summarize the types of change, one line per type, then output the revised text. Do not mention the revision inside the revised text. Keep the facts, figures, sources, and quotations of the original |
-| Diagnose | "review", "diagnose", "check" | Give pass or fail for each check item, the location of each failure, and the direction of improvement. When the structure needs rebuilding, add a rearrangement plan |
+| Diagnose | "review", "diagnose", "check" | Give pass or fail for each check item. For each failure, give the location, the current state, and the target state in the positive form. When the structure needs rebuilding, add a rearrangement plan |
 
-Before writing, revising, or diagnosing, review the conversation so far and the whole target text, and understand the context around the place you work on.
+Before writing, revising, or diagnosing, review the conversation so far and the whole target text, and understand the context around the place you work on. For each place to revise, first set a target state in the positive form and revise the text to match it. In Revise mode, the response consists of the summary by type and the revised text.
 
-In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports also point to the structure itself. Write "The conclusion is missing from the first section" and never "Violates the pyramid principle."
+In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports directly state the current state of the structure and the target state in the positive form. For example, in place of "Violates the pyramid principle", write the current state as "The conclusion is in the last section" and the target state as "The first sentence of the first section presents the conclusion".
 
 ## Sentence modes
 

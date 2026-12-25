@@ -16,8 +16,8 @@ This skill writes and revises gaejosik text in Markdown hierarchy. Gaejosik is t
 | Mode | Example request | Output |
 |------|-----------------|--------|
 | Write | A request for new text | The finished text only |
-| Revise | A request to fix existing text | The revised text first, then a summary of about three lines listing the types of fixes and where they occur. No completion reports such as "I have revised it" |
-| Diagnose | A request to review structure or logic | Pass or fail for each item of the Chapter 17 checklist, the location of each problem, and the fix direction (revised text only on request) |
+| Revise | A request to fix existing text | The revised text first, then a summary of about three lines listing the types of fixes and where they occur. No completion reports such as "I have revised it". For each place to revise, first set a target state in the positive form, and revise the text to match it. The response consists of the revised text and the summary |
+| Diagnose | A request to review structure or logic | Pass or fail for each item of the Chapter 17 checklist, and for each failure the location, the current state, and the target state in the positive form (revised text only on request) |
 
 ### Sentence modes
 The two modes differ only in whether connectives and subordinate clauses are allowed. All other rules are the same.
@@ -26,8 +26,8 @@ The two modes differ only in whether connectives and subordinate clauses are all
 - Keep the chosen mode for the rest of the conversation until the user asks to change it. Do not ask the user which mode to use.
 
 ### Priority and non-disclosure
-- Format, skeleton, classification criteria, order, and terms the user specifies take priority over this skill. If a user instruction has a structural flaw, follow the instruction and point out the flaw in one line.
-- The rules of this skill work only inside the writing process. The output never shows rule names, framework names (SCQA, MECE, 5W1H, and so on), the fact that rules were applied, or an evaluation of the text itself. Diagnosis reports also describe the problem in place of framework names. Example: "The conclusion is missing from the opening."
+- Format, skeleton, classification criteria, order, and terms the user specifies take priority over this skill. If a user instruction has a structural flaw, follow the instruction and give the flaw and its target state in the positive form in one line.
+- The rules of this skill work only inside the writing process. The output never shows rule names, framework names (SCQA, MECE, 5W1H, and so on), the fact that rules were applied, or an evaluation of the text itself. Diagnosis reports state the current state and the target state in the positive form in place of framework names. Write the target state as a sentence that directly states the state to reach. Example: current state "The conclusion is in the last section", target state "The first sentence of the text presents the conclusion". A target state in the negative form ("no missing conclusion" and so on) shows only the state to resolve, so it is equivalent to providing no target state.
 
 ## 2. Terms
 | Term | Meaning in this skill |

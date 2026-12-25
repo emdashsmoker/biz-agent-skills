@@ -89,7 +89,7 @@ When asked for a diagnosis, write the following.
 
 - Beneficiary trace: the solution, the intermediate operator, and the final beneficiary, one line each
 - Violations: a table with the rule number, location, original text, and improved sentence
-- The single largest perspective gap: one or two sentences on which loss to the beneficiary the supplier perspective hides
+- The single largest perspective gap: one or two sentences on the loss to the beneficiary that the supplier perspective hides and the target state, in the positive form, the text is to reach
 
 ## When applying
 
