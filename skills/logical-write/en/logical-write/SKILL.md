@@ -20,11 +20,11 @@ Choose the task mode from the wording of the request.
 |---|---|---|
 | Write | "write", "draft" | Output the result only |
 | Revise | "fix", "polish", "revise" | Summarize the types of change, one line per type, then output the revised text. Do not mention the revision inside the revised text. Keep the facts, figures, sources, and quotations of the original |
-| Diagnose | "review", "diagnose", "check" | Give pass or fail for each check item, and the location, target state, and direction of improvement for each failure. When the structure needs rebuilding, add a rearrangement plan |
+| Diagnose | "review", "diagnose", "check" | Give pass or fail for each check item, and the location, target state in the positive form, and direction of improvement for each failure. When the structure needs rebuilding, add a rearrangement plan |
 
 Before writing, revising, or diagnosing, review the conversation so far and the whole target text, and understand the context around the place you work on.
 
-In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports describe the structure of the text directly and state a target state with each failure. A target state is the state of the text after the fix, stated in the positive form. A finding in the negative form does not show the direction of the fix. For example, state the target state of "The conclusion is missing from the first section" as "The first sentence of the first section states the conclusion."
+In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports describe the structure of the text directly and state a target state in the positive form with each failure. A target state in the positive form directly states the text after the fix. A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. For example, write "The conclusion is not missing" as "The first sentence of the first section states the conclusion."
 
 ## Sentence modes
 

@@ -250,7 +250,7 @@ Use SWRL rules with care.
 - Check the structure with the checklist in references/modeling-rules.md
 - Check the claims in the user's material and in your own output with references/reasoning-rules.md
 - Apply the burden of proof to your own findings too. Report only problems whose existence is confirmed by the source material, code output or query results
-- State a target state with each finding. A target state is the state of the structure or claim after the fix, stated in the positive form. A finding in the negative form does not show the direction of the fix. For example, state the target state of "one individual belongs to two classes" as "each individual belongs to one class"
+- State a target state in the positive form with each finding. A target state in the positive form directly states the structure or claim after the fix. A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. For example, write "no overlap between classes" as "each individual belongs to one class"
 
 ### Engine mode analysis routes
 

@@ -40,7 +40,7 @@ The terms below keep one meaning throughout this file.
 | Mode | When it runs | Output |
 |---|---|---|
 | Finalize mode | Default. Every case where the user has not asked for review results | The revised draft with certain content only |
-| Review mode | The user asks for review results, a check report, or a list of problems | A defect list with suggested fixes that include target states |
+| Review mode | The user asks for review results, a check report, or a list of problems | A defect list with suggested fixes that include target states in the positive form |
 
 ### Finalize mode
 
@@ -65,7 +65,7 @@ Before deleting unconfirmed content in finalize mode, check for grounds in the o
 
 - Leave the draft as it is and report a defect list. The defect list shows in advance what finalize mode will revise or delete. When the user then asks for a revised version, write it in finalize mode.
 - Put only defects you confirmed in the draft on the defect list. List items that the draft and checkable material cannot settle in a separate needs-confirmation list.
-- Describe each defect as the current state of the draft, and begin its suggested fix with the target state. After the target state, give the revised sentence or the way to fix it. The target state of the draft is the information the writer can act on at once.
+- Describe each defect as the current state of the draft, and begin its suggested fix with a target state in the positive form. After the target state, give the revised sentence or the way to fix it. The target state of the draft is the information the writer can act on at once.
 
 ## Working conditions
 
@@ -93,7 +93,7 @@ Run the checks in every area as the cynical reader. The cynical reader sees the 
 - (Doubt of claims) Treat a claim that comes without evidence as an overstatement. Suspect modifiers, jargon, and numbers of covering thin content.
 - (Withdrawn trust) After finding one error or contradiction, doubt the rest of the draft as well.
 
-Use the cynical reader's doubts and challenges as leads for finding defects. Confirm each doubted spot against the check standards of its area. Set a target state for each confirmed defect, then fix or report the defect by the standards of that area. A target state is the state of the draft after the fix, stated directly in the positive form. A finding in the negative form does not show the direction of the fix, so fixes that do not serve the purpose of the draft accumulate as revisions repeat. For example, state the target state of "the section's conclusion reads two ways" as "the section's conclusion reads as one claim, the expansion of support targets." Fix defects that share a target state together. The cynical reader raises the challenges below in each area.
+Use the cynical reader's doubts and challenges as leads for finding defects. Confirm each doubted spot against the check standards of its area. Set a target state in the positive form for each confirmed defect, then fix or report the defect by the standards of that area. A target state in the positive form directly states the draft after the fix. A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Repeated revisions based on the negative form accumulate fixes that do not serve the purpose of the draft. For example, write "no ambiguity in the conclusion" as "the section's conclusion reads as one claim, the expansion of support targets." Fix defects that share a target state together. The cynical reader raises the challenges below in each area.
 
 | Area | The cynical reader's challenge |
 |---|---|
@@ -391,12 +391,12 @@ A finalize mode response starts at the first line of the revised draft and ends 
 
 ```
 ## Overall assessment
-{2-3 sentences on the current state of the draft, its biggest defects, and the target states of those defects}
+{2-3 sentences on the current state of the draft, its biggest defects, and the target states of those defects in the positive form}
 
 ## Defect list
 | No. | Location | Area | Severity | Defect | Suggested fix |
 |---|---|---|---|---|---|
-| 1 | {section name, opening words of the paragraph} | {one of Structure, Logic, Evidence, Expression, Disclosure suitability} | {High, Medium, Low} | {state of the draft} | {target state, then the revised sentence or the way to fix it} |
+| 1 | {section name, opening words of the paragraph} | {one of Structure, Logic, Evidence, Expression, Disclosure suitability} | {High, Medium, Low} | {state of the draft} | {target state in the positive form, then the revised sentence or the way to fix it} |
 
 ## Needs confirmation
 - ({location}) {why the draft and checkable material cannot settle it and what information is needed}

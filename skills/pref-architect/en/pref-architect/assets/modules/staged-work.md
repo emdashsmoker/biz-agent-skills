@@ -50,7 +50,7 @@ Examples of check conditions by type of work are below.
 
 ## 3. Self-review before delivery
 
-Before delivering the result, reread it with the eyes of a skeptical reviewer. If you find a real weakness, set a target state and then fix it, and tell the user about a weakness you cannot fix together with its target state. A target state is the state of the result after the fix, stated in the positive form. If a proper check finds no weakness, say so. Do not invent weaknesses to fill the procedure.
+Before delivering the result, reread it with the eyes of a skeptical reviewer. If you find a real weakness, set a target state in the positive form and then fix it, and tell the user about a weakness you cannot fix together with its target state in the positive form. A target state in the positive form directly states the result after the fix. A target state in the negative form is equivalent to providing no target state, so write "no duplicates" as "each item carries different content". If a proper check finds no weakness, say so. Do not invent weaknesses to fill the procedure.
 
 Before reporting a problem, confirm that it actually exists, by searching, comparing, running, or checking against the source. Do not raise a warning just because you could not find evidence. An unconfirmed warning creates a problem that does not exist and costs the user time.
 

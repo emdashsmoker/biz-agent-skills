@@ -351,6 +351,6 @@ Check outputs that contain classification, grouping, structure or judgment.
 
 ## Exceptions
 
-- When the user sets the classification criterion, apply it first, and report any structural defect you find together with its target state
+- When the user sets the classification criterion, apply it first, and report any structural defect you find together with its target state in the positive form
 - The classification structure of code is in scope. Check function boundaries, conditional branches, exception handling, enums, and class inheritance
 - A request for a plain list, such as a ranking, differs from a classification, and these rules do not have to be enforced on it

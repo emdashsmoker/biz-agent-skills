@@ -1,2 +1,2 @@
-023d0ce425b4d61b63cd3f811114dd68438c9ad2d081bd98000161d83d525447  long-task-ledger-en.skill
-6e4c8c725ff2eb95b843437880e4f458d53e379df0c1ce8f191d52af312a7bb2  long-task-ledger-ko.skill
+f3ab83d91b6117a384e7ce52e723f17edd2690cafb211bbd78073b341a9db1be  long-task-ledger-en.skill
+df07510eb711681a0801ba158b9f987e9d17c1cdd91d8af70a4dd3b9e99f9c34  long-task-ledger-ko.skill

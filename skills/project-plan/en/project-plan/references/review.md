@@ -2,7 +2,7 @@
 
 The order to follow when reviewing a WBS or schedule the user already made. Items 1-4 make the schedule itself wrong, so if any of them applies, report and fix it before looking at the rest. From item 5 on, the defects concern completeness.
 
-For each finding, write the location (row number or task name), the defect, the target state and the fix in one line each. A target state is the state of the schedule after the fix, stated in the positive form. A finding in the negative form does not show the direction of the fix. For example, state the target state of "no project management stage" as "the first stage holds the kickoff meeting, progress tracking and closing". Merge defects that share a target state into one item. If the table can be moved into plan.json, add the `plan.py check` result.
+For each finding, write the location (row number or task name), the defect, a target state in the positive form and the fix in one line each. A target state in the positive form directly states the schedule after the fix. A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. For example, write "the project management stage is not missing" as "the first stage holds the kickoff meeting, progress tracking and closing". Merge defects that share a target state into one item. If the table can be moved into plan.json, add the `plan.py check` result.
 
 ## 1. No buffer and no deadline check
 

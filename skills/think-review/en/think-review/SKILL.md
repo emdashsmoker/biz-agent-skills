@@ -18,14 +18,14 @@ Inside this skill, each word below has one meaning only.
 - Document: a written form that carries the target. Reports, proposals, plan documents, and so on belong here.
 - Lens: one file of checking criteria in the `references/` folder
 - Finding: one point to improve that the check confirmed
-- Goal state: the state of the target after the improvement. State it directly in the positive form.
+- Goal state in the positive form: a direct statement of the target after the improvement. A goal state in the negative form shows only the state to resolve, so it is equivalent to providing no goal state.
 
 ## Order of work
 
 1. Decide the scope of the check and the output type from the wording of the request.
 2. Pick the lenses whose signals the target matches from the lens table.
 3. Read the full content of each lens file you picked.
-4. Apply the criteria of the lenses you read to the target, derive the findings, and set a goal state and a direction for improvement for each finding.
+4. Apply the criteria of the lenses you read to the target, derive the findings, and set a goal state in the positive form and a direction for improvement for each finding.
 5. Write the result in the format under Writing the result.
 
 If you cannot decide the scope, the output type, or the lenses, ask the user once.
@@ -83,7 +83,7 @@ Write a diagnosis in the format below. Put findings from the thinking and findin
 ```
 ## Overall
 (One sentence on whether the target's conclusion holds on its current evidence, and one or two sentences of reasoning)
-(One sentence giving the goal state of the first point to improve and the direction for improving it)
+(One sentence giving the goal state in the positive form for the first point to improve and the direction for improving it)
 (One sentence naming the weakest piece of evidence that could change this review result)
 
 ## Findings
@@ -99,7 +99,7 @@ Fill each column of the findings table as follows.
 - Location: section heading, page, paragraph, a short quote, and so on. For a target given in chat, name the claim or assumption.
 - Problem: what differs from the evidence, the criteria, or the facts. You may pose it as a question.
 - Impact: the conclusion that does not hold, or what happens to the reader, if it is left as it is
-- Improvement: the goal state, and a sentence or action that can be applied right away. Write the goal state first.
+- Improvement: the goal state in the positive form, and a sentence or action that can be applied right away. Write the goal state first.
 
 | Severity | Criterion |
 |---|---|
@@ -108,12 +108,12 @@ Fill each column of the findings table as follows.
 | Low | Improving it raises clarity, but it does not affect the reader's judgment |
 
 - List findings in order of severity (high, medium, low). Within one severity, list them by impact on the conclusion.
-- Write a goal state for every finding. A finding in the negative form does not show the direction of the fix. For example, state the goal state of "there is no step that evaluates the pilot results" as "the final evaluation of the pilot results decides whether to expand company-wide".
+- Write a goal state in the positive form for every finding. For example, write "no missing evaluation step" as "the final evaluation of the pilot results decides whether to expand company-wide".
 - Merge problems that come from the same root point, and problems that share a goal state, into one finding. The fewer the findings, the easier the important problems are to see.
 - If there are many low-severity items, give a few representative cases and the total count.
 - Separate confirmed problems from assumptions. Write problems confirmed against the target and the criteria as findings. List items you cannot review for lack of material under items needing confirmation.
 - Put the findings from several lenses together in the one table above. Add a table that a lens defines below that table when a finding needs it as support.
-- In a diagnosis where the user named the lens, give priority to that lens file's output format. Write the goal state first in the fix direction, direction for improvement, improvement, and similar fields of that format as well.
+- In a diagnosis where the user named the lens, give priority to that lens file's output format. Write the goal state in the positive form first in the fix direction, direction for improvement, improvement, and similar fields of that format as well.
 
 Write Apply output in the format of the text the user asked for.
 

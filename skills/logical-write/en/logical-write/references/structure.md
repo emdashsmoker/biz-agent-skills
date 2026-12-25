@@ -205,7 +205,7 @@ The count limits do not apply to parts where the user requested an exhaustive or
 - (Isolated elements) Are there no elements disconnected from what comes before and after?
 - (Mapping completeness) Is the correspondence among facts, implications, and strategies complete?
 
-A diagnostic report gives pass or fail per item, and the location, target state, and direction of improvement for each failure. Merge failures that share a target state. When the structure needs rebuilding, add a rearrangement plan. Describe the current state and the target state through the structure, without framework names (current state "The conclusion is missing from the opening", target state "The first sentence of the opening states the conclusion").
+A diagnostic report gives pass or fail per item, and the location, target state in the positive form, and direction of improvement for each failure. Merge failures that share a target state. When the structure needs rebuilding, add a rearrangement plan. Describe the current state and the target state through the structure, without framework names (current state "The conclusion is missing from the opening", target state in the positive form "The first sentence of the opening states the conclusion").
 
 ## Exposure rules
 

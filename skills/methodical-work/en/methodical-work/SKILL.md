@@ -24,7 +24,7 @@ Understand the context and the surrounding content before you do any work. Settl
 | Pass condition | A condition the output of one stage must meet |
 | Completion criteria | The conditions the final output of the whole work must meet |
 | Review | Reading the whole finished output to find defects |
-| Target state | The state of the output after a defect is fixed, stated directly in the positive form |
+| Target state in the positive form | A direct statement of the output after a defect is fixed. A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state |
 | Risk | A possibility of trouble in a later stage or in the output that still allows the work to continue |
 
 ## How to apply
@@ -123,14 +123,14 @@ Read the output from beginning to end from the viewpoint of a first-time reader 
 
 - Compare the final output with the completion criteria one by one.
 - Check that the definitions, scope, and criteria keep the same meaning throughout the output.
-- For each doubt, check whether a defect exists by running the output, searching, opening the source text, or using a similar method. Set a target state for each defect that exists and then fix the defect. Tell the user about a defect you cannot fix together with its target state.
-- Derive the target state from the completion criteria, and ask the user if it cannot be derived. A finding in the negative form does not show the direction of the fix, so fixes that do not meet the completion criteria accumulate with each review round. For example, state the target state of "items are duplicated" as "each item carries different content". Fix defects that share a target state together.
+- For each doubt, check whether a defect exists by running the output, searching, opening the source text, or using a similar method. Set a target state in the positive form for each defect that exists and then fix the defect. Tell the user about a defect you cannot fix together with its target state in the positive form.
+- Derive the target state in the positive form from the completion criteria, and ask the user if it cannot be derived. Review rounds based on the negative form accumulate fixes that do not meet the completion criteria. For example, write "no duplicates" as "each item carries different content". Fix defects that share a target state together.
 - Tell the user only about defects that check evidence shows directly. A report built on confirmed defects lets the user focus on problems that exist.
 - End the review once you have handled each defect you found. Judge the review by whether the output meets the completion criteria, regardless of the number of findings.
 
 ### Report the result
 
-- Report work as complete if you did it and it meets the completion criteria. Report work you could not do, failed work, unchecked items, remaining risks, and defects you cannot fix, with the location and reason for each. For a defect you cannot fix, also state its target state.
+- Report work as complete if you did it and it meets the completion criteria. Report work you could not do, failed work, unchecked items, remaining risks, and defects you cannot fix, with the location and reason for each. For a defect you cannot fix, also state its target state in the positive form.
 - If the review finds no defect, report that there is none.
 - If the limits of the model or the environment prevent completion, report what you tried and the stage at which you stopped, and deliver only results that have a basis.
 - Build the report from what the user needs for a decision or follow-up work, and keep it separate from the output.

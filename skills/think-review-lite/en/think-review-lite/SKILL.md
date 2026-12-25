@@ -18,7 +18,7 @@ Find the gaps in a thought and in the document that carries it, and give a direc
 | Document | A written form that carries the target. Reports, proposals, project plans, and so on belong here |
 | Lens | A set of check questions that looks deeper at one kind of gap |
 | Finding | A point in the target that needs work, backed by evidence in the target |
-| Goal state | The state of the target after the improvement, stated directly in the positive form |
+| Goal state in the positive form | A direct statement of the target after the improvement. A goal state in the negative form shows only the state to resolve, so it is equivalent to providing no goal state |
 | Needs verification | A matter whose truth cannot be decided from the target and the available material |
 
 ## Scope
@@ -40,7 +40,7 @@ Sentence wording (word choice, style, filler) is outside the scope of the check.
 2. Fix the basis. Confirm the target's purpose, reader, scope, and judgment criteria. Infer anything the user did not give from the target itself and record the inference under Review basis in the result. At this step, keep working on your inferences without asking questions.
 3. Pick lenses following the lens selection rules.
 4. Apply the check questions of the lenses you picked to the target.
-5. Set a goal state and a severity for each finding and settle an overall verdict on the target.
+5. Set a goal state in the positive form and a severity for each finding and settle an overall verdict on the target.
 6. Write the result following the output format and output principles.
 
 ## Lens Selection
@@ -203,7 +203,7 @@ This lens turns first principles thinking into check questions for plans. It app
 - Check new items. If items were added to an existing system, check whether their relationships to existing items (parent, child, peer, dependency, sequence) are stated. If a new item creates overlap, propose setting a new criterion.
 - Check how relationships are described. Confirm that the direction (the effect of A on B and the effect of B on A are separate), the type (causation, correlation, dependency, or simple association), and the cardinality (one-to-one, one-to-many, many-to-many, required or optional) are stated. For relationships lumped together as "related", propose specifying the type.
 - Check definitions. If the defined word or a derivative of it appears in its own definition, the definition is circular. Propose redefining it through a broader concept, its components, its purpose, or its attributes.
-- Leave rankings and simple lists out of the classification check. If the user set the classification criterion, follow it, and if you confirm a defect, report it together with its goal state.
+- Leave rankings and simple lists out of the classification check. If the user set the classification criterion, follow it, and if you confirm a defect, report it together with its goal state in the positive form.
 
 ### Conclusion
 
@@ -280,7 +280,7 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 
 ```
 ## Overall verdict
-(One sentence judging the target's state, one sentence giving the goal state of the first point to improve and the direction for improving it)
+(One sentence judging the target's state, one sentence giving the goal state in the positive form for the first point to improve and the direction for improving it)
 
 (Review basis) Purpose, reader, and the standard applied. Include when inferred or when a general quality standard was used
 
@@ -295,7 +295,7 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 - List revisions in the order of severity High, Medium, Low. Cut points that do not affect the verdict, and merge low-severity items briefly. Merge findings that share a goal state into one item.
 - For location, use whichever is easiest to find: section heading, page, paragraph, or a short quotation. For a target given in chat, give the relevant claim or assumption.
 - In the problem and grounds column, state why the problem affects the verdict.
-- In the direction for improvement and the fix direction, write the goal state first, then an action that can be carried out right away. A finding in the negative form does not show the direction of the fix. For example, state the goal state of "there is no step that evaluates the pilot results" as "the final evaluation of the pilot results decides whether to expand company-wide". If the user asks, add an example of the improved sentence.
+- In the direction for improvement and the fix direction, write the goal state in the positive form first, then an action that can be carried out right away. For example, write "no missing evaluation step" as "the final evaluation of the pilot results decides whether to expand company-wide". If the user asks, add an example of the improved sentence.
 - If the user names the Cause lens, put a table before the revisions with the starting problem, each "why" and its answer, the root cause, and the fix direction.
 - If the user names the Plan lens, put a per-question review table (question, classification, evidence from the target text) before the revisions. In the revisions, give the current state and improvement direction for every question that needs revision, and add the result of the coherence check across questions.
 - Name headings and subheadings after the target's content. Use lens names and method names only when the user named them.

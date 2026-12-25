@@ -123,6 +123,6 @@ Enum extension (after): Create a separate enum `Priority = {URGENT, NORMAL}` and
 
 ## Exceptions
 
-- If the user specifies a classification criterion, apply it first and report any structural defect you find together with its target state.
+- If the user specifies a classification criterion, apply it first and report any structural defect you find together with its target state in the positive form.
 - The recommended category count and hierarchy depth exist for document readers. In code, follow the category count and depth set by the domain specification.
 - Requests for rankings or simple lists are distinct from classification, and these rules are not enforced on them.

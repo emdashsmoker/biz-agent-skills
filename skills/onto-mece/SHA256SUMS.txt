@@ -1,2 +1,2 @@
-57b971faabe35eef1e137315cfb9eead048f8088fb25c5de6b177395a96a27cc  onto-mece-en.skill
-60ac528fed641408bca3fb71adbf348773b1ecd7cad54401eda2d77316030f64  onto-mece-ko.skill
+132fe6e6661f152a43a24438f9393e578fece8ca07d0bcf3278387cffb16c0ce  onto-mece-en.skill
+626b0c05c9779f1f394128496beb83f144d7ce96cc45e6846bdfbada1e78d95c  onto-mece-ko.skill
