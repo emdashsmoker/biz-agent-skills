@@ -1,2 +1,2 @@
-f212bc57f47c6f32e2d89320ebaabc4a00dc8d046359efb1c1bda2b140f0b132  lean-work-en.skill
-8fa7294463bdde2e456941f92dbe42a88ad3ba61ea706ec5f1a269bf10cbc33b  lean-work-ko.skill
+9d98dd05689cbe5069291e93d048bef23cc177f16f54864b9f40785c3d78b9c9  lean-work-en.skill
+5990510e3b032dc6fa1e112dff0658462e780e75a8fd50b43c7815edda15e45f  lean-work-ko.skill

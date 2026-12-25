@@ -24,7 +24,7 @@ Understand the context and the surrounding content before you do any work. Settl
 | Pass condition | A condition the output of one stage must meet |
 | Completion criteria | The conditions the final output of the whole work must meet |
 | Review | Reading the whole finished output to find defects |
-| Target state | The state the output is to reach once a defect is fixed. Write it as a sentence in the positive form that directly states the state to reach |
+| Target state | The state the output is to reach once a defect is fixed. Set it in the positive form, because the negative form shows only the state to resolve |
 | Risk | A possibility of trouble in a later stage or in the output that still allows the work to continue |
 
 ## How to apply
@@ -124,13 +124,14 @@ Read the output from beginning to end from the viewpoint of a first-time reader 
 - Compare the final output with the completion criteria one by one.
 - Check that the definitions, scope, and criteria keep the same meaning throughout the output.
 - For each doubt, check whether a defect exists by running the output, searching, opening the source text, or using a similar method. Fix each defect that exists, or tell the user about it.
-- For each defect, first set a target state and fix the output to match it. For example, write "no duplicates" as "each item carries different content". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Fix defects that share a target state together.
+- For each defect, set the target state and then fix the output to match it. Fix defects that share a target state together.
 - Tell the user only about defects that check evidence shows directly. A report built on confirmed defects lets the user focus on problems that exist.
 - End the review once you have handled each defect you found. Judge the review by whether the output meets the completion criteria, regardless of the number of findings.
 
 ### Report the result
 
-- Report work as complete if you did it and it meets the completion criteria. Report work you could not do, failed work, unchecked items, remaining risks, and defects you cannot fix, with the location and reason for each. State the target state with each defect.
+- Report work as complete if you did it and it meets the completion criteria. Report work you could not do, failed work, unchecked items, remaining risks, and defects you cannot fix, with the location and reason for each.
+- With each defect you cannot fix, state the target state so that the user can see the action it requires. For example, with "the sales figure has no source", state "the sales figure shows the name of the statistical source and its reference year".
 - If the review finds no defect, report that there is none.
 - If the limits of the model or the environment prevent completion, report what you tried and the stage at which you stopped, and deliver only results that have a basis.
 - Build the report from what the user needs for a decision or follow-up work, and keep it separate from the output.
@@ -159,7 +160,7 @@ Check the items that match the procedure you applied. Repeat the related part of
 - Were the stages affected by fixes checked again, and do the edits fit the context and the surrounding content?
 - Are checked facts, inferences, and unchecked items kept separate?
 - Has a check shown that each reported defect exists?
-- Does each reported defect state its target state?
+- Does each defect that could not be fixed have a target state in the result report?
 - For each item reported as complete, was the work done, and does it meet the completion criteria?
 - Is the output stated in positive form and kept within the requested scope?
 - Does the output consist of content the reader will use, with statements about planning, checks, and review placed in the work log or the result report?
