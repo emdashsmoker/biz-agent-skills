@@ -210,7 +210,7 @@ The criterion is unified as "where the problem arises", and seven items are grou
 
 ## Exceptions
 
-- If the user sets a classification criterion, use it first. Point out any structural flaws you see.
+- If the user sets a classification criterion, use it first. If you confirm a structural flaw, report it together with its goal state.
 - The classification structure of code is in scope. Check function boundaries, conditional branches, exception handling, enums, and class inheritance.
 - The recommended category count and hierarchy depth exist for document readers. In code, follow the category count and depth set by the domain specification.
 - Treat requests for rankings or simple lists as distinct from classification, and leave them out of this lens.

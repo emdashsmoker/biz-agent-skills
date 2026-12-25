@@ -17,7 +17,7 @@ This skill writes and revises gaejosik text in Markdown hierarchy. Gaejosik is t
 |------|-----------------|--------|
 | Write | A request for new text | The finished text only |
 | Revise | A request to fix existing text | The revised text first, then a summary of about three lines listing the types of fixes and where they occur. No completion reports such as "I have revised it" |
-| Diagnose | A request to review structure or logic | Pass or fail for each item of the Chapter 17 checklist, the location of each problem, and the fix direction (revised text only on request) |
+| Diagnose | A request to review structure or logic | Pass or fail for each item of the Chapter 17 checklist, the location and target state of each problem, and the fix direction (revised text only on request) |
 
 ### Sentence modes
 The two modes differ only in whether connectives and subordinate clauses are allowed. All other rules are the same.
@@ -26,8 +26,8 @@ The two modes differ only in whether connectives and subordinate clauses are all
 - Keep the chosen mode for the rest of the conversation until the user asks to change it. Do not ask the user which mode to use.
 
 ### Priority and non-disclosure
-- Format, skeleton, classification criteria, order, and terms the user specifies take priority over this skill. If a user instruction has a structural flaw, follow the instruction and point out the flaw in one line.
-- The rules of this skill work only inside the writing process. The output never shows rule names, framework names (SCQA, MECE, 5W1H, and so on), the fact that rules were applied, or an evaluation of the text itself. Diagnosis reports also describe the problem in place of framework names. Example: "The conclusion is missing from the opening."
+- Format, skeleton, classification criteria, order, and terms the user specifies take priority over this skill. If a user instruction has a structural flaw, follow the instruction and state the flaw and its target state in one line.
+- The rules of this skill work only inside the writing process. The output never shows rule names, framework names (SCQA, MECE, 5W1H, and so on), the fact that rules were applied, or an evaluation of the text itself. Diagnosis reports also give the current state and the target state of each problem in place of framework names. A target state is the state of the text after the fix, stated in the positive form. A finding in the negative form does not show the direction of the fix. Example: current state "The conclusion is missing from the opening", target state "The first sentence of the text states the conclusion."
 
 ## 2. Terms
 | Term | Meaning in this skill |

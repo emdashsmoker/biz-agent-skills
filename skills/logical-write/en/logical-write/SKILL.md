@@ -20,11 +20,11 @@ Choose the task mode from the wording of the request.
 |---|---|---|
 | Write | "write", "draft" | Output the result only |
 | Revise | "fix", "polish", "revise" | Summarize the types of change, one line per type, then output the revised text. Do not mention the revision inside the revised text. Keep the facts, figures, sources, and quotations of the original |
-| Diagnose | "review", "diagnose", "check" | Give pass or fail for each check item, the location of each failure, and the direction of improvement. When the structure needs rebuilding, add a rearrangement plan |
+| Diagnose | "review", "diagnose", "check" | Give pass or fail for each check item, and the location, target state, and direction of improvement for each failure. When the structure needs rebuilding, add a rearrangement plan |
 
 Before writing, revising, or diagnosing, review the conversation so far and the whole target text, and understand the context around the place you work on.
 
-In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports also point to the structure itself. Write "The conclusion is missing from the first section" and never "Violates the pyramid principle."
+In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports describe the structure of the text directly and state a target state with each failure. A target state is the state of the text after the fix, stated in the positive form. A finding in the negative form does not show the direction of the fix. For example, state the target state of "The conclusion is missing from the first section" as "The first sentence of the first section states the conclusion."
 
 ## Sentence modes
 
