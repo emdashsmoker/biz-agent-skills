@@ -378,7 +378,7 @@ When all processes are finished, or the user asks for a handoff or to stop, do t
 - Confirm that every passed process has at least one registered deliverable that exists.
 - If any process fails these confirmations, report it to the user, correct it, then continue the handoff.
 - When all processes are finished, confirm each item in request.done_criteria and list any unmet item in the report.
-- When delivering the final output, re-read it as a skeptical reviewer and look for a real weakness. Fix it or tell the user. If you find none, say so. Do not invent a weakness to fill the slot.
+- When delivering the final output, re-read it as a skeptical reviewer and look for a real weakness. Set a target state for the weakness and then fix it, and tell the user about a weakness you cannot fix together with its target state. A target state is the state of the output after the fix, stated in the positive form. If you find none, say so. Do not invent a weakness to fill the slot.
 - Update meta.updated_at and save the state file.
 - Deliver the state file to a location the user can reach.
 - Write a handoff summary in Markdown with the task goal, the check mode, the remaining processes, the deliverable list, unverified items, and open warnings.

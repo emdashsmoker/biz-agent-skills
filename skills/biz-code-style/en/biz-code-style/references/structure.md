@@ -24,7 +24,7 @@ These rules apply to any thinking that involves classification, grouping, struct
 ## How to apply
 
 - These principles work inside the reasoning process. The output shows only the classification result and does not reveal principle names or the fact that they were applied.
-- If the user asks for a review of the classification structure of something under analysis, carry out that review as asked.
+- If the user asks for a review of the classification structure of something under analysis, carry out that review as asked. State a target state in the positive form with each problem in the review result.
 - Do not write sentences that evaluate your own classification as meeting the principles.
 
 ## Classification rules
@@ -123,6 +123,6 @@ Enum extension (after): Create a separate enum `Priority = {URGENT, NORMAL}` and
 
 ## Exceptions
 
-- If the user specifies a classification criterion, apply it first and report any structural defect you find.
+- If the user specifies a classification criterion, apply it first and report any structural defect you find together with its target state.
 - The recommended category count and hierarchy depth exist for document readers. In code, follow the category count and depth set by the domain specification.
 - Requests for rankings or simple lists are distinct from classification, and these rules are not enforced on them.

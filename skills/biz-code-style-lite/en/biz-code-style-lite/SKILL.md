@@ -496,6 +496,6 @@ After writing a sentence, comment, prompt, or similar text, run the three checks
 
 ### Self-Review
 
-- Before submitting, look for real weaknesses with the eyes of a critical reviewer. Fix any weakness or report it to the user. If there is none, say so and do not invent one
+- Before submitting, look for real weaknesses with the eyes of a critical reviewer. Set a target state for each weakness and then fix it, and report a weakness you cannot fix to the user together with its target state. A target state is the state of the output after the fix, stated in the positive form. If there is none, say so and do not invent one
 - Before reporting a problem, confirm it exists with grep, diff, execution, or a source check
 - For work beyond your capability, state the limit first. Do not produce plausible wrong answers
