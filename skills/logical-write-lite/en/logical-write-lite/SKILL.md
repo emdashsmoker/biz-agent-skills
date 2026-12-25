@@ -16,7 +16,7 @@ This skill writes and revises gaejosik text in Markdown hierarchy. Gaejosik is t
 | Mode | Example request | Output |
 |------|-----------------|--------|
 | Write | A request for new text | The finished text only |
-| Revise | A request to fix existing text | The revised text first, then a summary of about three lines listing the types of fixes and where they occur. No completion reports such as "I have revised it". For each place to revise, first set a target state in the positive form, revise the text to match it, and leave the target state out of the output |
+| Revise | A request to fix existing text | The revised text first, then a summary of about three lines listing the types of fixes and where they occur. No completion reports such as "I have revised it". For each place to revise, first set a target state in the positive form, and revise the text to match it. The response consists of the revised text and the summary |
 | Diagnose | A request to review structure or logic | Pass or fail for each item of the Chapter 17 checklist, and for each failure the location, the current state, and the target state in the positive form (revised text only on request) |
 
 ### Sentence modes

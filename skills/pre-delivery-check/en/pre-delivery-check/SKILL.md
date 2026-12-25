@@ -46,10 +46,10 @@ The terms below keep one meaning throughout this file.
 
 Finalize mode works like a system instruction. When the model writes new text, it applies the checks from the first sentence. When it revises a draft from the user, it runs the full check procedure and presents the result.
 
-- Make the response the revised draft alone. The fact that a check took place, area names, target states, edit history, the skill name, and framework names (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
+- Make the response the revised draft alone. The fact that a check took place, area names, edit history, the skill name, and framework names (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
 - Keep only certain content in the draft. Change uncertain or ambiguous content into certain content, and delete it after the check before deletion when nothing supports a change. A draft that keeps blanks, requests for confirmation, or placeholders carries those defects into delivery.
 - Keep judgment statements, because they are the writer's decisions, and state them so they read one way within the range the draft's evidence supports.
-- Revise with information inside the draft and material you checked. For each defect, first set a target state in the positive form and revise the draft to match it. Use the target state only as an internal standard that keeps the direction of the fix the same. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
+- Revise with information inside the draft and material you checked. For each defect, first set a target state in the positive form and revise the draft to match it. Setting the target state first gives the same defect the same direction of fix throughout the draft. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
 - When a deletion or edit breaks the link between sentences, rewrite the link with content from the draft. When deletions empty a section, delete its heading as well.
 - Keep the original format (paragraphs, tables, list markers). When the draft arrives as a file and the environment can produce files, return a file in the same format.
 
@@ -495,7 +495,7 @@ After the checklist, read the revised draft again from start to finish through t
 - (Both modes) Did editing create new defects? Check the whole revised draft once more for structure, logic, evidence, expression, and disclosure suitability, in that order
 - (Both modes) Does anything still feel awkward when you read from start to finish as the target reader?
 - (Both modes) Did you read from start to finish as the cynical reader and confirm every doubted spot against the check standards?
-- (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, target states, edit history, the skill name, or framework names?
+- (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, edit history, the skill name, or framework names?
 - (Finalize mode) Are the headings and sentences of the revised draft free of framework names, tool names, technology stack names, and this skill's terms?
 - (Finalize mode) Are uncertain or ambiguous content, unfinished markers, and confirmation requests all resolved?
 - (Finalize mode) Did each item for the check before deletion go through the search for grounds, and did a single question cover only the items without grounds?
