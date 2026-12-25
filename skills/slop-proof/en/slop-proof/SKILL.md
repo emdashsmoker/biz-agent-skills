@@ -16,6 +16,7 @@ The skill finds and fixes slop at four levels: words, sentences, meta commentary
 
 - (Writing mode) Apply the criteria while drafting new text. Do not mention in the output that the skill was applied.
 - (Editing mode) Find and fix slop in existing text. Give a short summary of the fixed patterns by type, then present the edited text.
+- (Target state) Before fixing each instance of slop, set the target state of the sentence in the positive form. A target state is a sentence that directly states the state to reach. For example, set "no empty nouns" as "the sentence names what it refers to". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Keep the target state inside your reasoning.
 - (Style neutrality) Sentence length, whether to use connectives, sentence-ending style, the overall structure of the piece (SCQA, WWH, SCR and so on), markdown hierarchy, length, and number of items are outside this skill. Follow the user's style guide or the conventions of the genre.
 - (Conflicts) When the user's style guide clashes with this skill, follow the user on formatting and follow this skill on what counts as slop.
 - (No self-exposure) In writing-mode output and in the body of edited text, do not reveal the names of this skill's criteria, categories, or tests. The type summary in editing mode is exempt because the user asked for it.

@@ -207,7 +207,7 @@ If one or more of the signs below appear, rebuild the unit.
 
 ## Revision Procedure
 
-Apply this when revising existing output. Add a short diagnosis to the revised result so that the user can check the reasons for the changes. State in the diagnosis what changed and why, in terms of the content of the output.
+Apply this when revising existing output. Before revising, set the target state of each step or unit in the positive form. A target state is a sentence that directly states the state to reach. For example, set "no unnecessary elements" as "every element supports the message of the unit". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Use the target state only as the standard for the revision. Add a short diagnosis to the revised result so that the user can check the reasons for the changes. State in the diagnosis what changed and why, in terms of the content of the output.
 
 ### Revising a Work Process
 

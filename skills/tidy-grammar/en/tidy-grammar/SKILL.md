@@ -28,7 +28,7 @@ These guidelines correct grammar in Korean and English writing. They check wheth
 - (Strict mode) When the user asks for strict mode or a norm check, add the checks in the Strict mode section to writing mode and correction mode.
 - (Style neutrality) The choice between sentence style and itemized style, sentence length, and vocabulary follow the user's instructions and the document's conventions. These guidelines cover whether the grammar is correct within the chosen style.
 - (Minimal change) Fix only forms that contain grammar errors, and keep vocabulary, word order, style, facts, and figures as in the original. The corrected text should still read as the original author's writing.
-- (User choice first) Use any form the user specifies, even when it differs from the norms. In correction mode, list that location under "needs confirmation" in the correction summary.
+- (User choice first) Use any form the user specifies, even when it differs from the norms. In correction mode, list that location and the form that follows the norms under "needs confirmation" in the correction summary.
 - (Keep as is) Keep quotations, proper nouns, legal provisions, and code exactly as in the original.
 
 ## Detection tests
@@ -48,6 +48,7 @@ The rules in the reference files collect common grammar errors. Apply the tests 
 
 ## How to revise
 
+- Before a revision, set the target state of the sentence in the positive form for each grammar error. A target state is a sentence that directly states the state to reach. For example, set "no agreement errors" as "the predicate agrees with its subject, object, and adverbials". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Use the target state only as the standard for the revision.
 - Try revisions in this order: replace a particle or ending, supply a missing part, then split or reorder the sentence. Stop at the first step that resolves the error. Smaller revisions keep more of the original wording and rhythm.
 - Place each revised sentence beside the original and confirm that facts, figures, strength of claims, and honorific level stay the same.
 
@@ -94,7 +95,7 @@ In correction mode, place the summary before the corrected text. When many revis
 | Subject-predicate agreement | 본 조사의 목적은 이용자 불편을 파악한다 | 본 조사의 목적은 이용자 불편 파악이다 | Replaced the predicate with one that fits the subject '목적은' |
 | Itemized ending | 추가 비용이 발생할 가능성 | 추가 비용 발생 가능성 있음 | Supplied the omitted predicate '있다' |
 
-(Needs confirmation) Location, reason
+(Needs confirmation) Location, reason, form that follows the norms
 ```
 
 When there are no grammar errors to fix, a single line "No grammar errors" replaces the summary.

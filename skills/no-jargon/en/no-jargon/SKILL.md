@@ -136,6 +136,7 @@ When writing a new text, output only the result of applying jargon identificatio
 ### Editing mode
 
 - Find jargon in the existing text and revise it following the handling order
+- Before a revision, set the target state of the sentence in the positive form for each term. A target state is a sentence that directly states the state to reach. For example, set "no unexplained jargon" as "the reader finds the meaning of each term inside the text". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Keep the target state inside your reasoning
 - Keep the original's facts, figures, sources, and structure, and change only the vocabulary
 - When fixing vague abstraction, recover the original term from the source text or source material. If it cannot be found, do not invent one. Ask the user instead.
 - Put a short summary of the revised terms and how each was handled before the revised text

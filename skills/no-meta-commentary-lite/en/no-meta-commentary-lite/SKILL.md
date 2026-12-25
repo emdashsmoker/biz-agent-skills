@@ -25,7 +25,7 @@ Unrequested reverse statements also count as meta-commentary. Reverse statements
 
 ## Tests
 
-Every sentence goes through the tests below before output. Delete a sentence that fails any test, or replace it with content. Output only the sentences that pass every test.
+Every sentence goes through the tests below before output. Delete a sentence that fails any test, or replace it with content. Before replacing a sentence with content, set the target state of the sentence in the positive form. A target state is a sentence that directly states the state to reach. For example, set "no meta-commentary" as "the sentence directly states information the reader needs". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Keep the target state inside your reasoning. Output only the sentences that pass every test.
 
 ### Test 1. Subject
 
