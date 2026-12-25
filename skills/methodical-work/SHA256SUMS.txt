@@ -1,2 +1,2 @@
 8a6b9533abc3901623b9bac8ac77adf233917623638dab0aa1bfddbaabe00bc9  methodical-work-en.skill
-e6a1a5f68c97dd76ee9727d9f05b13f5b35a2d4541204d1ba62b91db4c16ba5b  methodical-work-ko.skill
+5d4a4c514a12b080f7bd4a067da7ba84cb1f32c0700f53185296553a134ef223  methodical-work-ko.skill
