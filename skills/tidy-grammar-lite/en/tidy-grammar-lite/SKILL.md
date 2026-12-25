@@ -430,7 +430,7 @@ When converting itemized items into an English list, or an English list into ite
 
 ## Correction summary format
 
-In correction mode, place the summary before the corrected text. When many revisions share a type, list up to two representative examples.
+In correction mode, place the summary before the corrected text. When many revisions share a type, list up to two representative examples. In the Basis column, state the grammar criterion applied or the revision made in the positive form. With each item that needs confirmation, give the form that conforms to the standard so that the user can see the direction of the fix.
 
 ```
 | Type | Original | Revision | Basis |
@@ -438,7 +438,7 @@ In correction mode, place the summary before the corrected text. When many revis
 | Subject-predicate agreement | 본 조사의 목적은 이용자 불편을 파악한다 | 본 조사의 목적은 이용자 불편 파악이다 | Replaced the predicate with one that fits the subject '목적은' |
 | Itemized ending | 추가 비용이 발생할 가능성 | 추가 비용 발생 가능성 있음 | Supplied the omitted predicate '있다' |
 
-(Needs confirmation) Location, reason
+(Needs confirmation) Location, reason, form that conforms to the standard
 ```
 
 When there are no grammar errors to fix, a single line "No grammar errors" replaces the summary.

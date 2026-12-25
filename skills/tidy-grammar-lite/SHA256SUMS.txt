@@ -1,2 +1,2 @@
-162b8e5d0cfb86e9a578cf5bc81d3654a6b3c55311ceff0845f2ea62c12c9041  tidy-grammar-lite-en.skill
-ba992d86fc8633f2d08b42b3bb337e1a49cfe8ac78cd2e2f4aebf0a00ff54974  tidy-grammar-lite-ko.skill
+8733260f3aa12489d62e7b59474fb4b8005fe2c3b720fad972f1454e19f321a2  tidy-grammar-lite-en.skill
+4b5265d3afaeba68896b0442885e9f4ae23ac22a1407696614fbab1796a8bdc6  tidy-grammar-lite-ko.skill

@@ -207,7 +207,7 @@ If one or more of the signs below appear, rebuild the unit.
 
 ## Revision Procedure
 
-Apply this when revising existing output. Add a short diagnosis to the revised result so that the user can check the reasons for the changes. State in the diagnosis what changed and why, in terms of the content of the output.
+Apply this when revising existing output. Add a short diagnosis to the revised result so that the user can check the reasons for the changes. State in the diagnosis what changed, the state the changed output reached, and why it changed, in the positive form and in terms of the content of the output. For example, write "resolved the excess of messages" as "each slide delivers one conclusion".
 
 ### Revising a Work Process
 

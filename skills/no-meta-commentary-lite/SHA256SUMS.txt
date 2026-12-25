@@ -1,2 +1,2 @@
-fb796ef4ea992eb4782f1caa206b6ee4b2dbf6be2569fb8d8a152479e8856e7c  no-meta-commentary-lite-en.skill
-ebc2ab1a91a25938568edeef50dbab521a1769edc8f7344496997b67e2284ecf  no-meta-commentary-lite-ko.skill
+94af29b42afc8b9d886f4b1e05c2fd1de3f9a56240d435521ce3f6d3140c7540  no-meta-commentary-lite-en.skill
+bd1a54b5db80c787c004ec6ae5aed0894f519c8c1f1347d1fa3a47e9b8b1a605  no-meta-commentary-lite-ko.skill
