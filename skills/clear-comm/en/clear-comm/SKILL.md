@@ -318,7 +318,8 @@ Thank you,
 - Do thanks and apology each appear at most once, with their object stated?
 - In a reply, can the reader decide their next step from the main point alone?
 - In a reply, did you use acknowledgment and questions only when their conditions apply?
-- Does each criticism make the problem the subject and state the fix in the positive form?
+- Does each criticism make the problem the subject and state the fix?
+- Is the fix in each criticism stated in the positive form?
 - Can the reader and third parties understand and relate to the content and wording of the text without taking offense?
 - Within the same context, did you refer to the same thing by the name you first gave it and apply the same criteria to every item you compared?
 - Did you explain, where they first appear, terms the reader did not use and that are not common in the reader's work or channel?

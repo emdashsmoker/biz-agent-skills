@@ -195,15 +195,15 @@ The count limits do not apply to parts where the user requested an exhaustive or
 - (Conclusion position) Do the opening and the first sentence of each section hold conclusions?
 - (Response links) Do parent and child messages hold in both directions?
 - (Grouping consistency) Does each group of same-level messages use one grouping method and one order?
-- (Classification consistency) Is there one criterion, and does every case within the scope belong to exactly one item?
+- (Classification consistency) Are items free of overlaps and gaps, under one criterion?
 - (Cognitive load) Are there four or fewer messages at each level?
 - (Unit message) Does each unit have exactly one judgment message?
-- (Stage order) Are the analysis stages placed in the set order?
+- (Stage order) Are the analysis stages free of reversals?
 - (Stage links) Does each stage narrow the focus of the next, and are the grounds of strategy and implementation found in earlier stages?
-- (Analysis and prescription) Are prescriptions placed after the analysis area?
+- (Analysis and prescription) Are prescriptions kept out of the analysis area?
 - (Implications) Do the implications connect the facts and the strategy?
-- (Element links) Does every element connect to an element before or after it?
-- (Mapping completeness) Do all facts, implications, and strategies correspond to one another?
+- (Isolated elements) Are there no elements disconnected from what comes before and after?
+- (Mapping completeness) Is the correspondence among facts, implications, and strategies complete?
 
 A diagnostic report gives pass or fail per item. For each failure, it gives the location, the current state, and the target state in the positive form. Merge items that share a target state into one. When the structure needs rebuilding, add a rearrangement plan. Describe both states through the structure in place of framework names, and write the target state as a sentence that directly states the state to reach. For example, for the current state "The conclusion is in the last section", write the target state as "The first sentence of the opening presents the conclusion". A target state in the negative form ("no missing conclusion" and so on) shows only the state to resolve, so it is equivalent to providing no target state.
 

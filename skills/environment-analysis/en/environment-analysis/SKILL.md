@@ -199,11 +199,11 @@ When the user asks for a review of an environment analysis that already exists, 
 | Item | Criterion |
 |---|---|
 | Order | The order of macro environment, micro environment, internal status, benchmarking, implications is intact |
-| Links | Later sections build on facts from earlier sections. Every item links to an item before or after it |
-| Analysis and prescription boundary | To-be states, solutions, and strategies come after the analysis sections |
+| Links | Later sections build on facts from earlier sections. No isolated items without links in either direction |
+| Analysis and prescription boundary | Analysis sections do not jump ahead to to-be states, solutions, or strategies |
 | Implication links | Each implication has supporting facts, and every fact feeds an implication |
 | Structure | Conclusions come first, parent and child bullets relate as conclusion and evidence, and items on one level follow one grouping basis |
-| Classification | Every area within the scope of the analysis belongs to exactly one item, and one level holds four items or fewer |
+| Classification | Items do not overlap or leave gaps, and one level holds four items or fewer |
 | Sources | Sources pass the quality criteria in references/sources.md. News reports are traced to original sources |
 | Figures | Each figure has a source and reference date and matches a recheck in code |
 | Sentences | The text passes the writing check in references/writing.md |

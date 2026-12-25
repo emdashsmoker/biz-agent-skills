@@ -500,4 +500,4 @@ After the checklist, read the revised draft again from start to finish through t
 - (Finalize mode) Are uncertain or ambiguous content, unfinished markers, and confirmation requests all resolved?
 - (Finalize mode) Did each item for the check before deletion go through the search for grounds, and did a single question cover only the items without grounds?
 - (Finalize mode) Are links broken by deletion repaired and empty sections removed?
-- (Review mode) Does each defect have a location, area, severity, defect, target state in the positive form, and suggested fix, with confirmed defects separated from needs-confirmation items?
+- (Review mode) Does each defect have a location, area, severity, defect, and suggested fix, with confirmed defects separated from needs-confirmation items?

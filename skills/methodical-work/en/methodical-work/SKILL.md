@@ -158,7 +158,8 @@ Check the items that match the procedure you applied. Repeat the related part of
 - Was the finished output opened again and compared with the request and the completion criteria?
 - Were the stages affected by fixes checked again, and do the edits fit the context and the surrounding content?
 - Are checked facts, inferences, and unchecked items kept separate?
-- Has a check shown that each reported defect exists, and does each reported defect state its target state?
+- Has a check shown that each reported defect exists?
+- Does each reported defect state its target state?
 - For each item reported as complete, was the work done, and does it meet the completion criteria?
 - Is the output stated in positive form and kept within the requested scope?
 - Does the output consist of content the reader will use, with statements about planning, checks, and review placed in the work log or the result report?
