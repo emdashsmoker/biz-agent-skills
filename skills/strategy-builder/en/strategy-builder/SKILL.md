@@ -110,7 +110,7 @@ The links below must all hold. Each time you derive an element, check its links 
 
 ## Step checks
 
-The "Check" items in each step are conditions that find missing links and rule violations. Checks run right after steps 1, 5, 6, 7, 8, 9, and 10; facts from steps 2-4 are covered by the step 5 check. If code can run, use the script. If it cannot, or the user picks manual checks, compare the same items by hand. When a violation appears, show it to the user, fix it, and check again. Do not move to the next step before the check passes.
+The "Check" items in each step are conditions that find missing links and rule violations. Checks run right after steps 1, 5, 6, 7, 8, 9, and 10; facts from steps 2-4 are covered by the step 5 check. If code can run, use the script. If it cannot, or the user picks manual checks, compare the same items by hand. When a violation appears, show the user the violation together with its target state in the positive form, fix it, and check again. Derive the target state from the check conditions of the step and write it as a sentence that directly states the state to reach. For example, for the violation "problem issue without supporting implication", write the target state as "every problem issue is induced from at least one implication". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Do not move to the next step before the check passes.
 
 The script is `scripts/check_strategy.py` in this skill folder and needs only the Python 3.8+ standard library. Use `python3` if the environment has no `python` command. Keep all work in one state file (JSON); the same file lets you resume an interrupted session.
 

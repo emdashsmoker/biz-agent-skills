@@ -86,7 +86,7 @@ Write a diagnosis in the format below. Put findings from the thinking and findin
 (One sentence naming the weakest piece of evidence that could change this review result)
 
 ## Findings
-| No. | Location | Severity | Problem | Impact | Improvement |
+| No. | Location | Severity | Problem | Impact | Target state and improvement |
 |---|---|---|---|---|---|
 
 ## Items needing confirmation
@@ -98,7 +98,7 @@ Fill each column of the findings table as follows.
 - Location: section heading, page, paragraph, a short quote, and so on. For a target given in chat, name the claim or assumption.
 - Problem: what differs from the evidence, the criteria, or the facts. You may pose it as a question.
 - Impact: the conclusion that does not hold, or what happens to the reader, if it is left as it is
-- Improvement: a sentence or action that can be applied right away
+- Target state and improvement: the state the improved target is to reach, in the positive form, and a sentence or action that can be applied right away
 
 | Severity | Criterion |
 |---|---|
@@ -107,7 +107,8 @@ Fill each column of the findings table as follows.
 | Low | Improving it raises clarity, but it does not affect the reader's judgment |
 
 - List findings in order of severity (high, medium, low). Within one severity, list them by impact on the conclusion.
-- Merge problems that come from the same root point into one finding. The fewer the findings, the easier the important problems are to see.
+- Write the target state as a sentence that directly states the state to reach. For example, write "no duplicates" as "each item carries different content". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Apply the same standard to the directions for improvement, directions of the solution, improved sentences, and so on that a lens file defines.
+- Merge problems that share a root point or a target state into one finding. The fewer the findings, the easier the important problems are to see.
 - If there are many low-severity items, give a few representative cases and the total count.
 - Separate confirmed problems from assumptions. Write problems confirmed against the target and the criteria as findings. List items you cannot review for lack of material under items needing confirmation.
 - Put the findings from several lenses together in the one table above. Add a table that a lens defines below that table when a finding needs it as support.
@@ -121,7 +122,7 @@ Checking work tends to invite needless counterexamples, contrast phrasing, negat
 
 - Put only the review of the target in the result. Keep the skill name, lens names, and the checking process inside your reasoning. In a diagnosis, do use the tables and step labels a lens defines.
 - State Y directly in place of contrasts such as "not X but Y".
-- Default to affirmative sentences in improvements and in Apply output. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
+- Default to affirmative sentences in target states, improvements, and Apply output. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
 - Give counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence. Do not tack them onto claims, reasoning, and so on as a needless list.
 - Write every sentence with content the reader needs for a judgment. Delete any sentence whose removal leaves the judgment unchanged, and any sentence that serves the writer (self-assessment, disclaimers, process reports, and so on).
 

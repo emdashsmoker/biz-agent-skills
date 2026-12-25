@@ -346,10 +346,10 @@ Take each process through the five steps below in order. Only one process goes t
 
 If step 5 returns FAIL, handle it in this order.
 
-1. Report the X cells and their reasons to the user.
+1. Report the X cells, their reasons, and the target state in the positive form to the user. Derive the target state from the pass condition of the cell and write it as a sentence that directly states the state the deliverable is to reach. For example, write "no missing conclusion section" as "the report has a conclusion section". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state.
 2. Set the process status back to in_progress.
 3. Remove the deliverables this process registered from deliverables and note the removal in session_log. Leave the files in place and revise them in the next attempt.
-4. Write in session_log what you will change in the next attempt before starting it. If you cannot name a change, go to Handling a blocked process.
+4. Before starting the next attempt, write in session_log what you will change in it to reach the target state. If you cannot name a change, go to Handling a blocked process.
 5. Keep the criteria as they are and restart from step 3.
 6. Repeat until the result is PASS.
 
@@ -378,7 +378,7 @@ When all processes are finished, or the user asks for a handoff or to stop, do t
 - Confirm that every passed process has at least one registered deliverable that exists.
 - If any process fails these confirmations, report it to the user, correct it, then continue the handoff.
 - When all processes are finished, confirm each item in request.done_criteria and list any unmet item in the report.
-- When delivering the final output, re-read it as a skeptical reviewer and look for a real weakness. Fix it or tell the user. If you find none, say so. Do not invent a weakness to fill the slot.
+- When delivering the final output, re-read it as a skeptical reviewer and look for a real weakness. For each weakness, set a target state in the positive form and fix the output to match it. State the target state with each weakness you report to the user. If you find none, say so. Do not invent a weakness to fill the slot.
 - Update meta.updated_at and save the state file.
 - Deliver the state file to a location the user can reach.
 - Write a handoff summary in Markdown with the task goal, the check mode, the remaining processes, the deliverable list, unverified items, and open warnings.
@@ -429,7 +429,7 @@ Report to the user at each point below.
 | Start | Whether the state file is new or taken over, the check mode, the interpreted goal, the last state |
 | Plan | Process list, prerequisites, criteria summary |
 | Process complete | Deliverables produced, check table row |
-| FAIL | X cells and reasons, what changes in the next attempt |
+| FAIL | X cells and reasons, the target state in the positive form, what changes in the next attempt |
 | Order violation | Broken condition, how to correct it |
 | Missing prerequisite deliverable | The missing deliverable and its process |
 | Missing deliverable of a passed process | The process and the missing deliverable |

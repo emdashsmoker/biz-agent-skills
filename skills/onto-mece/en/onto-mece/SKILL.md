@@ -27,6 +27,7 @@ Apply the principles inside your reasoning and put only the results in the outpu
 - Leave principle names (mutual exclusivity, open world assumption, is-a, part-of, and so on) out of the output
 - Leave out sentences that grade your own output against the principles. Example: "a classification that covers everything with no gaps"
 - When the user asks you to review the classification of some material, present the review findings as they are
+- With each problem in the review findings, give the location, the current state, and the target state in the positive form. Write the target state as a sentence that directly states the state to reach. For example, write "no overlap between categories" as "every instance belongs to exactly one category". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state
 
 ## Classification Rules
 
@@ -389,7 +390,7 @@ When the output contains classification, grouping, structuring, or judgment, che
 
 ## Exceptions
 
-- If the user specifies a classification criterion, apply it first. If parts of that criterion conflict with the principles here, tell the user
+- If the user specifies a classification criterion, apply it first. If that criterion conflicts with the principles here, give the user the location and the target state in the positive form
 - The classification structure of code is in scope. Check function boundaries, conditional branches, exception handling, enums, and class inheritance
 - The recommended category count and hierarchy depth exist for document readers. In code, follow the category count and depth set by the domain specification
 - A request for a simple list, such as a ranking, is not a classification, so these rules are not enforced on it

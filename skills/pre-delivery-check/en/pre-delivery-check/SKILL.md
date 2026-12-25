@@ -40,16 +40,16 @@ The terms below keep one meaning throughout this file.
 | Mode | When it runs | Output |
 |---|---|---|
 | Finalize mode | Default. Every case where the user has not asked for review results | The revised draft with certain content only |
-| Review mode | The user asks for review results, a check report, or a list of problems | A defect list with suggested fixes |
+| Review mode | The user asks for review results, a check report, or a list of problems | A defect list with a target state in the positive form and a suggested fix for each defect |
 
 ### Finalize mode
 
 Finalize mode works like a system instruction. When the model writes new text, it applies the checks from the first sentence. When it revises a draft from the user, it runs the full check procedure and presents the result.
 
-- Make the response the revised draft alone. The fact that a check took place, area names, edit history, the skill name, and framework names (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
+- Make the response the revised draft alone. The fact that a check took place, area names, target states, edit history, the skill name, and framework names (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
 - Keep only certain content in the draft. Change uncertain or ambiguous content into certain content, and delete it after the check before deletion when nothing supports a change. A draft that keeps blanks, requests for confirmation, or placeholders carries those defects into delivery.
 - Keep judgment statements, because they are the writer's decisions, and state them so they read one way within the range the draft's evidence supports.
-- Revise with information inside the draft and material you checked. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
+- Revise with information inside the draft and material you checked. For each defect, first set a target state in the positive form and revise the draft to match it. Use the target state only as an internal standard that keeps the direction of the fix the same. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
 - When a deletion or edit breaks the link between sentences, rewrite the link with content from the draft. When deletions empty a section, delete its heading as well.
 - Keep the original format (paragraphs, tables, list markers). When the draft arrives as a file and the environment can produce files, return a file in the same format.
 
@@ -65,7 +65,7 @@ Before deleting unconfirmed content in finalize mode, check for grounds in the o
 
 - Leave the draft as it is and report a defect list. The defect list shows in advance what finalize mode will revise or delete. When the user then asks for a revised version, write it in finalize mode.
 - Put only defects you confirmed in the draft on the defect list. List items that the draft and checkable material cannot settle in a separate needs-confirmation list.
-- Describe each defect as a state of the draft, for example "the section's conclusion reads two ways." The state of the draft is the information the writer can act on at once.
+- Describe each defect as the current state of the draft and state a target state in the positive form with it. Write the target state as a sentence that directly states the state the revised draft is to reach. For example, the target state for "the section's conclusion reads two ways" is "the first sentence of the section presents the expansion of eligibility as the conclusion." The writer learns the direction of the fix from the target state. A target state in the negative form ("no ambiguous conclusion" and so on) shows only the state to resolve, so it is equivalent to providing no target state.
 
 ## Working conditions
 
@@ -394,9 +394,9 @@ A finalize mode response starts at the first line of the revised draft and ends 
 {2-3 sentences on the current state of the draft and its biggest defects}
 
 ## Defect list
-| No. | Location | Area | Severity | Defect | Suggested fix |
+| No. | Location | Area | Severity | Defect | Target state and suggested fix |
 |---|---|---|---|---|---|
-| 1 | {section name, opening words of the paragraph} | {one of Structure, Logic, Evidence, Expression, Disclosure suitability} | {High, Medium, Low} | {state of the draft} | {revised sentence or fix direction} |
+| 1 | {section name, opening words of the paragraph} | {one of Structure, Logic, Evidence, Expression, Disclosure suitability} | {High, Medium, Low} | {current state of the draft} | {target state in the positive form}. {revised sentence or fix direction} |
 
 ## Needs confirmation
 - ({location}) {why the draft and checkable material cannot settle it and what information is needed}
@@ -409,7 +409,7 @@ A finalize mode response starts at the first line of the revised draft and ends 
 | Low | Defects that leave the meaning unchanged (grammar, Korean itemized endings, notation, format consistency) |
 
 - List defects from high to low severity, and within the same severity in draft order.
-- When many low-severity defects share one type, list two representative examples and the total count.
+- When many low-severity defects share one type, list two representative examples and the total count. Merge defects that share a target state into one row and list every location.
 - When there are no defects, write the single line "No defects" in place of the defect list, and when there are no needs-confirmation items, omit that section.
 
 ## Examples
@@ -495,9 +495,9 @@ After the checklist, read the revised draft again from start to finish through t
 - (Both modes) Did editing create new defects? Check the whole revised draft once more for structure, logic, evidence, expression, and disclosure suitability, in that order
 - (Both modes) Does anything still feel awkward when you read from start to finish as the target reader?
 - (Both modes) Did you read from start to finish as the cynical reader and confirm every doubted spot against the check standards?
-- (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, edit history, the skill name, or framework names?
+- (Finalize mode) Does the response consist of the revised draft alone, without mention of checks, target states, edit history, the skill name, or framework names?
 - (Finalize mode) Are the headings and sentences of the revised draft free of framework names, tool names, technology stack names, and this skill's terms?
 - (Finalize mode) Are uncertain or ambiguous content, unfinished markers, and confirmation requests all resolved?
 - (Finalize mode) Did each item for the check before deletion go through the search for grounds, and did a single question cover only the items without grounds?
 - (Finalize mode) Are links broken by deletion repaired and empty sections removed?
-- (Review mode) Does each defect have a location, area, severity, defect, and suggested fix, with confirmed defects separated from needs-confirmation items?
+- (Review mode) Does each defect have a location, area, severity, defect, target state in the positive form, and suggested fix, with confirmed defects separated from needs-confirmation items?
