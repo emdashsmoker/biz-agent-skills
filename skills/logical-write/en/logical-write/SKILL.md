@@ -24,7 +24,7 @@ Choose the task mode from the wording of the request.
 
 Before writing, revising, or diagnosing, review the conversation so far and the whole target text, and understand the context around the place you work on. For each place to revise, first set a target state in the positive form and revise the text to match it. In Revise mode, the response consists of the summary by type and the revised text.
 
-In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports also point to the structure itself. Write "The conclusion is missing from the first section" and never "Violates the pyramid principle."
+In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports directly state the current state of the structure and the target state in the positive form. For example, in place of "Violates the pyramid principle", write the current state as "The conclusion is in the last section" and the target state as "The first sentence of the first section presents the conclusion".
 
 ## Sentence modes
 
