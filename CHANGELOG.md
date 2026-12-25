@@ -27,6 +27,13 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-25
+
+### skill-forge
+- Added a rule that writes instructions and review findings for other agents as target states in the positive form (a target state that directly states the state to reach, a missing or negative-form target state replaced with one derived from the purpose and completion criteria in the design, findings that share a target state fixed together, and matching checklist items) (#178)
+
+* 다른 에이전트에 대한 지시와 검토 지적 사항의 긍정형 목표 상태 서술 규칙 추가 (도달할 상태를 직접 나타내는 목표 상태 서술, 누락되거나 부정형으로 기재된 목표 상태를 설계안의 목적과 완료 확인 기준에서 다시 도출, 목표 상태가 동일한 지적 사항의 일괄 수정, 점검 항목 추가) (#178)
+
 ## 2026-12-21
 
 ### biz-code-explainer
