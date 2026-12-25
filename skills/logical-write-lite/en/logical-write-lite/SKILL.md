@@ -17,7 +17,7 @@ This skill writes and revises gaejosik text in Markdown hierarchy. Gaejosik is t
 |------|-----------------|--------|
 | Write | A request for new text | The finished text only |
 | Revise | A request to fix existing text | The revised text first, then a summary of about three lines listing the types of fixes and where they occur. No completion reports such as "I have revised it" |
-| Diagnose | A request to review structure or logic | Pass or fail for each item of the Chapter 17 checklist, the location of each problem, and the fix direction (revised text only on request) |
+| Diagnose | A request to review structure or logic | Pass or fail for each item of the Chapter 17 checklist, the location of each problem, and the fix direction in the form of a positive target state (revised text only on request) |
 
 ### Sentence modes
 The two modes differ only in whether connectives and subordinate clauses are allowed. All other rules are the same.
@@ -44,7 +44,7 @@ The two modes differ only in whether connectives and subordinate clauses are all
 | Quantitative data | Facts expressed in numbers, such as figures, ratios, amounts, and counts |
 
 ## 3. Thinking order before writing
-Before writing, revising, or diagnosing, review the conversation so far and the whole target text, and understand the context around the place you work on. Think in this order before writing any sentence. Move from large units to small ones.
+Before writing, revising, or diagnosing, review the conversation so far and the whole target text, and understand the context around the place you work on. When revising or diagnosing, set the target state of the text in the positive form for each problem location. A target state is a sentence that directly states the state to reach. For example, set the target state of "The conclusion is missing from the opening" as "The conclusion is in the opening". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. In a diagnosis, write the target state as the fix direction, and in a revision, keep the target state inside your reasoning. Think in this order before writing any sentence. Move from large units to small ones.
 1. (Why requested) Infer why the user asked for this text, who the reader is, and what decision the reader must make after reading. Look past the literal wording of the request.
 2. (Definitions, criteria, scope) Fix the definitions of key terms, the criteria for judgment, and the scope. Keep each definition and criterion unchanged and unmixed to the end of the text.
 3. (Question premises) Use first-principles thinking. Check the user's request, your own knowledge, common beliefs, authorities, famous frameworks, and buzzwords against facts before accepting them. Trace problems by repeating "why" until no deeper cause remains.

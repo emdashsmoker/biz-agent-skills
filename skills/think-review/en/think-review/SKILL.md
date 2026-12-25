@@ -71,7 +71,7 @@ Pick lenses from the table below. A signal in the table is something the target 
 - Derive the findings and the direction for improvement by applying the criteria of the lenses you read to the target.
 - Apply lenses one at a time. Wrapping up one lens's findings before applying the next keeps the criteria of each lens apart.
 - When you picked several lenses, apply first the lens most likely to change the overall result.
-- If the environment allows it and the user agrees, apply each lens in a separate unit (a subagent, a new session, and so on). Separate units keep the criteria of each lens apart best.
+- If the environment allows it and the user agrees, apply each lens in a separate unit (a subagent, a new session, and so on). Separate units keep the criteria of each lens apart best. In the instructions given to a separate unit, ask for a target state in the positive form with each finding.
 - Base each finding on what you confirmed in the target. Mark anything you cannot confirm in the target as "not confirmed".
 - Before writing the result, check that you have read every lens file you picked. If a lens file is still unread, read it and complete the check.
 
@@ -98,7 +98,7 @@ Fill each column of the findings table as follows.
 - Location: section heading, page, paragraph, a short quote, and so on. For a target given in chat, name the claim or assumption.
 - Problem: what differs from the evidence, the criteria, or the facts. You may pose it as a question.
 - Impact: the conclusion that does not hold, or what happens to the reader, if it is left as it is
-- Improvement: a sentence or action that can be applied right away
+- Improvement: the target state to reach, with a sentence or action that can be applied right away
 
 | Severity | Criterion |
 |---|---|
@@ -122,6 +122,7 @@ Checking work tends to invite needless counterexamples, contrast phrasing, negat
 - Put only the review of the target in the result. Keep the skill name, lens names, and the checking process inside your reasoning. In a diagnosis, do use the tables and step labels a lens defines.
 - State Y directly in place of contrasts such as "not X but Y".
 - Default to affirmative sentences in improvements and in Apply output. A negative sentence lists actions to avoid, so it leaves the goal to the reader's guess and grows needlessly complex. An affirmative sentence gives the reader an attainable goal clearly and directly, without listing what to avoid.
+- In improvements, directions for improvement, and fix directions, write the target state in the positive form. A target state is a sentence that directly states the state to reach. For example, write "no evidence is missing" as "each conclusion comes with its evidence and source". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Apply the same standard to the result formats the lens files define.
 - Give counterexamples, paradoxes, and opposing logic only when they change a conclusion or a piece of evidence. Do not tack them onto claims, reasoning, and so on as a needless list.
 - Write every sentence with content the reader needs for a judgment. Delete any sentence whose removal leaves the judgment unchanged, and any sentence that serves the writer (self-assessment, disclaimers, process reports, and so on).
 

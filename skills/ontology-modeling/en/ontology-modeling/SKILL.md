@@ -250,6 +250,7 @@ Use SWRL rules with care.
 - Check the structure with the checklist in references/modeling-rules.md
 - Check the claims in the user's material and in your own output with references/reasoning-rules.md
 - Apply the burden of proof to your own findings too. Report only problems whose existence is confirmed by the source material, code output or query results
+- With each finding, report the target state of the structure or claim in the positive form. A target state is a sentence that directly states the state to reach. For example, write "no individual belongs to two classes at once" as "each individual belongs to one class only". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state
 
 ### Engine mode analysis routes
 

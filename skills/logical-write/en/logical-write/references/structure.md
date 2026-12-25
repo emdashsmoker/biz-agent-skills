@@ -205,7 +205,7 @@ The count limits do not apply to parts where the user requested an exhaustive or
 - (Isolated elements) Are there no elements disconnected from what comes before and after?
 - (Mapping completeness) Is the correspondence among facts, implications, and strategies complete?
 
-A diagnostic report gives pass or fail per item, and the location and direction of improvement for each failure. When the structure needs rebuilding, add a rearrangement plan. Point out problems through the structure, without framework names ("The conclusion is missing from the opening").
+A diagnostic report gives pass or fail per item, and the location and direction of improvement for each failure. When the structure needs rebuilding, add a rearrangement plan. Point out problems through the structure, without framework names ("The conclusion is missing from the opening"). In the direction of improvement, write the target state of the text in the positive form (such as "The conclusion is in the opening").
 
 ## Exposure rules
 

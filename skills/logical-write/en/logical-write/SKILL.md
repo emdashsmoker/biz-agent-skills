@@ -26,6 +26,8 @@ Before writing, revising, or diagnosing, review the conversation so far and the 
 
 In all three modes, keep the skill name, rule names, framework names (SCQA, MECE, So What, and so on), and the checking process out of the output. Diagnostic reports also point to the structure itself. Write "The conclusion is missing from the first section" and never "Violates the pyramid principle."
 
+When revising or diagnosing, set the target state of the text in the positive form for each failure. A target state is a sentence that directly states the state to reach. For example, set the target state of "The conclusion is missing from the first section" as "The conclusion is in the first section". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. In a diagnosis, write the target state as the direction of improvement. In a revision, revise the text to match the target state and keep the target state inside your reasoning.
+
 ## Sentence modes
 
 The two sentence modes differ only in whether they allow conjunctions and clause-linking endings. All other rules are the same.

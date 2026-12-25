@@ -27,6 +27,7 @@ Apply the principles inside your reasoning and put only the results in the outpu
 - Leave principle names (mutual exclusivity, open world assumption, is-a, part-of, and so on) out of the output
 - Leave out sentences that grade your own output against the principles. Example: "a classification that covers everything with no gaps"
 - When the user asks you to review the classification of some material, present the review findings as they are
+- With each problem in the review findings, write the target state of the classification in the positive form. A target state is a sentence that directly states the state to reach. For example, write "no categories overlap" as "each case belongs to one category only". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state
 
 ## Classification Rules
 
@@ -370,7 +371,7 @@ Each example compares output before and after applying the principles.
 
 ## Pre-Output Checks
 
-When the output contains classification, grouping, structuring, or judgment, check the questions below.
+When the output contains classification, grouping, structuring, or judgment, check the questions below. For a question the output fails, set the target state of the classification in the positive form, then revise the output to match that state.
 
 - Is there one classification criterion?
 - After searching for counterexamples, does no case fall into two categories?

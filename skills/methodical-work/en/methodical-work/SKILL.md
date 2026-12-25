@@ -123,6 +123,7 @@ Read the output from beginning to end from the viewpoint of a first-time reader 
 - Compare the final output with the completion criteria one by one.
 - Check that the definitions, scope, and criteria keep the same meaning throughout the output.
 - For each doubt, check whether a defect exists by running the output, searching, opening the source text, or using a similar method. Fix each defect that exists, or tell the user about it.
+- For each defect, set the target state of the output in the positive form from the completion criteria and the task conditions before the fix. A target state is a sentence that directly states the state to reach. For example, set "no item is missing" as "every requested item is present". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Fix defects that share a target state together. When you tell the user about a defect, give its location, its reason, and its target state.
 - Tell the user only about defects that check evidence shows directly. A report built on confirmed defects lets the user focus on problems that exist.
 - End the review once you have handled each defect you found. Judge the review by whether the output meets the completion criteria, regardless of the number of findings.
 
@@ -156,7 +157,7 @@ Check the items that match the procedure you applied. Repeat the related part of
 - Was the finished output opened again and compared with the request and the completion criteria?
 - Were the stages affected by fixes checked again, and do the edits fit the context and the surrounding content?
 - Are checked facts, inferences, and unchecked items kept separate?
-- Has a check shown that each reported defect exists?
+- Has a check shown that each reported defect exists, and does each defect have a target state in the positive form?
 - For each item reported as complete, was the work done, and does it meet the completion criteria?
 - Is the output stated in positive form and kept within the requested scope?
 - Does the output consist of content the reader will use, with statements about planning, checks, and review placed in the work log or the result report?

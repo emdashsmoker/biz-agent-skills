@@ -294,7 +294,7 @@ Write the result in the language the user wrote in. Unless the user asks for a f
 - List revisions in the order of severity High, Medium, Low. Cut points that do not affect the verdict, and merge low-severity items briefly.
 - For location, use whichever is easiest to find: section heading, page, paragraph, or a short quotation. For a target given in chat, give the relevant claim or assumption.
 - In the problem and grounds column, state why the problem affects the verdict.
-- Make the direction for improvement concrete enough to act on right away. If the user asks, add an example of the improved sentence.
+- In the direction for improvement and the fix direction, write the target state in the positive form. A target state is a sentence that directly states the state to reach. For example, write "no evidence is missing" as "each conclusion comes with its evidence and source". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state. Make the direction for improvement concrete enough to act on right away. If the user asks, add an example of the improved sentence.
 - If the user names the Cause lens, put a table before the revisions with the starting problem, each "why" and its answer, the root cause, and the fix direction.
 - If the user names the Plan lens, put a per-question review table (question, classification, evidence from the target text) before the revisions. In the revisions, give the current state and improvement direction for every question that needs revision, and add the result of the coherence check across questions.
 - Name headings and subheadings after the target's content. Use lens names and method names only when the user named them.

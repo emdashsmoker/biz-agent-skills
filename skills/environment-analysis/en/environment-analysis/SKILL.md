@@ -211,6 +211,7 @@ When the user asks for a review of an environment analysis that already exists, 
 - Report the result per item as pass or fail, with the location of each failure and a direction for improvement. If the order needs rearranging, include a proposed arrangement
 - Replace low-quality sources with high-quality ones. If no replacement exists, mark the claims that rely only on that source for deletion
 - The review evaluates the material under review, so point out problems in concrete terms. Describe the structural problem directly, as in "the conclusion is missing from the start of the section", without naming thinking frameworks
+- In the direction for improvement, write the target state of the material under review in the positive form. A target state is a sentence that directly states the state to reach. For example, write the target state of "the conclusion is missing from the start of the section" as "the conclusion is at the start of the section". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state
 - If the user wants a revised version, deliver it along with the review
 
 ## Handing over to later analysis
