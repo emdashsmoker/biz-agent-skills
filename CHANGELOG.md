@@ -27,6 +27,13 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-28
+
+### biz-news-brief
+- Added the biz-news-brief skill that turns the latest domestic and international business news into a daily, weekly or monthly briefing with a link to each original, implications and an outlook (chat, Markdown, table file, document, slide and HTML dashboard output) (#180)
+
+* 국내외 최신 뉴스와 비즈니스 동향을 원문 링크, 시사점, 전망이 포함된 일간, 주간, 월간 브리핑으로 정리하는 biz-news-brief 스킬 추가 (대화창, 마크다운, 표 파일, 문서, 슬라이드, HTML 대시보드 산출 지원) (#180)
+
 ## 2026-12-25
 
 ### biz-code-style
