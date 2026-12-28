@@ -112,7 +112,7 @@ Go through every question in the "Pre-output check" section, fix whatever falls 
 - Write actual dates in place of "yesterday" or "recently". Readers who open the briefing later then understand the same point in time.
 - Use figures where they are needed to show the size of an event or a change, and state the unit and the point of comparison with them.
 - Describe confirmed actions and results in place of evaluative or emotional wording. In political matters, describe the positions of all parties by the same standard.
-- Outside the overview, the content consists of confirmed facts, implications, and outlook. Fill the briefing and the chat reply with content that readers can use in their work, and omit information about the collection process, such as topics that were not searched and candidates that were not adopted. If an RSS feed the user named is invalid, note it in one line in the overview so that the user can change the address.
+- Outside the overview, the content consists of confirmed facts, implications, and outlook. Fill the briefing and the chat reply with content that readers can use in their work, and omit information about the collection process, such as topics that were not searched and candidates that were not adopted. If an RSS feed the user named is invalid, note it in one line in the overview so that the user is aware of it.
 
 ## Implications and outlook
 
