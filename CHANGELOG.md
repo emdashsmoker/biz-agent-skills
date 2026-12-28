@@ -31,8 +31,16 @@ Changelog rules
 
 ### biz-news-brief
 - Added the biz-news-brief skill that turns the latest domestic and international business news into a daily, weekly or monthly briefing with a link to each original, implications and an outlook (chat, Markdown, table file, document, slide and HTML dashboard output) (#180)
+- Removed information about the collection process from the briefing and the chat reply (topics that were not searched, candidates that were not adopted, and the headings of weekly features and additional material types without an item) (#181)
+- Added a rule that covers every subject the user names in the request (when the covered period has no news, another search with different keywords, search languages and source channels, then the most recent news with its publication date) (#181)
+- Added a one-line note to the overview when a named subject is covered with news from before the covered period (#181)
+- Changed the overview note on feeds that did not open to a one-line note on invalid RSS feeds the user named (#181)
 
 * 국내외 최신 뉴스와 비즈니스 동향을 원문 링크, 시사점, 전망이 포함된 일간, 주간, 월간 브리핑으로 정리하는 biz-news-brief 스킬 추가 (대화창, 마크다운, 표 파일, 문서, 슬라이드, HTML 대시보드 산출 지원) (#180)
+* 브리핑과 대화창 응답에서 수집 과정의 정보 삭제 (조사하지 못한 세부 주제, 채택하지 않은 후보, 소식이 없는 주간 특집과 추가 자료 유형의 제목 포함) (#181)
+* 사용자가 요청 문구에서 지정한 주제의 전체 수록 규칙 추가 (대상 기간에 소식이 없는 경우 검색어, 검색 언어, 자료 경로를 바꾼 재검색 후 가장 최근 소식을 발행일과 함께 수록) (#181)
+* 지정 주제에 대상 기간 이전의 소식을 수록한 경우의 한 줄 안내를 개요에 추가 (#181)
+* 열리지 않은 피드의 개요 기재를 유효하지 않은 지정 RSS 피드의 한 줄 안내로 변경 (#181)
 
 ## 2026-12-25
 
