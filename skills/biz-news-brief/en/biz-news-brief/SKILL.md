@@ -77,7 +77,7 @@ Merge several reports of the same event into one item. When the items adopted in
 
 Choose 3-5 items for the highlights from all items by the same selection criteria. If there are fewer than 3 items in total, include all of them. Omit from the briefing any block without an adopted item.
 
-The briefing includes every subject the user named directly. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, adopt the most recent news on that subject from before the covered period and state its publication date in the sentence that describes it.
+The briefing includes every subject the user named directly in the request. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, adopt only one piece of earlier news per subject, the most recent one on that subject from before the covered period, and state its publication date in the sentence that describes it. Topics the user did not name directly contain only news from the covered period.
 
 ### Step 5. Check the facts
 
@@ -136,7 +136,7 @@ For a briefing that covers the market domain, write the implications in the orde
 ## Pre-output check
 
 - Does the briefing include every subject the user named directly?
-- Does the publication time of the items fall within the covered period, and does the sentence on any earlier news adopted for a named subject state its publication date?
+- Does the publication time of the items fall within the covered period, with earlier news included only for named subjects that have no item in the period, one per subject and with its publication date?
 - Was each item written after reading the body text, and does the link of its representative source lead to that article or document?
 - Do the names of people and organizations, dates, and figures match the source?
 - Do the verbs in each summary show the actual event stage among in effect, under way, under review, and unconfirmed?
