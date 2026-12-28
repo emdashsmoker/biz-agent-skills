@@ -1,0 +1,2 @@
+c9a4a8d5f9e81f932ed8efb9e63a181acb7ba329b8a31f077111c8b08f7de68c  biz-news-brief-en.skill
+cbaf115cd19887a402ff1884b9c7b6e0d9a1448e4edb7bfb745e7ed0a031a553  biz-news-brief-ko.skill

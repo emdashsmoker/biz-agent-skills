@@ -21,6 +21,7 @@ A skill whose name ends in `-lite` is a lite edition: the same function with sho
 - [`environment-analysis`](skills/environment-analysis/): Researches the macro environment, industry, internal capability and benchmarks, then turns them into sourced facts and implications.
 - [`environment-analysis-lite`](skills/environment-analysis-lite/): Lite edition of `environment-analysis`.
 - [`five-forces`](skills/five-forces/): Analyzes the competition in an industry with Michael Porter's Five Forces framework.
+- [`biz-news-brief`](skills/biz-news-brief/): Turns the latest domestic and international business news into a daily, weekly or monthly briefing with a link to each original, implications and an outlook.
 - [`source-check`](skills/source-check/): Answers only from the files you provide and from searched sources that pass a quality filter.
 - [`digest`](skills/digest/): Turns web pages, documents, audio and video into minutes, briefings, reports or translations. [Samples](skills/digest/demo/en/)
 - [`md-parser`](skills/md-parser/): Converts PDF, HWP, HWPX, Office files, web pages, captions and more into Markdown.
@@ -131,6 +132,7 @@ Each skill carries its own `LICENSE` and `NOTICE.md`. Under the output exception
 - [`environment-analysis`](skills/environment-analysis/): 거시환경, 산업, 내부 역량, 벤치마킹 사례를 조사해 출처가 있는 팩트와 시사점으로 정리합니다.
 - [`environment-analysis-lite`](skills/environment-analysis-lite/): `environment-analysis`의 경량판입니다.
 - [`five-forces`](skills/five-forces/): 마이클 포터의 5-Forces 프레임워크로 산업의 경쟁환경을 분석합니다.
+- [`biz-news-brief`](skills/biz-news-brief/): 국내외 최신 뉴스와 비즈니스 동향을 일간, 주간, 월간 브리핑으로 정리하고 원문 링크, 시사점, 전망을 함께 제시합니다.
 - [`source-check`](skills/source-check/): 사용자가 제공한 파일과 품질 기준을 통과한 검색 출처만으로 답합니다.
 - [`digest`](skills/digest/): 웹 페이지, 문서, 음성, 영상을 회의록, 브리핑, 보고서, 번역문으로 정리합니다. [예시](skills/digest/demo/ko/)
 - [`md-parser`](skills/md-parser/): PDF, HWP, HWPX, 오피스 파일, 웹 페이지, 자막 등을 마크다운으로 변환합니다.
