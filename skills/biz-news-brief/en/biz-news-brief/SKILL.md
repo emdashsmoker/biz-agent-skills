@@ -77,7 +77,7 @@ Merge several reports of the same event into one item. When the items adopted in
 
 Choose 3-5 items for the highlights from all items by the same selection criteria. If there are fewer than 3 items in total, include all of them. Omit from the briefing any block without an adopted item.
 
-The briefing includes every subject the user named directly in the request. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, adopt only one piece of earlier news per subject, the most recent one on that subject from before the covered period, and state its publication date in the sentence that describes it. Topics the user did not name directly contain only news from the covered period.
+The briefing includes every subject the user named directly in the request. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, include the most recent news on that subject together with its publication date. Topics the user did not name directly contain only news from the covered period.
 
 ### Step 5. Check the facts
 
@@ -112,7 +112,7 @@ Go through every question in the "Pre-output check" section, fix whatever falls 
 - Write actual dates in place of "yesterday" or "recently". Readers who open the briefing later then understand the same point in time.
 - Use figures where they are needed to show the size of an event or a change, and state the unit and the point of comparison with them.
 - Describe confirmed actions and results in place of evaluative or emotional wording. In political matters, describe the positions of all parties by the same standard.
-- Outside the overview, the content consists of confirmed facts, implications, and outlook. Fill the briefing and the chat reply with content that readers can use in their work, and omit information about the collection process, such as topics that were not searched, feeds that did not open, and candidates that were not adopted.
+- Outside the overview, the content consists of confirmed facts, implications, and outlook. Fill the briefing and the chat reply with content that readers can use in their work, and omit information about the collection process, such as topics that were not searched and candidates that were not adopted. If an RSS feed the user named is invalid, note it in one line in the overview so that the user can change the address.
 
 ## Implications and outlook
 
@@ -136,7 +136,7 @@ For a briefing that covers the market domain, write the implications in the orde
 ## Pre-output check
 
 - Does the briefing include every subject the user named directly?
-- Does the publication time of the items fall within the covered period, with earlier news included only for named subjects that have no item in the period, one per subject and with its publication date?
+- Does the publication time of the items fall within the covered period, with earlier news included only for named subjects that have no item in the period, together with its publication date?
 - Was each item written after reading the body text, and does the link of its representative source lead to that article or document?
 - Do the names of people and organizations, dates, and figures match the source?
 - Do the verbs in each summary show the actual event stage among in effect, under way, under review, and unconfirmed?

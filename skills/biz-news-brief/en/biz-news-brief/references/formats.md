@@ -6,7 +6,7 @@ These criteria set the structure of the briefing for each frequency, the way to 
 
 Every briefing runs in the order of overview, highlights, news by topic, and implications and outlook. A weekly briefing places the weekly features between the highlights and the news by topic. With the conclusions placed first, readers who stop at the highlights still learn the main changes.
 
-- (Overview) State the reference time and time zone, the covered period, the domains or subject, and the home country in one line.
+- (Overview) State the reference time and time zone, the covered period, the domains or subject, and the home country in one line. If an RSS feed the user named is invalid, give its name in a one-line note on the next line.
 - (Highlights) List 3-5 important pieces of news, one sentence each. These sentences carry facts. Write interpretation in the implications and outlook.
 - (News) Arrange items from the highest rank under the selection criteria in Step 4 of SKILL.md. For a block, topic, feature, or additional material type without an adopted item, omit the heading as well.
 - (Heading levels) Use level 2 headings for topics and level 3 headings for domestic and international.

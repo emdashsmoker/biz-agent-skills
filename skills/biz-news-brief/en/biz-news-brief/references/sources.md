@@ -19,7 +19,7 @@ Check which channels the execution environment offers and use them in the order 
 - When several feeds contain the same link or the same event, merge them into one item.
 - Feed summaries often contain only part of the content, so write the summary after reading the body text behind the link.
 - Use newsletters and briefings from other media to find candidate news, and confirm the facts in the originals they cite.
-- If a feed does not open, cover its subjects with web search.
+- Treat a feed whose address has expired or whose content cannot be read as invalid, and cover its subjects with web search.
 
 ### Connected tools
 
