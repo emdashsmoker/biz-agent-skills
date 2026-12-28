@@ -75,7 +75,9 @@ Merge several reports of the same event into one item. When the items adopted in
 | 3 | Attention | Items covered by more independent news outlets. Count one wire story carried unchanged by several outlets as one report |
 | 4 | Recency | Items whose new facts were published later |
 
-Choose 3-5 items for the highlights from all items by the same selection criteria. If there are fewer than 3 items in total, include all of them. Omit from the briefing any block without an adopted item. If a subject the user named directly has no adopted item, state in one sentence in the overview that no news on it was confirmed for the covered period.
+Choose 3-5 items for the highlights from all items by the same selection criteria. If there are fewer than 3 items in total, include all of them. Omit from the briefing any block without an adopted item.
+
+The briefing includes every subject the user named directly. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, adopt the most recent news on that subject from before the covered period and state its publication date in the sentence that describes it.
 
 ### Step 5. Check the facts
 
@@ -133,7 +135,8 @@ For a briefing that covers the market domain, write the implications in the orde
 
 ## Pre-output check
 
-- Does the publication time of every item fall within the covered period?
+- Does the briefing include every subject the user named directly?
+- Does the publication time of the items fall within the covered period, and does the sentence on any earlier news adopted for a named subject state its publication date?
 - Was each item written after reading the body text, and does the link of its representative source lead to that article or document?
 - Do the names of people and organizations, dates, and figures match the source?
 - Do the verbs in each summary show the actual event stage among in effect, under way, under review, and unconfirmed?
