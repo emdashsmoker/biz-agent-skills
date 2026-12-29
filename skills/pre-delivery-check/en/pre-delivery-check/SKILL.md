@@ -324,7 +324,7 @@ A meta statement describes the text itself, the writing process, the writer, the
 
 ### Empty nouns
 
-An empty noun stands in for the name of what it points to. Typical examples are "thing", "stuff", "aspect", and "area" (in Korean '것', '점', '부분', '곳', '바', '셈', '편' and short forms such as '거', '건', '걸'). The noun itself carries no information, so the reader has to find what it points to in the surrounding text.
+An empty noun stands in for the name of what it points to. Typical examples are "thing", "stuff", "aspect", "area", and so on (in Korean '것', '점', '부분', '곳', '바', '셈', '편' and short forms such as '거', '건', '걸'). The noun itself carries no information, so the reader has to find what it points to in the surrounding text.
 
 - (How to check) Read the sentence with the empty noun replaced by the name of what it points to. When the new sentence keeps the meaning or tells the reader more, revise it.
 - Replace an empty noun that leaves its target unnamed with the name the draft gives that target. For example, in a paragraph about duplicate data entry, revise "improve the problem area" to "improve the duplicate data entry steps".
@@ -344,7 +344,7 @@ Write the draft in the written register that the document type requires. The cyn
 
 | Type | What to check | How to fix | Original | Fix |
 |---|---|---|---|---|
-| Colloquial wording | Words, contractions, and slang that belong to conversation (in Korean, also spoken particles and shortened forms). In Korean the words include verb-form colloquialisms (expressions that state an action with a native verb, such as 씀, 넓힘, 박음, 쑤심, and 줄이다) and double-consonant colloquialisms (words whose own double consonant, ㄲ, ㄸ, ㅃ, ㅆ, or ㅉ, gives them a strong colloquial tone, such as 뽑다, 빼다, and 짝) | Replace it with written wording of the same meaning that the target reader understands. Replace a verb-form colloquialism with a predicative noun of the same meaning (사용, 확대, 명시, 점검, 축소). Keep tense and grammar forms such as 하였음 and 있음 | The team will figure out the cause | The team will identify the cause |
+| Colloquial wording | Words, contractions, slang, and so on that belong to conversation (in Korean, also spoken particles and shortened forms). In Korean the words include verb-form colloquialisms (expressions that state an action with a native verb, such as 씀, 넓힘, 박음, 쑤심, and 줄이다) and double-consonant colloquialisms (words whose own double consonant, ㄲ, ㄸ, ㅃ, ㅆ, or ㅉ, gives them a strong colloquial tone, such as 뽑다, 빼다, and 짝) | Replace it with written wording of the same meaning that the target reader understands. Replace a verb-form colloquialism with a predicative noun of the same meaning (사용, 확대, 명시, 점검, 축소). Keep tense and grammar forms such as 하였음 and 있음 | The team will figure out the cause | The team will identify the cause |
 | Informal wording | Wording below the register the document type requires: casual sentence endings (in Korean, endings such as '-어요' and '-네요'), exclamations, and emoji | Change the sentence ending to the form that fits the draft's style, and delete exclamations and emoji | Sadly, the budget falls short! | The budget falls short |
 
 ### Reader acceptance
