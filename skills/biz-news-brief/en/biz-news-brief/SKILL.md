@@ -146,12 +146,12 @@ Apply the item check and then the sentence check to each item. Apply the sentenc
 
 ### Item check
 
-For an item without sub-bullets, check the meaning and the delivery.
+For an item without sub-bullets, check the fact and the delivery.
 
 | Check | How to check | Writing standard |
 |---|---|---|
-| Meaning | Read the whole item and ask, "So what does this mean?" | The main bullet gives the result of the event (what was changed, the size, the finding, and so on) as a fact |
-| Reason | Ask the main bullet, "Why can you say so?" | The sub-bullets give the background, the cause, the details, and so on as facts in the body text |
+| Fact | Read the whole item and ask, "So what does this mean?" | The main bullet gives the result of the event (what was changed, the size, the finding, and so on) as a fact |
+| Basis | Ask the main bullet, "Why can you say so?" | The sub-bullets give the background, the cause, the details, and so on as facts in the body text |
 | Delivery | Assume you explain the whole content of the item aloud within 30 seconds | The listener understands who acted, what they did, the result, and the reason without the original or further questions |
 
 ### Sentence check
@@ -160,7 +160,7 @@ In the grammar check, apply the grammar of the output language. The parties and 
 
 | Check | How to check | Writing standard | Sample revision |
 |---|---|---|---|
-| Meaning and reason | Ask of each sentence, "So what does this mean?" and "Why can you say so?" | The sentence answers the first question, and the same sentence or another sentence in the item answers the second | "Customer service was strengthened" becomes "Company B extended its customer support from 8 to 24 hours a day" |
+| Fact and basis | Ask of each sentence, "So what does this mean?" and "Why can you say so?" | The sentence answers the first question, and the same sentence or another sentence in the item answers the second | "Customer service was strengthened" becomes "Company B extended its customer support from 8 to 24 hours a day" |
 | References in place of content | Look for count announcements ("three key strategies"), numbers and codes ("task 2-1"), short names, document titles, and function-style notation ("growth = investment x talent") | The content stands in the sentence itself, and readers understand it without looking up the original. When there is too much content, select by reach | "Company C announced three key strategies" becomes "Company C announced plans to launch new products, open stores abroad, and expand online sales" |
 | Meta statements | Read the sentence with "the article", "the writer", or "the model that wrote this" as its subject | The subject of the sentence is a party to the event, a system or rule, an indicator, and so on. When the sentence still reads naturally with its original meaning, rewrite it with a party to the event as the subject | "The news of a small appliance launch is introduced" becomes "Company C launched small appliances for single-person households" |
 | Contrast wording | Look for forms such as "not X but Y", "beyond X to Y", and "more than just X" | The sentence states Y directly | "The company is moving to subscriptions, not just sales" becomes "Company B switched its product sales to subscriptions" |
