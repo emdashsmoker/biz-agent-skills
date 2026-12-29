@@ -115,8 +115,18 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 | What the article conveys | Sequence | Structure |
 |---|---|---|
 | A decision or plan (policy, investment, contract, launch, and so on) | Background, content of the decision, method and schedule of implementation | WWH (Why, What, How) |
-| A change or problem (movement in earnings or prices, incident, dispute, and so on) | Previous situation, content of the change or problem, response of the parties or its result | SCR (Situation, Complication, Resolution) |
-| An answer to an issue or question (survey, research, court decision, and so on) | Previous situation, problem raised, issue or question addressed, confirmed answer | SCQA (Situation, Complication, Question, Answer) |
+| A change or problem (movement in earnings or prices, incident, dispute, and so on) | Situation in which the change or problem arose, content of the change or problem, response of the parties or its result | SCR (Situation, Complication, Resolution) |
+| An answer to an issue or question (survey, research, court decision, and so on) | Situation in which the problem was raised, problem raised, issue or question addressed, confirmed answer | SCQA (Situation, Complication, Question, Answer) |
+
+### Highlights
+
+Write the highlights from the facts of the items chosen in Step 4, by the criteria below. With the situation, the change, and the response described in sequence, readers who stop at the highlights still learn the main changes of the covered period and how they unfolded.
+
+- (Sequence) Describe the main situation of the covered period, the change or problem that arose in that situation, and the response of the parties or its result, in that order (the SCR structure). For an item that conveys an answer to an issue or question, describe the issue or question addressed after the change or problem, and end with the confirmed answer (the SCQA structure).
+- (Connecting items) Connect items that share a cause or affect the same target, and write one bullet for each stage. Write an item that is unrelated to the others in a single bullet in the same sequence. Order the connected items and the unrelated items among themselves by rank under the selection criteria.
+- (Facts) Write every stage from facts confirmed in the body text of the chosen items, and omit any stage the body text does not confirm. Describe the relation between items as far as the body text confirms it, and write interpretation in the implications and outlook.
+- (Wording) Use the names of the structures and their stages only as a guide for writing, and write the facts of each stage directly in the highlights.
+- (Length) Keep the highlights as a whole within about 150 words.
 
 ### Sentences
 
@@ -165,7 +175,8 @@ For a briefing that covers the market domain, write the implications in the orde
 - Do the items contain facts, and do the implications and outlook contain interpretation?
 - Do the sub-bullets of each item follow the sequence that fits the article, with content only and no names of structures or stages?
 - Does every outlook have a basis, conditions, timing, and indicators or dates to watch?
-- Can readers grasp the main changes of the covered period from the highlights alone?
+- Do the highlights follow the sequence set in the writing criteria, with facts confirmed in the body text only and no names of structures or stages?
+- Are the highlights within about 150 words, and can readers grasp the main changes of the covered period from the highlights alone?
 - Does the overview consist of a first bullet that states the reference time, the covered period, the domains or subject the briefing contains, and the home country, plus the bullets for the notes set out for it?
 - Is the content under every heading written in bullets, with the details indented as sub-bullets?
 - Do the briefing, including the overview, and the chat reply consist of content that readers can use in their work, with information about the collection process, including how much of the body text was read and which topics news was collected for, omitted?

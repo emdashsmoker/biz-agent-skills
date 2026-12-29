@@ -10,7 +10,7 @@ Every briefing runs in the order of overview, highlights, news by topic, and imp
 - (Sequence) Write the sub-bullets of an item with facts only, in the sequence that fits the article under the "Writing criteria" section of SKILL.md. Describe why an item deserves attention and what it means for work in the implications and outlook.
 - (Representative source) Cite it after the last bullet of the item in a blockquote that starts with `>`. When there are several sources to cite, separate the blockquotes with blank lines.
 - (Overview) State the reference time and time zone, the covered period, the domains or subject that the briefing contains, and the home country in one line in the first main bullet. When one of the notes set out in the "Scope of the reply" section of SKILL.md applies, add one main bullet for each. For an invalid RSS feed the user named, give its name. For a requested file that cannot be created, give its format. For a named subject covered with news from before the covered period, give the subject and the publication date (for example, "{Subject}: news published on {publication date}, before the covered period"). The overview consists of the first main bullet and these note bullets.
-- (Highlights) List 3-5 important pieces of news, one sentence each. These sentences carry facts. Write interpretation in the implications and outlook.
+- (Highlights) Write the news chosen in Step 4 of SKILL.md with facts only, in the sequence set for the highlights under the "Writing criteria" section of SKILL.md. Write interpretation in the implications and outlook.
 - (News) Arrange items from the highest rank under the selection criteria in Step 4 of SKILL.md. For a block, topic, feature, or additional material type without an adopted item, omit the heading as well.
 - (Heading levels) Use level 2 headings for topics and level 3 headings for domestic and international.
 - (Ending) In a briefing that is output in the chat or saved as a Markdown file, whether daily, weekly, or monthly, place the implications and outlook as the last section and end with its last bullet.
@@ -24,8 +24,10 @@ Every briefing runs in the order of overview, highlights, news by topic, and imp
 
 ## Highlights
 
-- {One sentence with the most important news}
-- {One sentence with the next most important news}
+- {One sentence with the main situation of the covered period}
+- {One sentence with the most important change or problem that arose in that situation}
+- {One sentence with the response of the parties or its result}
+- {One sentence with the situation, the change or problem, and the response or result of a piece of news unrelated to the others}
 
 ## {Topic}
 
@@ -67,7 +69,7 @@ A weekly briefing places the news by topic after the weekly features. For each t
 
 ## Highlights
 
-- {One sentence with the most important news}
+{Bullets in the same format as the highlights of the daily briefing}
 
 ## Weekly Features
 
@@ -123,7 +125,7 @@ A monthly briefing adds the additional material types to the format of the daily
 
 ## Highlights
 
-- {One sentence with the most important news}
+{Bullets in the same format as the highlights of the daily briefing}
 
 ## {Topic}
 

@@ -41,6 +41,8 @@ Changelog rules
 - Changed the body text used for summaries to include article text that the search tool provides (a candidate is adopted when the text confirms the party, the date and the action of the event) (#183)
 - Changed the collection step to use as many tool calls as the execution environment allows (when the limit is too small for every topic, the subjects the user named come first) (#183)
 - Added a monthly briefing template that ends with the implications and outlook (#183)
+- Changed the highlights to run from the main situation of the covered period to the change or problem that arose in it and the response or its result, within about 150 words (news that answers an issue adds the issue and the confirmed answer) (#184)
+- Changed the first stage in the details of an item from the previous situation to the situation in which the change or problem arose (#184)
 
 * 브리핑의 출력 형식을 모든 제목 아래의 불릿과 들여쓴 하위 불릿으로 변경 (#182)
 * 출처가 확인되지 않은 소식의 처리 방식을 브리핑 제외로 변경 (#182)
@@ -53,6 +55,8 @@ Changelog rules
 * 요약용 본문의 범위를 검색 도구가 제공한 기사 본문까지로 변경 (본문에서 사건의 주체, 날짜, 행위가 확인되는 후보 채택) (#183)
 * 수집 단계의 도구 호출 범위를 실행 환경이 허용하는 한도 전체로 변경 (한도가 부족한 경우 사용자가 지정한 주제의 소식을 먼저 수집) (#183)
 * 시사점 및 전망으로 끝나는 월간 브리핑 템플릿 추가 (#183)
+* 핵심 요약의 서술 순서를 대상 기간의 주요 상황, 변화나 문제, 대응이나 결과 순서로 변경 (전체 500자 이내, 쟁점에 대한 답을 전달하는 소식은 쟁점 및 확인된 답 추가) (#184)
+* 항목별 세부 내용의 첫 단계를 이전 상황에서 변화나 문제가 발생한 상황으로 변경 (#184)
 
 ## 2026-12-28
 
