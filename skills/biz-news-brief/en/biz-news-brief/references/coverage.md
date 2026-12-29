@@ -15,7 +15,7 @@ Divide each topic into domestic news and international news. Place an event unde
 | Society | Population, working conditions, education, public health, consumer life, climate and disasters, and so on |
 | Commercial software and information technology | Software, artificial intelligence, semiconductors, telecommunications technology, and so on that companies offer as products or services |
 | Open source | Major releases, license changes, governance changes, and so on of projects published under open source licenses |
-| Other industrial technology | Technology outside information technology, such as biotechnology, energy, materials, manufacturing, and space |
+| Major industrial technologies | Technology outside information technology, such as biotechnology, energy, materials, manufacturing, and space |
 
 ### Market
 
@@ -106,5 +106,5 @@ A monthly briefing adds the material below to press reports and official release
 |---|---|
 | Social media | All topics |
 | Papers | All topics in the macro environment, industries and companies, IT industry and companies |
-| Patents | Commercial software and information technology, open source, other industrial technology |
+| Patents | Commercial software and information technology, open source, major industrial technologies |
 | Financial institution material | Stock market, crypto asset market, real estate market, bond and derivatives market |
