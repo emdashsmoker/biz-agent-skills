@@ -1,6 +1,6 @@
 ---
 name: biz-news-brief
-description: "Turns the latest news and business trends into a work briefing. Covers domestic and international news for a day, week, month, or custom period, across the macro environment (politics and policy, macroeconomy, society, technology), the market (industries and companies, finance, real estate, IPOs and M&A), and cultural industries. Links each item to its original and adds implications and an outlook. Uses web search by default, plus MCP tools, RSS feeds, and submitted material. Outputs a chat reply, Markdown file, HTML dashboard, and so on. Use this skill when the user asks for '/biz-news-brief', 'news briefing', 'summarize the news today', 'trends this week', 'monthly trends', 'market briefing', 'industry news', 'organize RSS feeds', or 'news dashboard', or wants to follow recent news for work. Excludes environment analysis reports from systematic literature research and single fact checks. Read references/coverage.md (topics), references/sources.md (sources), and references/formats.md (formats)."
+description: "Turns the latest news and business trends into a briefing. Covers domestic and international news for a day, week, month, or custom period, across the macro environment (politics and policy, macroeconomy, society, technology), the market (industries and companies, finance, real estate, IPOs and M&A), and cultural industries. Links each item to its original and adds implications and an outlook. Uses web search by default, plus MCP tools, RSS feeds, and submitted material. Outputs a chat reply, Markdown file, HTML dashboard, and so on. Use this skill when the user asks for '/biz-news-brief', 'news briefing', 'summarize the news today', 'trends this week', 'monthly trends', 'market briefing', 'industry news', 'organize RSS feeds', or 'news dashboard', or wants to follow recent news or business trends. Excludes environment analysis reports from systematic literature research and single fact checks. Read references/coverage.md (topics), references/sources.md (sources), and references/formats.md (formats)."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 compatibility: "Needs at least one of web search, news feeds, or a tool connected to news material. Uses code execution for calculations and file output."
 ---
@@ -9,7 +9,7 @@ compatibility: "Needs at least one of web search, news feeds, or a tool connecte
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends. The same applies to the files in references/.
 
-Organize the latest news and business trends into a briefing that planners, consultants, researchers, and others can use in their work. A briefing consists of an overview, news by topic, and implications and outlook. Readers check the facts of the covered period in the news by topic and learn what those facts mean for work from the implications and outlook. They follow the links to the originals for the news they care about.
+Organize the latest news and business trends into a briefing. A briefing consists of an overview, news by topic, and implications and outlook. Readers check the events of the covered period in the news by topic and learn from the implications and outlook whom those events affect and how. They follow the links to the originals for the news they care about.
 
 ## Terms
 
@@ -28,7 +28,7 @@ Organize the latest news and business trends into a briefing that planners, cons
 | Official release | Material published directly by a party to the event or by the authority in charge, such as press releases, corporate disclosures, statistics, laws, and court decisions |
 | Representative source | The source linked in an item |
 | Fact | Content confirmed in the body text of the collected material |
-| Implication | What one or more items mean for work |
+| Implication | An interpretation of whom the change confirmed in the items affects and how |
 | Outlook | A future change described on the basis of confirmed facts |
 
 ## Procedure
@@ -68,7 +68,7 @@ Adopt a candidate as an item when it meets all of the conditions below. Treat a 
 
 - (Period) The publication time falls within the covered period. Adopt an event that happened before the covered period when a new fact about it was confirmed within the period, and describe the new fact first.
 - (Source) It has at least one source that the "Source quality" section of references/sources.md tells you to use first. Material the user names counts as a source that meets this condition. Describe it in the way the same section sets out.
-- (Relevance to work) You can describe in one sentence its effect on at least one of policy, regulation, cost, demand, competition, technology, and funding.
+- (Effect) You can describe in one sentence its effect on at least one of policy, regulation, cost, demand, competition, technology, and funding.
 
 Merge several reports of the same event into one item. When the items adopted in a block exceed the maximum set in Step 1, compare them by the selection criteria below in order. If an earlier criterion settles the ranking, follow it. If items tie, compare them by the next criterion. Include items in the briefing from the highest rank down to the maximum.
 
@@ -127,21 +127,21 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 
 ### Scope of the reply
 
-- Fill the briefing and the chat reply with content that readers can use in their work. The overview consists of the scope of the briefing and the notes set out below. The rest of the content consists of confirmed facts, implications, and outlook.
+- The briefing and the chat reply consist of the overview, confirmed facts, implications, and outlook. The overview states the scope of the briefing and the notes set out below.
 - The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each. The user needs to know what happened to the feeds, subjects, and files they named in order to decide on the next request.
-- Omit information about the collection process from the briefing, including the overview, and from the chat reply, and answer in the chat when the user asks about it. This information includes the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, candidates that were not adopted, and so on. The briefing shows what it covers through its headings and items and shows its basis through the links of the representative sources, so readers can use it in their work without a note on the collection process.
-- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When you provide the briefing as a file, the reply consists of the implications and outlook and the file.
+- Omit information about the collection process from the briefing, including the overview, and from the chat reply, and answer in the chat when the user asks about it. This information includes the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, candidates that were not adopted, and so on. The briefing shows what it covers through its headings and items and shows its basis through the links of the representative sources, so readers can check the scope and the basis from the briefing alone.
+- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When the user asks for a file, write the briefing as a file and present only the file in the chat.
 
 ## Implications and outlook
 
-The implications and outlook connect the news by topic into one story and describe what it means for work. Tell one story under each level 3 heading, in the order below. In a briefing without those headings, the whole section tells one story.
+The implications and outlook connect the news by topic and tell, as one story, what changed, whom it affects and how, and what is likely to follow. Tell one story under each level 3 heading, in the order below. In a briefing without those headings, the whole section tells one story.
 
 | Order | Stage | What to describe |
 |---|---|---|
 | 1 | Situation | The situation that the connected items show together |
-| 2 | Change or problem | The change or problem that arose in that situation, and its cause or effect |
+| 2 | Change or problem | The change or problem that arose in that situation, and its cause |
 | 3 | Issue | The issue raised by the change or problem. Describe it, as a statement, only when the news confirms an issue that is still unsettled |
-| 4 | Implication | An interpretation of whose decision the change or problem concerns and which decision it is (cost, demand, regulatory response, investment, schedule, and so on) |
+| 4 | Implication | An interpretation of whom the change or problem affects and how, and which of their decisions it concerns (cost, demand, regulatory response, investment, schedule, and so on) |
 | 5 | Outlook | The expected change, the conditions under which it holds, the expected timing, and the indicators or dates to watch |
 
 The sequence without the issue is the SCR (Situation, Complication, Resolution) structure, and the sequence with the issue is the SCQA (Situation, Complication, Question, Answer) structure. Orders 4 and 5 together form the last stage of both structures.
@@ -154,7 +154,7 @@ The sequence without the issue is the SCR (Situation, Complication, Resolution) 
 
 Readers can compare the conditions, timing, and indicators or dates of the outlook with later news and check for themselves whether it came true.
 
-For a briefing that covers the market domain, write the implications and outlook in the order of industries and companies, finance and real estate, and overall. Industries and companies includes the IT industry and companies as well as IPOs and M&A. Finance and real estate includes the stock market, the crypto asset market, the real estate market, and the bond and derivatives market. For a briefing that covers several domains, write the implications and outlook of each domain first, and write the overall implications and outlook for all domains once at the end. Center the overall story on the relations between domains, so that it conveys a meaning of its own beside those of each domain.
+For a briefing that covers the market domain, write the implications and outlook in the order of industries and companies, finance and real estate, and overall. Industries and companies includes the IT industry and companies as well as IPOs and M&A. Finance and real estate includes the stock market, the crypto asset market, the real estate market, and the bond and derivatives market. For a briefing that covers several domains, write the implications and outlook of each domain first, and write the overall implications and outlook for all domains once at the end. Center the overall story on how a change in one domain affects the others.
 
 ## Usage notes
 
@@ -179,6 +179,6 @@ For a briefing that covers the market domain, write the implications and outlook
 - Does every outlook have conditions, timing, and indicators or dates to watch?
 - Does the overview consist of a first bullet that states the reference time, the covered period, the domains or subject the briefing contains, and the home country, plus the bullets for the notes set out for it?
 - Is the content under every heading written in bullets, with the details indented as sub-bullets?
-- Do the briefing, including the overview, and the chat reply consist of content that readers can use in their work, with information about the collection process, including how much of the body text was read and which topics news was collected for, omitted?
+- Do the briefing, including the overview, and the chat reply omit information about the collection process, including how much of the body text was read and which topics news was collected for?
 - Does a briefing in the chat, whether daily, weekly, or monthly, place the implications and outlook as its last section and end with the last bullet of that section?
 - Do the summaries consist of newly written sentences?

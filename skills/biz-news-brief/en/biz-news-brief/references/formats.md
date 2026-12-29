@@ -4,10 +4,10 @@ These criteria set the structure of the briefing for each frequency, the way to 
 
 ## Common structure
 
-Every briefing runs in the order of overview, news by topic, and implications and outlook. A weekly briefing places the weekly features between the overview and the news by topic. With the facts placed first and the interpretation last, readers already know the news when they go on to read what it means.
+Every briefing runs in the order of overview, news by topic, and implications and outlook. A weekly briefing places the weekly features between the overview and the news by topic. With the facts placed first and the interpretation last, readers first learn the news on which the interpretation rests.
 
 - (Bullets) Write the content under every heading in bullets. Put the main content in main bullets that start with `-`, and the details in sub-bullets that are indented by four spaces and start with `+`. Use sub-bullets when there are two or more details of equal rank, and merge a single detail into the main bullet. Write one sentence per bullet.
-- (Sequence) Write the sub-bullets of an item with facts only, in the sequence that fits the article under the "Writing criteria" section of SKILL.md. Describe why an item deserves attention and what it means for work in the implications and outlook.
+- (Sequence) Write the sub-bullets of an item with facts only, in the sequence that fits the article under the "Writing criteria" section of SKILL.md. Write any interpretation of an item in the implications and outlook.
 - (Representative source) Cite it after the last bullet of the item in a blockquote that starts with `>`. When there are several sources to cite, separate the blockquotes with blank lines.
 - (Overview) State the reference time and time zone, the covered period, the domains or subject that the briefing contains, and the home country in one line in the first main bullet. When one of the notes set out in the "Scope of the reply" section of SKILL.md applies, add one main bullet for each. For an invalid RSS feed the user named, give its name. For a requested file that cannot be created, give its format. For a named subject covered with news from before the covered period, give the subject and the publication date (for example, "{Subject}: news published on {publication date}, before the covered period"). The overview consists of the first main bullet and these note bullets.
 - (News) Arrange items from the highest rank under the selection criteria in Step 4 of SKILL.md. For a block, topic, feature, or additional material type without an adopted item, omit the heading as well.
@@ -42,7 +42,7 @@ Every briefing runs in the order of overview, news by topic, and implications an
 - {One sentence with the change or problem that arose in that situation}
     + {Event that shows the change or problem}
     + {Another related event and the relation between the events}
-- {One sentence with what that change or problem means for work}
+- {One sentence with whom that change or problem affects and how}
     + {Who is affected and which decision it concerns}
     + {Who else is affected and which decision it concerns}
 - {One sentence with the expected change}
@@ -101,7 +101,7 @@ A weekly briefing places the news by topic after the weekly features. For each t
 - {One sentence with the change or problem that arose in that situation}
     + {Event that shows the change or problem}
     + {Another related event and the relation between the events}
-- {One sentence with what that change or problem means for work}
+- {One sentence with whom that change or problem affects and how}
     + {Who is affected and which decision it concerns}
     + {Who else is affected and which decision it concerns}
 - {One sentence with the expected change}
@@ -138,7 +138,7 @@ A monthly briefing adds the additional material types to the format of the daily
 - {One sentence with the change or problem that arose in that situation}
     + {Event that shows the change or problem}
     + {Another related event and the relation between the events}
-- {One sentence with what that change or problem means for work}
+- {One sentence with whom that change or problem affects and how}
     + {Who is affected and which decision it concerns}
     + {Who else is affected and which decision it concerns}
 - {One sentence with the expected change}
@@ -148,7 +148,7 @@ A monthly briefing adds the additional material types to the format of the daily
 
 ## File output
 
-When the user asks for a file, output the implications and outlook in the chat and provide the full content as a file.
+When the user asks for a file, write the briefing as a file in one of the formats below and present only the file in the chat.
 
 | Format | How to write it |
 |---|---|
