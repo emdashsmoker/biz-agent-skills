@@ -59,6 +59,7 @@ Changelog rules
 - Changed the default writing style of briefings in Korean to noun endings (a style the user names comes first, and the under way, under review, and planned stages are marked at the end of the sentence) (#192)
 - Changed the main bullet of an item to give the object and the result of the action as well (#192)
 - Removed the conversion of character limits into words for other languages from the Korean edition (#192)
+- Changed the main bullet of an item to one sentence that follows the 5W1H, with the date first (previously the party, the date, and the action) (#193)
 
 * 브리핑의 출력 형식을 모든 제목 아래의 불릿과 들여쓴 하위 불릿으로 변경 (#182)
 * 출처가 확인되지 않은 소식의 처리 방식을 브리핑 제외로 변경 (#182)
@@ -89,6 +90,7 @@ Changelog rules
 * 한국어 브리핑의 기본 문체를 개조식 명사형으로 변경 (사용자 지정 문체 우선 적용, 진행, 검토, 예정 단계는 종결부에 표기) (#192)
 * 상위 불릿의 서술 범위를 행위의 대상 및 결과까지로 변경 (#192)
 * 한국어판에서 글자 수 상한의 외국어 단어 수 환산 기준 삭제 (#192)
+* 상위 불릿의 작성 기준을 날짜, 주체, 행위 순서의 5W1H 준수로 변경 (기존 주체, 날짜, 행위 순서) (#193)
 
 ### clear-comm
 - Added a check on the basis of each request, proposal and commitment (a sentence without a confirmed basis is deleted, and the user is asked outside the text whether to include it when the purpose of the text needs it) (#188)
