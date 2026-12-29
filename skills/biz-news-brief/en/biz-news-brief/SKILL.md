@@ -94,7 +94,7 @@ Use the titles and snippets in search results to find candidates. Write a summar
 
 ### Step 6. Write
 
-Choose the format for the frequency in references/formats.md and apply the "Writing criteria" and "Implications and outlook" sections below. If the execution environment can rename the conversation, title it with the date of the reference time and the type of briefing (for example, "2026/01/05 (Mon) Daily Briefing").
+Choose the format for the frequency in references/formats.md and apply the "Writing criteria" and "Implications and outlook" sections below. If the execution environment can rename the conversation, title it with the date of the reference time and the type of briefing (for example, "2026/01/05 (Mon) Daily News Briefing").
 
 ### Step 7. Check
 
