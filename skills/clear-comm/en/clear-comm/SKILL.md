@@ -147,6 +147,14 @@ Write the content of a text (ideas, claims, and so on) and its wording (sentence
 - Write opinions as the writer's judgment, such as "I think X" or "I propose X." State the source of each fact. For what happened on the writer's side, cite a source only when the reader can look it up in a document.
 - When you ask the reader to decide, state for each option how its cost, schedule, and result differ. If the writer recommends an option, name it and give the reason. If the decision has a deadline, state it.
 
+### Requests and prior agreement
+
+Write a request, proposal, or commitment after confirming its basis in what the user asked for, what the reader asked for, an agreement already reached, a role, a contract, a rule, and so on. A request or commitment without prior agreement, even in a single sentence, reaches the reader as an official statement and leads to new work and responsibility for the reader, a third party, or the writer.
+
+- (What to check) Check whether the text adds new work, responsibility, cost, or schedule for the reader, a third party, or the writer. Also check whether it contains a proposal outside what the user and the reader asked for. Typical examples are requests for cooperation, requests to submit material, naming a person in charge or a deadline, and commitments to follow-up work.
+- (How to check) Name the actor of each sentence and confirm who takes on what. Apply the same method to indirect sentences such as "Cooperation from the related departments is needed."
+- (Handling) When the basis is confirmed, keep the sentence. When the basis is not confirmed, delete the sentence. If the deleted content is needed for the purpose of the text, ask the user outside the text whether to include it. Deletion is the default, so keep the sentence deleted when the user gives no answer or cannot answer, as in an automated workflow. For example, when the user asked only for a notice of a meeting schedule, delete "Each department is asked to submit its material in advance" and ask whether to include the request for material.
+
 ### Consistency
 
 Within the same context, keep definitions, scope, and criteria as you first set them.
@@ -313,6 +321,7 @@ Thank you,
 - Apart from greetings, acknowledgments, thanks, and apologies, is there no sentence whose deletion leaves the reader with the same information?
 - Is the reader's task written as an action, with a weekday, date, or time when it has a deadline?
 - Does every claim have grounds, and does every fact about the case come from the information you were given?
+- Did you confirm the basis of each request, proposal, and commitment in what the user asked for, what the reader asked for, an agreement already reached, a role, a contract, a rule, and so on?
 - Does every number support a specific idea, fit the content of the whole text, and remain necessary for delivering that idea?
 - Does each sentence hold one idea?
 - Do thanks and apology each appear at most once, with their object stated?

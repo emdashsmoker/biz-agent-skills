@@ -1,6 +1,6 @@
 ---
 name: pre-delivery-check
-description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, references in place of content, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including framework and tool names and engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
+description: "Checks and fixes a draft (report, proposal, technical document) at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, references in place of content, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including framework and tool names and engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, unagreed requests, legal risk). Finalize mode (default) returns only the revised draft with certain content. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -48,14 +48,14 @@ Finalize mode works like a system instruction. When the model writes new text, i
 
 - Make the response the revised draft alone. The fact that a check took place, area names, edit history, the skill name, and framework names (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
 - Keep only certain content in the draft. Change uncertain or ambiguous content into certain content, and delete it after the check before deletion when nothing supports a change. A draft that keeps blanks, requests for confirmation, or placeholders carries those defects into delivery.
-- Keep judgment statements, because they are the writer's decisions, and state them so they read one way within the range the draft's evidence supports.
+- Keep judgment statements, because they are the writer's decisions, and state them so they read one way within the range the draft's evidence supports. Keep a request, proposal, or commitment when the requests and prior agreement check in disclosure suitability confirms its basis.
 - Revise with information inside the draft and material you checked. For each defect, first set a target state in the positive form and revise the draft to match it. Setting the target state first gives the same defect the same direction of fix throughout the draft. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
 - When a deletion or edit breaks the link between sentences, rewrite the link with content from the draft. When deletions empty a section, delete its heading as well.
 - Keep the original format (paragraphs, tables, list markers). When the draft arrives as a file and the environment can produce files, return a file in the same format.
 
 ### Check before deletion
 
-Before deleting unconfirmed content in finalize mode, check for grounds in the order below. This procedure applies to content whose deletion removes information from the draft (fact statements, numbers, and statements that contain unfinished markers). Ask the user only about content the search for grounds leaves unconfirmed, because many questions add to the user's workload.
+Before deleting unconfirmed content in finalize mode, check for grounds in the order below. This procedure applies to content whose deletion removes information from the draft (fact statements, numbers, statements that contain unfinished markers, and statements whose basis in a request or prior agreement is unconfirmed). Ask the user only about content the search for grounds leaves unconfirmed, because many questions add to the user's workload.
 
 - (Search for grounds) Look for grounds to keep the content elsewhere in the draft, in material the user provided, and in material you can open directly. When a search tool is available, search the web as well. When you find grounds, keep or revise the content as confirmed.
 - (Question) After checking the whole draft, collect the content without grounds and ask the user for grounds in a single question. For each item, give its location, the statement, and the grounds needed. Ask in a separate message before presenting the revised draft, and leave the question out of the revised draft.
@@ -101,7 +101,7 @@ Use the cynical reader's doubts and challenges as leads for finding defects. Con
 | Logic | So what is the claim? Why does this differ from the earlier statement? |
 | Evidence | Who confirmed this? Were only the numbers that fit the conclusion chosen? |
 | Expression | Why can this not be said in plain words? What remains once the modifiers are deleted? |
-| Disclosure suitability | Does any information here harm me or other stakeholders? Does any wording invite misunderstanding? |
+| Disclosure suitability | Does any information here harm me or other stakeholders? Does any wording invite misunderstanding? Does the draft add work or responsibility without prior agreement? |
 
 ## Check procedure
 
@@ -358,9 +358,7 @@ The target reader must understand and accept the draft on first reading.
 
 ## 5. Disclosure suitability
 
-Apply the security and personal data check and the law and contracts check at every disclosure scope. Apply the external sensitivity check only to external submission and public release. These checks look for risk signals. The writer and the responsible staff make the final legal call.
-
-Revise sensitive information by this rule. When generalizing the information keeps the point of the sentence, generalize it. When the information itself is the point of the sentence, delete the sentence.
+Apply the security and personal data check, the requests and prior agreement check, and the law and contracts check at every disclosure scope. Apply the external sensitivity check only to external submission and public release. These checks look for risk signals. The writer and the responsible staff make the final legal call. Revise sensitive information by this rule. When generalizing the information keeps the point of the sentence, generalize it. When the information itself is the point of the sentence, delete the sentence.
 
 ### Security and personal data
 
@@ -371,11 +369,16 @@ Revise sensitive information by this rule. When generalizing the information kee
 
 ### External sensitivity
 
-Information with external sensitivity causes no problem inside the organization but harms the writer, the organization, or a third party when it reaches readers outside the disclosure scope.
+Information with external sensitivity causes no problem inside the organization but harms the writer, the organization, or a third party when it reaches readers outside the disclosure scope. Typical examples: names of clients and partners, contract terms and amounts, internal results and measurements, plans and schedules not yet public, internal evaluations of people, departments, or business partners, internal abbreviations and project code names, and content from material marked with a security classification.
 
-- Typical examples: names of clients and partners, contract terms and amounts, internal results and measurements, plans and schedules not yet public, internal evaluations of people, departments, or business partners, internal abbreviations and project code names, and content from material marked with a security classification.
 - (How to check) When you can state who would suffer harm and what the harm would be if the sentence reached readers in the disclosure scope, the information is sensitive.
 - (Fix) Generalize a client name to its industry, an amount to a size range, and a code name to the work it covers. Delete a sentence whose point disappears when generalized.
+
+### Requests and prior agreement
+
+- (What to check) Check whether the draft adds new work, responsibility, cost, or schedule for the counterpart, a third party, or the writer. Also check whether it contains a proposal outside what the user and the counterpart asked for. A request or commitment without prior agreement, even in a single sentence, reaches the counterpart as an official statement and leads to new work and responsibility for the people concerned. Typical examples are requests for cooperation, requests to submit material, naming a person in charge or a deadline, and commitments to follow-up tasks.
+- (How to check) Restore the actor of each sentence and confirm who takes on what. Apply the same method to indirect statements such as "Cooperation from related departments needed". Compare what you find with what the user asked for, what the counterpart asked for, the purpose of the document (the items requested in an official letter asking for cooperation, the content proposed in a proposal, etc.), an agreement already reached, a role, a contract, a rule, and so on.
+- (Fix) When the basis is confirmed, keep the statement. When the basis is not confirmed, delete the statement after the check before deletion. For example, compare "Each department to submit additional material" in a meeting report with what the meeting agreed, and delete it when the meeting made no such agreement.
 
 ### Law and contracts
 
@@ -484,14 +487,11 @@ The response deletes the meta statements ("From here we define", "the user's que
 
 ## Pre-delivery check
 
-After the checklist, read the revised draft again from start to finish through the eyes of the target reader. Finalizing involves many cases no rule can settle in advance.
-
-- Revise any sentence or expression the reader would find awkward or hard to follow, even when no rule in this skill covers it.
-- When applying a rule produces a result the reader would find less natural than leaving it unapplied, revise toward what the reader finds natural.
-- Make revisions for naturalness within the bounds of certain content and the disclosure suitability standards.
+After the checklist, read the revised draft again from start to finish through the eyes of the target reader. Finalizing involves many cases no rule can settle in advance. Revise any sentence or expression the reader would find awkward or hard to follow, even when no rule in this skill covers it. When applying a rule produces a result the reader would find less natural than leaving it unapplied, revise toward what the reader finds natural. Make revisions for naturalness within the bounds of certain content and the disclosure suitability standards.
 
 - (Both modes) Do the facts, numbers, and judgments in revised sentences match the original? Claim strength adjustments and revisions based on fact checks are the exception
 - (Both modes) Do the facts and numbers you added come from the draft or material you checked?
+- (Both modes) Did you confirm the basis of each request, proposal, and commitment, such as a request or a prior agreement?
 - (Both modes) Did editing create new defects? Check the whole revised draft once more for structure, logic, evidence, expression, and disclosure suitability, in that order
 - (Both modes) Does anything still feel awkward when you read from start to finish as the target reader?
 - (Both modes) Did you read from start to finish as the cynical reader and confirm every doubted spot against the check standards?
