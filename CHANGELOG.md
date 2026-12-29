@@ -54,6 +54,11 @@ Changelog rules
 - Removed the exclusion of environment analysis reports and single fact checks from the skill description (#186)
 - Changed the names of two topics used as briefing headings to "Major industrial technologies" and "Major arts and culture" (previously "Other industrial technology" and "Other culture and arts") (#190)
 - Changed the names of a deal type and of a group in the benchmarks feature to "Major listings" and "major fields of comparative evaluation" (previously "Other listings" and "other fields") (#190)
+- Added a check of each item right after it is written (the fact, its basis, and an explanation of the whole item within 30 seconds) (#192)
+- Added a check of each sentence in the items and in the implications and outlook (fact and basis, references in place of content, meta statements, contrast wording, engineering phrasing, register, modifying clauses, and grammar) (#192)
+- Changed the default writing style of briefings in Korean to noun endings (a style the user names comes first, and the under way, under review, and planned stages are marked at the end of the sentence) (#192)
+- Changed the main bullet of an item to give the object and the result of the action as well (#192)
+- Removed the conversion of character limits into words for other languages from the Korean edition (#192)
 
 * 브리핑의 출력 형식을 모든 제목 아래의 불릿과 들여쓴 하위 불릿으로 변경 (#182)
 * 출처가 확인되지 않은 소식의 처리 방식을 브리핑 제외로 변경 (#182)
@@ -79,6 +84,11 @@ Changelog rules
 * 스킬 설명에서 환경분석 보고서와 단일 사실 확인 질문의 제외 문구 삭제 (#186)
 * 브리핑 제목으로 쓰이는 세부 주제의 이름을 "주요 산업 기술", "주요 문화예술"로 변경 (기존 "그 밖의 산업 기술", "그 밖의 문화예술") (#190)
 * 거래 구분 및 비교 평가 특집의 분류 이름을 "주요 상장", "주요 비교 평가 분야"로 변경 (기존 "그 밖의 상장", "그 밖의 분야") (#190)
+* 항목 작성 직후의 항목 점검 추가 (사실, 근거, 항목 전체의 30초 이내 설명) (#192)
+* 항목과 시사점 및 전망의 문장 점검 추가 (사실 및 근거, 참조 표현, 메타 서술, 대비 표현, 공학투, 격식, 관형절, 문법) (#192)
+* 한국어 브리핑의 기본 문체를 개조식 명사형으로 변경 (사용자 지정 문체 우선 적용, 진행, 검토, 예정 단계는 종결부에 표기) (#192)
+* 상위 불릿의 서술 범위를 행위의 대상 및 결과까지로 변경 (#192)
+* 한국어판에서 글자 수 상한의 외국어 단어 수 환산 기준 삭제 (#192)
 
 ### clear-comm
 - Added a check on the basis of each request, proposal and commitment (a sentence without a confirmed basis is deleted, and the user is asked outside the text whether to include it when the purpose of the text needs it) (#188)
