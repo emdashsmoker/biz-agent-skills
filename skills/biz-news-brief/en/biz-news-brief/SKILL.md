@@ -9,7 +9,7 @@ compatibility: "Needs at least one of web search, news feeds, or a tool connecte
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends. The same applies to the files in references/.
 
-Organize the latest news and business trends into a briefing that planners, consultants, researchers, and others can use in their work. A briefing consists of an overview, highlights, news by topic, and implications and outlook. Readers learn the main changes of the covered period from the highlights and follow the links to the originals for the news they care about.
+Organize the latest news and business trends into a briefing that planners, consultants, researchers, and others can use in their work. A briefing consists of an overview, news by topic, and implications and outlook. Readers check the facts of the covered period in the news by topic and learn what those facts mean for work from the implications and outlook. They follow the links to the originals for the news they care about.
 
 ## Terms
 
@@ -79,7 +79,7 @@ Merge several reports of the same event into one item. When the items adopted in
 | 3 | Attention | Items covered by more independent news outlets. Count one wire story carried unchanged by several outlets as one report |
 | 4 | Recency | Items whose new facts were published later |
 
-Choose 3-5 items for the highlights from all items by the same selection criteria. If there are fewer than 3 items in total, include all of them. Omit from the briefing any block without an adopted item.
+Omit from the briefing any block without an adopted item.
 
 The briefing includes every subject the user named directly in the request. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, include the most recent news on that subject that meets the source condition, together with its publication date, and note in one line in the overview that the news predates the covered period. Topics the user did not name directly contain only news from the covered period.
 
@@ -118,16 +118,6 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 | A change or problem (movement in earnings or prices, incident, dispute, and so on) | Situation in which the change or problem arose, content of the change or problem, response of the parties or its result | SCR (Situation, Complication, Resolution) |
 | An answer to an issue or question (survey, research, court decision, and so on) | Situation in which the problem was raised, problem raised, issue or question addressed, confirmed answer | SCQA (Situation, Complication, Question, Answer) |
 
-### Highlights
-
-Write the highlights from the facts of the items chosen in Step 4, by the criteria below. With the situation, the change, and the response described in sequence, readers who stop at the highlights still learn the main changes of the covered period and how they unfolded.
-
-- (Sequence) Describe the main situation of the covered period, the change or problem that arose in that situation, and the response of the parties or its result, in that order (the SCR structure). For an item that conveys an answer to an issue or question, describe the issue or question addressed after the change or problem, and end with the confirmed answer (the SCQA structure).
-- (Connecting items) Connect items that share a cause or affect the same target, and write one bullet for each stage. Write an item that is unrelated to the others in a single bullet in the same sequence. Order the connected items and the unrelated items among themselves by rank under the selection criteria.
-- (Facts) Write every stage from facts confirmed in the body text of the chosen items, and omit any stage the body text does not confirm. Describe the relation between items as far as the body text confirms it, and write interpretation in the implications and outlook.
-- (Wording) Use the names of the structures and their stages only as a guide for writing, and write the facts of each stage directly in the highlights.
-- (Length) Keep the highlights as a whole within about 150 words.
-
 ### Sentences
 
 - Explain technical terms and abbreviations once, at first use, so that first-time readers can follow.
@@ -140,21 +130,31 @@ Write the highlights from the facts of the items chosen in Step 4, by the criter
 - Fill the briefing and the chat reply with content that readers can use in their work. The overview consists of the scope of the briefing and the notes set out below. The rest of the content consists of confirmed facts, implications, and outlook.
 - The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each. The user needs to know what happened to the feeds, subjects, and files they named in order to decide on the next request.
 - Omit information about the collection process from the briefing, including the overview, and from the chat reply, and answer in the chat when the user asks about it. This information includes the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, candidates that were not adopted, and so on. The briefing shows what it covers through its headings and items and shows its basis through the links of the representative sources, so readers can use it in their work without a note on the collection process.
-- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When you provide the briefing as a file, the reply consists of the highlights and the file.
+- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When you provide the briefing as a file, the reply consists of the implications and outlook and the file.
 
 ## Implications and outlook
 
-Derive implications in the order below. Put the key message in the main bullet, and describe the connected events and the decisions they concern in separate sub-bullets.
+The implications and outlook connect the news by topic into one story and describe what it means for work. Tell one story under each level 3 heading, in the order below. In a briefing without those headings, the whole section tells one story.
 
-1. Connect two or more items that share a cause or affect the same target. If press reports confirm a causal relation, describe it as cause and effect. If they confirm only that the events happened in the same period, describe only the coincidence in time.
-2. Describe whose decision the connected change concerns and which decision it is (cost, demand, regulatory response, investment, schedule, and so on).
-3. Refer to the supporting events by name within the sentence. Readers can then check the basis directly in the implication itself.
+| Order | Stage | What to describe |
+|---|---|---|
+| 1 | Situation | The situation that the connected items show together |
+| 2 | Change or problem | The change or problem that arose in that situation, and its cause or effect |
+| 3 | Issue | The issue raised by the change or problem. Describe it, as a statement, only when the news confirms an issue that is still unsettled |
+| 4 | Implication | An interpretation of whose decision the change or problem concerns and which decision it is (cost, demand, regulatory response, investment, schedule, and so on) |
+| 5 | Outlook | The expected change, the conditions under which it holds, the expected timing, and the indicators or dates to watch |
 
-If there are too few items to connect, limit the implications to what each item means for work.
+The sequence without the issue is the SCR (Situation, Complication, Resolution) structure, and the sequence with the issue is the SCQA (Situation, Complication, Question, Answer) structure. Orders 4 and 5 together form the last stage of both structures.
 
-In the outlook, put the expected change in the main bullet, and state the supporting facts, the conditions under which the outlook holds, the expected timing, and the indicators or dates to watch in the sub-bullets. Keep the supporting facts in a separate bullet from the conditions and timing. Readers can compare these with later news and check for themselves whether the outlook came true.
+- (Central change) Choose the change at the center of the story from the items that rank high under the selection criteria, and connect the items that share its cause or affect the same target. Describe the situation, the change or problem, and the issue from facts confirmed in the connected items. If press reports confirm a causal relation, describe it as cause and effect. If they confirm only that the events happened in the same period, describe only the coincidence in time. If there are no items to connect, tell the story of the central item alone.
+- (Main bullets) Write one main bullet for each stage, and let it pick up from the stage before it. The main bullets, read in order on their own, must make sense as one story from the situation to the outlook.
+- (Sub-bullets) Describe what readers need to understand the main bullet, such as the relation between events, who is affected, and the conditions and timing of the outlook. Refer to the supporting events by name, and describe their details in the news by topic. Readers can then find the news by that name and check the basis.
+- (Figures) Describe sizes and changes in words. Figures such as amounts, rates, and index levels are in the news by topic, so use only a figure whose removal would change the meaning of the story.
+- (Wording) Use the names of the structures and their stages only as a guide for writing, and write the content of each stage directly in the briefing.
 
-For a briefing that covers the market domain, write the implications in the order of industries and companies, finance and real estate, and overall. The implications for industries and companies include the IT industry and companies as well as IPOs and M&A. The implications for finance and real estate include the stock market, the crypto asset market, the real estate market, and the bond and derivatives market. For a briefing that covers several domains, write the implications of each domain first, and write the overall implications for all domains once at the end.
+Readers can compare the conditions, timing, and indicators or dates of the outlook with later news and check for themselves whether it came true.
+
+For a briefing that covers the market domain, write the implications and outlook in the order of industries and companies, finance and real estate, and overall. Industries and companies includes the IT industry and companies as well as IPOs and M&A. Finance and real estate includes the stock market, the crypto asset market, the real estate market, and the bond and derivatives market. For a briefing that covers several domains, write the implications and outlook of each domain first, and write the overall implications and outlook for all domains once at the end. Center the overall story on the relations between domains, so that it conveys a meaning of its own beside those of each domain.
 
 ## Usage notes
 
@@ -174,9 +174,9 @@ For a briefing that covers the market domain, write the implications in the orde
 - Does each event appear as a single item under a single topic?
 - Do the items contain facts, and do the implications and outlook contain interpretation?
 - Do the sub-bullets of each item follow the sequence that fits the article, with content only and no names of structures or stages?
-- Does every outlook have a basis, conditions, timing, and indicators or dates to watch?
-- Do the highlights follow the sequence set in the writing criteria, with facts confirmed in the body text only and no names of structures or stages?
-- Are the highlights within about 150 words, and can readers grasp the main changes of the covered period from the highlights alone?
+- Do the main bullets of the implications and outlook, read in order on their own, make sense as one story from the situation to the outlook?
+- Do the implications and outlook contain content only, with no names of structures or stages, and only the figures that the meaning of the story needs?
+- Does every outlook have conditions, timing, and indicators or dates to watch?
 - Does the overview consist of a first bullet that states the reference time, the covered period, the domains or subject the briefing contains, and the home country, plus the bullets for the notes set out for it?
 - Is the content under every heading written in bullets, with the details indented as sub-bullets?
 - Do the briefing, including the overview, and the chat reply consist of content that readers can use in their work, with information about the collection process, including how much of the body text was read and which topics news was collected for, omitted?
