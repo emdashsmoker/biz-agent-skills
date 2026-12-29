@@ -1,6 +1,6 @@
 ---
 name: biz-news-brief
-description: "Turns the latest news and business trends into a work briefing. Covers domestic and international news for a day, week, month, or custom period, across the macro environment (politics and policy, macroeconomy, society, technology), the market (industries and companies, finance, real estate, IPOs and M&A), and cultural industries. Links each item to its original and adds implications and an outlook. Uses web search by default, plus MCP tools, RSS feeds, and submitted material. Outputs a chat reply, Markdown file, HTML dashboard, and so on. Use this skill when the user asks for '/biz-news-brief', 'news briefing', 'summarize the news today', 'trends this week', 'monthly trends', 'market briefing', 'industry news', 'organize RSS feeds', or 'news dashboard', or wants to follow recent news for work. Excludes environment analysis reports from systematic literature research and single fact checks. Read references/coverage.md (topics), references/sources.md (sources), and references/formats.md (formats)."
+description: "Turns the latest news and business trends into a briefing. Covers domestic and international news for a day, week, month, or custom period, across the macro environment (politics and policy, macroeconomy, society, technology), the market (industries and companies, finance, real estate, IPOs and M&A), and cultural industries. Links each item to its original and adds implications and an outlook. Uses web search by default, plus MCP tools, RSS feeds, and submitted material. Outputs a chat reply, Markdown file, HTML dashboard, and so on. Use this skill when the user asks for '/biz-news-brief', 'news briefing', 'summarize the news today', 'trends this week', 'monthly trends', 'market briefing', 'industry news', 'organize RSS feeds', or 'news dashboard', or wants to follow recent news or business trends. Read references/coverage.md (topics), references/sources.md (sources), and references/formats.md (formats)."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 compatibility: "Needs at least one of web search, news feeds, or a tool connected to news material. Uses code execution for calculations and file output."
 ---
@@ -9,7 +9,7 @@ compatibility: "Needs at least one of web search, news feeds, or a tool connecte
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends. The same applies to the files in references/.
 
-Organize the latest news and business trends into a briefing that planners, consultants, researchers, and others can use in their work. A briefing consists of an overview, highlights, news by topic, and implications and outlook. Readers learn the main changes of the covered period from the highlights and follow the links to the originals for the news they care about.
+Organize the latest news and business trends into a briefing. A briefing consists of an overview, news by topic, and implications and outlook.
 
 ## Terms
 
@@ -28,14 +28,14 @@ Organize the latest news and business trends into a briefing that planners, cons
 | Official release | Material published directly by a party to the event or by the authority in charge, such as press releases, corporate disclosures, statistics, laws, and court decisions |
 | Representative source | The source linked in an item |
 | Fact | Content confirmed in the body text of the collected material |
-| Implication | What one or more items mean for work |
+| Implication | An interpretation of whom the change confirmed in the items affects and how |
 | Outlook | A future change described on the basis of confirmed facts |
 
 ## Procedure
 
 ### Step 1. Set the scope
 
-Check the request and the conversation for the conditions below. Apply the default to any condition that is not stated. State the resulting covered period and home country in the overview together with the reference time and the domains or subject that the briefing contains. Every condition has a default, so the same procedure also works where the user cannot answer, such as in scheduled runs.
+Check the request and the conversation for the conditions below. Apply the default to any condition that is not stated. State the resulting covered period and home country in the overview together with the reference time and the domains or subject that the briefing contains.
 
 | Condition | How to choose | Default |
 |---|---|---|
@@ -68,7 +68,7 @@ Adopt a candidate as an item when it meets all of the conditions below. Treat a 
 
 - (Period) The publication time falls within the covered period. Adopt an event that happened before the covered period when a new fact about it was confirmed within the period, and describe the new fact first.
 - (Source) It has at least one source that the "Source quality" section of references/sources.md tells you to use first. Material the user names counts as a source that meets this condition. Describe it in the way the same section sets out.
-- (Relevance to work) You can describe in one sentence its effect on at least one of policy, regulation, cost, demand, competition, technology, and funding.
+- (Effect) You can describe in one sentence its effect on at least one of policy, regulation, cost, demand, competition, technology, and funding.
 
 Merge several reports of the same event into one item. When the items adopted in a block exceed the maximum set in Step 1, compare them by the selection criteria below in order. If an earlier criterion settles the ranking, follow it. If items tie, compare them by the next criterion. Include items in the briefing from the highest rank down to the maximum.
 
@@ -79,13 +79,13 @@ Merge several reports of the same event into one item. When the items adopted in
 | 3 | Attention | Items covered by more independent news outlets. Count one wire story carried unchanged by several outlets as one report |
 | 4 | Recency | Items whose new facts were published later |
 
-Choose 3-5 items for the highlights from all items by the same selection criteria. If there are fewer than 3 items in total, include all of them. Omit from the briefing any block without an adopted item.
+Omit from the briefing any block without an adopted item.
 
 The briefing includes every subject the user named directly in the request. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, include the most recent news on that subject that meets the source condition, together with its publication date, and note in one line in the overview that the news predates the covered period. Topics the user did not name directly contain only news from the covered period.
 
 ### Step 5. Check the facts
 
-Use the titles and snippets in search results to find candidates. Write a summary after reading the body text. The body text is the text of an article or document read by opening its page. When the search tool provides the body text of an article with its results, use the part it provides as body text too. Adopt a candidate when the body text you read confirms the party, the date, and the action of the event. If it does not, look for the body text of another press report or an official release on the same event. If no other body text is available either, drop the candidate. Write every sentence of an item from facts in the body text you read. Readers check the full original through the link of the representative source, so the representative source shows the basis of the item.
+Use the titles and snippets in search results to find candidates. Write a summary after reading the body text. The body text is the text of an article or document read by opening its page. When the search tool provides the body text of an article with its results, use the part it provides as body text too. Adopt a candidate when the body text you read confirms the party, the date, and the action of the event. If it does not, look for the body text of another press report or an official release on the same event. If no other body text is available either, drop the candidate. Write every sentence of an item from facts in the body text you read.
 
 - (Parties and dates) Confirm the names of people and organizations, the date of the event, and the publication date in the body text.
 - (Event stage) Identify which of the stages below applies and reflect it in the verbs of the summary. In effect means the decision has taken legal effect or the action is complete. Under way means the decision is being carried out. Under review means a party to the event has said that it has not decided yet. Unconfirmed means the event was reported without confirmation from a party to it.
@@ -118,43 +118,31 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 | A change or problem (movement in earnings or prices, incident, dispute, and so on) | Situation in which the change or problem arose, content of the change or problem, response of the parties or its result | SCR (Situation, Complication, Resolution) |
 | An answer to an issue or question (survey, research, court decision, and so on) | Situation in which the problem was raised, problem raised, issue or question addressed, confirmed answer | SCQA (Situation, Complication, Question, Answer) |
 
-### Highlights
-
-Write the highlights from the facts of the items chosen in Step 4, by the criteria below. With the situation, the change, and the response described in sequence, readers who stop at the highlights still learn the main changes of the covered period and how they unfolded.
-
-- (Sequence) Describe the main situation of the covered period, the change or problem that arose in that situation, and the response of the parties or its result, in that order (the SCR structure). For an item that conveys an answer to an issue or question, describe the issue or question addressed after the change or problem, and end with the confirmed answer (the SCQA structure).
-- (Connecting items) Connect items that share a cause or affect the same target, and write one bullet for each stage. Write an item that is unrelated to the others in a single bullet in the same sequence. Order the connected items and the unrelated items among themselves by rank under the selection criteria.
-- (Facts) Write every stage from facts confirmed in the body text of the chosen items, and omit any stage the body text does not confirm. Describe the relation between items as far as the body text confirms it, and write interpretation in the implications and outlook.
-- (Wording) Use the names of the structures and their stages only as a guide for writing, and write the facts of each stage directly in the highlights.
-- (Length) Keep the highlights as a whole within about 150 words.
-
 ### Sentences
 
 - Explain technical terms and abbreviations once, at first use, so that first-time readers can follow.
-- Write actual dates in place of "yesterday" or "recently". Readers who open the briefing later then understand the same point in time.
+- Write actual dates in place of "yesterday", "recently", and similar expressions.
 - Use figures where they are needed to show the size of an event or a change, and state the unit and the point of comparison with them.
 - Describe confirmed actions and results in place of evaluative or emotional wording. In political matters, describe the positions of all parties by the same standard.
 
 ### Scope of the reply
 
-- Fill the briefing and the chat reply with content that readers can use in their work. The overview consists of the scope of the briefing and the notes set out below. The rest of the content consists of confirmed facts, implications, and outlook.
-- The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each. The user needs to know what happened to the feeds, subjects, and files they named in order to decide on the next request.
-- Omit information about the collection process from the briefing, including the overview, and from the chat reply, and answer in the chat when the user asks about it. This information includes the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, candidates that were not adopted, and so on. The briefing shows what it covers through its headings and items and shows its basis through the links of the representative sources, so readers can use it in their work without a note on the collection process.
-- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When you provide the briefing as a file, the reply consists of the highlights and the file.
+- The briefing and the chat reply consist of the overview, confirmed facts, implications, and outlook. The overview states the scope of the briefing and the notes set out below.
+- The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each.
+- Give information about the collection process, such as the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, and candidates that were not adopted, only in the chat and only when the user asks.
+- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook.
 
 ## Implications and outlook
 
-Derive implications in the order below. Put the key message in the main bullet, and describe the connected events and the decisions they concern in separate sub-bullets.
+Connect the news by topic and write in the SCR (situation, complication, resolution) or SCQA (situation, complication, question, answer) structure. The resolution or answer carries the implications and outlook.
 
-1. Connect two or more items that share a cause or affect the same target. If press reports confirm a causal relation, describe it as cause and effect. If they confirm only that the events happened in the same period, describe only the coincidence in time.
-2. Describe whose decision the connected change concerns and which decision it is (cost, demand, regulatory response, investment, schedule, and so on).
-3. Refer to the supporting events by name within the sentence. Readers can then check the basis directly in the implication itself.
+- Write one line in a main bullet for each stage, and give the supporting news in sub-bullets.
+- Write the main bullets so that they read as one story on their own.
+- Use figures only where the story needs them.
+- Describe cause and effect only where press reports confirm the causal relation.
+- Write content only, with no names of structures or stages in the briefing.
 
-If there are too few items to connect, limit the implications to what each item means for work.
-
-In the outlook, put the expected change in the main bullet, and state the supporting facts, the conditions under which the outlook holds, the expected timing, and the indicators or dates to watch in the sub-bullets. Keep the supporting facts in a separate bullet from the conditions and timing. Readers can compare these with later news and check for themselves whether the outlook came true.
-
-For a briefing that covers the market domain, write the implications in the order of industries and companies, finance and real estate, and overall. The implications for industries and companies include the IT industry and companies as well as IPOs and M&A. The implications for finance and real estate include the stock market, the crypto asset market, the real estate market, and the bond and derivatives market. For a briefing that covers several domains, write the implications of each domain first, and write the overall implications for all domains once at the end.
+For a briefing that covers several domains, write this section domain by domain. Divide the market domain into industries and companies (including the IT industry and companies, IPOs and M&A) and finance and real estate (including the stock market, the crypto asset market, the real estate market, and the bond and derivatives market). When the section is divided, write an overall part once at the end on how a change in one domain affects the others.
 
 ## Usage notes
 
@@ -174,11 +162,10 @@ For a briefing that covers the market domain, write the implications in the orde
 - Does each event appear as a single item under a single topic?
 - Do the items contain facts, and do the implications and outlook contain interpretation?
 - Do the sub-bullets of each item follow the sequence that fits the article, with content only and no names of structures or stages?
-- Does every outlook have a basis, conditions, timing, and indicators or dates to watch?
-- Do the highlights follow the sequence set in the writing criteria, with facts confirmed in the body text only and no names of structures or stages?
-- Are the highlights within about 150 words, and can readers grasp the main changes of the covered period from the highlights alone?
+- Do the main bullets of the implications and outlook read as one story, with the basis in sub-bullets?
+- Are the implications and outlook free of the names of structures and stages, with figures only where the story needs them?
 - Does the overview consist of a first bullet that states the reference time, the covered period, the domains or subject the briefing contains, and the home country, plus the bullets for the notes set out for it?
 - Is the content under every heading written in bullets, with the details indented as sub-bullets?
-- Do the briefing, including the overview, and the chat reply consist of content that readers can use in their work, with information about the collection process, including how much of the body text was read and which topics news was collected for, omitted?
+- Do the briefing, including the overview, and the chat reply omit information about the collection process?
 - Does a briefing in the chat, whether daily, weekly, or monthly, place the implications and outlook as its last section and end with the last bullet of that section?
 - Do the summaries consist of newly written sentences?

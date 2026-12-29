@@ -44,6 +44,14 @@ Changelog rules
 - Changed the highlights to run from the main situation of the covered period to the change or problem that arose in it and the response or its result, within about 150 words (news that answers an issue adds the issue and the confirmed answer) (#184)
 - Changed the first stage in the details of an item from the previous situation to the situation in which the change or problem arose (#184)
 - Changed the titles of the daily, weekly and monthly briefings to "Daily News Briefing", "Weekly News Briefing" and "Monthly News Briefing" (the conversation title uses the same wording) (#185)
+- Removed the highlights from the daily, weekly and monthly briefings (#186)
+- Changed the implications and outlook to one story from the situation through the complication to the answer (one line per stage with the supporting news in sub-bullets, and a question stage where the story needs it) (#186)
+- Changed the use of figures in the implications and outlook to the figures that the story needs (#186)
+- Changed the implications to describe whom a change affects and how (#186)
+- Removed the required conditions, timing and indicators from the outlook (#186)
+- Changed the overall implications and outlook to how a change in one domain affects the others (#186)
+- Removed the output of the highlights in the chat when the user asks for a file (#186)
+- Removed the exclusion of environment analysis reports and single fact checks from the skill description (#186)
 
 * 브리핑의 출력 형식을 모든 제목 아래의 불릿과 들여쓴 하위 불릿으로 변경 (#182)
 * 출처가 확인되지 않은 소식의 처리 방식을 브리핑 제외로 변경 (#182)
@@ -59,6 +67,14 @@ Changelog rules
 * 핵심 요약의 서술 순서를 대상 기간의 주요 상황, 변화나 문제, 대응이나 결과 순서로 변경 (전체 500자 이내, 쟁점에 대한 답을 전달하는 소식은 쟁점 및 확인된 답 추가) (#184)
 * 항목별 세부 내용의 첫 단계를 이전 상황에서 변화나 문제가 발생한 상황으로 변경 (#184)
 * 일간, 주간, 월간 브리핑의 제목을 "일간 뉴스 브리핑", "주간 뉴스 브리핑", "월간 뉴스 브리핑"으로 변경 (대화 제목에도 같은 명칭 적용) (#185)
+* 일간, 주간, 월간 브리핑의 핵심 요약 삭제 (#186)
+* 시사점 및 전망의 구성을 상황, 문제, 답으로 이어지는 하나의 이야기로 변경 (단계마다 한 줄 작성, 근거가 된 소식은 하위 불릿에 기재, 필요한 경우 질문 단계 추가) (#186)
+* 시사점 및 전망의 수치 사용 범위를 이야기에 꼭 필요한 경우로 변경 (#186)
+* 시사점의 내용을 변화의 영향을 받는 대상과 그 영향으로 변경 (#186)
+* 전망의 필수 기재 항목에서 조건, 시기, 확인할 지표 삭제 (#186)
+* 전체 시사점 및 전망의 내용을 한 영역의 변화가 다른 영역에 주는 영향으로 변경 (#186)
+* 파일 요청 시 대화창의 핵심 요약 출력 삭제 (#186)
+* 스킬 설명에서 환경분석 보고서와 단일 사실 확인 질문의 제외 문구 삭제 (#186)
 
 ## 2026-12-28
 
