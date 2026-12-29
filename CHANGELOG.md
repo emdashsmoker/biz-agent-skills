@@ -89,6 +89,19 @@ Changelog rules
 * 공감에 관한 작성 규칙의 "기존에 없던 책임이나 위험"을 "기존에 없었고 협의되지 않은 책임이나 위험"으로 변경 (#188)
 * 섹션 이름 "요청과 협의 여부"를 "책임과 협의 여부"로 변경 (#189)
 
+### digest
+- Added a rule that assigns work, responsibility, cost or schedule only with a confirmed basis such as an agreement, a decision, an instruction or an acceptance (indirect statements such as "Inclusion needs checking" included) (#191)
+- Added a rule that writes open proposals, requests and opinions as such (for example "Pilot delay proposed") (#191)
+- Added the owner of a settled action item to the question asked before writing minutes (only when the owner is not confirmed) (#191)
+- Changed the next steps in the minutes from every item mentioned in the transcript to settled action items with a confirmed owner (an item whose owner is still not confirmed after the question is left out, and the section is left out when no item remains) (#191)
+- Removed the items that need further checking from the takeaways in a briefing (#191)
+
+* 업무, 책임, 비용, 일정 부과 서술의 근거 확인 규칙 추가 (합의, 결정, 지시, 수락 등을 근거로 인정, "반영 여부 확인 필요" 등 완곡한 서술 포함) (#191)
+* 결정 전 제안, 요청, 의견의 서술어 규칙 추가 ("시범 도입 시기 연기 제안" 등 발언의 성격에 맞는 서술어 사용) (#191)
+* 회의록 작성 전 질문에 후속 조치의 실행자 추가 (실행자가 확인되지 않은 경우에만 질의) (#191)
+* 회의록의 향후 계획 수록 대상을 녹취록의 언급 항목에서 실행자가 확인된 결정 조치로 변경 (질의 후에도 실행자가 확인되지 않은 조치는 제외, 해당 조치가 없으면 섹션 생략) (#191)
+* 브리핑의 시사점에서 추가 확인 과제 삭제 (#191)
+
 ### logical-write
 - Changed the acceptance rule to replace statements that read as a responsibility or risk that is new and was not agreed on (previously any new responsibility or risk) (#188)
 

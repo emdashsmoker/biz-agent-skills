@@ -288,6 +288,8 @@ Set a per-input character limit with `--max-chars` so the conversion results rea
 These principles apply to meeting minutes, briefings, and reports.
 
 - Use only what the input contains. Do not add claims, judgments, figures, or plans that are not in the input.
+- Write a statement that assigns work, responsibility, cost, schedule, and so on (an action item, a request for cooperation, naming a person in charge or a deadline, and so on) only when the input or the user's request or description confirms a basis for it, such as an agreement, a decision, an instruction, or an acceptance. The rule covers what is assigned to the user, to people or organizations in the input, and to third parties. A write-up reads as an official record, so a statement without a basis, even a single sentence, leads to new work and responsibility for the people concerned. Apply this rule to the next steps in meeting minutes, the takeaways in a briefing, the solutions in a report, and so on. Apply it also to indirect statements such as "Cooperation from related departments needed", "Inclusion needs checking", and so on.
+- Write a proposal, request, or opinion that has not reached an agreement or decision with a predicate that shows what kind of remark it was, such as "proposed", "requested", and so on (for example "Pilot delay proposed", "Review of a budget increase requested", and so on).
 - Correct recognition errors in transcripts, auto-generated captions, and auto-generated meeting transcripts. Targets are words misheard as similar-sounding words, wrong word spacing, repeated segments, and sentences that do not connect to their surroundings.
 - Correct only when surrounding sentences or other mentions in the input narrow the right spelling down to one option. If they do not, keep the original spelling. Apply the same test to proper nouns and technical terms.
 - Write write-ups in the user language, including when the input is in another language.
@@ -298,7 +300,7 @@ These principles apply to meeting minutes, briefings, and reports.
 
 Group by speaker, topic, or time. If the user names no grouping, group by topic. For a recording, finish transcription, correct the transcript, and treat it as the meeting transcript. Convert recordings and caption files for time-based grouping with `--timestamps`.
 
-Before you start writing, check whether the meeting name, date and time, and attendees appear in the transcript or the user's description. Ask the user about the unconfirmed fields in a single question. When asking for the meeting name, also suggest a name based on the main agenda. Leave out the line for any field the user asks to omit or does not know. When grouping by speaker or naming owners in the next steps, if the transcript labels speakers without names (for example "Speaker 1"), ask in the same question for each speaker's name. If the user prefers not to say, keep the transcript labels.
+Before you start writing, check whether the meeting name, date and time, and attendees appear in the transcript or the user's description. Ask the user about the unconfirmed fields in a single question. When asking for the meeting name, also suggest a name based on the main agenda. Leave out the line for any field the user asks to omit or does not know. When grouping by speaker or naming owners in the next steps, if the transcript labels speakers without names (for example "Speaker 1"), ask in the same question for each speaker's name. If the user prefers not to say, keep the transcript labels. If the owner of an action item settled in the meeting is not confirmed, ask for that owner in the same question as well. Leave out of the minutes any action item whose owner is still not confirmed after the question.
 
 ```markdown
 # Meeting overview
@@ -326,8 +328,9 @@ Before you start writing, check whether the meeting name, date and time, and att
 - Write the purpose from the transcript as one concise, clear simple sentence with a single subject and predicate.
 - The default format for the date and time is `YYYY-MM-DD HH:MM-HH:MM` on a 24-hour clock (for example 2026-03-05 14:00-15:30). If the user's region writes dates and times differently, follow that convention (for example 03/05/2026 2:00-3:30 PM for a user in the United States). Use the user's local time zone for the times.
 - Separate attendees with commas.
-- Write three to five lines for the next steps. If the transcript has fewer than three items, write only those.
-- Write each next-step line as one sentence that states the owner's action item. Include the deadline, the deliverable's recipient, and the deliverable mentioned in the transcript (for example "(Minsu Kim) Pilot rollout plan draft to be reported to the executives by November 20", "(Jiyoung Park) Vendor data check results to be shared with the security team by next Friday", and similar lines).
+- In the next steps, write the action items that the meeting agreed on, decided, or instructed, and those that the owner took on, and include only those whose owner is confirmed. Proposals and requests that have not reached an agreement or decision go under the discussion heading.
+- Write three to five lines for the next steps. If there are fewer than three such action items, write only those. If there are none, leave out the next steps section.
+- Write each next-step line as one sentence that states the owner's action item. Include the deadline, the deliverable's recipient, and the deliverable confirmed in the transcript or the user's description (for example "(Minsu Kim) Pilot rollout plan draft to be reported to the executives by November 20", "(Jiyoung Park) Vendor data check results to be shared with the security team by next Friday", and similar lines). Leave out a deadline, recipient, or deliverable that is not confirmed.
 - Do not indent level-1 lines. Indent level-2 lines.
 - Do not duplicate the information in a header (for example a speaker name, an agenda item, and so on) in the labels or sentences under it.
 - Use a level-2 label in cases where the evidence needs structuring (for example, when the evidence falls into several categories, expresses a complex concept, and so on).
@@ -362,7 +365,7 @@ Three to five lines
 
 - Fill the overview only with fields confirmed by the conversion metadata or the user's description. Leave out unconfirmed fields entirely.
 - Write the content in the order it appears in the input. Videos and audio follow time order. Cover every topic without omission, with no length limit.
-- In takeaways, write the implications of the content and the items that need further checking. Do not write forecasts or judgments the input does not support.
+- In takeaways, write the implications of the content. Do not write forecasts or judgments the input does not support.
 
 ## Report
 
@@ -437,14 +440,17 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - Did the model guidance include the explanation of the model and the reason for the recommendation?
 - Is every topic in the input reflected?
 - Are there no claims, judgments, figures, or plans that the input lacks?
+- Was a basis such as an agreement, a decision, an instruction, or an acceptance confirmed for every statement that assigns work, responsibility, cost, schedule, and so on?
+- Is every proposal, request, or opinion that has not reached an agreement or decision written with a predicate that fits the kind of remark it was?
 - Does every number support a specific part of the message, fit the content of the whole output, and remain necessary for delivering the message?
 - Does every correction meet the correction test?
 - Does the overview contain only confirmed fields?
 - If any input was truncated, was the user told?
-- Before writing minutes, were the unconfirmed meeting name, date and time, and attendees asked about?
+- Before writing minutes, were the unconfirmed meeting name, date and time, attendees, and owners of action items asked about?
 - Does every claim in the minutes carry evidence?
 - Is each header in the minutes used as its grouping specifies, with its information not duplicated in the labels or sentences under it?
-- Is each next-step line a sentence with the deadline, the deliverable's recipient, and the deliverable mentioned in the transcript?
+- Is each next-step line an action item settled by an agreement, a decision, an instruction, an acceptance, and so on, and does it begin with a confirmed owner?
+- Are the deadline, the deliverable's recipient, and the deliverable in the next steps confirmed in the transcript or the user's description?
 - Is no paragraph missing from the translation?
 - Are headings, labels, and bullets classified by one criterion without overlap or omission?
 - Does each heading use only the symbols and numbers it needs and state the higher concept that covers all its sub-items, with the level directly below not repeating the content of the heading?
