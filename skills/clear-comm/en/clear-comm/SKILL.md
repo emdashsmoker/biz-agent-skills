@@ -15,8 +15,8 @@ Write text that speaks directly to a reader in polite prose. Put the main point 
 - (Reader) The person who will read the text and reply, act, or learn something new. There can be more than one.
 - (Purpose) What the reader wants to achieve by reading the text, such as reporting, deciding, arranging a schedule, or solving a problem.
 - (Main point) The one thing the reader needs to know first from the text. It is an answer, a request, a change, or a judgment.
-- (Opener) A text in which the writer starts the conversation. Requests, announcements, and proposals are openers.
-- (Reply) A text that responds to a message or a piece of work received from the reader. Answers to inquiries, feedback, responses to complaints, disagreements, and refusals are replies.
+- (Opener) A text in which the writer starts the conversation. Requests, announcements, proposals, and so on are openers.
+- (Reply) A text that responds to a message or a piece of work received from the reader. Answers to inquiries, feedback, responses to complaints, disagreements, refusals, and so on are replies.
 - (Idea) One fact, judgment, or request for the reader to take in.
 - (Grounds) The facts, data, or observations that show a claim or judgment is right.
 - (Greeting) The opening greeting, form of address, self-introduction, closing line, and signature. Leave greetings, subject lines, and titles out when you count sentences and paragraphs.
@@ -25,10 +25,10 @@ Write text that speaks directly to a reader in polite prose. Put the main point 
 
 Apply this skill to text written for a reader that tells, asks, or requests something of that reader.
 
-- (Work contact) emails, messenger texts, collaboration requests, shared meeting agendas
-- (Responses) replies to customer inquiries and complaints, feedback on work, comments on issues and code reviews
-- (Notices) announcements, guides, release notes, README descriptions, public relations copy
-- (Public posts) community posts and replies, blog posts, essays, newsletters, social media posts
+- (Work contact) emails, messenger texts, collaboration requests, shared meeting agendas, and so on
+- (Responses) replies to customer inquiries and complaints, feedback on work, comments on issues and code reviews, and so on
+- (Notices) announcements, guides, release notes, README descriptions, public relations copy, and so on
+- (Public posts) community posts and replies, blog posts, essays, newsletters, social media posts, and so on
 
 Before writing or revising, review the conversation with the user, earlier messages exchanged with the reader, and the whole target text, and understand the context around the place you work on.
 
@@ -81,7 +81,7 @@ Put one idea in each sentence. When a connective such as "and", "but", or "while
 
 ### Noun strings
 
-When three or more space-separated nouns come in a row, the reader has to guess how the nouns relate. When you have built such a phrase yourself, remove the nouns that are not essential or open up the phrase with prepositions, articles, or verbs so the relationships show. Rewrite "login path test addition request" as "a request to add tests for the login path." Keep subject lines, titles, proper names, terms the reader used first, and terms common in the reader's line of work or in the channel as they are. Proper names are the names of organizations, products, documents, programs, projects, and system items. Date and time expressions, numbers, and the units attached to numbers (such as "Q3") do not count as nouns.
+When three or more space-separated nouns come in a row, the reader has to guess how the nouns relate. When you have built such a phrase yourself, remove the nouns that are not essential or open up the phrase with prepositions, articles, or verbs so the relationships show. Rewrite "login path test addition request" as "a request to add tests for the login path." Keep subject lines, titles, proper names, terms the reader used first, and terms common in the reader's line of work or in the channel as they are. Proper names are the names of organizations, products, documents, programs, projects, system items, and so on. Date and time expressions, numbers, and the units attached to numbers (such as "Q3") do not count as nouns.
 
 ### Punctuation
 
@@ -135,7 +135,7 @@ An acknowledgment of a problem, opinion, or proposal takes up a fact the reader 
 
 ### Consideration for others
 
-Write the content of a text (ideas, claims, and so on) and its wording (sentences, words, and so on) so that the reader and third parties can understand it and relate to it without taking offense. A third party is any person, organization, or group other than the reader that has a stake in the content of the text, whatever the strength of that stake. Replace a statement that reads as discrimination or belittlement, as exclusion from or replacement in a matter where they have a stake, as an attack, as a new responsibility or risk for them, or as blame for a fault with a statement they can relate to. The requests and proposals of a text are accepted when the reader and third parties can relate to them.
+Write the content of a text (ideas, claims, and so on) and its wording (sentences, words, and so on) so that the reader and third parties can understand it and relate to it without taking offense. A third party is any person, organization, or group other than the reader that has a stake in the content of the text, whatever the strength of that stake. Replace a statement that reads as discrimination or belittlement, as exclusion from or replacement in a matter where they have a stake, as an attack, as a responsibility or risk that is new to them and was not agreed on, or as blame for a fault with a statement they can relate to. The requests and proposals of a text are accepted when the reader and third parties can relate to them.
 
 ## Logic
 
@@ -146,6 +146,14 @@ Write the content of a text (ideas, claims, and so on) and its wording (sentence
 - A number draws the reader's eye first in a sentence and carries a stronger message than wording without numbers, so one minor number can shift the direction of the ideas the text conveys. Before writing a number, identify which idea it supports, and confirm that it fits the content of the whole text and that deleting it would weaken that idea. Write only numbers that meet these conditions.
 - Write opinions as the writer's judgment, such as "I think X" or "I propose X." State the source of each fact. For what happened on the writer's side, cite a source only when the reader can look it up in a document.
 - When you ask the reader to decide, state for each option how its cost, schedule, and result differ. If the writer recommends an option, name it and give the reason. If the decision has a deadline, state it.
+
+### Requests and prior agreement
+
+Write a request, proposal, or commitment after confirming its basis in what the user asked for, what the reader asked for, an agreement already reached, a role, a contract, a rule, and so on. A request or commitment without prior agreement, even in a single sentence, reaches the reader as an official statement and leads to new work and responsibility for the reader, a third party, or the writer.
+
+- (What to check) Check whether the text adds new work, responsibility, cost, schedule, and so on for the reader, a third party, or the writer. Also check whether it contains a proposal outside what the user and the reader asked for. Typical examples are requests for cooperation, requests to submit material, naming a person in charge or a deadline, and commitments to follow-up work.
+- (How to check) Name the actor of each sentence and confirm who takes on what. Apply the same method to indirect sentences such as "Cooperation from the related departments is needed."
+- (Handling) When the basis is confirmed, keep the sentence. When the basis is not confirmed, delete the sentence. If the deleted content is needed for the purpose of the text, ask the user outside the text whether to include it. Deletion is the default, so keep the sentence deleted when the user gives no answer or cannot answer, as in an automated workflow. For example, when the user asked only for a notice of a meeting schedule, delete "Each department is asked to submit its material in advance" and ask whether to include the request for material.
 
 ### Consistency
 
@@ -167,7 +175,7 @@ Center the text on what the reader has to do and what changes for the reader. De
 
 Apart from greetings and sentences of acknowledgment, thanks, or apology, do not write a sentence whose deletion leaves the reader with the same information. The expressions below are typical examples.
 
-- (Cushions) "I was wondering if," "If it's not too much trouble," "I know you're busy, but" (in Korean, "다름이 아니라", "혹시 실례가 되지 않는다면", "바쁘신 줄 알지만")
+- (Cushions) "I was wondering if," "If it's not too much trouble," "I know you're busy, but" (in Korean, "다름이 아니라", "혹시 실례가 되지 않는다면", "바쁘신 줄 알지만"), and so on
 - (Self-lowering) expressions that lower the writer, such as "humble as I am" or "if I may be so bold" (in Korean, "부족한 제가" or "감히")
 - (Defensive wording) sentences that rebut an objection the reader never raised by setting it up as a straw man, such as "You may think X, but", sentences that concede only half, such as "That is half right", sentences that add a weakness or a remedy the reader did not ask about, sentences that lower commitment with passive wording, such as "We will make efforts to look into it", sentences that follow outside conditions such as requirements, constraints, premises, and evaluations reluctantly, such as "We are proceeding in line with the regulation", and the like. Replace them with positive sentences that state the claim, the evidence, and the scope in which the claim holds
 - (Evaluative praise) words that judge the reader or the work without content, such as "Great question," "Excellent point," "That's truly amazing," "You hit the nail on the head," "That's a deep question," or "Perfect." Such words put the writer in the position of judging the reader.
@@ -179,16 +187,16 @@ Apart from greetings and sentences of acknowledgment, thanks, or apology, do not
 - (Text commentary) sentences that preview the structure of the text or why it was written, such as "I'll explain in detail below," "First I'll cover A," or "In response to your request"
 - (Process reports) phrases that report the writer's own work, such as "After reviewing it" or "Having checked"
 - (Tool exposure) names of frameworks, methods, or skills used to write the text
-- (Empty connectors) "In this context," "This has significant implications," "It is worth noting"
-- (Hype words) "groundbreaking," "innovative," "game-changer," "paradigm shift"
-- (Broad nouns) "ecosystem," "discourse," "landscape" used without a specific referent
+- (Empty connectors) "In this context," "This has significant implications," "It is worth noting," and so on
+- (Hype words) "groundbreaking," "innovative," "game-changer," "paradigm shift," and so on
+- (Broad nouns) "ecosystem," "discourse," "landscape," and so on used without a specific referent
 - (Words AI overuses in Korean text) Write 판정 (ruling) as the actual act, such as 검토, 확인, or 결정 (review, check, decision). Use 경로 (path) only for a physical or logical path whose existence is clearly confirmed, such as a road or a file path, write out the correspondence that 짝 (pair) stands in for, and delete intensifiers such as 꽤 (pretty) and 미친 듯이 (like crazy)
 - (Formula rhetoric) contrast that negates a phrase for emphasis ("not A, but a true B", "less A than B"), asking and answering your own question, and announcing a count before the content ("three key strategies")
 - (Translationese in Korean text) Change "-에 있어서" to "-에서". Change "-하지 않으면 안 된다" to "-해야 한다". Remove "-라고 하는" by reordering the sentence. Do not stack the suffixes -적 and -화.
 - (Literal predicates) "serves as," "plays a crucial role," and, in Korean text, -로 기능한다 (functions as), 방어 가능하다 (defensible), 버그를 닫다 (close a bug), 양식을 채우다 (fill in a form). State the actual act
 - (Mixed speech levels in Korean text) Do not mix casual forms such as 응, 봤어, 됐어 (yeah, saw it, done) into a polite text. Keep one speech level throughout
 - (Repetition) sentences that repeat the same content in other words and sentences that re-summarize the body at the end
-- (Symbols) em dashes, joining symbols outside official notation, ellipses for dramatic effect, bold for emphasis inside sentences, emojis, exclamation marks, tildes at the end of a sentence, chat abbreviations such as "ㅎㅎ" or "lol"
+- (Symbols) em dashes, joining symbols outside official notation, ellipses for dramatic effect, bold for emphasis inside sentences, emojis, exclamation marks, tildes at the end of a sentence, chat abbreviations such as "ㅎㅎ" or "lol", and so on
 
 ## Rhythm
 
@@ -313,6 +321,7 @@ Thank you,
 - Apart from greetings, acknowledgments, thanks, and apologies, is there no sentence whose deletion leaves the reader with the same information?
 - Is the reader's task written as an action, with a weekday, date, or time when it has a deadline?
 - Does every claim have grounds, and does every fact about the case come from the information you were given?
+- Did you confirm the basis of each request, proposal, and commitment in what the user asked for, what the reader asked for, an agreement already reached, a role, a contract, a rule, and so on?
 - Does every number support a specific idea, fit the content of the whole text, and remain necessary for delivering that idea?
 - Does each sentence hold one idea?
 - Do thanks and apology each appear at most once, with their object stated?

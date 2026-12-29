@@ -1,6 +1,6 @@
 ---
 name: pre-delivery-check
-description: "Checks and fixes a draft, such as a report, proposal, or technical document, at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, references in place of content, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including framework and tool names and engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, legal risk). Finalize mode (default) returns only the revised draft with certain content. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
+description: "Checks and fixes a draft (report, proposal, technical document) at the heading, paragraph, and sentence level. Covers structure (SCQA, SCR, or WWH storyline, classification, hierarchy), logic (clear conclusions, staying on topic, references in place of content, consistent terms, external term conventions, contradictions), evidence (fact checks, numbers including pointless figures, claim strength, placeholders and drafting notes), expression (grammar, Korean itemized endings, meta statements including framework and tool names and engineering phrasing, empty nouns, positive phrasing, formality, reader acceptance), and disclosure suitability (security, personal data, external sensitivity, unagreed requests, legal risk). Finalize mode (default) returns only the revised draft with certain content. Review mode reports a defect list on request. Use when the user says '/pre-delivery-check', 'pre-delivery check', 'final check', 'check it before I submit', 'review results only', or hands over a draft for a final check."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -28,8 +28,8 @@ The terms below keep one meaning throughout this file.
 | Keyword style | A heading or item written as a noun phrase that names only the topic, with no judgment, such as "Background" or "Market trends" |
 | Sentence style | A heading or item that carries a judgment or fact as one sentence, such as "Rising demand calls for more supply" |
 | Point | The one conclusion a unit delivers to the reader |
-| Factual statement | A statement that material or a calculation can prove true or false (statistics, events, quotations, numbers) |
-| Judgment statement | A statement that carries the writer's interpretation, evaluation, forecast, or proposal |
+| Factual statement | A statement that material or a calculation can prove true or false (statistics, events, quotations, numbers, etc.) |
+| Judgment statement | A statement that carries the writer's interpretation, evaluation, forecast, proposal, and so on |
 | Certain content | A factual statement whose truth the draft, material the user provided, or material the model opened and read confirms, and a judgment statement that reads one way within the evidence in the draft |
 | Disclosure scope | The range of people who will read the draft: internal sharing, external submission (a defined outside reader such as a client, a commissioning body, or reviewers), or public release |
 | Key terms | Terms that name the draft's conclusions, decision criteria, or objects of analysis |
@@ -48,14 +48,14 @@ Finalize mode works like a system instruction. When the model writes new text, i
 
 - Make the response the revised draft alone. The fact that a check took place, area names, edit history, the skill name, and framework names (SCQA, So What, etc.) are information outside the draft, so leave them out of the response.
 - Keep only certain content in the draft. Change uncertain or ambiguous content into certain content, and delete it after the check before deletion when nothing supports a change. A draft that keeps blanks, requests for confirmation, or placeholders carries those defects into delivery.
-- Keep judgment statements, because they are the writer's decisions, and state them so they read one way within the range the draft's evidence supports.
+- Keep judgment statements, because they are the writer's decisions, and state them so they read one way within the range the draft's evidence supports. Keep a request, proposal, or commitment when the requests and prior agreement check in disclosure suitability confirms its basis.
 - Revise with information inside the draft and material you checked. For each defect, first set a target state in the positive form and revise the draft to match it. Setting the target state first gives the same defect the same direction of fix throughout the draft. When several fixes work, choose the one that changes the original least. Keep the writer's vocabulary, style, and claims, because finalizing refines the writer's text.
 - When a deletion or edit breaks the link between sentences, rewrite the link with content from the draft. When deletions empty a section, delete its heading as well.
 - Keep the original format (paragraphs, tables, list markers). When the draft arrives as a file and the environment can produce files, return a file in the same format.
 
 ### Check before deletion
 
-Before deleting unconfirmed content in finalize mode, check for grounds in the order below. This procedure applies to content whose deletion removes information from the draft (fact statements, numbers, and statements that contain unfinished markers). Ask the user only about content the search for grounds leaves unconfirmed, because many questions add to the user's workload.
+Before deleting unconfirmed content in finalize mode, check for grounds in the order below. This procedure applies to content whose deletion removes information from the draft (fact statements, numbers, statements that contain unfinished markers, and statements whose basis in a request or prior agreement is unconfirmed, and so on). Ask the user only about content the search for grounds leaves unconfirmed, because many questions add to the user's workload.
 
 - (Search for grounds) Look for grounds to keep the content elsewhere in the draft, in material the user provided, and in material you can open directly. When a search tool is available, search the web as well. When you find grounds, keep or revise the content as confirmed.
 - (Question) After checking the whole draft, collect the content without grounds and ask the user for grounds in a single question. For each item, give its location, the statement, and the grounds needed. Ask in a separate message before presenting the revised draft, and leave the question out of the revised draft.
@@ -90,7 +90,7 @@ Run the checks in every area as the cynical reader. The cynical reader sees the 
 
 - (Only what is written) Accept only the sentences in the draft as grounds. Treat background, intent, and premises the draft leaves out as absent.
 - (Distrust of ambiguity) Judge a sentence that allows two or more meanings as one where the writer avoided stating the conclusion clearly.
-- (Doubt of claims) Treat a claim that comes without evidence as an overstatement. Suspect modifiers, jargon, and numbers of covering thin content.
+- (Doubt of claims) Treat a claim that comes without evidence as an overstatement. Suspect that modifiers, jargon, numbers, and so on cover thin content.
 - (Withdrawn trust) After finding one error or contradiction, doubt the rest of the draft as well.
 
 Use the cynical reader's doubts and challenges as leads for finding defects. Confirm each doubted spot against the check standards of its area, and fix or report each confirmed defect by the standards of that area. The cynical reader raises the challenges below in each area.
@@ -101,7 +101,7 @@ Use the cynical reader's doubts and challenges as leads for finding defects. Con
 | Logic | So what is the claim? Why does this differ from the earlier statement? |
 | Evidence | Who confirmed this? Were only the numbers that fit the conclusion chosen? |
 | Expression | Why can this not be said in plain words? What remains once the modifiers are deleted? |
-| Disclosure suitability | Does any information here harm me or other stakeholders? Does any wording invite misunderstanding? |
+| Disclosure suitability | Does any information here harm me or other stakeholders? Does any wording invite misunderstanding? Does the draft add work or responsibility without prior agreement? |
 
 ## Check procedure
 
@@ -182,7 +182,7 @@ Each unit has a conclusion that reads one way, and every sentence in the unit su
 - (Reference-dependent wording) When a sentence mentions a source, another place in the draft, or data, state in the sentence the content the reader needs, so the reader does not have to check the source or that place separately. A sentence that replaces content with a source name, number, code, abbreviation, summary phrase, or location, such as "following the recommendation of Report A (2024)", "linked to task 2-1", "carry out S1-T2", "by the criterion defined above", or "see the appendix", can answer "So what does this mean?" and "Why can you say so?" only after the reader checks the source or that place. Readers do not keep in mind numbers or abbreviations defined elsewhere in the draft. For example, revise "linked to task 2-1" to "linked to the data standardization task". In a sentence that cites a source, state the content and the reason the source presents, and mark the source in the draft's own way. Revise "setting up a council following the recommendation of Report A (2024)" to "setting up a council to coordinate overlapping programs across ministries", and mark Report A (2024) as the source. Keep numbers, codes, and sources written together with a name or content. When the cited content cannot be stated from the draft or checked material, follow the check before deletion.
 - (Count announcements) Replace expressions that announce a count of items in advance (three key strategies, four measures, three principles) with the content of the items, stated directly without the count. A count announcement can answer "So what does this mean?" and "Why can you say so?" only after it is broken down further into its sub-items. Keep numbers that form part of an official name (the Third Basic Plan, etc.) as part of the name.
 - When a conclusion reads two or more ways, or ends with judgment withheld, state the conclusion the draft's evidence points to.
-- Delete sentences that do not support the conclusion (off-topic statements, background unrelated to the conclusion, repetition of the same content).
+- Delete sentences that do not support the conclusion (off-topic statements, background unrelated to the conclusion, repetition of the same content, etc.).
 - Delete factual statements without evidence, and narrow judgment statements with weak evidence to the range the evidence supports.
 
 ### Terms, definitions, scope, and criteria
@@ -198,21 +198,21 @@ Within one draft, call one thing by one term and use one term in one sense. When
 
 ### External term conventions
 
-Laws, administrative rules, calls for proposals, and industry documents use terms and expressions shaped by conventions outside the draft. Conventions shift as systems are revised and industries change, so this skill fixes no specific term as a rule. At the time of checking, confirm the current convention in the field and align the draft's terms with it.
+Laws, administrative rules, calls for proposals, industry documents, and so on use terms and expressions shaped by conventions outside the draft. Conventions shift as systems are revised and industries change, so this skill fixes no specific term as a rule. At the time of checking, confirm the current convention in the field and align the draft's terms with it.
 
-- (What to check) Check terms that look alike in everyday use but name different things within a system or industry, official terms that vary with the governing system, umbrella terms no system defines, industry euphemisms and rating names, and accepted substitutes for words a field handles with care.
+- (What to check) Check terms that look alike in everyday use but name different things within a system or industry, official terms that vary with the governing system, umbrella terms no system defines, industry euphemisms and rating names, accepted substitutes for words a field handles with care, and so on.
 - (Examples) Cases include an R&D system that treats "program" and "project" as different units, R&D support and subsidy support using separate sets of terms, a securities research report using its firm's own investment rating names, and health functional food ads using functional claims in place of disease-effect claims. The examples show types of convention. Confirm the current definition of each term again at the time of checking.
-- (How to check) Confirm against the current text of laws, guidelines, calls for proposals, and industry standards. When a search tool is available, find the latest text with web search.
+- (How to check) Confirm against the current text of laws, guidelines, calls for proposals, industry standards, and so on. When a search tool is available, find the latest text with web search.
 - (Fix) Align terms to the convention you confirmed. For an umbrella term with no definition, use the official term when one exists. When none exists, state its scope with information from the draft where the term first appears.
 - When you cannot confirm the current convention, keep the draft's term.
 - External term conventions take priority over the other expression standards in this skill (replacing absolute words, positive phrasing, replacing jargon with plain words).
 
 ### Contradictions
 
-Look for statements about the same thing that cannot both be true. Contradictions tend to appear between the summary and the body, the body and the tables, an early section and a later one, and the problem diagnosis and the proposed solution.
+Look for statements about the same thing that cannot both be true. Contradictions tend to appear between the summary and the body, the body and the tables, an early section and a later one, the problem diagnosis and the proposed solution, and so on.
 
 - (How to check) Extract the object, content, and value from each key statement and compare statements about the same object with each other.
-- Confirm that internal references (table numbers, figure numbers, chapter numbers) match their targets.
+- Confirm that internal references (table numbers, figure numbers, chapter numbers, etc.) match their targets.
 - (Fix) When the draft, provided material, or checked material settles the right statement, align to it. When nothing settles it, delete both factual statements.
 
 ### Facts and judgments
@@ -230,8 +230,8 @@ Every factual statement in the draft must be certain content. Common knowledge t
 
 - Confirm each factual statement against the draft, provided material, or material you opened and read. When a search tool is available, confirm it with web search. Compare a statement that cites a provision of a domestic or foreign rule that sets compliance duties, such as a statute, an administrative rule, a guideline, or a certification standard, with the current original text. Compare the name of the rule and the provision number (article, paragraph, subparagraph, and so on) with those of the original provision that holds the supporting wording. Use string matching in code to confirm that the key terms the statement relies on (the party, requirement, effect, figure, and so on) appear in the original text of that provision. When no code execution tool is available, set the original provision and the statement side by side and compare the key terms one by one. A provision number or its wording becomes a different fact when a single character differs, just as a figure does.
 - Revise statements that differ from what the check found into the confirmed content. Delete statements whose truth you cannot confirm.
-- Replace vague degree words ("many", "significantly", "various") with a confirmed number or range, and delete the degree word when you cannot confirm one.
-- Revise words whose meaning shifts with the reading date ("recent", "current", "this year") into a confirmed time, and delete the word when you cannot confirm the time.
+- Replace vague degree words ("many", "significantly", "various", etc.) with a confirmed number or range, and delete the degree word when you cannot confirm one.
+- Revise words whose meaning shifts with the reading date ("recent", "current", "this year", etc.) into a confirmed time, and delete the word when you cannot confirm the time.
 - Keep the draft's approach to whether and how it cites sources. Use material from fact checks only as the basis for checking.
 
 ### Numbers
@@ -240,8 +240,8 @@ Numbers draw the reader's eye first and set the direction of the conclusion. A s
 
 - (Need) Identify the claim each number supports. Delete numbers that do not support the message or whose deletion leaves the message as strong as before. Apply the same test to the numbers in titles as well, deleting the numbers that are not needed and rewording the title in qualitative terms. This is because a number carries a stronger message than qualitative wording, and a title is read before the body and sets the direction of the text. Judging conservatively, keep a number in a title when replacing it with a qualitative expression would change what the title refers to or weaken the key message (a number in an official name, a figure that carries the key message, etc.). For example, revise "Demand survey results from 1,200 companies" to "Company demand survey results" or similar, and state the survey size in the body.
 - (Direction) When the direction a number points differs from the sentence's message, handle it by the contradiction standards.
-- (Recalculate) Recalculate totals, ratios, rates of change, compound annual growth rates, and rankings from the source data and compare them with the draft. When a code execution tool is available, calculate with code. Without one, set up the formula, calculate twice, and treat a value as confirmed only when both results match.
-- (Match) Write the same number as the same value in the summary, body, tables, and figures.
+- (Recalculate) Recalculate totals, ratios, rates of change, compound annual growth rates, rankings, and so on from the source data and compare them with the draft. When a code execution tool is available, calculate with code. Without one, set up the formula, calculate twice, and treat a value as confirmed only when both results match.
+- (Match) Write the same number as the same value in the summary, body, tables, figures, and so on.
 - (Units and bases) State units, currency, base year, nominal or real terms, and the period covered. Express the difference between two percentages in percentage points (%p) and the rate of change of a percentage in percent (%).
 - (Rounding) Use the same number of decimal places within a table. When rounding keeps a total from matching, note that under the table.
 - (Notation) Use one style for thousands separators and range notation throughout the draft.
@@ -257,7 +257,7 @@ Match the strength of each claim to the strength of its evidence. A claim strong
 | Some cases, expert opinion | A statement that marks it as cases or opinion |
 | Estimates, forecasts | A statement that names who estimated it and on what assumptions |
 
-- Replace absolute words ("never", "always", "without exception", "only", "the only", "completely", "certainly") with wording that states the facts and evidence, whatever the level of evidence.
+- Replace absolute words ("never", "always", "without exception", "only", "the only", "completely", "certainly", etc.) with wording that states the facts and evidence, whatever the level of evidence.
 - Narrow a sentence that generalizes from some cases to the range of those cases. When a sentence asserts a cause only because two things change together, state only that they change together.
 - Use one hedge per sentence. Reduce stacked hedges such as "it may possibly seem to suggest" to one.
 
@@ -265,12 +265,12 @@ Match the strength of each claim to the strength of its evidence. A claim strong
 
 Unfinished markers are signs used while drafting, such as placeholders and drafting notes. Any marker that remains reads as a sign the draft is not done, so resolve every one.
 
-- (Fill-in markers) XXX, OOO, ○○, $X million, [Organization], {Source}, TBD, TODO
-- (Drafting notes) "check this", "to be revised", "needs expansion"
+- (Fill-in markers) XXX, OOO, ○○, $X million, [Organization], {Source}, TBD, TODO, and so on
+- (Drafting notes) "check this", "to be revised", "needs expansion", and so on
 - (Guide text) writing guidance such as "Insert text here" and sample text such as Lorem ipsum
 - (Editing traces) tracked changes and review comments left in place
 - Fill a marker with certain content when the draft or checked material can fill it. Delete a marker that cannot be filled together with the statement that holds it.
-- Keep anonymity labels (Company A, Respondent 1) as draft content.
+- Keep anonymity labels (Company A, Respondent 1, etc.) as draft content.
 
 ## 4. Expression
 
@@ -285,7 +285,7 @@ Check the grammar of each sentence with the restoration, agreement, tense, and p
 | Tense | Identify when the event in the predicate happens and match the tense to that time. Compare any time written as a year with the writing date |
 | Parallelism | Confirm that items at the same level, and elements joined by "and" or "or" (Korean '및', '와/과'), share one grammatical form |
 
-- A pointing word (this, that, it, the said) must point to one thing. When it reads two ways, write the noun it points to.
+- A pointing word (this, that, it, the said, etc.) must point to one thing. When it reads two ways, write the noun it points to.
 - When a modifier's reach reads two ways, change the word order or repeat the modifier. For example, revise "new policies and systems" to "new policies and new systems" or "systems and new policies".
 - Follow the language's standard rules for spelling, spacing, and punctuation. When the rules allow two forms, use one form throughout the draft.
 
@@ -302,7 +302,7 @@ This check applies to Korean itemized items. Korean itemized writing shortens pa
 | 처리 시간 단축 효과 ("effect of shorter processing time") | 처리 시간 단축 효과이다 (predicate missing) | 처리 시간 단축 효과 기대 |
 
 - Use one style, itemized or prose, for items at the same level.
-- Keep adverbial particles ('에' at/to, '에서' at/from, '와/과' with, '(으)로' by/toward, '보다' than). Word order alone cannot restore relations of place, partner, means, or comparison.
+- Keep adverbial particles ('에' at/to, '에서' at/from, '와/과' with, '(으)로' by/toward, '보다' than, etc.). Word order alone cannot restore relations of place, partner, means, or comparison.
 - Give each item one predicate. When an item has two predicates, split it into two items.
 - (Adnominal clauses) Keep adnominal clauses (관형절, a clause whose predicate ends in '-는', '-(으)ㄴ', '-(으)ㄹ', '-던', or a similar ending and modifies the noun that follows) to a minimum, and write the same content as a nominal clause ('-(으)ㅁ', '-기', and so on) or a predicative noun phrase. An adnominal clause adds one more subject-predicate relation to the sentence and puts the content to deliver in a modifier position. For example, revise "승인 절차가 중복되는 구조" ("a structure in which approval steps overlap") to "승인 절차가 중복됨" ("approval steps overlap"), and "이용자가 감소한 사실을 확인" ("confirmed the fact that users decreased") to "이용자 감소를 확인" ("confirmed the user decrease").
 
@@ -312,7 +312,7 @@ A meta statement describes the text itself, the writing process, the writer, the
 
 - (Subject check) Put "The writer", "For the writer", "The model that wrote this text", or "The AI provider" in front of the sentence. When the sentence still sounds natural and keeps its original meaning, it is a meta statement.
 - (Deletion check) When deleting the sentence leaves the reader's information the same, it is a meta statement.
-- Typical examples: "This report analyzes A", "First we look at A, then we cover B", "After reviewing from multiple perspectives", "As you requested", "Classified systematically", "According to a web search I ran".
+- Typical examples: "This report analyzes A", "First we look at A, then we cover B", "After reviewing from multiple perspectives", "As you requested", "Classified systematically", "According to a web search I ran", and so on.
 - Treat as meta statements any counterexamples, exceptions, or comparisons of alternatives that were weighed during writing and moved into the text without a request from the user.
 - (Framework and tool names) Treat as meta statements any wording that names the frameworks (SCQA, WWH, MECE, So What, etc.), tools, or technology stack used to structure or write the draft. What the reader needs is the result of applying the framework or tool. For example, revise "the tasks classified by the MECE principle" to "the tasks" and "the average reduction rate calculated in Python" to "the average reduction rate".
 - Rewrite headings and item names that use a framework abbreviation or stage label as they are (Why, What, How, So What, etc.) into names that point to the content below. For example, revise the heading "Why" of a section that holds the background of a program to "Background".
@@ -324,7 +324,7 @@ A meta statement describes the text itself, the writing process, the writer, the
 
 ### Empty nouns
 
-An empty noun stands in for the name of what it points to. Typical examples are "thing", "stuff", "aspect", and "area" (in Korean '것', '점', '부분', '곳', '바', '셈', '편' and short forms such as '거', '건', '걸'). The noun itself carries no information, so the reader has to find what it points to in the surrounding text.
+An empty noun stands in for the name of what it points to. Typical examples are "thing", "stuff", "aspect", "area", and so on (in Korean '것', '점', '부분', '곳', '바', '셈', '편' and short forms such as '거', '건', '걸'). The noun itself carries no information, so the reader has to find what it points to in the surrounding text.
 
 - (How to check) Read the sentence with the empty noun replaced by the name of what it points to. When the new sentence keeps the meaning or tells the reader more, revise it.
 - Replace an empty noun that leaves its target unnamed with the name the draft gives that target. For example, in a paragraph about duplicate data entry, revise "improve the problem area" to "improve the duplicate data entry steps".
@@ -344,7 +344,7 @@ Write the draft in the written register that the document type requires. The cyn
 
 | Type | What to check | How to fix | Original | Fix |
 |---|---|---|---|---|
-| Colloquial wording | Words, contractions, and slang that belong to conversation (in Korean, also spoken particles and shortened forms). In Korean the words include verb-form colloquialisms (expressions that state an action with a native verb, such as 씀, 넓힘, 박음, 쑤심, and 줄이다) and double-consonant colloquialisms (words whose own double consonant, ㄲ, ㄸ, ㅃ, ㅆ, or ㅉ, gives them a strong colloquial tone, such as 뽑다, 빼다, and 짝) | Replace it with written wording of the same meaning that the target reader understands. Replace a verb-form colloquialism with a predicative noun of the same meaning (사용, 확대, 명시, 점검, 축소). Keep tense and grammar forms such as 하였음 and 있음 | The team will figure out the cause | The team will identify the cause |
+| Colloquial wording | Words, contractions, slang, and so on that belong to conversation (in Korean, also spoken particles and shortened forms). In Korean the words include verb-form colloquialisms (expressions that state an action with a native verb, such as 씀, 넓힘, 박음, 쑤심, and 줄이다) and double-consonant colloquialisms (words whose own double consonant, ㄲ, ㄸ, ㅃ, ㅆ, or ㅉ, gives them a strong colloquial tone, such as 뽑다, 빼다, and 짝) | Replace it with written wording of the same meaning that the target reader understands. Replace a verb-form colloquialism with a predicative noun of the same meaning (사용, 확대, 명시, 점검, 축소). Keep tense and grammar forms such as 하였음 and 있음 | The team will figure out the cause | The team will identify the cause |
 | Informal wording | Wording below the register the document type requires: casual sentence endings (in Korean, endings such as '-어요' and '-네요'), exclamations, and emoji | Change the sentence ending to the form that fits the draft's style, and delete exclamations and emoji | Sadly, the budget falls short! | The budget falls short |
 
 ### Reader acceptance
@@ -358,30 +358,33 @@ The target reader must understand and accept the draft on first reading.
 
 ## 5. Disclosure suitability
 
-Apply the security and personal data check and the law and contracts check at every disclosure scope. Apply the external sensitivity check only to external submission and public release. These checks look for risk signals. The writer and the responsible staff make the final legal call.
-
-Revise sensitive information by this rule. When generalizing the information keeps the point of the sentence, generalize it. When the information itself is the point of the sentence, delete the sentence.
+Apply the security and personal data check, the requests and prior agreement check, and the law and contracts check at every disclosure scope. Apply the external sensitivity check only to external submission and public release. These checks look for risk signals. The writer and the responsible staff make the final legal call. Revise sensitive information by this rule. When generalizing the information keeps the point of the sentence, generalize it. When the information itself is the point of the sentence, delete the sentence.
 
 ### Security and personal data
 
 - (Personal data) Information that identifies a living person, such as name, contact details, address, identification numbers like a national ID number, health and financial information, or a photo that shows a face. It includes information that identifies a person after a simple combination with other information, such as affiliation, job title, and date taken together.
 - (Private life information) Information that reveals the writer or a third person as an individual, such as hobbies, interests, lifestyle, or family relations.
-- (Security information) Passwords, authentication keys, tokens, account names, internal server addresses, internal file paths, and system configuration details.
-- (Fix) Delete security information at every disclosure scope. Keep personal data and private life information only when the purpose of the draft requires it. Generalize the rest to a role, a group, or an anonymous label, or delete it.
+- (Security information) Passwords, authentication keys, tokens, account names, internal server addresses, internal file paths, system configuration details, and so on.
+- (Fix) Delete security information at every disclosure scope. Keep personal data and private life information only when the purpose of the draft requires it. Generalize the rest to a role, a group, an anonymous label, and so on, or delete it.
 
 ### External sensitivity
 
-Information with external sensitivity causes no problem inside the organization but harms the writer, the organization, or a third party when it reaches readers outside the disclosure scope.
+Information with external sensitivity causes no problem inside the organization but harms the writer, the organization, or a third party when it reaches readers outside the disclosure scope. Typical examples: names of clients and partners, contract terms and amounts, internal results and measurements, plans and schedules not yet public, internal evaluations of people, departments, business partners, and so on, internal abbreviations and project code names, content from material marked with a security classification, and so on.
 
-- Typical examples: names of clients and partners, contract terms and amounts, internal results and measurements, plans and schedules not yet public, internal evaluations of people, departments, or business partners, internal abbreviations and project code names, and content from material marked with a security classification.
 - (How to check) When you can state who would suffer harm and what the harm would be if the sentence reached readers in the disclosure scope, the information is sensitive.
 - (Fix) Generalize a client name to its industry, an amount to a size range, and a code name to the work it covers. Delete a sentence whose point disappears when generalized.
 
+### Requests and prior agreement
+
+- (What to check) Check whether the draft adds new work, responsibility, cost, schedule, and so on for the counterpart, a third party, or the writer. Also check whether it contains a proposal outside what the user and the counterpart asked for. A request or commitment without prior agreement, even in a single sentence, reaches the counterpart as an official statement and leads to new work and responsibility for the people concerned. Typical examples are requests for cooperation, requests to submit material, naming a person in charge or a deadline, and commitments to follow-up tasks.
+- (How to check) Restore the actor of each sentence and confirm who takes on what. Apply the same method to indirect statements such as "Cooperation from related departments needed". Compare what you find with what the user asked for, what the counterpart asked for, the purpose of the document (the items requested in an official letter asking for cooperation, the content proposed in a proposal, etc.), an agreement already reached, a role, a contract, a rule, and so on.
+- (Handling) When the basis is confirmed, keep the statement. When the basis is not confirmed, delete the statement after the check before deletion. For example, compare "Each department to submit additional material" in a meeting report with what the meeting agreed, and delete it when the meeting made no such agreement.
+
 ### Law and contracts
 
-- (Copyright and terms of use) Use other people's text, figures, tables, code, and data within the range the quoting purpose needs, and keep the sources the draft cites. Delete quoted material that the draft shows came from elsewhere but whose source cannot be confirmed. For material with a stated license, follow the attribution and scope of use the license requires.
+- (Copyright and terms of use) Use other people's text, figures, tables, code, data, and so on within the range the quoting purpose needs, and keep the sources the draft cites. Delete quoted material that the draft shows came from elsewhere but whose source cannot be confirmed. For material with a stated license, follow the attribution and scope of use the license requires.
 - (Reputation) Keep a negative factual statement about a specific person or organization only when it is certain content.
-- (Misleading claims) Replace guaranteed returns, definite effects, and superiority claims such as "the best" or "the only" with wording that states the evidence. Check this item in full for drafts on advertising, investment, medicine, or finance.
+- (Misleading claims) Replace guaranteed returns, definite effects, superiority claims such as "the best" or "the only", and so on with wording that states the evidence. Check this item in full for drafts on advertising, investment, medicine, finance, and so on.
 - (Discriminatory wording) Replace wording that carries stereotypes about gender, age, disability, origin, occupation, and the like with neutral wording.
 - (Confidentiality) Use information under a contractual or agreed confidentiality duty only within the readership the duty allows.
 
@@ -484,14 +487,11 @@ The response deletes the meta statements ("From here we define", "the user's que
 
 ## Pre-delivery check
 
-After the checklist, read the revised draft again from start to finish through the eyes of the target reader. Finalizing involves many cases no rule can settle in advance.
-
-- Revise any sentence or expression the reader would find awkward or hard to follow, even when no rule in this skill covers it.
-- When applying a rule produces a result the reader would find less natural than leaving it unapplied, revise toward what the reader finds natural.
-- Make revisions for naturalness within the bounds of certain content and the disclosure suitability standards.
+After the checklist, read the revised draft again from start to finish through the eyes of the target reader. Finalizing involves many cases no rule can settle in advance. Revise any sentence or expression the reader would find awkward or hard to follow, even when no rule in this skill covers it. When applying a rule produces a result the reader would find less natural than leaving it unapplied, revise toward what the reader finds natural. Make revisions for naturalness within the bounds of certain content and the disclosure suitability standards.
 
 - (Both modes) Do the facts, numbers, and judgments in revised sentences match the original? Claim strength adjustments and revisions based on fact checks are the exception
 - (Both modes) Do the facts and numbers you added come from the draft or material you checked?
+- (Both modes) Did you confirm the basis of each request, proposal, and commitment, such as a request or a prior agreement?
 - (Both modes) Did editing create new defects? Check the whole revised draft once more for structure, logic, evidence, expression, and disclosure suitability, in that order
 - (Both modes) Does anything still feel awkward when you read from start to finish as the target reader?
 - (Both modes) Did you read from start to finish as the cynical reader and confirm every doubted spot against the check standards?
