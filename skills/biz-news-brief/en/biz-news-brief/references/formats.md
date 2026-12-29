@@ -18,7 +18,7 @@ Every briefing runs in the order of overview, highlights, news by topic, and imp
 ## Daily briefing
 
 ```
-# Daily Briefing, {Month DD, YYYY}
+# Daily News Briefing, {Month DD, YYYY}
 
 - As of {reference time and time zone}, {covered period}, {domains or subject}, home country {country}
 
@@ -63,7 +63,7 @@ When the user asks for brief length, write each item as one main bullet with one
 A weekly briefing places the news by topic after the weekly features. For each topic, summarize domestic news and international news within 150 words each, and link every event. Place related events as sub-bullets under a main bullet that sums up the change of the week. Write an event that is unrelated to the others as a single main bullet. With related events grouped, readers can follow the changes of the week in sequence. Calculate the week number by ISO 8601. ISO 8601 starts the week on Monday and defines week 1 as the week that contains the first Thursday of the year. When the covered period spans two weeks, state the week that contains the end date.
 
 ```
-# Weekly Briefing, Week {N} of {YYYY}
+# Weekly News Briefing, Week {N} of {YYYY}
 
 - As of {reference time and time zone}, from {start date} to {end date}, {domains or subject}, home country {country}
 
@@ -119,7 +119,7 @@ A weekly briefing places the news by topic after the weekly features. For each t
 A monthly briefing adds the additional material types to the format of the daily briefing. In each topic, add level 3 headings for social media, papers, patents, and financial institution material after domestic and international, and place only the material that references/coverage.md assigns to that topic. The maximum number of items under each added heading is the same as the maximum for a block. After the news and additional material of every topic, place the implications and outlook as the last section and end the briefing there. The implications and outlook connect the news and additional material of the month, so they come after the content they rest on. In the title, state the year and month that contain the end date of the covered period. When the covered period differs from a calendar month, state the start date and the end date in the overview.
 
 ```
-# Monthly Briefing, {Month YYYY}
+# Monthly News Briefing, {Month YYYY}
 
 - As of {reference time and time zone}, {covered period}, {domains or subject}, home country {country}
 
