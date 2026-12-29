@@ -24,6 +24,7 @@ Organize the latest news and business trends into a briefing. A briefing consist
 | Item | The smallest unit of a briefing. It covers one event |
 | Main bullet | A bullet marked `-` directly under a heading. It carries the main content |
 | Sub-bullet | A bullet marked `+` and indented by four spaces under a main bullet. It carries the details |
+| Korean itemized style | The default style of bullets in Korean output (개조식 명사형). A sentence ends in a predicative noun (발표, 결정, 증가, and so on) or a nominal ending ('-ㅁ', '-음') |
 | Press report | An article published by a news outlet |
 | Official release | Material published directly by a party to the event or by the authority in charge, such as press releases, corporate disclosures, statistics, laws, and court decisions |
 | Representative source | The source linked in an item |
@@ -45,6 +46,7 @@ Check the request and the conversation for the conditions below. Apply the defau
 | Length | Brief allows up to 1 item per block and 1 main bullet per item. Standard allows up to 3 items per block, with 1 main bullet and 2-4 sub-bullets per item | Standard |
 | Output format | The format the user names, such as chat reply, Markdown file, or HTML dashboard | Chat reply |
 | Output language | The language the user names | Conversation language |
+| Writing style | The style the user names | Full declarative sentences. For output in Korean, Korean itemized style |
 
 After setting the scope, check references/coverage.md for the composition of each frequency and the boundaries between topics.
 
@@ -94,7 +96,7 @@ Use the titles and snippets in search results to find candidates. Write a summar
 
 ### Step 6. Write
 
-Choose the format for the frequency in references/formats.md and apply the "Writing criteria" and "Implications and outlook" sections below. If the execution environment can rename the conversation, title it with the date of the reference time and the type of briefing (for example, "2026/01/05 (Mon) Daily News Briefing").
+Choose the format for the frequency in references/formats.md and apply the "Writing criteria" and "Implications and outlook" sections below. After writing each item, apply the "Summary check" section right away, and then write the next item. If the execution environment can rename the conversation, title it with the date of the reference time and the type of briefing (for example, "2026/01/05 (Mon) Daily News Briefing").
 
 ### Step 7. Check
 
@@ -104,7 +106,7 @@ Go through every question in the "Pre-output check" section and fix whatever fal
 
 ### Items
 
-- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that gives the party, the date, and the action of the event.
+- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that gives the party, the date, and the action of the event. Describe the action together with its object and result (what was changed, the size, the finding, and so on). For example, write "On January 5, the government decided to raise the electricity bill support limit for small merchants from 200,000 won to 300,000 won."
 - In the sub-bullets, describe facts confirmed in the article in the sequence set out in the table below. Omit any stage the article does not confirm, and do not repeat what the main bullet says. Write one sentence per bullet.
 - Keep the main bullet and sub-bullets of an item together within about 150 words. In a weekly briefing, apply the same limit to all items of a block together. For output in Korean, apply 500 characters in place of 150 words and 200 characters in place of 60 words.
 - Write confirmed facts in the items and the briefing's own interpretation in the implications and outlook. Attribute any assessment or forecast contained in a press report or an official release to whoever made it.
@@ -120,6 +122,8 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 
 ### Sentences
 
+- Keep every bullet in the writing style set in Step 1 and use formal written vocabulary.
+- Show the event stage in the verb. Predicative nouns in Korean carry no tense, so for output in Korean mark the under way, under review, and planned stages at the end of the sentence with '진행 중', '검토 중', '예정', and so on.
 - Explain technical terms and abbreviations once, at first use, so that first-time readers can follow.
 - Write actual dates in place of "yesterday", "recently", and similar expressions.
 - Use figures where they are needed to show the size of an event or a change, and state the unit and the point of comparison with them.
@@ -131,6 +135,46 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 - The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each.
 - Give information about the collection process, such as the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, and candidates that were not adopted, only in the chat and only when the user asks.
 - When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook.
+
+## Summary check
+
+Apply the item check and then the sentence check to each item. Apply the sentence check to the bullets of the implications and outlook as well.
+
+- When a sentence falls short of a pass condition, revise it with facts in the body text and apply the check again.
+- When the body text has no basis for a revision, delete the sentence. When the sentence to delete is the main bullet, drop the item.
+- Leave the names of the checks and the record of revisions out of the briefing.
+
+### Item check
+
+For an item without sub-bullets, check the meaning and the delivery.
+
+| Check | How to check | Pass condition |
+|---|---|---|
+| Meaning | Read the whole item and ask, "So what does this mean?" | The main bullet gives the result of the event (what was changed, the size, the finding, and so on) as a fact |
+| Reason | Ask the main bullet, "Why can you say so?" | The sub-bullets give the background, the cause, the details, and so on as facts in the body text |
+| Delivery | Assume you have 30 seconds to tell someone about the event, and read only the main bullet aloud | The listener grasps the party, the action, and the result of the event without the original or further explanation |
+
+### Sentence check
+
+In the grammar check, apply the grammar of the output language. The parties and figures in the sample revisions are fictional. In actual sentences, use facts in the body text.
+
+| Check | How to check | Pass condition | Sample revision |
+|---|---|---|---|
+| Meaning and reason | Ask of each sentence, "So what does this mean?" and "Why can you say so?" | The sentence answers the first question, and the same sentence or another sentence in the item answers the second | "The service pricing was reorganized" becomes "Company A raised its subscription fee from $9 to $12 a month" |
+| References in place of content | Look for count announcements ("three key strategies"), numbers and codes ("task 2-1"), short names, document titles, and function-style notation ("growth = investment x talent") | The content stands in the sentence itself, and readers understand it without looking up the original. When there is too much content, select by reach | "The government announced three key strategies" becomes "The government announced plans to expand tax credits, train specialists, and introduce export guarantees" |
+| Meta statements | Read the sentence with "the article", "the writer", or "the model that wrote this" as its subject | The subject of the sentence is a party to the event, a system or rule, an indicator, and so on. When the sentence still reads naturally with its original meaning, rewrite it with a party to the event as the subject | "The background of the rate freeze is analyzed" becomes "The central bank kept its policy rate unchanged, citing upward pressure on prices" |
+| Contrast wording | Look for forms such as "not X but Y", "beyond X to Y", and "more than just X" | The sentence states Y directly | "The company is moving to subscriptions, not just sales" becomes "Company B switched its product sales to subscriptions" |
+| Engineering phrasing | Read the sentence with "the program" as its subject | The sentence describes the actual actions of people and organizations. When it still reads naturally, rewrite it as the actual action | "Industry feedback was taken as input and draft rules were output" becomes "The government prepared draft rules that reflect industry feedback" |
+| Register | Look for colloquial wording ("fixed up", "a bunch of"), informal wording ("gonna"), and empty nouns ("thing", "aspect", "part"; in Korean '것', '점', '부분', '곳') | The sentence uses formal written vocabulary and the name of what it refers to | "The part that companies struggle with was fixed up" becomes "The certification body simplified its review procedure for small and medium-sized businesses" |
+| Modifying clauses | Look for nouns modified by a relative clause ("who", "which", "that") or, in Korean, by an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던', and so on) | The content stands in a noun phrase or in the main clause, with prepositions or particles that show how the parts relate. Keep the clause when the conversion changes the meaning | "A program that supports companies whose exports fell took effect" becomes "The local government launched a support program for companies with falling exports" |
+| Grammar | Read the predicate with the subject, the object, and the adverbials in turn. For Korean itemized style, restore the ending to '-다' first | The parts of the sentence agree with one another, the tense matches the time of the event, and parallel parts share one grammatical form. A restored Korean sentence keeps the original meaning | "The agency will complete the survey last month" becomes "The agency completed the survey last month". In Korean, "환율 상승으로 수입 물가가 오를 가능성" becomes "환율 상승으로 수입 물가 상승 가능성 있음" |
+
+### What to keep
+
+- (Official names) Write the numbers and symbols in official names as they are, and describe the content with them.
+- (Speakers and outlets) Keep in the sentence whoever made an assessment or forecast, and the outlet that reported news not yet confirmed by a party to the event.
+- (Technical terms) In technology news, keep the actual behavior of products and technical terms such as input, output, and parameter.
+- (Quotations) Keep the original wording of direct quotations.
 
 ## Implications and outlook
 
@@ -159,6 +203,9 @@ For a briefing that covers several domains, write this section domain by domain.
 - Is every sentence of each item a fact in the body text that was read, and does the link of its representative source lead to that article or document?
 - Do the names of people and organizations, dates, and figures match the source?
 - Do the verbs in each summary show the actual event stage among in effect, under way, under review, and unconfirmed?
+- Is every bullet in the writing style set in Step 1?
+- Does the main bullet of each item give the result of the event, and do the sub-bullets give its background and details?
+- Does every sentence of the items and of the implications and outlook meet the pass conditions of the sentence check?
 - Does each event appear as a single item under a single topic?
 - Do the items contain facts, and do the implications and outlook contain interpretation?
 - Do the sub-bullets of each item follow the sequence that fits the article, with content only and no names of structures or stages?
