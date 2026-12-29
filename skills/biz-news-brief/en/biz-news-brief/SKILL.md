@@ -54,7 +54,7 @@ Read references/sources.md and check which source channels the execution environ
 
 ### Step 3. Collect
 
-Collect in two parts: a broad search and a reading of the body text. Use tool calls up to the limit the execution environment allows, and allocate them in the order below. More calls mean more items confirmed in the body text and more topics with collected news.
+Collect in two parts: a broad search and a reading of the body text. Use as many tool calls as the execution environment allows, and allocate them in the order below.
 
 1. Search at least once for each topic to gather candidate news.
 2. Open the body text of candidates, starting with those that rank highest under the selection criteria in Step 4.
@@ -153,7 +153,7 @@ For a briefing that covers the market domain, write the implications in the orde
 
 ## Pre-output check
 
-- Did the collection use tool calls up to the limit the execution environment allows?
+- Did the collection use as many tool calls as the execution environment allows?
 - Does the briefing include every subject the user named directly?
 - Does the publication time of the items fall within the covered period, with earlier news included only for named subjects that have no item in the period, together with its publication date?
 - Does the overview note in one line each named subject covered with earlier news, together with its publication date?
