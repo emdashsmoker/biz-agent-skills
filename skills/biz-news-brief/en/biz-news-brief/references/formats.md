@@ -25,7 +25,7 @@ Every briefing runs in the order of overview, news by topic, and implications an
 
 ### Domestic
 
-- {One sentence with the party, the date, and the action of the event}
+- {One sentence that follows the 5W1H, such as the date, the party, and the action}
     + {Fact for the first stage of the sequence}
     + {Fact for the next stage}
 

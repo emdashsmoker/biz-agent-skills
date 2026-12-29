@@ -87,7 +87,7 @@ The briefing includes every subject the user named directly in the request. If n
 
 ### Step 5. Check the facts
 
-Use the titles and snippets in search results to find candidates. Write a summary after reading the body text. The body text is the text of an article or document read by opening its page. When the search tool provides the body text of an article with its results, use the part it provides as body text too. Adopt a candidate when the body text you read confirms the party, the date, and the action of the event. If it does not, look for the body text of another press report or an official release on the same event. If no other body text is available either, drop the candidate. Write every sentence of an item from facts in the body text you read.
+Use the titles and snippets in search results to find candidates. Write a summary after reading the body text. The body text is the text of an article or document read by opening its page. When the search tool provides the body text of an article with its results, use the part it provides as body text too. Adopt a candidate when the body text you read confirms the date, the party, and the action of the event. If it does not, look for the body text of another press report or an official release on the same event. If no other body text is available either, drop the candidate. Write every sentence of an item from facts in the body text you read.
 
 - (Parties and dates) Confirm the names of people and organizations, the date of the event, and the publication date in the body text.
 - (Event stage) Identify which of the stages below applies and reflect it in the verbs of the summary. In effect means the decision has taken legal effect or the action is complete. Under way means the decision is being carried out. Under review means a party to the event has said that it has not decided yet. Unconfirmed means the event was reported without confirmation from a party to it.
@@ -106,7 +106,7 @@ Go through every question in the "Pre-output check" section and fix whatever fal
 
 ### Items
 
-- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that gives the party, the date, and the action of the event. Describe the action together with its object and result (what was changed, the size, the finding, and so on). For example, write "On January 5, Company A expanded free delivery from three cities to eight."
+- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that follows the 5W1H, such as the date, the party, and the action. Describe the action together with its object and result (what was changed, the size, the finding, and so on). For example, write "On January 5, Company A expanded free delivery from three cities to eight."
 - In the sub-bullets, describe facts confirmed in the article in the sequence set out in the table below. Omit any stage the article does not confirm, and do not repeat what the main bullet says. Write one sentence per bullet.
 - Keep the main bullet and sub-bullets of an item together within about 150 words. In a weekly briefing, apply the same limit to all items of a block together. For output in Korean, apply 500 characters in place of 150 words and 200 characters in place of 60 words.
 - Write confirmed facts in the items and the briefing's own interpretation in the implications and outlook. Attribute any assessment or forecast contained in a press report or an official release to whoever made it.
