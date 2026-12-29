@@ -147,7 +147,7 @@ Write the content of a text (ideas, claims, and so on) and its wording (sentence
 - Write opinions as the writer's judgment, such as "I think X" or "I propose X." State the source of each fact. For what happened on the writer's side, cite a source only when the reader can look it up in a document.
 - When you ask the reader to decide, state for each option how its cost, schedule, and result differ. If the writer recommends an option, name it and give the reason. If the decision has a deadline, state it.
 
-### Requests and prior agreement
+### Responsibility and prior agreement
 
 Write a request, proposal, or commitment after confirming its basis in what the user asked for, what the reader asked for, an agreement already reached, a role, a contract, a rule, and so on. A request or commitment without prior agreement, even in a single sentence, reaches the reader as an official statement and leads to new work and responsibility for the reader, a third party, or the writer.
 

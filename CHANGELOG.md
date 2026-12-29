@@ -79,9 +79,11 @@ Changelog rules
 ### clear-comm
 - Added a check on the basis of each request, proposal and commitment (a sentence without a confirmed basis is deleted, and the user is asked outside the text whether to include it when the purpose of the text needs it) (#188)
 - Changed the acceptance rule to replace statements that read as a responsibility or risk that is new and was not agreed on (previously any new responsibility or risk) (#188)
+- Changed the name of the section "Requests and prior agreement" to "Responsibility and prior agreement" (#189)
 
 * 요청, 제안, 약속의 근거 점검 추가 (근거 미확인 문장은 삭제, 글의 목적에 필요한 내용은 글 밖에서 사용자에게 포함 여부 질의) (#188)
 * 공감에 관한 작성 규칙의 "기존에 없던 책임이나 위험"을 "기존에 없었고 협의되지 않은 책임이나 위험"으로 변경 (#188)
+* 섹션 이름 "요청과 협의 여부"를 "책임과 협의 여부"로 변경 (#189)
 
 ### logical-write
 - Changed the acceptance rule to replace statements that read as a responsibility or risk that is new and was not agreed on (previously any new responsibility or risk) (#188)
@@ -96,9 +98,11 @@ Changelog rules
 ### pre-delivery-check
 - Added a check on the basis of each request, proposal and commitment to disclosure suitability (the purpose of the document counts as a basis) (#188)
 - Added statements without a confirmed request or agreement to the check before deletion (deleted by default when the user gives no answer) (#188)
+- Changed the name of the check "Requests and prior agreement" in disclosure suitability to "Responsibility and prior agreement" (#189)
 
 * 공개 적합성에 요청, 제안, 약속의 근거 점검 추가 (문서의 목적도 근거로 인정) (#188)
 * 삭제 전 확인의 대상에 요청이나 협의 근거 미확인 서술 추가 (사용자의 답이 없으면 삭제) (#188)
+* 공개 적합성의 점검 이름 "요청 및 협의 여부"를 "책임 및 협의 여부"로 변경 (#189)
 
 ### pref-architect
 - Changed the acceptance rule of the write-standard module to replace statements that read as a responsibility or risk that is new and was not agreed on (previously any new responsibility or risk) (#188)
