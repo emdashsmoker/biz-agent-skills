@@ -76,6 +76,25 @@ Changelog rules
 * 파일 요청 시 대화창의 핵심 요약 출력 삭제 (#186)
 * 스킬 설명에서 환경분석 보고서와 단일 사실 확인 질문의 제외 문구 삭제 (#186)
 
+### skill-forge
+- Added a criterion to Body Writing that keeps a sentence only when the model that runs the skill gets an action or a fact about the work from it (#187)
+- Added a pass condition and a fix to the "So what" and "Why" check (a sentence passes when a third party who reads only that sentence can state the action, what it applies to and the condition, and the word that raised the question is replaced within the same sentence with the object, condition or quantity it points to) (#187)
+- Added a fix to the writer-subject check (the sentence is rewritten as the action the skill's user takes, and a sentence with no action to convey is deleted) (#187)
+- Added a rule that writes the body in the terms of the work the skill handles (the names, questions and results of the checks go in the report to the user) (#187)
+- Changed the form of a reason to a fact about the work that the rule depends on or the effect of following the rule (#187)
+- Changed the definition of a target state to what a third party checks at that place in the fixed output and the state it is in (a review instruction shows the form with an example) (#187)
+- Added a search of the body for the checking terms of skill-forge and for contrast wording to the final check (#187)
+- Changed the reasons in parentheses that described the opposite action or a comparison to the effect of following the rule (#187)
+
+* 본문 작성의 문장 유지 기준 추가 (스킬을 실행하는 모델이 수행할 행동이나 판단에 사용할 업무 사실을 얻는 문장) (#187)
+* "그래서 무엇을 의미하는가"와 "왜 그렇게 말할 수 있는가" 점검의 통과 조건과 수정 방식 추가 (문장 하나만 읽은 제3자가 행동, 대상, 적용 조건을 말할 수 있는 문장의 통과, 되물음을 일으킨 낱말의 같은 문장 안 대체) (#187)
+* 작성자 주어 점검의 수정 방식 추가 (스킬 사용자가 수행할 행동을 서술하는 문장으로 수정, 전달할 행동이 없는 문장의 삭제) (#187)
+* 본문의 업무 용어 서술 규칙 추가 (점검의 이름, 질문, 수행 내역은 사용자 보고에 기재) (#187)
+* 이유의 서술 형태를 규칙이 의존하는 업무 사실이나 규칙을 따랐을 때의 효과로 변경 (#187)
+* 목표 상태의 정의를 수정을 마친 산출물의 해당 위치에서 제3자가 확인할 대상과 그 상태로 변경 (검토 위임 지시에 작성 예시 포함) (#187)
+* 최종 검사에 점검 용어와 대비 표현 후보의 본문 검색 추가 (#187)
+* 반대 행동의 손실이나 다른 방법과의 비교를 서술한 괄호 이유를 규칙을 따랐을 때의 효과로 변경 (#187)
+
 ## 2026-12-28
 
 ### biz-news-brief
