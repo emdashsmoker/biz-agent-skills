@@ -115,8 +115,8 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 | What the article conveys | Sequence | Structure |
 |---|---|---|
 | A decision or plan (policy, investment, contract, launch, and so on) | Background, content of the decision, method and schedule of implementation | WWH (Why, What, How) |
-| A change or problem (movement in earnings or prices, incident, dispute, and so on) | Previous situation, content of the change or problem, response of the parties or its result | SCR (Situation, Complication, Resolution) |
-| An answer to an issue or question (survey, research, court decision, and so on) | Previous situation, problem raised, issue or question addressed, confirmed answer | SCQA (Situation, Complication, Question, Answer) |
+| A change or problem (movement in earnings or prices, incident, dispute, and so on) | Situation in which the change or problem arose, content of the change or problem, response of the parties or its result | SCR (Situation, Complication, Resolution) |
+| An answer to an issue or question (survey, research, court decision, and so on) | Situation in which the problem was raised, problem raised, issue or question addressed, confirmed answer | SCQA (Situation, Complication, Question, Answer) |
 
 ### Highlights
 

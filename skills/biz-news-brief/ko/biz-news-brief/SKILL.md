@@ -113,8 +113,8 @@ references/formats.md에서 주기에 맞는 형식을 선택하고 아래의 "�
 | 기사가 전달하는 내용 | 전개 순서 | 구조 |
 |---|---|---|
 | 결정이나 계획(정책, 투자, 계약, 출시 등) | 추진 배경, 결정한 내용, 시행 방법 및 일정 | WWH(Why, What, How) |
-| 변화나 문제(실적 및 가격 변동, 사고, 분쟁 등) | 이전 상황, 변화나 문제의 내용, 당사자의 대응이나 그 결과 | SCR(Situation, Complication, Resolution) |
-| 쟁점이나 의문에 대한 답(조사, 연구, 판결 등) | 이전 상황, 제기된 문제, 다룬 쟁점이나 의문, 확인된 답 | SCQA(Situation, Complication, Question, Answer) |
+| 변화나 문제(실적 및 가격 변동, 사고, 분쟁 등) | 변화나 문제가 발생한 상황, 변화나 문제의 내용, 당사자의 대응이나 그 결과 | SCR(Situation, Complication, Resolution) |
+| 쟁점이나 의문에 대한 답(조사, 연구, 판결 등) | 문제가 제기된 상황, 제기된 문제, 다룬 쟁점이나 의문, 확인된 답 | SCQA(Situation, Complication, Question, Answer) |
 
 ### 핵심 요약
 
