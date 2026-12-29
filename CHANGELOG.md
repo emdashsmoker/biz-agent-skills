@@ -35,12 +35,24 @@ Changelog rules
 - Removed the closing report on sources that were not found from the chat reply (#182)
 - Changed the order of the details of an item to follow what the article conveys (a decision or plan, a change or problem, an answer to an issue) (#182)
 - Changed the content of items and weekly features to confirmed facts only, with the meaning for work described in the implications and outlook (#182)
+- Changed the titles of the daily and weekly briefings to "Daily Briefing" and "Weekly Briefing" (#183)
+- Changed the overview to one scope line and the notes on feeds, subjects and files the user named, with the domains or subject that the briefing contains (#183)
+- Removed notes on the collection process from the overview (how much of the body text was read and which topics news was collected for) (#183)
+- Changed the body text used for summaries to include article text that the search tool provides (a candidate is adopted when the text confirms the party, the date and the action of the event) (#183)
+- Changed the collection step to use as many tool calls as the execution environment allows (when the limit is too small for every topic, the subjects the user named come first) (#183)
+- Added a monthly briefing template that ends with the implications and outlook (#183)
 
 * 브리핑의 출력 형식을 모든 제목 아래의 불릿과 들여쓴 하위 불릿으로 변경 (#182)
 * 출처가 확인되지 않은 소식의 처리 방식을 브리핑 제외로 변경 (#182)
 * 대화창 응답 끝의 출처 미확인 보고 삭제 (#182)
 * 항목별 세부 내용의 서술 순서를 기사 내용에 따른 순서로 변경 (결정이나 계획, 변화나 문제, 쟁점에 대한 답) (#182)
 * 항목과 주간 특집의 내용을 확인된 사실로 변경 (업무상 의미는 시사점 및 전망에 서술) (#182)
+* 일간 및 주간 브리핑의 제목을 "일간 브리핑", "주간 브리핑"으로 변경 (#183)
+* 개요의 구성을 범위 한 줄과 사용자가 지정한 피드, 주제, 파일의 안내로 변경 (범위에는 브리핑에 수록한 영역이나 주제 기재) (#183)
+* 개요에서 수집 과정의 안내 삭제 (본문을 읽은 범위, 소식을 수집한 세부 주제의 범위 포함) (#183)
+* 요약용 본문의 범위를 검색 도구가 제공한 기사 본문까지로 변경 (본문에서 사건의 주체, 날짜, 행위가 확인되는 후보 채택) (#183)
+* 수집 단계의 도구 호출 범위를 실행 환경이 허용하는 한도 전체로 변경 (한도가 부족한 경우 사용자가 지정한 주제의 소식을 먼저 수집) (#183)
+* 시사점 및 전망으로 끝나는 월간 브리핑 템플릿 추가 (#183)
 
 ## 2026-12-28
 
