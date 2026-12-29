@@ -9,7 +9,7 @@ compatibility: "Needs at least one of web search, news feeds, or a tool connecte
 
 > This English version was translated from the Korean original. It may behave differently from what the original intends. The same applies to the files in references/.
 
-Organize the latest news and business trends into a briefing. A briefing consists of an overview, news by topic, and implications and outlook. Readers check the events of the covered period in the news by topic and learn from the implications and outlook whom those events affect and how. They follow the links to the originals for the news they care about.
+Organize the latest news and business trends into a briefing. A briefing consists of an overview, news by topic, and implications and outlook.
 
 ## Terms
 
@@ -35,7 +35,7 @@ Organize the latest news and business trends into a briefing. A briefing consist
 
 ### Step 1. Set the scope
 
-Check the request and the conversation for the conditions below. Apply the default to any condition that is not stated. State the resulting covered period and home country in the overview together with the reference time and the domains or subject that the briefing contains. Every condition has a default, so the same procedure also works where the user cannot answer, such as in scheduled runs.
+Check the request and the conversation for the conditions below. Apply the default to any condition that is not stated. State the resulting covered period and home country in the overview together with the reference time and the domains or subject that the briefing contains.
 
 | Condition | How to choose | Default |
 |---|---|---|
