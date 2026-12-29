@@ -85,7 +85,7 @@ The briefing includes every subject the user named directly in the request. If n
 
 ### Step 5. Check the facts
 
-Use the titles and snippets in search results to find candidates. Write a summary after reading the body text. The body text is the text of an article or document read by opening its page. When the search tool provides the body text of an article with its results, use the part it provides as body text too. Adopt a candidate when the body text you read confirms the party, the date, and the action of the event. If it does not, look for the body text of another press report or an official release on the same event. If no other body text is available either, drop the candidate. Write every sentence of an item from facts in the body text you read. Readers check the full original through the link of the representative source, so the representative source shows the basis of the item.
+Use the titles and snippets in search results to find candidates. Write a summary after reading the body text. The body text is the text of an article or document read by opening its page. When the search tool provides the body text of an article with its results, use the part it provides as body text too. Adopt a candidate when the body text you read confirms the party, the date, and the action of the event. If it does not, look for the body text of another press report or an official release on the same event. If no other body text is available either, drop the candidate. Write every sentence of an item from facts in the body text you read.
 
 - (Parties and dates) Confirm the names of people and organizations, the date of the event, and the publication date in the body text.
 - (Event stage) Identify which of the stages below applies and reflect it in the verbs of the summary. In effect means the decision has taken legal effect or the action is complete. Under way means the decision is being carried out. Under review means a party to the event has said that it has not decided yet. Unconfirmed means the event was reported without confirmation from a party to it.
@@ -121,40 +121,28 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 ### Sentences
 
 - Explain technical terms and abbreviations once, at first use, so that first-time readers can follow.
-- Write actual dates in place of "yesterday" or "recently". Readers who open the briefing later then understand the same point in time.
+- Write actual dates in place of "yesterday" or "recently".
 - Use figures where they are needed to show the size of an event or a change, and state the unit and the point of comparison with them.
 - Describe confirmed actions and results in place of evaluative or emotional wording. In political matters, describe the positions of all parties by the same standard.
 
 ### Scope of the reply
 
 - The briefing and the chat reply consist of the overview, confirmed facts, implications, and outlook. The overview states the scope of the briefing and the notes set out below.
-- The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each. The user needs to know what happened to the feeds, subjects, and files they named in order to decide on the next request.
-- Omit information about the collection process from the briefing, including the overview, and from the chat reply, and answer in the chat when the user asks about it. This information includes the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, candidates that were not adopted, and so on. The briefing shows what it covers through its headings and items and shows its basis through the links of the representative sources, so readers can check the scope and the basis from the briefing alone.
+- The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each.
+- Give information about the collection process, such as the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, and candidates that were not adopted, only in the chat and only when the user asks.
 - When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When the user asks for a file, write the briefing as a file and present only the file in the chat.
 
 ## Implications and outlook
 
-The implications and outlook connect the news by topic and tell, as one story, what changed, whom it affects and how, and what is likely to follow. Tell one story under each level 3 heading, in the order below. In a briefing without those headings, the whole section tells one story.
+Connect the news by topic and write in the SCR (situation, complication, resolution) or SCQA (situation, complication, question, answer) structure. The resolution or answer carries the implications and outlook.
 
-| Order | Stage | What to describe |
-|---|---|---|
-| 1 | Situation | The situation that the connected items show together |
-| 2 | Change or problem | The change or problem that arose in that situation, and its cause |
-| 3 | Issue | The issue raised by the change or problem. Describe it, as a statement, only when the news confirms an issue that is still unsettled |
-| 4 | Implication | An interpretation of whom the change or problem affects and how, and which of their decisions it concerns (cost, demand, regulatory response, investment, schedule, and so on) |
-| 5 | Outlook | The expected change, the conditions under which it holds, the expected timing, and the indicators or dates to watch |
+- Write one line in a main bullet for each stage, and give the supporting news in sub-bullets.
+- Write the main bullets so that they read as one story on their own.
+- Use figures only where the story needs them.
+- Describe cause and effect only where press reports confirm the causal relation.
+- Write content only, with no names of structures or stages in the briefing.
 
-The sequence without the issue is the SCR (Situation, Complication, Resolution) structure, and the sequence with the issue is the SCQA (Situation, Complication, Question, Answer) structure. Orders 4 and 5 together form the last stage of both structures.
-
-- (Central change) Choose the change at the center of the story from the items that rank high under the selection criteria, and connect the items that share its cause or affect the same target. Describe the situation, the change or problem, and the issue from facts confirmed in the connected items. If press reports confirm a causal relation, describe it as cause and effect. If they confirm only that the events happened in the same period, describe only the coincidence in time. If there are no items to connect, tell the story of the central item alone.
-- (Main bullets) Write one main bullet for each stage, and let it pick up from the stage before it. The main bullets, read in order on their own, must make sense as one story from the situation to the outlook.
-- (Sub-bullets) Describe what readers need to understand the main bullet, such as the relation between events, who is affected, and the conditions and timing of the outlook. Refer to the supporting events by name, and describe their details in the news by topic. Readers can then find the news by that name and check the basis.
-- (Figures) Describe sizes and changes in words. Figures such as amounts, rates, and index levels are in the news by topic, so use only a figure whose removal would change the meaning of the story.
-- (Wording) Use the names of the structures and their stages only as a guide for writing, and write the content of each stage directly in the briefing.
-
-Readers can compare the conditions, timing, and indicators or dates of the outlook with later news and check for themselves whether it came true.
-
-For a briefing that covers the market domain, write the implications and outlook in the order of industries and companies, finance and real estate, and overall. Industries and companies includes the IT industry and companies as well as IPOs and M&A. Finance and real estate includes the stock market, the crypto asset market, the real estate market, and the bond and derivatives market. For a briefing that covers several domains, write the implications and outlook of each domain first, and write the overall implications and outlook for all domains once at the end. Center the overall story on how a change in one domain affects the others.
+For a briefing that covers several domains, write this section domain by domain. Divide the market domain into industries and companies (including the IT industry and companies, IPOs and M&A) and finance and real estate (including the stock market, the crypto asset market, the real estate market, and the bond and derivatives market). When the section is divided, write an overall part once at the end on how a change in one domain affects the others.
 
 ## Usage notes
 
@@ -174,11 +162,10 @@ For a briefing that covers the market domain, write the implications and outlook
 - Does each event appear as a single item under a single topic?
 - Do the items contain facts, and do the implications and outlook contain interpretation?
 - Do the sub-bullets of each item follow the sequence that fits the article, with content only and no names of structures or stages?
-- Do the main bullets of the implications and outlook, read in order on their own, make sense as one story from the situation to the outlook?
-- Do the implications and outlook contain content only, with no names of structures or stages, and only the figures that the meaning of the story needs?
-- Does every outlook have conditions, timing, and indicators or dates to watch?
+- Do the main bullets of the implications and outlook read as one story, with the basis in sub-bullets?
+- Are the implications and outlook free of the names of structures and stages, with figures only where the story needs them?
 - Does the overview consist of a first bullet that states the reference time, the covered period, the domains or subject the briefing contains, and the home country, plus the bullets for the notes set out for it?
 - Is the content under every heading written in bullets, with the details indented as sub-bullets?
-- Do the briefing, including the overview, and the chat reply omit information about the collection process, including how much of the body text was read and which topics news was collected for?
+- Do the briefing, including the overview, and the chat reply omit information about the collection process?
 - Does a briefing in the chat, whether daily, weekly, or monthly, place the implications and outlook as its last section and end with the last bullet of that section?
 - Do the summaries consist of newly written sentences?
