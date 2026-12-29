@@ -103,10 +103,18 @@ Go through every question in the "Pre-output check" section, fix whatever falls 
 ### Items
 
 - An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that gives the party, the date, and the action of the event.
-- In the sub-bullets, describe the background or key figures first, and end with facts the reader can act on at work, such as who is affected, the effective date, and the next scheduled step. Write one sentence per bullet.
+- In the sub-bullets, describe facts confirmed in the article in the sequence set out in the table below. Omit any stage the article does not confirm, and do not repeat what the main bullet says. Write one sentence per bullet.
 - Keep the main bullet and sub-bullets of an item together within about 150 words. In a weekly briefing, apply the same limit to all items of a block together. For output in Korean, apply 500 characters in place of 150 words and 200 characters in place of 60 words.
 - Write confirmed facts in the items and the briefing's own interpretation in the implications and outlook. Attribute any assessment or forecast contained in a press report or an official release to whoever made it.
 - Cite the representative source after the last bullet of the item in the form `> [Publisher, article or document title](full URL) (publication date)`. At brief length and in the news by topic of a weekly briefing, cite it at the end of the bullet that describes the event in the form `[Publisher](full URL)`.
+
+Choose the sequence by what the article conveys. If an article fits two or more rows, choose by the action described in the main bullet. Use the names of the structures and their stages only as a guide for writing, and write the content of each stage directly in the briefing.
+
+| What the article conveys | Sequence | Structure |
+|---|---|---|
+| A decision or plan (policy, investment, contract, launch, and so on) | Background, content of the decision, method and schedule of implementation | WWH (Why, What, How) |
+| A change or problem (movement in earnings or prices, incident, dispute, and so on) | Previous situation, content of the change or problem, response of the parties or its result | SCR (Situation, Complication, Resolution) |
+| An answer to an issue or question (survey, research, court decision, and so on) | Previous situation, problem raised, issue or question addressed, confirmed answer | SCQA (Situation, Complication, Question, Answer) |
 
 ### Sentences
 
@@ -124,7 +132,7 @@ Go through every question in the "Pre-output check" section, fix whatever falls 
 
 ## Implications and outlook
 
-Derive implications in the order below. Put the key message in the main bullet, and describe the connected events and the decisions they concern in the sub-bullets.
+Derive implications in the order below. Put the key message in the main bullet, and describe the connected events and the decisions they concern in separate sub-bullets.
 
 1. Connect two or more items that share a cause or affect the same target. If press reports confirm a causal relation, describe it as cause and effect. If they confirm only that the events happened in the same period, describe only the coincidence in time.
 2. Describe whose decision the connected change concerns and which decision it is (cost, demand, regulatory response, investment, schedule, and so on).
@@ -132,7 +140,7 @@ Derive implications in the order below. Put the key message in the main bullet, 
 
 If there are too few items to connect, limit the implications to what each item means for work.
 
-In the outlook, put the expected change in the main bullet, and state the supporting facts, the conditions under which the outlook holds, the expected timing, and the indicators or dates to watch in the sub-bullets. Readers can compare these with later news and check for themselves whether the outlook came true.
+In the outlook, put the expected change in the main bullet, and state the supporting facts, the conditions under which the outlook holds, the expected timing, and the indicators or dates to watch in the sub-bullets. Keep the supporting facts in a separate bullet from the conditions and timing. Readers can compare these with later news and check for themselves whether the outlook came true.
 
 For a briefing that covers the market domain, write the implications in the order of industries and companies, finance and real estate, and overall. The implications for industries and companies include the IT industry and companies as well as IPOs and M&A. The implications for finance and real estate include the stock market, the crypto asset market, the real estate market, and the bond and derivatives market. For a briefing that covers several domains, write the implications of each domain first, and write the overall implications for all domains once at the end.
 
@@ -152,6 +160,7 @@ For a briefing that covers the market domain, write the implications in the orde
 - Do the verbs in each summary show the actual event stage among in effect, under way, under review, and unconfirmed?
 - Does each event appear as a single item under a single topic?
 - Do the items contain facts, and do the implications and outlook contain interpretation?
+- Do the sub-bullets of each item follow the sequence that fits the article, with content only and no names of structures or stages?
 - Does every outlook have a basis, conditions, timing, and indicators or dates to watch?
 - Can readers grasp the main changes of the covered period from the highlights alone?
 - Does the overview state the reference time, the covered period, the domains or subject, and the home country?

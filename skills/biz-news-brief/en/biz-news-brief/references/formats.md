@@ -7,6 +7,7 @@ These criteria set the structure of the briefing for each frequency, the way to 
 Every briefing runs in the order of overview, highlights, news by topic, and implications and outlook. A weekly briefing places the weekly features between the highlights and the news by topic. With the conclusions placed first, readers who stop at the highlights still learn the main changes.
 
 - (Bullets) Write the content under every heading in bullets. Put the main content in main bullets that start with `-`, and the details in sub-bullets that are indented by four spaces and start with `+`. Use sub-bullets when there are two or more details of equal rank, and merge a single detail into the main bullet. Write one sentence per bullet.
+- (Sequence) Write the sub-bullets of an item with facts only, in the sequence that fits the article under the "Writing criteria" section of SKILL.md. Describe why an item deserves attention and what it means for work in the implications and outlook.
 - (Representative source) Cite it after the last bullet of the item in a blockquote that starts with `>`. When there are several sources to cite, separate the blockquotes with blank lines.
 - (Overview) State the reference time and time zone, the covered period, the domains or subject, and the home country in one line in the first main bullet. Add one main bullet for each note. For an invalid RSS feed the user named, give its name. For a requested file that cannot be created, give its format. For a named subject covered with news from before the covered period, give the subject and the publication date (for example, "{Subject}: news published on {publication date}, before the covered period").
 - (Highlights) List 3-5 important pieces of news, one sentence each. These sentences carry facts. Write interpretation in the implications and outlook.
@@ -31,8 +32,8 @@ Every briefing runs in the order of overview, highlights, news by topic, and imp
 ### Domestic
 
 - {One sentence with the party, the date, and the action of the event}
-    + {Background or key figures}
-    + {Facts to act on at work, such as who is affected, the effective date, and the next scheduled step}
+    + {Fact for the first stage of the sequence}
+    + {Fact for the next stage}
 
 > [{Publisher}, {article or document title}]({full URL}) ({publication date})
 
@@ -46,8 +47,9 @@ Every briefing runs in the order of overview, highlights, news by topic, and imp
     + {Connected events and the relation between them}
     + {Who is affected and which decision it concerns}
 - {One sentence with the expected change}
-    + {Supporting facts and the conditions under which the outlook holds}
-    + {Expected timing and the indicators or dates to watch}
+    + {Supporting facts}
+    + {Conditions under which the outlook holds and the expected timing}
+    + {Indicators or dates to watch}
 ```
 
 When the briefing includes the market domain, divide the implications and outlook under level 3 headings for industries and companies, finance and real estate, and overall. When it includes several domains, place the headings of each domain first and the overall heading once at the end. For example, the level 3 headings of a briefing on the macro environment and the market run in the order of macro environment, industries and companies, finance and real estate, and overall.
@@ -72,16 +74,17 @@ A weekly briefing places the news by topic after the weekly features. For each t
 ### People to Watch
 
 - {One sentence with the name, the position, and the statement or decision}
+    + {Background of the statement or decision}
     + {Details of the statement or decision}
-    + {Why it matters}
+    + {Effects confirmed in press reports or official releases}
 
 > [{Publisher}, {article or document title}]({full URL}) ({publication date})
 
 ### {Other feature}
 
 - {Main content that follows the selection criteria in references/coverage.md}
-    + {Details}
-    + {Why it matters or what it means for work}
+    + {Fact for the first stage of the sequence}
+    + {Fact for the next stage}
 
 > [{Publisher}, {article or document title}]({full URL}) ({publication date})
 
@@ -104,8 +107,9 @@ A weekly briefing places the news by topic after the weekly features. For each t
     + {Connected events and the relation between them}
     + {Who is affected and which decision it concerns}
 - {One sentence with the expected change}
-    + {Supporting facts and the conditions under which the outlook holds}
-    + {Expected timing and the indicators or dates to watch}
+    + {Supporting facts}
+    + {Conditions under which the outlook holds and the expected timing}
+    + {Indicators or dates to watch}
 ```
 
 ## Monthly briefing

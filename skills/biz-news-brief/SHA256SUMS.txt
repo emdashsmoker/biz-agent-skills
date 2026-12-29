@@ -1,2 +1,2 @@
-5144dc10734cea9f9c094d98c716c6a38c558d5a064b211ddf2f847dda481bf4  biz-news-brief-en.skill
-186fe185e2fc4a2e3b47d827073fddc92a9d3d1aa126692b3dc5189e5e335ebc  biz-news-brief-ko.skill
+f43057dec38ae5c6033cf922475162a8ce3acc803f5739d442112287a9a50085  biz-news-brief-en.skill
+ee615ae5de2303fe7ebbb73e5f739ddf378ac2a26e0e2cf866ac9a6e822225a0  biz-news-brief-ko.skill
