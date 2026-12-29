@@ -152,7 +152,7 @@ For an item without sub-bullets, check the meaning and the delivery.
 |---|---|---|
 | Meaning | Read the whole item and ask, "So what does this mean?" | The main bullet gives the result of the event (what was changed, the size, the finding, and so on) as a fact |
 | Reason | Ask the main bullet, "Why can you say so?" | The sub-bullets give the background, the cause, the details, and so on as facts in the body text |
-| Delivery | Assume you explain the whole content of the item aloud within 30 seconds | The listener understands who acted, what they did, the result, and the reason without the original or further questions. When the explanation runs over 30 seconds, cut the content down to mainly the result and the reason |
+| Delivery | Assume you explain the whole content of the item aloud within 30 seconds | The listener understands who acted, what they did, the result, and the reason without the original or further questions |
 
 ### Sentence check
 
