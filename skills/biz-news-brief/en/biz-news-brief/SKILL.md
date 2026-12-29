@@ -35,7 +35,7 @@ Organize the latest news and business trends into a briefing that planners, cons
 
 ### Step 1. Set the scope
 
-Check the request and the conversation for the conditions below. Apply the default to any condition that is not stated. State the resulting covered period, domains or subject, and home country in the overview of the briefing together with the reference time. Every condition has a default, so the same procedure also works where the user cannot answer, such as in scheduled runs.
+Check the request and the conversation for the conditions below. Apply the default to any condition that is not stated. State the resulting covered period and home country in the overview together with the reference time and the domains or subject that the briefing contains. Every condition has a default, so the same procedure also works where the user cannot answer, such as in scheduled runs.
 
 | Condition | How to choose | Default |
 |---|---|---|
@@ -60,6 +60,8 @@ Collect in two parts: a broad search and a reading of the body text. Take the to
 2. Open the body text of candidates, starting with those that rank highest under the selection criteria in Step 4.
 3. Use the remaining calls for additional searches in blocks with few candidates.
 
+If the call limit is too small to collect news for every topic, collect news for the subjects the user named first. Build the briefing from the topics for which news was collected.
+
 ### Step 4. Select items
 
 Adopt a candidate as an item when it meets all of the conditions below. Treat a candidate that falls short of any condition as news that does not exist, and leave it out of the briefing.
@@ -83,7 +85,7 @@ The briefing includes every subject the user named directly in the request. If n
 
 ### Step 5. Check the facts
 
-Use the titles and snippets in search results to find candidates. Write a summary after reading the body text. If the body text does not open, look for the body text of another press report or an official release on the same event. If no other body text is available either, drop the candidate.
+Use the titles and snippets in search results to find candidates. Write a summary after reading the body text. The body text is the text of an article or document read by opening its page. When the search tool provides the body text of an article with its results, use the part it provides as body text too. Adopt a candidate when the body text you read confirms the party, the date, and the action of the event. If it does not, look for the body text of another press report or an official release on the same event. If no other body text is available either, drop the candidate. Write every sentence of an item from facts in the body text you read. Readers check the full original through the link of the representative source, so the representative source shows the basis of the item.
 
 - (Parties and dates) Confirm the names of people and organizations, the date of the event, and the publication date in the body text.
 - (Event stage) Identify which of the stages below applies and reflect it in the verbs of the summary. In effect means the decision has taken legal effect or the action is complete. Under way means the decision is being carried out. Under review means a party to the event has said that it has not decided yet. Unconfirmed means the event was reported without confirmation from a party to it.
@@ -96,7 +98,7 @@ Choose the format for the frequency in references/formats.md and apply the "Writ
 
 ### Step 7. Check
 
-Go through every question in the "Pre-output check" section, fix whatever falls short, and then output the briefing.
+Go through every question in the "Pre-output check" section and fix whatever falls short. Leave out of the briefing any item that cannot be fixed, and then output the briefing.
 
 ## Writing criteria
 
@@ -125,10 +127,10 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 
 ### Scope of the reply
 
-- Fill the briefing and the chat reply with content that readers can use in their work. Outside the overview, the content consists of confirmed facts, implications, and outlook.
-- Omit information about the collection process, such as content whose source was not found, topics that were not searched, and candidates that were not adopted. The briefing contains only confirmed content, so readers can use it in their work without a note on what was left out.
+- Fill the briefing and the chat reply with content that readers can use in their work. The overview consists of the scope of the briefing and the notes set out below. The rest of the content consists of confirmed facts, implications, and outlook.
+- The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each. The user needs to know what happened to the feeds, subjects, and files they named in order to decide on the next request.
+- Omit information about the collection process from the briefing, including the overview, and from the chat reply, and answer in the chat when the user asks about it. This information includes the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, candidates that were not adopted, and so on. The briefing shows what it covers through its headings and items and shows its basis through the links of the representative sources, so readers can use it in their work without a note on the collection process.
 - When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When you provide the briefing as a file, the reply consists of the highlights and the file.
-- The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each.
 
 ## Implications and outlook
 
@@ -155,7 +157,7 @@ For a briefing that covers the market domain, write the implications in the orde
 - Does the publication time of the items fall within the covered period, with earlier news included only for named subjects that have no item in the period, together with its publication date?
 - Does the overview note in one line each named subject covered with earlier news, together with its publication date?
 - Is every fact confirmed in material that meets the source condition, with all other content left out?
-- Was each item written after reading the body text, and does the link of its representative source lead to that article or document?
+- Is every sentence of each item a fact in the body text that was read, and does the link of its representative source lead to that article or document?
 - Do the names of people and organizations, dates, and figures match the source?
 - Do the verbs in each summary show the actual event stage among in effect, under way, under review, and unconfirmed?
 - Does each event appear as a single item under a single topic?
@@ -163,8 +165,8 @@ For a briefing that covers the market domain, write the implications in the orde
 - Do the sub-bullets of each item follow the sequence that fits the article, with content only and no names of structures or stages?
 - Does every outlook have a basis, conditions, timing, and indicators or dates to watch?
 - Can readers grasp the main changes of the covered period from the highlights alone?
-- Does the overview state the reference time, the covered period, the domains or subject, and the home country?
+- Does the overview consist of a first bullet that states the reference time, the covered period, the domains or subject the briefing contains, and the home country, plus the bullets for the notes set out for it?
 - Is the content under every heading written in bullets, with the details indented as sub-bullets?
-- Do the briefing and the chat reply consist of content that readers can use in their work, with information about the collection process, including the results of source checks, omitted?
-- Does a briefing in the chat end with the last bullet of the implications and outlook?
+- Do the briefing, including the overview, and the chat reply consist of content that readers can use in their work, with information about the collection process, including how much of the body text was read and which topics news was collected for, omitted?
+- Does a briefing in the chat, whether daily, weekly, or monthly, place the implications and outlook as its last section and end with the last bullet of that section?
 - Do the summaries consist of newly written sentences?
