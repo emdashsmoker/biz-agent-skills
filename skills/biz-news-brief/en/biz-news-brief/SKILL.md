@@ -1,6 +1,6 @@
 ---
 name: biz-news-brief
-description: "Turns the latest news and business trends into a briefing. Covers domestic and international news for a day, week, month, or custom period, across the macro environment (politics and policy, macroeconomy, society, technology), the market (industries and companies, finance, real estate, IPOs and M&A), and cultural industries. Links each item to its original and adds implications and an outlook. Uses web search by default, plus MCP tools, RSS feeds, and submitted material. Outputs a chat reply, Markdown file, HTML dashboard, and so on. Use this skill when the user asks for '/biz-news-brief', 'news briefing', 'summarize the news today', 'trends this week', 'monthly trends', 'market briefing', 'industry news', 'organize RSS feeds', or 'news dashboard', or wants to follow recent news or business trends. Excludes environment analysis reports from systematic literature research and single fact checks. Read references/coverage.md (topics), references/sources.md (sources), and references/formats.md (formats)."
+description: "Turns the latest news and business trends into a briefing. Covers domestic and international news for a day, week, month, or custom period, across the macro environment (politics and policy, macroeconomy, society, technology), the market (industries and companies, finance, real estate, IPOs and M&A), and cultural industries. Links each item to its original and adds implications and an outlook. Uses web search by default, plus MCP tools, RSS feeds, and submitted material. Outputs a chat reply, Markdown file, HTML dashboard, and so on. Use this skill when the user asks for '/biz-news-brief', 'news briefing', 'summarize the news today', 'trends this week', 'monthly trends', 'market briefing', 'industry news', 'organize RSS feeds', or 'news dashboard', or wants to follow recent news or business trends. Read references/coverage.md (topics), references/sources.md (sources), and references/formats.md (formats)."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 compatibility: "Needs at least one of web search, news feeds, or a tool connected to news material. Uses code execution for calculations and file output."
 ---
@@ -121,7 +121,7 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 ### Sentences
 
 - Explain technical terms and abbreviations once, at first use, so that first-time readers can follow.
-- Write actual dates in place of "yesterday" or "recently".
+- Write actual dates in place of "yesterday", "recently", and similar expressions.
 - Use figures where they are needed to show the size of an event or a change, and state the unit and the point of comparison with them.
 - Describe confirmed actions and results in place of evaluative or emotional wording. In political matters, describe the positions of all parties by the same standard.
 
@@ -130,7 +130,7 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 - The briefing and the chat reply consist of the overview, confirmed facts, implications, and outlook. The overview states the scope of the briefing and the notes set out below.
 - The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each.
 - Give information about the collection process, such as the tools used, how much of the body text was read, which topics news was collected for, content whose source was not found, and candidates that were not adopted, only in the chat and only when the user asks.
-- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When the user asks for a file, write the briefing as a file and present only the file in the chat.
+- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook.
 
 ## Implications and outlook
 

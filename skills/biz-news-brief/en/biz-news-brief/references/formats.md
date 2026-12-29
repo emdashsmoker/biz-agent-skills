@@ -147,7 +147,7 @@ A monthly briefing adds the additional material types to the format of the daily
 
 ## File output
 
-When the user asks for a file, write the briefing as a file in one of the formats below and present only the file in the chat.
+When the user asks for a file, write the briefing as a file in one of the formats below.
 
 | Format | How to write it |
 |---|---|
