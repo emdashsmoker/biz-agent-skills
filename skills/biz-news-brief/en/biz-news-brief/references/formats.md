@@ -24,8 +24,8 @@ Every briefing runs in the order of overview, highlights, news by topic, and imp
 
 ## Highlights
 
-- {One sentence with the situation before the covered period}
-- {One sentence with the most important change or problem that arose in the covered period}
+- {One sentence with the situation before the most important change or problem}
+- {One sentence with the content of the most important change or problem}
 - {One sentence with the response of the parties or its result}
 - {One sentence with the previous situation, the change or problem, and the response or result of a piece of news unrelated to the others}
 
