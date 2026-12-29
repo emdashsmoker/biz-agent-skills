@@ -43,6 +43,7 @@ Changelog rules
 - Added a monthly briefing template that ends with the implications and outlook (#183)
 - Changed the highlights to run from the main situation of the covered period to the change or problem that arose in it and the response or its result, within about 150 words (news that answers an issue adds the issue and the confirmed answer) (#184)
 - Changed the first stage in the details of an item from the previous situation to the situation in which the change or problem arose (#184)
+- Changed the titles of the daily, weekly and monthly briefings to "Daily News Briefing", "Weekly News Briefing" and "Monthly News Briefing" (the conversation title uses the same wording) (#185)
 
 * 브리핑의 출력 형식을 모든 제목 아래의 불릿과 들여쓴 하위 불릿으로 변경 (#182)
 * 출처가 확인되지 않은 소식의 처리 방식을 브리핑 제외로 변경 (#182)
@@ -57,6 +58,7 @@ Changelog rules
 * 시사점 및 전망으로 끝나는 월간 브리핑 템플릿 추가 (#183)
 * 핵심 요약의 서술 순서를 대상 기간의 주요 상황, 변화나 문제, 대응이나 결과 순서로 변경 (전체 500자 이내, 쟁점에 대한 답을 전달하는 소식은 쟁점 및 확인된 답 추가) (#184)
 * 항목별 세부 내용의 첫 단계를 이전 상황에서 변화나 문제가 발생한 상황으로 변경 (#184)
+* 일간, 주간, 월간 브리핑의 제목을 "일간 뉴스 브리핑", "주간 뉴스 브리핑", "월간 뉴스 브리핑"으로 변경 (대화 제목에도 같은 명칭 적용) (#185)
 
 ## 2026-12-28
 
