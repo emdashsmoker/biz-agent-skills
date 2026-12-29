@@ -106,7 +106,7 @@ Go through every question in the "Pre-output check" section and fix whatever fal
 
 ### Items
 
-- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that follows the 5W1H (date, party, action, and so on). Describe the action together with its object and result (what was changed, the size, the finding, and so on). For example, write "On January 5, Company A expanded free delivery from three cities to eight."
+- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that follows the 5W1H (date, party, action, and so on). Describe the action together with its object and result (what was changed, the size, the finding, and so on). For example, write "On January 5, Company A lowered its free delivery minimum from $50 to $30."
 - In the sub-bullets, describe facts confirmed in the article in the sequence set out in the table below. Omit any stage the article does not confirm, and do not repeat what the main bullet says. Write one sentence per bullet.
 - Keep the main bullet and sub-bullets of an item together within about 150 words. In a weekly briefing, apply the same limit to all items of a block together. For output in Korean, apply 500 characters in place of 150 words and 200 characters in place of 60 words.
 - Write confirmed facts in the items and the briefing's own interpretation in the implications and outlook. Attribute any assessment or forecast contained in a press report or an official release to whoever made it.
