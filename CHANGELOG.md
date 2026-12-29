@@ -27,6 +27,21 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-29
+
+### biz-news-brief
+- Changed the briefing format to bullets under every heading, with details in indented sub-bullets (#182)
+- Changed the handling of news without a confirmed source to exclusion from the briefing (#182)
+- Removed the closing report on sources that were not found from the chat reply (#182)
+- Changed the order of the details of an item to follow what the article conveys (a decision or plan, a change or problem, an answer to an issue) (#182)
+- Changed the content of items and weekly features to confirmed facts only, with the meaning for work described in the implications and outlook (#182)
+
+* 브리핑의 출력 형식을 모든 제목 아래의 불릿과 들여쓴 하위 불릿으로 변경 (#182)
+* 출처가 확인되지 않은 소식의 처리 방식을 브리핑 제외로 변경 (#182)
+* 대화창 응답 끝의 출처 미확인 보고 삭제 (#182)
+* 항목별 세부 내용의 서술 순서를 기사 내용에 따른 순서로 변경 (결정이나 계획, 변화나 문제, 쟁점에 대한 답) (#182)
+* 항목과 주간 특집의 내용을 확인된 사실로 변경 (업무상 의미는 시사점 및 전망에 서술) (#182)
+
 ## 2026-12-28
 
 ### biz-news-brief
