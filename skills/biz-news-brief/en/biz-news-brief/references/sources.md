@@ -50,9 +50,9 @@ Judge a source by how it is published. Leave political leaning and brand recogni
 | Verifiability | The originals of the cited material, the speakers, and the survey methods can be traced |
 | Accountability | The author or the responsible editor can be confirmed |
 
-Use sources that meet all four criteria and official releases first. Use a source that meets only some of the criteria when a source to be used first confirms the same fact. In place of sites whose publisher cannot be confirmed, sites that mass-publish automatically generated text, advertorials, and roundups that do not name their sources, find and use the original source of the content.
+Use sources that meet all four criteria and official releases first. Use a source that meets only some of the criteria when a source to be used first confirms the same fact. Treat content that no source to be used first confirms as content that does not exist, and leave it out of the briefing. In place of sites whose publisher cannot be confirmed, sites that mass-publish automatically generated text, advertorials, and roundups that do not name their sources, find and use the original source of the content.
 
-If material the user names does not meet the quality criteria, describe its content as the publisher's claim, and also state whether another source confirms the same fact.
+If material the user names does not meet the quality criteria, confirm the same facts in a source to be used first and cite that source as the representative source. Describe the rest of the content as the claim of the publisher of the named material.
 
 ## Representative source
 

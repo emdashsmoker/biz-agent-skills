@@ -29,7 +29,7 @@ Divide each topic into domestic news and international news. Place an event unde
 | Bond and derivatives market | Government and corporate bond yields, stock index futures and options, energy and metal futures prices, and so on |
 | IPOs and M&A | Individual deals that fall under the deal types below |
 
-Classify deals by the definitions below, and mark each item title as in progress or completed. In progress means that a party has disclosed a plan or negotiations, or that a review is under way. Completed means that the start of trading or the closing of the deal has been confirmed.
+Classify deals by the definitions below, and mark the main bullet of each item as in progress or completed. In progress means that a party has disclosed a plan or negotiations, or that a review is under way. Completed means that the start of trading or the closing of the deal has been confirmed.
 
 - (IPO) A deal in which a company offers shares to the public and lists on a stock market for the first time
 - (M&A) A deal in which a company acquires control or a business, or in which companies combine
@@ -81,7 +81,7 @@ For a period the user sets, apply the daily composition for 3 days or less, the 
 
 ### Weekly features
 
-Select up to 3 entries for each feature by the selection criteria in Step 4 of SKILL.md. Place an event that fits two or more features under the one that comes first in the table below. In the topic paragraphs, mention an event already covered in a feature by name only, in one sentence.
+Select up to 3 entries for each feature by the selection criteria in Step 4 of SKILL.md. Place an event that fits two or more features under the one that comes first in the table below. In the news by topic, mention an event already covered in a feature by name only, in one sentence.
 
 | Feature | Selection criteria and content |
 |---|---|

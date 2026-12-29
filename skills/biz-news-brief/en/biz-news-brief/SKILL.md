@@ -22,6 +22,8 @@ Organize the latest news and business trends into a briefing that planners, cons
 | Topic | A unit within a domain, such as macroeconomy, stock market, or tourism |
 | Block | All domestic news of one topic, or all international news of one topic |
 | Item | The smallest unit of a briefing. It covers one event |
+| Main bullet | A bullet marked `-` directly under a heading. It carries the main content |
+| Sub-bullet | A bullet marked `+` and indented by four spaces under a main bullet. It carries the details |
 | Press report | An article published by a news outlet |
 | Official release | Material published directly by a party to the event or by the authority in charge, such as press releases, corporate disclosures, statistics, laws, and court decisions |
 | Representative source | The source linked in an item |
@@ -40,7 +42,7 @@ Check the request and the conversation for the conditions below. Apply the defau
 | Frequency and covered period | Daily covers the 24 hours before the reference time, weekly the previous 7 days, and monthly the previous month. When the request names a calendar period, such as "last month" or "November", use that period | Daily |
 | Domain and subject | When the request names an industry, company, technology, region, or similar subject, cover only the topics related to it | Macro environment and market for daily and monthly, all domains for weekly |
 | Home country | The country the user names | Infer it by checking the user's location information, the regions or organizations mentioned in the conversation, and the conversation language, in that order |
-| Length | Brief allows up to 1 item per block and 1 sentence per item. Standard allows up to 3 items per block and 2-4 sentences per item | Standard |
+| Length | Brief allows up to 1 item per block and 1 main bullet per item. Standard allows up to 3 items per block, with 1 main bullet and 2-4 sub-bullets per item | Standard |
 | Output format | The format the user names, such as chat reply, Markdown file, or HTML dashboard | Chat reply |
 | Output language | The language the user names | Conversation language |
 
@@ -60,7 +62,7 @@ Collect in two parts: a broad search and a reading of the body text. Take the to
 
 ### Step 4. Select items
 
-Adopt a candidate as an item when it meets all of the conditions below.
+Adopt a candidate as an item when it meets all of the conditions below. Treat a candidate that falls short of any condition as news that does not exist, and leave it out of the briefing.
 
 - (Period) The publication time falls within the covered period. Adopt an event that happened before the covered period when a new fact about it was confirmed within the period, and describe the new fact first.
 - (Source) It has at least one source that the "Source quality" section of references/sources.md tells you to use first. Material the user names counts as a source that meets this condition. Describe it in the way the same section sets out.
@@ -77,7 +79,7 @@ Merge several reports of the same event into one item. When the items adopted in
 
 Choose 3-5 items for the highlights from all items by the same selection criteria. If there are fewer than 3 items in total, include all of them. Omit from the briefing any block without an adopted item.
 
-The briefing includes every subject the user named directly in the request. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, include the most recent news on that subject together with its publication date. In that case, note in one line in the overview that no news was found for the covered period and that the latest earlier news is included. Topics the user did not name directly contain only news from the covered period.
+The briefing includes every subject the user named directly in the request. If no item can be adopted for the covered period, search again with different keywords, search languages, and source channels. If there is still no item, include the most recent news on that subject that meets the source condition, together with its publication date, and note in one line in the overview that the news predates the covered period. Topics the user did not name directly contain only news from the covered period.
 
 ### Step 5. Check the facts
 
@@ -100,11 +102,11 @@ Go through every question in the "Pre-output check" section, fix whatever falls 
 
 ### Items
 
-- An item consists of a one-sentence title, a summary, and a representative source. Write the title as a sentence that says who did what.
-- The first sentence of the summary gives the party, the date, and the action. Continue with the background or key figures, and end with facts the reader can act on at work, such as who is affected, the effective date, and the next scheduled step.
-- Keep a summary within about 150 words, and write 2-4 sentences at standard length. In a weekly briefing, combine the items of a block into one paragraph of up to about 150 words. For output in Korean, apply 500 characters in place of 150 words and 200 characters in place of 60 words.
+- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that gives the party, the date, and the action of the event.
+- In the sub-bullets, describe the background or key figures first, and end with facts the reader can act on at work, such as who is affected, the effective date, and the next scheduled step. Write one sentence per bullet.
+- Keep the main bullet and sub-bullets of an item together within about 150 words. In a weekly briefing, apply the same limit to all items of a block together. For output in Korean, apply 500 characters in place of 150 words and 200 characters in place of 60 words.
 - Write confirmed facts in the items and the briefing's own interpretation in the implications and outlook. Attribute any assessment or forecast contained in a press report or an official release to whoever made it.
-- Give each item a representative source in the form `[Publisher, article or document title](full URL) (publication date)`. In the topic paragraphs of a weekly briefing, cite each event in the form `[Publisher](full URL)`.
+- Cite the representative source after the last bullet of the item in the form `> [Publisher, article or document title](full URL) (publication date)`. At brief length and in the news by topic of a weekly briefing, cite it at the end of the bullet that describes the event in the form `[Publisher](full URL)`.
 
 ### Sentences
 
@@ -112,11 +114,17 @@ Go through every question in the "Pre-output check" section, fix whatever falls 
 - Write actual dates in place of "yesterday" or "recently". Readers who open the briefing later then understand the same point in time.
 - Use figures where they are needed to show the size of an event or a change, and state the unit and the point of comparison with them.
 - Describe confirmed actions and results in place of evaluative or emotional wording. In political matters, describe the positions of all parties by the same standard.
-- Outside the overview, the content consists of confirmed facts, implications, and outlook. Fill the briefing and the chat reply with content that readers can use in their work, and omit information about the collection process, such as topics that were not searched and candidates that were not adopted. If an RSS feed the user named is invalid, note it in one line in the overview so that the user is aware of it.
+
+### Scope of the reply
+
+- Fill the briefing and the chat reply with content that readers can use in their work. Outside the overview, the content consists of confirmed facts, implications, and outlook.
+- Omit information about the collection process, such as content whose source was not found, topics that were not searched, and candidates that were not adopted. The briefing contains only confirmed content, so readers can use it in their work without a note on what was left out.
+- When you output the briefing in the chat, end the reply with the last bullet of the implications and outlook. When you provide the briefing as a file, the reply consists of the highlights and the file.
+- The overview carries notes on invalid RSS feeds the user named, named subjects covered with news from before the covered period, and requested files that cannot be created. Write one line for each.
 
 ## Implications and outlook
 
-Derive implications in the order below and write them as paragraphs that flow naturally. The first sentence of each paragraph carries the key message.
+Derive implications in the order below. Put the key message in the main bullet, and describe the connected events and the decisions they concern in the sub-bullets.
 
 1. Connect two or more items that share a cause or affect the same target. If press reports confirm a causal relation, describe it as cause and effect. If they confirm only that the events happened in the same period, describe only the coincidence in time.
 2. Describe whose decision the connected change concerns and which decision it is (cost, demand, regulatory response, investment, schedule, and so on).
@@ -124,20 +132,21 @@ Derive implications in the order below and write them as paragraphs that flow na
 
 If there are too few items to connect, limit the implications to what each item means for work.
 
-In the outlook, state the supporting facts, the conditions under which the outlook holds, the expected timing, and the indicators or dates to watch. Readers can compare these with later news and check for themselves whether the outlook came true.
+In the outlook, put the expected change in the main bullet, and state the supporting facts, the conditions under which the outlook holds, the expected timing, and the indicators or dates to watch in the sub-bullets. Readers can compare these with later news and check for themselves whether the outlook came true.
 
 For a briefing that covers the market domain, write the implications in the order of industries and companies, finance and real estate, and overall. The implications for industries and companies include the IT industry and companies as well as IPOs and M&A. The implications for finance and real estate include the stock market, the crypto asset market, the real estate market, and the bond and derivatives market. For a briefing that covers several domains, write the implications of each domain first, and write the overall implications for all domains once at the end.
 
 ## Usage notes
 
 - (Investment information) Market news and institutions' investment opinions are provided as summaries of public material. Investment decisions belong to the user.
-- (External distribution) When the user plans to post the briefing publicly or distribute it outside, check the "Terms of use" section of references/sources.md and tell the user which obligations apply.
+- (External distribution) When the user plans to post the briefing publicly or distribute it outside, check the "Terms of use" section of references/sources.md and tell the user, ahead of the briefing, which obligations apply.
 
 ## Pre-output check
 
 - Does the briefing include every subject the user named directly?
 - Does the publication time of the items fall within the covered period, with earlier news included only for named subjects that have no item in the period, together with its publication date?
-- Does the overview note in one line each named subject covered with earlier news?
+- Does the overview note in one line each named subject covered with earlier news, together with its publication date?
+- Is every fact confirmed in material that meets the source condition, with all other content left out?
 - Was each item written after reading the body text, and does the link of its representative source lead to that article or document?
 - Do the names of people and organizations, dates, and figures match the source?
 - Do the verbs in each summary show the actual event stage among in effect, under way, under review, and unconfirmed?
@@ -146,5 +155,7 @@ For a briefing that covers the market domain, write the implications in the orde
 - Does every outlook have a basis, conditions, timing, and indicators or dates to watch?
 - Can readers grasp the main changes of the covered period from the highlights alone?
 - Does the overview state the reference time, the covered period, the domains or subject, and the home country?
-- Do the briefing and the chat reply consist of content that readers can use in their work, with information about the collection process omitted?
+- Is the content under every heading written in bullets, with the details indented as sub-bullets?
+- Do the briefing and the chat reply consist of content that readers can use in their work, with information about the collection process, including the results of source checks, omitted?
+- Does a briefing in the chat end with the last bullet of the implications and outlook?
 - Do the summaries consist of newly written sentences?
