@@ -6,17 +6,21 @@ These criteria set the structure of the briefing for each frequency, the way to 
 
 Every briefing runs in the order of overview, highlights, news by topic, and implications and outlook. A weekly briefing places the weekly features between the highlights and the news by topic. With the conclusions placed first, readers who stop at the highlights still learn the main changes.
 
-- (Overview) State the reference time and time zone, the covered period, the domains or subject, and the home country in one line. If an RSS feed the user named is invalid, give its name in a one-line note on the next line. If a named subject is covered with news from before the covered period, give the subject and the reason in a separate one-line note (for example, "{Subject}: no news found for the covered period, latest earlier news included").
+- (Bullets) Write the content under every heading in bullets. Put the main content in main bullets that start with `-`, and the details in sub-bullets that are indented by four spaces and start with `+`. Use sub-bullets when there are two or more details of equal rank, and merge a single detail into the main bullet. Write one sentence per bullet.
+- (Sequence) Write the sub-bullets of an item with facts only, in the sequence that fits the article under the "Writing criteria" section of SKILL.md. Describe why an item deserves attention and what it means for work in the implications and outlook.
+- (Representative source) Cite it after the last bullet of the item in a blockquote that starts with `>`. When there are several sources to cite, separate the blockquotes with blank lines.
+- (Overview) State the reference time and time zone, the covered period, the domains or subject, and the home country in one line in the first main bullet. Add one main bullet for each note. For an invalid RSS feed the user named, give its name. For a requested file that cannot be created, give its format. For a named subject covered with news from before the covered period, give the subject and the publication date (for example, "{Subject}: news published on {publication date}, before the covered period").
 - (Highlights) List 3-5 important pieces of news, one sentence each. These sentences carry facts. Write interpretation in the implications and outlook.
 - (News) Arrange items from the highest rank under the selection criteria in Step 4 of SKILL.md. For a block, topic, feature, or additional material type without an adopted item, omit the heading as well.
 - (Heading levels) Use level 2 headings for topics and level 3 headings for domestic and international.
+- (Ending) End a briefing that is output in the chat or saved as a Markdown file with the last bullet of the implications and outlook.
 
 ## Daily briefing
 
 ```
 # Daily Business Briefing, {Month DD, YYYY}
 
-As of {reference time and time zone}, {covered period}, {domains or subject}, home country {country}
+- As of {reference time and time zone}, {covered period}, {domains or subject}, home country {country}
 
 ## Highlights
 
@@ -27,9 +31,11 @@ As of {reference time and time zone}, {covered period}, {domains or subject}, ho
 
 ### Domestic
 
-**{One-sentence title that says who did what}**
+- {One sentence with the party, the date, and the action of the event}
+    + {Fact for the first stage of the sequence}
+    + {Fact for the next stage}
 
-{Summary in 2-4 sentences} [{Publisher}, {article or document title}]({full URL}) ({publication date})
+> [{Publisher}, {article or document title}]({full URL}) ({publication date})
 
 ### International
 
@@ -37,23 +43,27 @@ As of {reference time and time zone}, {covered period}, {domains or subject}, ho
 
 ## Implications and Outlook
 
-{Paragraph that starts with the key message}
-
-{Paragraph with the basis, conditions, timing, and indicators or dates to watch of the outlook}
+- {One sentence with the key message of the implication}
+    + {Connected events and the relation between them}
+    + {Who is affected and which decision it concerns}
+- {One sentence with the expected change}
+    + {Supporting facts}
+    + {Conditions under which the outlook holds and the expected timing}
+    + {Indicators or dates to watch}
 ```
 
 When the briefing includes the market domain, divide the implications and outlook under level 3 headings for industries and companies, finance and real estate, and overall. When it includes several domains, place the headings of each domain first and the overall heading once at the end. For example, the level 3 headings of a briefing on the macro environment and the market run in the order of macro environment, industries and companies, finance and real estate, and overall.
 
-When the user asks for brief length, merge the title and summary of each item into one sentence with a link, and write the implications and outlook in one paragraph.
+When the user asks for brief length, write each item as one main bullet with one sentence and a link, and write the implications and the outlook as one main bullet each.
 
 ## Weekly briefing
 
-A weekly briefing places the news by topic after the weekly features. For each topic, combine domestic news and international news into one paragraph each, within 150 words, and link every event covered in the paragraph. Paragraphs that combine several events let readers follow the changes of the week in sequence. Calculate the week number by ISO 8601. ISO 8601 starts the week on Monday and defines week 1 as the week that contains the first Thursday of the year. When the covered period spans two weeks, state the week that contains the end date.
+A weekly briefing places the news by topic after the weekly features. For each topic, summarize domestic news and international news within 150 words each, and link every event. Place related events as sub-bullets under a main bullet that sums up the change of the week. Write an event that is unrelated to the others as a single main bullet. With related events grouped, readers can follow the changes of the week in sequence. Calculate the week number by ISO 8601. ISO 8601 starts the week on Monday and defines week 1 as the week that contains the first Thursday of the year. When the covered period spans two weeks, state the week that contains the end date.
 
 ```
 # Weekly Business Briefing, Week {N} of {YYYY}
 
-As of {reference time and time zone}, from {start date} to {end date}, {domains or subject}, home country {country}
+- As of {reference time and time zone}, from {start date} to {end date}, {domains or subject}, home country {country}
 
 ## Highlights
 
@@ -63,29 +73,43 @@ As of {reference time and time zone}, from {start date} to {end date}, {domains 
 
 ### People to Watch
 
-**{Name, position}**
+- {One sentence with the name, the position, and the statement or decision}
+    + {Background of the statement or decision}
+    + {Details of the statement or decision}
+    + {Effects confirmed in press reports or official releases}
 
-{The statement or decision and why it matters} [{Publisher}, {article or document title}]({full URL}) ({publication date})
+> [{Publisher}, {article or document title}]({full URL}) ({publication date})
 
 ### {Other feature}
 
-{Content that follows the selection criteria in references/coverage.md} [{Publisher}, {article or document title}]({full URL}) ({publication date})
+- {Main content that follows the selection criteria in references/coverage.md}
+    + {Fact for the first stage of the sequence}
+    + {Fact for the next stage}
+
+> [{Publisher}, {article or document title}]({full URL}) ({publication date})
 
 ## {Topic}
 
 ### Domestic
 
-{Paragraph that combines the news of the week, with [{Publisher}]({full URL}) for each event}
+- {One sentence that sums up the change of the week shown by related events}
+    + {One sentence that describes an event} [{Publisher}]({full URL})
+    + {One sentence that describes another related event} [{Publisher}]({full URL})
+- {One sentence that describes an event unrelated to the others} [{Publisher}]({full URL})
 
 ### International
 
-{Paragraph in the same format as domestic}
+{Bullets in the same format as domestic}
 
 ## Implications and Outlook
 
-{Paragraph that starts with the key message}
-
-{Paragraph with the basis, conditions, timing, and indicators or dates to watch of the outlook}
+- {One sentence with the key message of the implication}
+    + {Connected events and the relation between them}
+    + {Who is affected and which decision it concerns}
+- {One sentence with the expected change}
+    + {Supporting facts}
+    + {Conditions under which the outlook holds and the expected timing}
+    + {Indicators or dates to watch}
 ```
 
 ## Monthly briefing
@@ -99,11 +123,11 @@ When the user asks for a file, output the highlights in the chat and provide the
 | Format | How to write it |
 |---|---|
 | Markdown | Save the format for the frequency as it is. Put the date of the reference time and the frequency in the file name |
-| Table file (CSV, XLSX, and so on) | Write one row per item. The columns are publication date, domain, topic, domestic or international, title, summary, publisher, and link |
+| Table file (CSV, XLSX, and so on) | Write one row per item. The columns are publication date, domain, topic, domestic or international, title, summary, publisher, and link. Put the sentence of the main bullet in the title and the sentences of the sub-bullets in the summary |
 | Document and slides | Use the document tools of the execution environment. For slides, use one slide per topic by default and place the implications on separate slides |
 | HTML dashboard | Apply the dashboard criteria below |
 
-If the execution environment cannot create files, output the same content in the chat and tell the user so.
+If the execution environment cannot create files, output the same content in the chat and note this in one line in the overview.
 
 ## Dashboard
 

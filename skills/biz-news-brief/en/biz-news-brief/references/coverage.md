@@ -29,7 +29,7 @@ Divide each topic into domestic news and international news. Place an event unde
 | Bond and derivatives market | Government and corporate bond yields, stock index futures and options, energy and metal futures prices, and so on |
 | IPOs and M&A | Individual deals that fall under the deal types below |
 
-Classify deals by the definitions below, and mark each item title as in progress or completed. In progress means that a party has disclosed a plan or negotiations, or that a review is under way. Completed means that the start of trading or the closing of the deal has been confirmed.
+Classify deals by the definitions below, and mark the main bullet of each item as in progress or completed. In progress means that a party has disclosed a plan or negotiations, or that a review is under way. Completed means that the start of trading or the closing of the deal has been confirmed.
 
 - (IPO) A deal in which a company offers shares to the public and lists on a stock market for the first time
 - (M&A) A deal in which a company acquires control or a business, or in which companies combine
@@ -81,15 +81,15 @@ For a period the user sets, apply the daily composition for 3 days or less, the 
 
 ### Weekly features
 
-Select up to 3 entries for each feature by the selection criteria in Step 4 of SKILL.md. Place an event that fits two or more features under the one that comes first in the table below. In the topic paragraphs, mention an event already covered in a feature by name only, in one sentence.
+Select up to 3 entries for each feature by the selection criteria in Step 4 of SKILL.md. Place an event that fits two or more features under the one that comes first in the table below. In the news by topic, mention an event already covered in a feature by name only, in one sentence.
 
 | Feature | Selection criteria and content |
 |---|---|
-| People to watch | People whose statements or decisions, made in a public office or in publicly known business activity, affected policy or markets. Describe the statement or decision and why it matters within 150 words |
-| Companies and institutions to watch | Organizations that announced results in the covered period, such as earnings, contracts, products, or research findings. Describe the result and why it matters within 150 words |
-| New keywords | Terms or concepts that newly appeared in several press reports in the covered period. Describe the meaning, the background, and the importance within 60 words |
-| Social media trends | Interests confirmed in platforms' trending topic counts, posts by official accounts, and press reports about them. Describe the background and what it means for work within 150 words |
-| Papers to watch | Papers released or published in the covered period. Describe the research question, method, results, and possible uses within 150 words, and state whether the paper is peer reviewed |
+| People to watch | People whose statements or decisions, made in a public office or in publicly known business activity, affected policy or markets. Describe the background, content, and confirmed effects of the statement or decision within 150 words |
+| Companies and institutions to watch | Organizations that announced results in the covered period, such as earnings, contracts, products, or research findings. Describe the background, content, and confirmed effects of the result within 150 words |
+| New keywords | Terms or concepts that newly appeared in several press reports in the covered period. Describe the meaning, the background, and examples of use in press reports within 60 words |
+| Social media trends | Interests confirmed in platforms' trending topic counts, posts by official accounts, and press reports about them. Describe the background and the confirmed scale of interest within 150 words |
+| Papers to watch | Papers released or published in the covered period. Describe the research question, method, results, and the uses the researchers propose within 150 words, and state whether the paper is peer reviewed |
 | Patent trends | Gazettes and announcements of the patent offices below. Describe each office within 60 words |
 | Major benchmarks and rankings | Results of evaluations that compare performance or competitiveness under the same conditions. Divide them into information technology (AI model evaluations, processing performance tests, and so on) and other fields (national competitiveness indexes, energy efficiency tests, and so on), and describe each within 150 words |
 | Cybersecurity and vulnerabilities | Divide into threats to companies and threats to individual users, and describe each within 150 words. Include the affected products, whether the vulnerability has been exploited, and the response measures |
