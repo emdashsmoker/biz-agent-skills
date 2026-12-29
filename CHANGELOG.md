@@ -52,6 +52,8 @@ Changelog rules
 - Changed the overall implications and outlook to how a change in one domain affects the others (#186)
 - Removed the output of the highlights in the chat when the user asks for a file (#186)
 - Removed the exclusion of environment analysis reports and single fact checks from the skill description (#186)
+- Changed the names of two topics used as briefing headings to "Major industrial technologies" and "Major arts and culture" (previously "Other industrial technology" and "Other culture and arts") (#190)
+- Changed the names of a deal type and of a group in the benchmarks feature to "Major listings" and "major fields of comparative evaluation" (previously "Other listings" and "other fields") (#190)
 
 * 브리핑의 출력 형식을 모든 제목 아래의 불릿과 들여쓴 하위 불릿으로 변경 (#182)
 * 출처가 확인되지 않은 소식의 처리 방식을 브리핑 제외로 변경 (#182)
@@ -75,6 +77,8 @@ Changelog rules
 * 전체 시사점 및 전망의 내용을 한 영역의 변화가 다른 영역에 주는 영향으로 변경 (#186)
 * 파일 요청 시 대화창의 핵심 요약 출력 삭제 (#186)
 * 스킬 설명에서 환경분석 보고서와 단일 사실 확인 질문의 제외 문구 삭제 (#186)
+* 브리핑 제목으로 쓰이는 세부 주제의 이름을 "주요 산업 기술", "주요 문화예술"로 변경 (기존 "그 밖의 산업 기술", "그 밖의 문화예술") (#190)
+* 거래 구분 및 비교 평가 특집의 분류 이름을 "주요 상장", "주요 비교 평가 분야"로 변경 (기존 "그 밖의 상장", "그 밖의 분야") (#190)
 
 ### clear-comm
 - Added a check on the basis of each request, proposal and commitment (a sentence without a confirmed basis is deleted, and the user is asked outside the text whether to include it when the purpose of the text needs it) (#188)

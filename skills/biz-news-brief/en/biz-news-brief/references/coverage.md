@@ -15,7 +15,7 @@ Divide each topic into domestic news and international news. Place an event unde
 | Society | Population, working conditions, education, public health, consumer life, climate and disasters, and so on |
 | Commercial software and information technology | Software, artificial intelligence, semiconductors, telecommunications technology, and so on that companies offer as products or services |
 | Open source | Major releases, license changes, governance changes, and so on of projects published under open source licenses |
-| Other industrial technology | Technology outside information technology, such as biotechnology, energy, materials, manufacturing, and space |
+| Major industrial technologies | Technology outside information technology, such as biotechnology, energy, materials, manufacturing, and space |
 
 ### Market
 
@@ -33,7 +33,7 @@ Classify deals by the definitions below, and mark the main bullet of each item a
 
 - (IPO) A deal in which a company offers shares to the public and lists on a stock market for the first time
 - (M&A) A deal in which a company acquires control or a business, or in which companies combine
-- (Other listings) A direct listing without a public offering, a transfer listing from one market to another, a listing through a merger with a special purpose acquisition company, and so on
+- (Major listings) Listings other than IPOs, such as a direct listing without a public offering, a transfer listing from one market to another, and a listing through a merger with a special purpose acquisition company
 
 ### Cultural industries
 
@@ -49,7 +49,7 @@ Cover information from an industry point of view, such as box office and sales r
 | Fashion | Brands, retail distribution, consumption trends, and so on |
 | Characters and intellectual property business | Character goods, license contracts, adaptations of original works into other media, and so on |
 | Content technology | Production software, screening equipment, immersive devices, and so on |
-| Other culture and arts | Exhibitions, the art market, festivals, and so on |
+| Major arts and culture | Arts and culture outside the topics above, such as exhibitions, the art market, and festivals |
 
 ## Boundary criteria
 
@@ -91,7 +91,7 @@ Select up to 3 entries for each feature by the selection criteria in Step 4 of S
 | Social media trends | Interests confirmed in platforms' trending topic counts, posts by official accounts, and press reports about them. Describe the background and the confirmed scale of interest within 150 words |
 | Papers to watch | Papers released or published in the covered period. Describe the research question, method, results, and the uses the researchers propose within 150 words, and state whether the paper is peer reviewed |
 | Patent trends | Gazettes and announcements of the patent offices below. Describe each office within 60 words |
-| Major benchmarks and rankings | Results of evaluations that compare performance or competitiveness under the same conditions. Divide them into information technology (AI model evaluations, processing performance tests, and so on) and other fields (national competitiveness indexes, energy efficiency tests, and so on), and describe each within 150 words |
+| Major benchmarks and rankings | Results of evaluations that compare performance or competitiveness under the same conditions. Divide them into information technology (AI model evaluations, processing performance tests, and so on) and major fields of comparative evaluation (evaluations outside information technology, such as national competitiveness indexes and energy efficiency tests), and describe each within 150 words |
 | Cybersecurity and vulnerabilities | Divide into threats to companies and threats to individual users, and describe each within 150 words. Include the affected products, whether the vulnerability has been exploited, and the response measures |
 | Privacy | Divide into "rules and incidents" and "protection technology", and describe each within 150 words |
 | Institutional investment opinions | Market outlooks and investment opinions published by securities firms, international financial institutions, central banks, and so on. Describe them within 150 words, including the name of the institution, the release date, and the assumptions |
@@ -106,5 +106,5 @@ A monthly briefing adds the material below to press reports and official release
 |---|---|
 | Social media | All topics |
 | Papers | All topics in the macro environment, industries and companies, IT industry and companies |
-| Patents | Commercial software and information technology, open source, other industrial technology |
+| Patents | Commercial software and information technology, open source, major industrial technologies |
 | Financial institution material | Stock market, crypto asset market, real estate market, bond and derivatives market |
