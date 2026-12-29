@@ -108,7 +108,7 @@ A skill is worth what it knows about the work that the model does not. Instructi
 - If both sources are empty, propose doing one real task together with the user and then turning that process into the skill
 
 Split the work by output. An output is the unit at which completion can be judged. The output of one task becomes the input of the next.
-- Make one output the default scope of one skill (a broad scope makes triggering imprecise, and a narrow one makes several skills' instructions overlap on one task)
+- Make one output the default scope of one skill (a skill scoped to one output triggers on the requests for that output and handles one task with one skill's instructions)
 - Combine outputs that follow the same process and differ only by target or stage into one skill, and split the differences into per-variant reference files
 - Split work in which different outputs follow one another into one skill per output, and design the run order in Combine mode
 - For an output assembled from several component outputs, write the component outputs stage by stage inside one skill
@@ -138,7 +138,7 @@ Split the captured work process into steps and set the actor for each step. Step
 
 - Make sequential steps the default process and add a branch only when processing differs by input type (a simpler process makes intermediate checks and error tracing easier)
 - Make model judgment the default actor, and use a script only for steps where instructions alone give inconsistent results or the same code would be rewritten every run (newly added code and instructions can lead to new bugs, maintenance work, and dependence on a specific harness. For stability and ease of maintenance, flexible model instructions are better than fixing behavior in code)
-- Check input material for gaps and format in the first step (a misread input spreads to every later step)
+- Check input material for gaps and format in the first step (every later step uses the input as checked in the first step)
 - Handle numeric calculation by running code, and have unconfirmed facts checked with a tool or marked as unconfirmed
 - For steps that handle sensitive material, exclude sending it to external tools or add a pseudonymization step before them
 - Where a part carries a core judgment such as setting direction, take the user's decision as input and have the model draft and check
@@ -173,23 +173,23 @@ The model decides whether to use a skill from the name and description in the sk
 - Write name with 1-64 lowercase letters, digits, and hyphens, and do not start or end with a hyphen or use consecutive hyphens
 - Make name match the folder name, and check the target environment's documentation for words it forbids
 - Write the skill's tasks and when to use it in description within 1,024 characters, without XML tags
-- In when to use it, include actual request phrases and requests that do not name the work directly, and state the instruction to use the skill for those requests (weak wording keeps the skill from being called even on requests that need it)
+- In when to use it, include actual request phrases and requests that do not name the work directly, and state the instruction to use the skill for those requests (a description that states the instruction to use the skill gets the skill called on the requests that need it)
 - If adjacent work shares keywords, briefly state what this skill does not cover
-- Wrap description in double quotes (without quotes, a colon in the text breaks YAML parsing)
+- Wrap description in double quotes (a description in double quotes parses as YAML even when it contains a colon)
 - If running the skill needs a specific program or network access, record it in the compatibility field within 500 characters
 
 ## Body Writing
 
-Every time the skill triggers, the body takes up context alongside the conversation history and other skills. Keep each instruction only if the model would get the task wrong without it. After writing an instruction, ask "So what does it mean?" and "Why can you say that?" An instruction that must be made more specific or broken down before it can answer is vague and models read it differently, so rewrite it until it answers both questions right away. A sentence that reads naturally, with its meaning unchanged, when "the writer", "to the writer", "the model that wrote the text", or "the AI provider" is put in front of it carries meta information the skill's user does not need, so rewrite it from the skill user's point of view. Write each instruction so that adding back the omitted words restores it to a natural, complete sentence with the same meaning. Make the predicate agree naturally with its subject, object, and adverbials. Match the tense of each predicate to the time of the event it describes. Give items at the same level the same grammatical form, and do the same for parts joined by "and" or "or". Write each instruction in formal written language that follows the spelling and grammar rules of the language. Replace colloquial and informal wording with formal words of the same meaning. Replace empty nouns such as "thing", "stuff", and "aspect" ('것', '점', '부분', and so on in Korean) with the name of what they point to. The style of the instructions affects the style of the output, and models interpret an empty noun with no clear target in different ways.
+Every time the skill triggers, the body takes up context alongside the conversation history and other skills. Keep each instruction only if the model would get the task wrong without it. Keep each sentence of an instruction or a reason only if the model that runs the skill gets from it an action to take or a fact about the work to use in a judgment. After writing an instruction, ask "So what does it mean?" and "Why can you say that?" A sentence passes the check when a third party who reads only that sentence can state the action to take, what the action applies to, and the condition under which it applies. In a sentence that does not pass, replace the word that raised the question (such as "properly", "thoroughly", or "quality") within the same sentence with the object, condition, or quantity it points to. A sentence that reads naturally, with its meaning unchanged, when "the writer", "to the writer", "the model that wrote the text", or "the AI provider" is put in front of it carries meta information the skill's user does not need, so rewrite it as a sentence that states the action the skill's user takes, and delete it when it has no action to convey. Write the body in the terms of the work the skill handles, and put only the sentences that passed the checks into the body. Record the names, questions, and results of the checks, together with the checking terms of this document, in the report to the user. A skill user who has not read this document understands a body written in the terms of the work as written. Write each instruction so that adding back the omitted words restores it to a natural, complete sentence with the same meaning. Make the predicate agree naturally with its subject, object, and adverbials. Match the tense of each predicate to the time of the event it describes. Give items at the same level the same grammatical form, and do the same for parts joined by "and" or "or". Write each instruction in formal written language that follows the spelling and grammar rules of the language. Replace colloquial and informal wording with formal words of the same meaning. Replace empty nouns such as "thing", "stuff", and "aspect" ('것', '점', '부분', and so on in Korean) with the name of what they point to. The style of the instructions affects the style of the output, and models interpret an empty noun with no clear target in different ways.
 - Write work-specific rules, cautions, and tool usage, and leave out general knowledge the model already has
-- Give each rule a short reason so the model judges unfamiliar situations by the rule's intent (reasons are followed more reliably than repeated emphasis)
-- State each instruction in the positive form (a positive instruction states the target state directly, so it is clear and applies as written to unfamiliar situations and other harnesses. A negative instruction lists what is prohibited case by case, so it is complex, the model has to infer the target state, and edge cases and maintenance burden grow). Write instructions that delegate work or a review to another agent mainly as target states in the positive form as well, and have a review instruction ask for a target state in the positive form with each finding (findings listed in the negative form do not show the target state, so the direction of the fixes differs case by case, and fixes that miss the target accumulate with each review round and lower the quality of the output). Write a target state as a sentence that directly states the state to reach (such as writing "no duplicates" as "each item carries different content". A target state in the negative form shows only the state to resolve, so it is equivalent to providing no target state)
+- Give each rule a reason in one phrase so the model chooses the action with the same effect in unfamiliar situations (the model follows a rule that carries its reason without emphasis). Write the reason as a fact about the work that the rule depends on (such as a property of the work object, a tool, or the execution environment) or as the effect that following the rule has on the output and the next step (for example, the reason for "check the format of the input material in the first step" is "every later step uses the checked input")
+- State each instruction in the positive form, which directly states the action to take or the state to reach (an instruction that states the state to reach applies as written to unfamiliar situations and other harnesses). Write instructions that delegate work or a review to another agent mainly as target states in the positive form as well, have a review instruction ask for a target state in the positive form with each finding, and show that form with a filled-in example (a finding that carries its target state is fixed in the same direction across review rounds). Write a target state as what a third party checks at that place in the fixed output and the state it is in (such as "each item carries different content" or "the first sentence of the section states the conclusion")
 - For steps that tolerate varied results, give only the purpose and criteria, and for steps where a change in order causes errors, fix the order (instructions that fix procedures and values in detail are only slightly more harness-neutral than code and can carry the same edge cases and maintenance load, so keep what is fixed to a minimum)
-- When several methods work, give a default and an exception path (listing equal options delays judgment and lowers consistency). For a command, give a default command, and describe the install methods, paths, and rights that differ by execution environment as the criteria for changing that command (the method differs by environment, and a system-level install can change the environment the user works in every day)
-- Write a procedure that works for every request of the same type (an instruction holding only one case's answer cannot be reused for other requests)
-- Give output formats as templates (models follow a concrete form more accurately than a prose description)
+- When several methods work, give a default and an exception path (an instruction with a default is carried out the same way on every run). For a command, give a default command, and describe the install methods, paths, and rights that differ by execution environment as the criteria for changing that command (the method differs by environment, and a system-level install can change the environment the user works in every day)
+- Write a procedure that works for every request of the same type (a procedure that works for the whole type applies as written to a request seen for the first time)
+- Give output formats as templates (models follow a form given as a template as written)
 - Keep work-specific facts the model tends to get wrong in the body as cautions
-- Add instructions that call another skill or agent only when the user wants them, and state a fallback for when the target is missing (installed skills and agents differ by environment, and a missing target stops the procedure)
+- Add instructions that call another skill or agent only when the user wants them, and state a fallback for when the target is missing (installed skills and agents differ by environment, and a procedure with a fallback runs to the end in an environment without the target)
 - Write high-compliance instructions and the verification steps the work needs, allowing for variance in how models follow instructions (an instruction that carries one action and sits in the step where it applies has a high compliance rate. Capability limits or the policies of the AI provider and the harness can lead the model to skip part of an instruction or to report work it did not do as complete)
 
 Use the template below as the default body and omit sections the work does not need.
@@ -218,7 +218,7 @@ description: "{The skill's tasks}. {When to use it}. Use this skill whenever the
 
 - Use each term with the meaning first defined, and use the same word throughout
 - Classify by one criterion with no overlaps or gaps between items
-- State judgment criteria as conditions a third party can apply with the same result (use quantities, order, and inclusion instead of adverbs people read differently)
+- State judgment criteria as conditions a third party can apply with the same result (people read a condition stated in quantities, order, and inclusion the same way)
 - Write in a concise, plain register, and include no unsupported claims
 - Write domain examples broadly enough that no specific organization or task shows, and mark each list of examples as open with "such as", "and so on", or '등' in Korean (an open list lets the model apply the same criteria to cases outside it)
 - Use wording limited to a specific product, harness, or operating system only when the user wants it
@@ -237,10 +237,10 @@ A skill folder holds SKILL.md and subfolders created only when needed. The model
 | scripts/ | Code for the steps that process design assigned to scripts |
 | assets/ | Forms and templates used in outputs |
 
-- In the body, state the condition for reading or running each bundled file ("read references/table.md when building a table" gets read at the right moment, where "see references for details" does not)
+- In the body, state the condition for reading or running each bundled file (a sentence that states the condition, such as "read references/table.md when building a table", gets the bundled file read at the moment it is needed)
 - Link reference files only one level deep from SKILL.md, and have per-variant reference files read only for their variant
 - Prefer standard libraries in scripts, and state needed dependencies in the body. For a program that the skill downloads and runs (an executable, an install script, and so on), name the official source in the body, and when the distributor publishes a checksum or a signature and it can be obtained, place a step that compares the downloaded file against it before the run (a downloaded program runs with the user's rights in the user's execution environment)
-- Have scripts take input as arguments and provide usage help and error messages that give the cause and the fix (a script that waits for interactive input halts the run)
+- Have scripts take input as arguments and provide usage help and error messages that give the cause and the fix (a script that takes its input as arguments runs to the end without user action)
 - Send script results to stdout and progress and warnings to stderr, and default to a summary when results are large (harnesses may omit part of a long output)
 - When improving an existing skill, keep the original name and folder name, and edit a copy in a writable location
 
@@ -251,31 +251,31 @@ If the target environment does not support skills, write the same design as one 
 - Bundled files cannot be read separately, so keep the process, cautions, and output format first, and check the target environment's character limit
 - In environments without a code execution tool, turn the steps assigned to scripts into manual user steps
 - Write tool names exactly as the target environment shows them
-- Start with one agent, and split roles only when their work areas do not overlap (splitting sequential work across agents tends to lose information passed between steps)
+- Start with one agent, and split roles only when their work areas do not overlap (one agent keeps the information of every step in sequential work)
 - When roles are split, write one instruction per role and state the inputs and outputs between roles in the design's process table
-- When providing instructions in a code block, do not put another code block inside (it causes rendering errors, so use square or curly brackets instead of backticks for code notation)
+- When providing instructions in a code block, do not put another code block inside (use square or curly brackets for code notation so that the outer code block renders as intended)
 
 ## Test Loop
 
 Before handing over the finished version, ask the user whether to run tests. If the environment can run a subagent or a separate session, ask in the same question whether to run in the same conversation or as independent runs (independent runs keep the author's intent out and expose defects better, but take more time and cost). If the user declines tests, move on to the final check.
 1. Write 2-3 requests the user would plausibly send and get the user's confirmation (include the information real requests carry, such as file names, readers, and length, and one edge case)
 2. (Independent runs) Run each request with the skill and with a baseline (the baseline is a run without the skill for a new skill, or a run of the previous version for an improved skill)
-3. (Same-conversation run) Run each request following only the written instructions, and record where an unclear instruction made a decision difficult (filling gaps in the instructions with the author's intent hides defects)
+3. (Same-conversation run) Run each request following only the written instructions, and record where an unclear instruction made a decision difficult (a run that follows only the written instructions shows the gaps in them as defects)
 4. Check items that can be judged objectively, such as file format, required sections, and expressions ruled out, with code
 5. Present the outputs and check results, and get specific feedback per request (an author's own evaluation tends to be lenient, so the user's review settles quality)
 
 For steps where unproductive attempts repeated, first check whether an unclear instruction led to trying several approaches, whether an instruction that did not apply to the current request was followed, and whether options came without a default. When delegating the review of the test results to another agent, instruct it to state a target state in the positive form with each finding. For a finding whose target state is missing or in the negative form, derive a target state in the positive form from the purpose and completion criteria in the design before making the fix, and ask the user if it cannot be derived. Fix findings that share a target state together. Improve by these principles.
-- Generalize each fix so it works for every request of the same type (copying a test request's wording into the instructions fails on other requests)
+- Generalize each fix so it works for every request of the same type (a generalized fix also applies to requests that were not in the tests)
 - Delete instructions that do not contribute to the result
 - Bundle helper code written repeatedly across tests into the scripts folder
 - Strengthen the reason for a rule the model broke, and add the points the user corrected to the cautions
 - End the loop when the user is satisfied, feedback is empty, or improvements stop having effect
 
-After the tests, check description. Write 5 requests that should use the skill and 5 requests that share keywords but suit another skill, and review with the user whether description separates the two groups. If independent runs were chosen, give a new session or a subagent only the name and description of each listed skill and the request, and check which skill it picks. For a misclassified request, reflect the category it belongs to in description (adding the failed request's words as they are yields a description that fits only that wording).
+After the tests, check description. Write 5 requests that should use the skill and 5 requests that share keywords but suit another skill, and review with the user whether description separates the two groups. If independent runs were chosen, give a new session or a subagent only the name and description of each listed skill and the request, and check which skill it picks. For a misclassified request, reflect the category it belongs to in description (a description that reflects the category also fits other wordings in the same category).
 
 ## Final Check
 
-Before packaging, check the items below with code. In environments without code execution, compare the same items by hand and note that in the result.
+Before packaging, check the items below with code. In environments without code execution, compare the same items by hand and note that in the result. After the item checks, search the body for the checking terms of this document (such as "target state" and the wording of the check questions) and for candidate contrast wording (such as "rather than", "instead of", and "not ... but"). Confirm that each sentence found states what it conveys directly in the terms of the work the skill handles, and fix the sentences that need it.
 - Does SKILL.md sit directly inside the skill folder, with the frontmatter between two `---` lines? (if a YAML parser exists, also confirm that parsing succeeds)
 - Does name follow the rules and match the folder name?
 - Is description within 1,024 characters and free of XML tags?
@@ -296,7 +296,7 @@ Bundle a skill that passed the check under the packaging rules and deliver it.
 
 Draft an execution plan that links installed skills to handle the user's task, and run it as planned once the user approves. Every added stage and skill adds time, cost, and error propagation, so start from the simplest pattern and add stages only where they improve the result.
 - (Skill list) Use skill discovery to collect each skill's name, description, and location, and use only skills on this list in the plan (mark skills whose name or description cannot be read as excluded candidates)
-- (Goal) Ask about whichever of the deliverable form, input material, and completion criteria is unclear, and draft the plan only after the answers are in (a vague goal splits interpretation at every stage)
+- (Goal) Ask about whichever of the deliverable form, input material, and completion criteria is unclear, and draft the plan only after the answers are in (every stage reads a settled goal the same way)
 
 ## Pattern Selection
 
@@ -346,13 +346,13 @@ A. Run   B. Revise plan (output the revised plan)   C. Redefine goal (ask about 
 
 - (A Run) Apply always-on skills first, run the stages in plan order, show each stage's output and pass criteria result, and confirm before moving to the next stage (if the user chose to confirm only on failure, stop only at stages that fail the pass criteria)
 - (Applying skills) Use the environment's skill invocation feature, and if there is none, read that skill's SKILL.md and follow its instructions
-- (Stop conditions) When a stage fails its pass criteria, hits an error, reaches a limit or stop condition, or needs a stage the plan does not have, do not move to the next stage, and state the cause with options (rerun, swap in an alternative skill, skip, revise the plan, stop) (a failed output carries into every later stage)
+- (Stop conditions) When a stage fails its pass criteria, hits an error, reaches a limit or stop condition, or needs a stage the plan does not have, do not move to the next stage, and state the cause with options (rerun, swap in an alternative skill, skip, revise the plan, stop) (the next stage takes as input an output that met its pass criteria)
 - (Instruction conflicts) If a stage skill and an always-on skill give conflicting instructions, show the conflict and apply the priority the user sets to the remaining stages
 
 The run mode defaults to a same-conversation run, which handles the stages one by one in the current conversation. Run the subtasks of a split or dynamic split, and the review step of a review loop, as independent runs only when all of the conditions below hold.
 - The environment has a means for independent runs, and the user chose independent runs when approving the plan (explain the benefit of keeping the author's intent out together with the added time and cost)
 - Give each independent run unit the task goal, input material, skill to apply, output format, and pass criteria in full, and write its instructions mainly as target states in the positive form (an independent run unit cannot see the current conversation history, so it learns the target state only from the text it receives)
-- After merging the results, check for term mismatches, overlaps, gaps, and conflicts before moving to the next stage (each unit judges separately, so consistency across results breaks easily)
+- After merging the results, check for term mismatches, overlaps, gaps, and conflicts before moving to the next stage (the check after merging brings the results that each unit judged separately to the same terms and criteria)
 - If an independent run fails, switch that stage to a same-conversation run and tell the user
 
 # Manage Mode
@@ -439,7 +439,7 @@ When bringing a skill bundle exported from one environment into another, filter 
 - In environments where the owned skill list cannot be obtained, ask the user for the list of owned skill names and compare against it
 
 1. Unpack submissions into skill folder units regardless of format, and read each name from the frontmatter name (fall back to the folder name or file name if name is missing)
-2. Search every root in the current environment for owned skills and pair them with submitted skills by name (querying one root alone misreads skills owned in other roots as new)
+2. Search every root in the current environment for owned skills and pair them with submitted skills by name (searching every root brings the skills owned in other roots into the comparison)
 3. If the same name exists in several roots, keep all of them as comparison targets and confirm the reference location with the user
 4. Run the identity check in order: normalization, layered comparison, proposed verdicts
 5. Present the verdict table and get user confirmation (files alone cannot settle which side of an update is newer, so record the change summary in the table and let the user decide)
@@ -478,7 +478,7 @@ Redesign the split of work between instructions and skills when the instructions
 
 # Guide Mode
 
-Explain how to use a specific skill and write a request prompt the user can copy and send. A person reads, edits, and types the prompt, so write it as short plain sentences that carry only the information that changes the result (restating the role, procedure, or output template the skill body already sets makes the prompt longer and creates conflicting instructions).
+Explain how to use a specific skill and write a request prompt the user can copy and send. A person reads, edits, and types the prompt, so write it as short plain sentences that carry only the information that changes the result (the skill body already sets the role, procedure, and output template, so the prompt needs only the information that changes the result).
 - (Usage guide) Read the target skill's SKILL.md found through Skill Discovery, and present its purpose, who it is for, what it does, what it delivers, its limits, when to use it, what to prepare, the harness features it needs (code execution, file writing, web search and so on), and the decisions it asks the user for in one table, then add a table that explains the skill's own terms and proper nouns the user will meet in words a first-time reader can follow (read bundled files additionally when the task purpose requires them)
 - (Task scope) Write one prompt for each task the user states, and if no task is stated, write one for the representative task of each mode (point tasks that need several skills to Combine mode)
 - (Prompt content) Start with the skill name or a request phrase, then state only the values the user has already decided among the task, output format, length, recipient, purpose, attachments, and the skill's questions, framed around the desired result (clear activation cues and purpose reduce divergent readings and question round trips)
@@ -489,7 +489,7 @@ Explain how to use a specific skill and write a request prompt the user can copy
 - (Common) Were original skill files left unmodified and undeleted, and was a backup copy of the existing folder created for any direct install replacement?
 - (Common) Did design approval, independent runs, autonomous runs, private skill classification, non-contributing file classification, update application, and direct install go through user confirmation?
 - (Build, Combine, Manage) Were the environment check results and recommended path reported before starting, and were tasks on unavailable paths left unattempted?
-- (Build) Did every final check item pass, and does the result summary table record the check results?
+- (Build) Did every final check item pass, were the sentences found by the search for checking terms and contrast wording confirmed, and does the result summary table record the check results?
 - (Build) Were SKILL.md and every bundled file delivered along with the package?
 - (Build) Are instructions provided in a code block free of nested code blocks?
 - (Build) Was the user asked whether to run tests and how to run them, were the results of the tests run shown to the user, and was a target state in the positive form set for each finding before the fix?
