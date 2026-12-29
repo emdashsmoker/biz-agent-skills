@@ -106,7 +106,7 @@ Go through every question in the "Pre-output check" section and fix whatever fal
 
 ### Items
 
-- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that gives the party, the date, and the action of the event. Describe the action together with its object and result (what was changed, the size, the finding, and so on). For example, write "On January 5, the government decided to raise the electricity bill support limit for small merchants from 200,000 won to 300,000 won."
+- An item consists of a main bullet, sub-bullets, and a representative source. Write the main bullet as one sentence that gives the party, the date, and the action of the event. Describe the action together with its object and result (what was changed, the size, the finding, and so on). For example, write "On January 5, Company A expanded free delivery from three cities to eight."
 - In the sub-bullets, describe facts confirmed in the article in the sequence set out in the table below. Omit any stage the article does not confirm, and do not repeat what the main bullet says. Write one sentence per bullet.
 - Keep the main bullet and sub-bullets of an item together within about 150 words. In a weekly briefing, apply the same limit to all items of a block together. For output in Korean, apply 500 characters in place of 150 words and 200 characters in place of 60 words.
 - Write confirmed facts in the items and the briefing's own interpretation in the implications and outlook. Attribute any assessment or forecast contained in a press report or an official release to whoever made it.
@@ -140,7 +140,7 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 
 Apply the item check and then the sentence check to each item. Apply the sentence check to the bullets of the implications and outlook as well.
 
-- When a sentence falls short of a pass condition, revise it with facts in the body text and apply the check again.
+- When a sentence differs from the writing standard, revise it with facts in the body text and check it again.
 - When the body text has no basis for a revision, delete the sentence. When the sentence to delete is the main bullet, drop the item.
 - Leave the names of the checks and the record of revisions out of the briefing.
 
@@ -148,26 +148,26 @@ Apply the item check and then the sentence check to each item. Apply the sentenc
 
 For an item without sub-bullets, check the meaning and the delivery.
 
-| Check | How to check | Pass condition |
+| Check | How to check | Writing standard |
 |---|---|---|
 | Meaning | Read the whole item and ask, "So what does this mean?" | The main bullet gives the result of the event (what was changed, the size, the finding, and so on) as a fact |
 | Reason | Ask the main bullet, "Why can you say so?" | The sub-bullets give the background, the cause, the details, and so on as facts in the body text |
-| Delivery | Assume you have 30 seconds to tell someone about the event, and read only the main bullet aloud | The listener grasps the party, the action, and the result of the event without the original or further explanation |
+| Delivery | Assume you explain the whole content of the item aloud within 30 seconds | The listener understands who acted, what they did, the result, and the reason without the original or further questions. When the explanation runs over 30 seconds, cut the content down to mainly the result and the reason |
 
 ### Sentence check
 
 In the grammar check, apply the grammar of the output language. The parties and figures in the sample revisions are fictional. In actual sentences, use facts in the body text.
 
-| Check | How to check | Pass condition | Sample revision |
+| Check | How to check | Writing standard | Sample revision |
 |---|---|---|---|
-| Meaning and reason | Ask of each sentence, "So what does this mean?" and "Why can you say so?" | The sentence answers the first question, and the same sentence or another sentence in the item answers the second | "The service pricing was reorganized" becomes "Company A raised its subscription fee from $9 to $12 a month" |
-| References in place of content | Look for count announcements ("three key strategies"), numbers and codes ("task 2-1"), short names, document titles, and function-style notation ("growth = investment x talent") | The content stands in the sentence itself, and readers understand it without looking up the original. When there is too much content, select by reach | "The government announced three key strategies" becomes "The government announced plans to expand tax credits, train specialists, and introduce export guarantees" |
-| Meta statements | Read the sentence with "the article", "the writer", or "the model that wrote this" as its subject | The subject of the sentence is a party to the event, a system or rule, an indicator, and so on. When the sentence still reads naturally with its original meaning, rewrite it with a party to the event as the subject | "The background of the rate freeze is analyzed" becomes "The central bank kept its policy rate unchanged, citing upward pressure on prices" |
+| Meaning and reason | Ask of each sentence, "So what does this mean?" and "Why can you say so?" | The sentence answers the first question, and the same sentence or another sentence in the item answers the second | "Customer service was strengthened" becomes "Company B extended its customer support from 8 to 24 hours a day" |
+| References in place of content | Look for count announcements ("three key strategies"), numbers and codes ("task 2-1"), short names, document titles, and function-style notation ("growth = investment x talent") | The content stands in the sentence itself, and readers understand it without looking up the original. When there is too much content, select by reach | "Company C announced three key strategies" becomes "Company C announced plans to launch new products, open stores abroad, and expand online sales" |
+| Meta statements | Read the sentence with "the article", "the writer", or "the model that wrote this" as its subject | The subject of the sentence is a party to the event, a system or rule, an indicator, and so on. When the sentence still reads naturally with its original meaning, rewrite it with a party to the event as the subject | "The background of the small appliance launch is analyzed" becomes "Company C launched small appliances, citing the increase in single-person households" |
 | Contrast wording | Look for forms such as "not X but Y", "beyond X to Y", and "more than just X" | The sentence states Y directly | "The company is moving to subscriptions, not just sales" becomes "Company B switched its product sales to subscriptions" |
-| Engineering phrasing | Read the sentence with "the program" as its subject | The sentence describes the actual actions of people and organizations. When it still reads naturally, rewrite it as the actual action | "Industry feedback was taken as input and draft rules were output" becomes "The government prepared draft rules that reflect industry feedback" |
-| Register | Look for colloquial wording ("fixed up", "a bunch of"), informal wording ("gonna"), and empty nouns ("thing", "aspect", "part"; in Korean '것', '점', '부분', '곳') | The sentence uses formal written vocabulary and the name of what it refers to | "The part that companies struggle with was fixed up" becomes "The certification body simplified its review procedure for small and medium-sized businesses" |
-| Modifying clauses | Look for nouns modified by a relative clause ("who", "which", "that") or, in Korean, by an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던', and so on) | The content stands in a noun phrase or in the main clause, with prepositions or particles that show how the parts relate. Keep the clause when the conversion changes the meaning | "A program that supports companies whose exports fell took effect" becomes "The local government launched a support program for companies with falling exports" |
-| Grammar | Read the predicate with the subject, the object, and the adverbials in turn. For Korean itemized style, restore the ending to '-다' first | The parts of the sentence agree with one another, the tense matches the time of the event, and parallel parts share one grammatical form. A restored Korean sentence keeps the original meaning | "The agency will complete the survey last month" becomes "The agency completed the survey last month". In Korean, "환율 상승으로 수입 물가가 오를 가능성" becomes "환율 상승으로 수입 물가 상승 가능성 있음" |
+| Engineering phrasing | Read the sentence with "the program" as its subject | The sentence describes the actual actions of people and organizations. When it still reads naturally, rewrite it as the actual action | "Customer feedback was taken as input and an improvement plan was output" becomes "Company A prepared an improvement plan based on customer feedback" |
+| Register | Look for colloquial wording ("fixed up", "a bunch of"), informal wording ("gonna"), and empty nouns ("thing", "aspect", "part"; in Korean '것', '점', '부분', '곳') | The sentence uses formal written vocabulary and the name of what it refers to | "The part that customers struggle with was fixed up" becomes "Company A simplified its sign-up procedure" |
+| Modifying clauses | Look for nouns modified by a relative clause ("who", "which", "that") or, in Korean, by an adnominal ending ('-는', '-(으)ㄴ', '-(으)ㄹ', '-던', and so on) | The content stands in a noun phrase or in the main clause, with prepositions or particles that show how the parts relate. Keep the clause when the conversion changes the meaning | "A plan that adds staff to stores whose visitors increased was announced" becomes "Company B announced a plan to add staff at stores with more visitors" |
+| Grammar | Read the predicate with the subject, the object, and the adverbials in turn. For Korean itemized style, restore the ending to '-다' first | The parts of the sentence agree with one another, the tense matches the time of the event, and parallel parts share one grammatical form. A restored Korean sentence keeps the original meaning | "The agency will complete the survey last month" becomes "The agency completed the survey last month". In Korean, "주문 증가로 배송이 지연될 가능성" becomes "주문 증가로 배송 지연 가능성 있음" |
 
 ### What to keep
 
@@ -205,7 +205,7 @@ For a briefing that covers several domains, write this section domain by domain.
 - Do the verbs in each summary show the actual event stage among in effect, under way, under review, and unconfirmed?
 - Is every bullet in the writing style set in Step 1?
 - Does the main bullet of each item give the result of the event, and do the sub-bullets give its background and details?
-- Does every sentence of the items and of the implications and outlook meet the pass conditions of the sentence check?
+- Does every sentence of the items and of the implications and outlook follow the writing standards of the sentence check?
 - Does each event appear as a single item under a single topic?
 - Do the items contain facts, and do the implications and outlook contain interpretation?
 - Do the sub-bullets of each item follow the sequence that fits the article, with content only and no names of structures or stages?
