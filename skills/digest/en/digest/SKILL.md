@@ -289,8 +289,8 @@ These principles apply to meeting minutes, briefings, and reports.
 
 - Use only what the input contains. Do not add claims, judgments, figures, or plans that are not in the input.
 - Write a statement that assigns work, responsibility, cost, schedule, and so on (an action item, a request for cooperation, naming a person in charge or a deadline, and so on) only when the input or the user's request or description confirms a basis for it, such as an agreement, a decision, an instruction, or an acceptance. The rule covers what is assigned to the user, to people or organizations in the input, and to third parties. A write-up reads as an official record, so a statement without a basis, even a single sentence, leads to new work and responsibility for the people concerned. Apply this rule to the next steps in meeting minutes, the takeaways in a briefing, the solutions in a report, and so on. Apply it also to indirect statements such as "Cooperation from related departments needed", "Inclusion needs checking", and so on.
-- Name the owner of every action whose basis is confirmed, and when the owner is not confirmed, state so (for example "Vendor data check agreed (owner not confirmed)", and so on). An action without an owner can be read as the responsibility of someone who never agreed to it.
-- Write a proposal, request, or opinion that has not reached an agreement or decision so that its status shows (for example "Pilot delay proposed", "Review of a budget increase requested", and so on).
+- When the input names the owner of an action, write the owner together with the action. An action without an owner can be read as the responsibility of someone who never agreed to it.
+- Write a proposal, request, or opinion that has not reached an agreement or decision with a predicate that shows what kind of remark it was, such as "proposed", "requested", and so on (for example "Pilot delay proposed", "Review of a budget increase requested", and so on).
 - Correct recognition errors in transcripts, auto-generated captions, and auto-generated meeting transcripts. Targets are words misheard as similar-sounding words, wrong word spacing, repeated segments, and sentences that do not connect to their surroundings.
 - Correct only when surrounding sentences or other mentions in the input narrow the right spelling down to one option. If they do not, keep the original spelling. Apply the same test to proper nouns and technical terms.
 - Write write-ups in the user language, including when the input is in another language.
@@ -301,7 +301,7 @@ These principles apply to meeting minutes, briefings, and reports.
 
 Group by speaker, topic, or time. If the user names no grouping, group by topic. For a recording, finish transcription, correct the transcript, and treat it as the meeting transcript. Convert recordings and caption files for time-based grouping with `--timestamps`.
 
-Before you start writing, check whether the meeting name, date and time, and attendees appear in the transcript or the user's description. Ask the user about the unconfirmed fields in a single question. When asking for the meeting name, also suggest a name based on the main agenda. Leave out the line for any field the user asks to omit or does not know. When grouping by speaker or naming owners in the next steps, if the transcript labels speakers without names (for example "Speaker 1"), ask in the same question for each speaker's name. If the user prefers not to say, keep the transcript labels. If the owner of an action item settled in the meeting is not confirmed, ask for that owner in the same question as well.
+Before you start writing, check whether the meeting name, date and time, and attendees appear in the transcript or the user's description. Ask the user about the unconfirmed fields in a single question. When asking for the meeting name, also suggest a name based on the main agenda. Leave out the line for any field the user asks to omit or does not know. When grouping by speaker or naming owners in the next steps, if the transcript labels speakers without names (for example "Speaker 1"), ask in the same question for each speaker's name. If the user prefers not to say, keep the transcript labels. If the owner of an action item settled in the meeting is not confirmed, ask for that owner in the same question as well. Leave out of the minutes any action item whose owner is still not confirmed after the question.
 
 ```markdown
 # Meeting overview
@@ -329,7 +329,7 @@ Before you start writing, check whether the meeting name, date and time, and att
 - Write the purpose from the transcript as one concise, clear simple sentence with a single subject and predicate.
 - The default format for the date and time is `YYYY-MM-DD HH:MM-HH:MM` on a 24-hour clock (for example 2026-03-05 14:00-15:30). If the user's region writes dates and times differently, follow that convention (for example 03/05/2026 2:00-3:30 PM for a user in the United States). Use the user's local time zone for the times.
 - Separate attendees with commas.
-- In the next steps, write the action items that the meeting agreed on, decided, or instructed, and those that the owner took on. Include only action items whose owner is confirmed. Action items whose owner is still not confirmed after the question, and proposals and requests that have not reached an agreement or decision, go under the discussion heading with their status stated.
+- In the next steps, write the action items that the meeting agreed on, decided, or instructed, and those that the owner took on, and include only those whose owner is confirmed. Proposals and requests that have not reached an agreement or decision go under the discussion heading.
 - Write three to five lines for the next steps. If there are fewer than three such action items, write only those. If there are none, leave out the next steps section.
 - Write each next-step line as one sentence that states the owner's action item. Include the deadline, the deliverable's recipient, and the deliverable confirmed in the transcript or the user's description (for example "(Minsu Kim) Pilot rollout plan draft to be reported to the executives by November 20", "(Jiyoung Park) Vendor data check results to be shared with the security team by next Friday", and similar lines). Leave out a deadline, recipient, or deliverable that is not confirmed.
 - Do not indent level-1 lines. Indent level-2 lines.
@@ -366,7 +366,7 @@ Three to five lines
 
 - Fill the overview only with fields confirmed by the conversion metadata or the user's description. Leave out unconfirmed fields entirely.
 - Write the content in the order it appears in the input. Videos and audio follow time order. Cover every topic without omission, with no length limit.
-- In takeaways, write the implications of the content and what the input leaves unconfirmed. Describe what is unconfirmed as the current state of the input (for example "No schedule for the security rule change in the next steps", and so on). Do not write forecasts or judgments the input does not support.
+- In takeaways, write the implications of the content. Do not write forecasts or judgments the input does not support.
 
 ## Report
 
@@ -442,7 +442,7 @@ These rules apply to all write-ups and to the overview and summary of an essay t
 - Is every topic in the input reflected?
 - Are there no claims, judgments, figures, or plans that the input lacks?
 - Was a basis such as an agreement, a decision, an instruction, or an acceptance confirmed for every statement that assigns work, responsibility, cost, schedule, and so on?
-- Does every proposal, request, or opinion that has not reached an agreement or decision show its status?
+- Is every proposal, request, or opinion that has not reached an agreement or decision written with a predicate that fits the kind of remark it was?
 - Does every number support a specific part of the message, fit the content of the whole output, and remain necessary for delivering the message?
 - Does every correction meet the correction test?
 - Does the overview contain only confirmed fields?
