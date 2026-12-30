@@ -157,9 +157,9 @@ Organize the results of work capture and process design into a design, and write
 |---|---|
 | Name | |
 | Purpose | |
+| Goals | List of goals (for an improvement, with the defects and their causes) |
 | Trigger | Requests to use it for, adjacent requests not to use it for |
 | Output | Format, completion criteria |
-| Goals | List of goals (for an improvement, with the defects and their causes) |
 | Input | Material, sources, sensitivity |
 | Target environment | Skill or agent instructions, run conditions |
 | File layout | SKILL.md, the list of bundled files, and the package format (.skill or zip) |
