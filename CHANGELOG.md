@@ -27,6 +27,33 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-30
+
+### skill-forge
+- Added the derivation of target states to Design Approval (each defect is traced to its cause, and the state in which the cause is resolved is stated as what a third party checks in the skill body, the test outputs, or the record of the test runs) (#195)
+- Added a Goals row and a Reader row to the design (the user approves the goals with the design before a skill is written or improved) (#195)
+- Added a choice of how to derive the target states, in the same conversation or as an independent run (#195)
+- Changed the review of test results to a report on whether each approved target state is met, with the finding and the evidence location for each unmet one (#195)
+- Changed the handling of opinions outside the approved target states to a report to the user at the end of the test loop (an opinion the user accepts is added to the goals) (#195)
+- Changed the end of the test loop to when every target state is met, the user is satisfied, or a round brings no improvement over the previous one (#195)
+- Added the user's approval as the step for changing an approved target state (#195)
+- Added a rule to Body Writing that a skill with a loop of review and fix confirms its target states with the user before the first round (#195)
+- Changed the review criteria of a review loop in Combine mode to target states that are written in the plan and used in every round (#195)
+- Changed the name of the stage condition in Combine mode from "pass criteria" to "completion criteria" (#195)
+- Changed the purpose item to the work problem to solve (who uses the output is recorded in the Reader row) (#195)
+
+* 설계안 승인에 목표 상태의 도출 기준 추가 (결함의 원인 추적, 원인이 해소된 상태의 서술, 스킬 본문과 시험 산출물과 시험 수행 기록에서의 확인) (#195)
+* 설계안에 목표 행과 독자 행 추가 (제작이나 개선 전에 설계안 승인으로 목표 확정) (#195)
+* 목표 상태 도출의 실행 방식 선택 추가 (같은 대화 실행, 독립 실행) (#195)
+* 시험 결과의 검토 방식을 승인된 목표 상태별 충족 여부 보고로 변경 (미충족 목표 상태에 지적 사항과 근거 위치 기재) (#195)
+* 승인된 목표 상태 밖의 의견의 처리 방식을 반복 시험 종료 시 사용자 보고로 변경 (사용자가 채택한 의견은 목표에 추가) (#195)
+* 반복 시험의 종료 조건을 모든 목표 상태의 충족, 사용자의 만족, 직전 회차 대비 개선 없음으로 변경 (#195)
+* 승인된 목표 상태의 변경 절차에 사용자 승인 추가 (#195)
+* 본문 작성에 검토와 수정의 반복 전 목표 상태 확정 규칙 추가 (첫 회차 전 사용자 확인) (#195)
+* 조합 모드 검토 반복의 검토 기준 서술 형태를 목표 상태로 변경 (계획 승인으로 확정, 모든 회차에 같은 목표 상태 사용) (#195)
+* 조합 모드의 단계 조건 명칭을 "통과 기준"에서 "완료 확인 기준"으로 변경 (#195)
+* 목적 항목의 내용을 해결할 업무 문제로 변경 (산출물을 활용하는 사람은 독자 행에 기재) (#195)
+
 ## 2026-12-29
 
 ### biz-news-brief
