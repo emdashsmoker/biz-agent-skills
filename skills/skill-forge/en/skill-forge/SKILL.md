@@ -159,7 +159,7 @@ Organize the results of work capture and process design into a design, and write
 | Purpose | |
 | Trigger | Requests to use it for, adjacent requests not to use it for |
 | Output | Format, completion criteria |
-| Target states in the positive form | List of target states in the positive form (for an improvement, with the defects and their causes) |
+| Target states | List of target states (for an improvement, with the defects and their causes) |
 | Input | Material, sources, sensitivity |
 | Target environment | Skill or agent instructions, run conditions |
 | File layout | SKILL.md, the list of bundled files, and the package format (.skill or zip) |
