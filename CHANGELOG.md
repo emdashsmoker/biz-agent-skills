@@ -29,6 +29,16 @@ Changelog rules
 
 ## 2026-12-30
 
+### decision-map
+- Added the decision-map skill that fixes the criteria and their order of importance before the evaluation, compares alternatives one criterion at a time, adopts one and records the reasons and the response to its drawbacks in a Markdown file (for decisions during LLM automation, not meant for academic research or theoretical validation) (#196)
+
+* 평가 전 기준과 중요도 순서의 확정, 기준별 대안 비교, 채택 사유와 단점 대응의 기록을 위한 decision-map 스킬 추가 (LLM 자동화 작업 중의 의사결정 용도, 학술 연구나 이론 검증 용도는 아님) (#196)
+
+### decision-panel
+- Added the decision-panel skill in which AI evaluators compare alternatives in pairs, a script in the AHP format calculates weights, consistency ratios and scores, and the adopted alternative is recorded with the reasons in a Markdown file (AHP adapted to decisions during LLM automation, not meant for academic research or theoretical validation) (#196)
+
+* AI 평가자의 대안 쌍대비교, AHP 형식 스크립트의 가중치와 일관성 비율과 점수 계산, 채택 사유의 기록을 위한 decision-panel 스킬 추가 (LLM 자동화 작업의 의사결정에 맞춘 AHP 준용, 학술 연구나 이론 검증 용도는 아님) (#196)
+
 ### skill-forge
 - Added the derivation of target states to Design Approval (each defect is traced to its cause, and the state in which the cause is resolved is stated as what a third party checks in the skill body, the test outputs, or the record of the test runs) (#195)
 - Added a Goals row and a Reader row to the design (the user approves the goals with the design before a skill is written or improved) (#195)
