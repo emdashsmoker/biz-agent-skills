@@ -115,9 +115,9 @@ Split the work by output. An output is the unit at which completion can be judge
 
 | Item | What to confirm |
 |---|---|
-| Purpose | The work problem to solve and who receives the output |
+| Purpose | The work problem to solve |
 | Trigger | Request phrases users actually type, and adjacent requests another skill should handle |
-| Output | Output type, file format, and completion criteria |
+| Output | Output type, who receives the output, file format, and completion criteria |
 | Input | Material and sources each output needs, sensitive material that must not leave the environment, and whether web search is allowed |
 | Work process | Steps the person doing the work actually goes through, inputs and outputs per step, and points where a person decides |
 | Target environment | Skill support, code execution, tools to use, and instruction length limits |
@@ -156,10 +156,10 @@ Organize the results of work capture and process design into a design, and write
 | Item | Content |
 |---|---|
 | Name | |
-| Purpose | |
+| Purpose | The work problem to solve |
 | Goals | List of goals (for an improvement, with the defects and their causes) |
 | Trigger | Requests to use it for, adjacent requests not to use it for |
-| Output | Format, completion criteria |
+| Output | Who receives it, format, completion criteria |
 | Input | Material, sources, sensitivity |
 | Target environment | Skill or agent instructions, run conditions |
 | File layout | SKILL.md, the list of bundled files, and the package format (.skill or zip) |
