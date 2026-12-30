@@ -131,11 +131,3 @@ The script checks the calculated results again with the methods below and prints
 | Perspectives written around a standpoint | The effects on the standpoint, the costs and risks it bears, and what it wants to confirm give the evaluator a basis for judgment |
 | Distinct perspective for each evaluator | When all evaluators judge from the same perspective, the effect of having several evaluators decreases |
 | Feedback round and gray zone | One feedback round checks again the judgments whose consistency ratio exceeds the limit and the results in which the evaluators' top ranks are split. When the difference of opinion remains, the difference is recorded |
-
-## Sources
-
-The comparison scale, random index, consistency ratio limit, and aggregation with the element-wise geometric mean are adapted from the methods in the literature below.
-
-> Saaty, R. W.(1987), The analytic hierarchy process: what it is and how it is used, Mathematical Modelling 9(3-5)(https://doi.org/10.1016/0270-0255(87)90473-8)
-
-> Aczél, J. and Saaty, T. L.(1983), Procedures for synthesizing ratio judgements, Journal of Mathematical Psychology 27(1)(https://doi.org/10.1016/0022-2496(83)90028-7)

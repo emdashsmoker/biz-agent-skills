@@ -131,11 +131,3 @@
 | 입장 중심의 관점 서술 | 입장의 효과, 부담하는 비용과 위험, 확인하려는 사항이 평가자에게 판단의 근거를 제공함 |
 | 평가자별 관점의 차별화 | 모든 평가자가 같은 관점으로 판단하면 평가자를 여럿 구성하는 효과가 감소함 |
 | 환류와 회색구간 | 일관성 비율이 허용치를 초과한 판단과 평가자 간 1순위가 나뉜 결과는 한 번의 환류로 다시 확인하고 의견 차이가 유지되면 차이를 기록함 |
-
-## 출처
-
-비교 척도, 난수지수, 일관성 비율 허용치, 원소별 기하평균 집계는 아래 문헌의 방법을 준용한다.
-
-> Saaty, R. W.(1987), The analytic hierarchy process: what it is and how it is used, Mathematical Modelling 9(3-5)(https://doi.org/10.1016/0270-0255(87)90473-8)
-
-> Aczél, J. and Saaty, T. L.(1983), Procedures for synthesizing ratio judgements, Journal of Mathematical Psychology 27(1)(https://doi.org/10.1016/0022-2496(83)90028-7)
