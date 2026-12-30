@@ -88,8 +88,7 @@ Skill locations differ by environment. Do not assume a fixed path, and treat mul
 
 - Build a package by zipping the skill folder at the top level so SKILL.md sits directly inside the skill folder
 - A .skill file is the same zip file with its extension changed to .skill
-- Keep the package file name the same as the skill folder name
-- If the folder name has characters the file system rejects, such as a colon, replace them with hyphens in the file name and record the original folder name in the summary table
+- Keep the package file name the same as the skill folder name, and if the folder name has characters the file system rejects, such as a colon, replace them with hyphens in the file name and record the original folder name in the summary table
 - Keep the internal folder structure and the frontmatter name exactly as in the original
 - (Individual output) For each skill, produce one format the user picks: folder copy, .skill file, or zip file
 - (Combined output) Bundle all individual outputs into one zip file
@@ -116,8 +115,9 @@ Split the work by output. An output is the unit at which completion can be judge
 | Item | What to confirm |
 |---|---|
 | Purpose | The work problem to solve |
+| Reader | Who receives the output |
 | Trigger | Request phrases users actually type, and adjacent requests another skill should handle |
-| Output | Output type, who receives the output, file format, and completion criteria |
+| Output | Output type, file format, and completion criteria |
 | Input | Material and sources each output needs, sensitive material that must not leave the environment, and whether web search is allowed |
 | Work process | Steps the person doing the work actually goes through, inputs and outputs per step, and points where a person decides |
 | Target environment | Skill support, code execution, tools to use, and instruction length limits |
@@ -158,8 +158,9 @@ Organize the results of work capture and process design into a design, and write
 | Name | |
 | Purpose | The work problem to solve |
 | Goals | List of goals (for an improvement, with the defects and their causes) |
+| Reader | Who receives the output |
 | Trigger | Requests to use it for, adjacent requests not to use it for |
-| Output | Who receives it, format, completion criteria |
+| Output | Format, completion criteria |
 | Input | Material, sources, sensitivity |
 | Target environment | Skill or agent instructions, run conditions |
 | File layout | SKILL.md, the list of bundled files, and the package format (.skill or zip) |
@@ -449,8 +450,7 @@ When bringing a skill bundle exported from one environment into another, filter 
 9. (Environment with neither write access nor file delivery) Present only a table with columns for skill name, verdict, and manual action, with no packaging or body output, and guide the user to act on their original files
 
 Direct install follows these rules.
-- Copy the folder of each new skill into the skill root
-- Keep a backup copy of each updated skill's existing folder, then replace it
+- Copy the folder of each new skill into the skill root, and keep a backup copy of each updated skill's existing folder before replacing it
 - If several roots are writable, ask the user where to install
 - Replace updated skills in the root that held the original so the same skill is not installed twice in different places
 
