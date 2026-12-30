@@ -115,7 +115,7 @@ Split the work by output. An output is the unit at which completion can be judge
 | Item | What to confirm |
 |---|---|
 | Purpose | The work problem to solve |
-| Reader | Who receives the output |
+| Reader | Who uses the output |
 | Trigger | Request phrases users actually type, and adjacent requests another skill should handle |
 | Output | Output type, file format, and completion criteria |
 | Input | Material and sources each output needs, sensitive material that must not leave the environment, and whether web search is allowed |
@@ -158,7 +158,7 @@ Organize the results of work capture and process design into a design, and write
 | Name | |
 | Purpose | The work problem to solve |
 | Goals | List of goals (for an improvement, with the defects and their causes) |
-| Reader | Who receives the output |
+| Reader | Who uses the output |
 | Trigger | Requests to use it for, adjacent requests not to use it for |
 | Output | Format, completion criteria |
 | Input | Material, sources, sensitivity |
