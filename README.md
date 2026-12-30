@@ -50,6 +50,8 @@ A skill whose name ends in `-lite` is a lite edition: the same function with sho
 - [`think-review`](skills/think-review/): Finds the holes in plans, arguments and documents through thinking lenses picked to match the content, such as first principles, root cause and logic, and gives a direction for improvement. [Samples](skills/think-review/demo/en/)
 - [`think-review-lite`](skills/think-review-lite/): Lite edition of `think-review`.
 - [`ground-up-thinking`](skills/ground-up-thinking/): Doubts premises, conventions and authorities down to their base and rebuilds the conclusion from facts. Keeps each definition, scope and criterion to one meaning throughout the output.
+- [`decision-map`](skills/decision-map/): Supports decisions during LLM automation and is not meant for academic research or theoretical validation. Fixes the criteria and their order of importance first, compares alternatives one criterion at a time, and records the adopted alternative with the reasons.
+- [`decision-panel`](skills/decision-panel/): Adapts the analytic hierarchy process (AHP) to decisions during LLM automation and is not meant for academic research or theoretical validation. AI evaluators compare alternatives in pairs, a script calculates the scores, and the adopted alternative is recorded with the reasons.
 
 ### Writing
 
@@ -161,6 +163,8 @@ Each skill carries its own `LICENSE` and `NOTICE.md`. Under the output exception
 - [`think-review`](skills/think-review/): 기획, 주장, 문서의 허점을 내용에 맞는 사고 렌즈(제1원칙, 근본 원인, 논증 등)로 점검하고 개선 방향을 제시합니다. [예시](skills/think-review/demo/ko/)
 - [`think-review-lite`](skills/think-review-lite/): `think-review`의 경량판입니다.
 - [`ground-up-thinking`](skills/ground-up-thinking/): 전제, 통념, 권위를 근본부터 의심하고 사실에서 결론을 다시 구성합니다. 정의, 범위, 기준은 산출물 전체에서 같은 의미로 유지합니다.
+- [`decision-map`](skills/decision-map/): LLM 자동화 작업 중의 의사결정을 지원하는 스킬이며 학술 연구나 이론 검증 용도는 아닙니다. 기준과 중요도 순서를 먼저 확정한 뒤 기준을 하나씩 적용하여 대안을 비교하고 채택 사유를 기록합니다.
+- [`decision-panel`](skills/decision-panel/): AHP(계층화 분석법)를 LLM 자동화 작업의 의사결정에 맞게 준용한 스킬이며 학술 연구나 이론 검증 용도는 아닙니다. AI 평가자가 대안을 두 개씩 비교하고 스크립트가 점수를 계산하며 채택 사유를 기록합니다.
 
 ### 글쓰기
 

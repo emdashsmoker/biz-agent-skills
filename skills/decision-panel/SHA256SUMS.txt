@@ -1,0 +1,2 @@
+36a9ba630f03424ace0770309e0c58621508253203e8e5e30adb78ec4dcc605f  decision-panel-en.skill
+d1ea8a73a48a6ee93ea5115c8c1a712edf3ac9042aaf57348a0d7f1e3a4c7086  decision-panel-ko.skill

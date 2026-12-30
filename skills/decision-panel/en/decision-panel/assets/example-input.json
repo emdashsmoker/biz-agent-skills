@@ -1,0 +1,94 @@
+{
+  "decision": "How should the weekly work report be written?",
+  "cr_limit": 0.1,
+  "criteria": [
+    {"id": "C1", "name": "Ease of understanding for the reader"},
+    {"id": "C2", "name": "Reduction in writing time"},
+    {"id": "C3", "name": "Stability of the transition"}
+  ],
+  "alternatives": [
+    {"id": "A1", "name": "Keep the current narrative format"},
+    {"id": "A2", "name": "Switch to a one-page summary format"},
+    {"id": "A3", "name": "Switch to a shared status board"}
+  ],
+  "evaluators": [
+    {
+      "id": "E1",
+      "perspective": "Reader of the report",
+      "criteria_judgments": [
+        {"a": "C1", "b": "C2", "favored": "C1", "intensity": 5, "reason": "The purpose of the report is decision support, so ease of understanding matters more than reduction in writing time"},
+        {"a": "C1", "b": "C3", "favored": "C1", "intensity": 3, "reason": "Transition disruption is temporary, while the effect of easy understanding repeats every week"},
+        {"a": "C2", "b": "C3", "favored": "C3", "intensity": 2, "reason": "Preventing missed reports matters slightly more than reduction in writing time"}
+      ],
+      "alternative_judgments": {
+        "C1": [
+          {"a": "A1", "b": "A2", "favored": "A2", "intensity": 5, "reason": "The one-page summary format presents the conclusion on the first screen"},
+          {"a": "A1", "b": "A3", "favored": "A3", "intensity": 3, "reason": "The status board makes figures quick to check but lacks background explanation"},
+          {"a": "A2", "b": "A3", "favored": "A2", "intensity": 2, "reason": "The summary format presents the grounds for a judgment in sentences"}
+        ],
+        "C2": [
+          {"a": "A1", "b": "A2", "favored": "A2", "intensity": 3, "reason": "A shorter report reduces writing time"},
+          {"a": "A1", "b": "A3", "favored": "A3", "intensity": 5, "reason": "The status board completes the report with an update of the figures alone"},
+          {"a": "A2", "b": "A3", "favored": "A3", "intensity": 2, "reason": "The status board removes the step of writing a summary"}
+        ],
+        "C3": [
+          {"a": "A1", "b": "A2", "favored": "A1", "intensity": 3, "reason": "The current format has no transition"},
+          {"a": "A1", "b": "A3", "favored": "A1", "intensity": 7, "reason": "The status board requires tool adoption and training"},
+          {"a": "A2", "b": "A3", "favored": "A2", "intensity": 3, "reason": "A format change is easier to adapt to than a tool change"}
+        ]
+      }
+    },
+    {
+      "id": "E2",
+      "perspective": "Author of the report",
+      "criteria_judgments": [
+        {"a": "C1", "b": "C2", "favored": "C2", "intensity": 2, "reason": "Writing time recurs every week, so its reduction matters slightly more"},
+        {"a": "C1", "b": "C3", "favored": "C1", "intensity": 2, "reason": "A report that is hard for the reader to understand loses its effect"},
+        {"a": "C2", "b": "C3", "favored": "C2", "intensity": 3, "reason": "The transition burden is limited to the first few weeks"}
+      ],
+      "alternative_judgments": {
+        "C1": [
+          {"a": "A1", "b": "A2", "favored": "A2", "intensity": 3, "reason": "Use of the summary format reduces questions from the reader"},
+          {"a": "A1", "b": "A3", "favored": "A3", "intensity": 2, "reason": "The status board makes progress rates easy to check"},
+          {"a": "A2", "b": "A3", "favored": "A2", "intensity": 2, "reason": "The summary format allows explanation of the issues"}
+        ],
+        "C2": [
+          {"a": "A1", "b": "A2", "favored": "A2", "intensity": 4, "reason": "The amount of narrative falls to one page"},
+          {"a": "A1", "b": "A3", "favored": "A3", "intensity": 5, "reason": "An update of the entries completes the report without writing a document"},
+          {"a": "A2", "b": "A3", "favored": "equal", "intensity": 1, "reason": "The status board has many entries to update, so it takes about the same time as writing a summary"}
+        ],
+        "C3": [
+          {"a": "A1", "b": "A2", "favored": "A1", "intensity": 2, "reason": "Learning the new format takes time"},
+          {"a": "A1", "b": "A3", "favored": "A1", "intensity": 5, "reason": "Burden of learning how to use the tool"},
+          {"a": "A2", "b": "A3", "favored": "A2", "intensity": 3, "reason": "A format change keeps the existing document tool as it is"}
+        ]
+      }
+    },
+    {
+      "id": "E3",
+      "perspective": "Owner of the transition cost and risk",
+      "criteria_judgments": [
+        {"a": "C1", "b": "C2", "favored": "C1", "intensity": 2, "reason": "Decision quality matters slightly more than reduction in writing time"},
+        {"a": "C1", "b": "C3", "favored": "C3", "intensity": 2, "reason": "Missed reports during the transition cause a gap in decisions"},
+        {"a": "C2", "b": "C3", "favored": "C3", "intensity": 3, "reason": "A stable transition matters more than reduction in writing time"}
+      ],
+      "alternative_judgments": {
+        "C1": [
+          {"a": "A1", "b": "A2", "favored": "A2", "intensity": 4, "reason": "The summary format shortens the time needed to find the conclusion"},
+          {"a": "A1", "b": "A3", "favored": "A3", "intensity": 2, "reason": "The status board centers on figures and carries a burden of interpretation"},
+          {"a": "A2", "b": "A3", "favored": "A2", "intensity": 3, "reason": "The summary format presents the conclusion together with its grounds"}
+        ],
+        "C2": [
+          {"a": "A1", "b": "A2", "favored": "A2", "intensity": 3, "reason": "Shorter report"},
+          {"a": "A1", "b": "A3", "favored": "A3", "intensity": 4, "reason": "The update method reduces writing time"},
+          {"a": "A2", "b": "A3", "favored": "A3", "intensity": 2, "reason": "The status board takes slightly less writing time"}
+        ],
+        "C3": [
+          {"a": "A1", "b": "A2", "favored": "A1", "intensity": 3, "reason": "The current format has no transition risk"},
+          {"a": "A1", "b": "A3", "favored": "A1", "intensity": 7, "reason": "Tool purchase and permission setup must come first"},
+          {"a": "A2", "b": "A3", "favored": "A2", "intensity": 4, "reason": "A format change is easy to revert after a trial"}
+        ]
+      }
+    }
+  ]
+}
