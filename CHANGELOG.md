@@ -36,8 +36,10 @@ Changelog rules
 
 ### decision-panel
 - Added the decision-panel skill in which AI evaluators compare alternatives in pairs, a script in the AHP format calculates weights, consistency ratios and scores, and the adopted alternative is recorded with the reasons in a Markdown file (AHP adapted to decisions during LLM automation, not meant for academic research or theoretical validation) (#196)
+- Removed the hallucinated sources from references/method.md (two papers added in #196 as the basis of the skill without being checked; the formulas and calculated results stay the same) (#197)
 
 * AI 평가자의 대안 쌍대비교, AHP 형식 스크립트의 가중치와 일관성 비율과 점수 계산, 채택 사유의 기록을 위한 decision-panel 스킬 추가 (LLM 자동화 작업의 의사결정에 맞춘 AHP 준용, 학술 연구나 이론 검증 용도는 아님) (#196)
+* references/method.md의 환각성 출처 삭제 (#196에서 확인 없이 스킬의 근거로 추가된 문헌 두 건, 산식과 계산 결과는 동일) (#197)
 
 ### skill-forge
 - Added the derivation of target states to Design Approval (each defect is traced to its cause, and the state in which the cause is resolved is stated as what a third party checks in the skill body, the test outputs, or the record of the test runs) (#195)
