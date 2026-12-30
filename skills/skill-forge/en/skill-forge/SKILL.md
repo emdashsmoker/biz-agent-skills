@@ -1,6 +1,6 @@
 ---
 name: skill-forge
-description: "Build mode maps a real work process to steps, then writes, tests, and packages the skill or agent instructions. Combine mode plans which installed skill handles each stage, with pass criteria. Manage mode exports, compares on import, and packages skills, and exports, packages, or restructures user instructions. Guide mode explains how to use a specific skill and writes a copy-ready request prompt. Use it whenever the user mentions '/skill-forge', 'make a skill', 'turn this task into a skill', 'improve this skill', 'write agent instructions', 'design an agent', 'design a prompt', 'which skill should I use', 'recommend a skill combination', 'manage skills', 'export skills', 'import skills', 'migrate skills', 'compare skills', 'check duplicate skills', 'package a skill', 'turn my instructions into a skill', 'restructure my instructions', 'how to use a skill', 'skill usage guide', or 'recommend a skill prompt', or submits skill files (zip, .skill, SKILL.md) to compare, import, or improve."
+description: "Build mode maps a real work process to steps, then writes, tests, and packages the skill or agent instructions. Combine mode plans which installed skill handles each stage, with completion criteria. Manage mode exports, compares on import, and packages skills, and exports, packages, or restructures user instructions. Guide mode explains how to use a specific skill and writes a copy-ready request prompt. Use it whenever the user mentions '/skill-forge', 'make a skill', 'turn this task into a skill', 'improve this skill', 'write agent instructions', 'design an agent', 'design a prompt', 'which skill should I use', 'recommend a skill combination', 'manage skills', 'export skills', 'import skills', 'migrate skills', 'compare skills', 'check duplicate skills', 'package a skill', 'turn my instructions into a skill', 'restructure my instructions', 'how to use a skill', 'skill usage guide', or 'recommend a skill prompt', or submits skill files (zip, .skill, SKILL.md) to compare, import, or improve."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -148,7 +148,7 @@ Split the captured work process into steps and set the actor for each step. Step
 
 Organize the results of work capture and process design into a design, and write only after the user approves it. Approval of the file layout item confirms the creation of bundled files. A target state in the positive form is the state that the skill and its outputs reach after the build or the improvement. Derive the target states in the positive form by the criteria below, record them in the design, and confirm them through design approval. After approval, use the target states in the positive form as written as the criteria for writing, the test loop, reviews, and fixes (when the target states in the positive form stay the same, the direction of the fixes stays the same across reviewers and rounds).
 - (Cause tracing) Collect the defects from the improvement request and the test results, ask repeatedly why each defect occurs until the cause is identified as an instruction, a process step, or the file layout, and write the target state in the positive form as the state in which the cause is resolved (a target state in the positive form derived from the cause also resolves the other defects of the same cause). End the tracing when changing the cause prevents the same defect from recurring or when the cause lies outside what the skill can change, and combine defects with the same cause into one target state in the positive form. For a new skill, derive the target states in the positive form from the purpose and completion criteria in the design
-- (Form) State what a third party checks in the skill body, the test outputs, or the record of the test runs and the state it is in as a target state in the positive form (such as "every test output states the conclusion and its basis for each requested item", "every step in the run record includes the result of checking its output", or "every step of the process states its input and completion criteria"). Make each target state in the positive form specific enough for different reviewers to read the same thing and report the same result. Resolve a conflict between target states in the positive form before approval by asking the user for the priority
+- (Form) State what a third party checks in the skill body, the test outputs, or the record of the test runs and the state it is in as a target state in the positive form (such as "every test output states the conclusion and its basis for each requested item", "every step in the run record includes the result of checking its output", or "every step of the process states its input material and completion criteria"). Make each target state in the positive form specific enough for different reviewers to read the same thing and report the same result. Resolve a conflict between target states in the positive form before approval by asking the user for the priority
 - (Independent derivation) If the environment has a means for independent runs, ask the user how to derive the target states in the positive form, in the same conversation or as an independent run (an independent run keeps the author's intent out of the cause tracing and adds time and cost). Give the independent run unit the purpose, the defects, the target skill, the test outputs, and the criteria above, and receive the cause of each defect and the candidate target states in the positive form. Compare the candidates with the target skill and the test outputs to confirm their basis, then record them in the design
 
 ```
@@ -305,7 +305,7 @@ Review the patterns from the top of the table below and move to the next pattern
 | Pattern | When to use | Plan items |
 |---|---|---|
 | Single skill | One skill's description covers the whole deliverable of the task | The skill to use |
-| Chain | The task splits into fixed stages and each stage's output is the next stage's input | Pass criteria for each stage |
+| Chain | The task splits into fixed stages and each stage's output is the next stage's input | Completion criteria for each stage |
 | Routing | Each input type needs a different skill and the type can be identified clearly | Identification criteria, skill per type |
 | Split | The task splits into subtasks that do not depend on each other, or one output must be checked against several criteria | Subtask list, merge method |
 | Dynamic split | The number and content of subtasks are settled only after reading the input | Criteria for deriving subtasks, synthesis method |
@@ -322,14 +322,14 @@ Review the patterns from the top of the table below and move to the next pattern
 - (Skill choice) Choose by how well the stage output matches the description, and assign skills the user names to their stage first (if there are several candidates, pick the one that names the output format or field more specifically and list the rest as alternatives)
 - (Always on) Separate rule-type skills that apply across all stages, such as writing style or citation standards, into an always-on entry
 - (Missing stage) Mark stages with no matching skill as missing stages, and offer the model's default handling or a new skill from Build mode as options
-- (Pass criteria) For each stage, write conditions a third party can judge from that stage's output alone (check objective items such as format with code when code execution is available)
+- (Completion criteria) For each stage, write conditions a third party can judge from that stage's output alone (check objective items such as format with code when code execution is available)
 
 ## Plan Output Format
 
 ```
 Execution plan ({task name})
 (Pattern) {chosen pattern}, {one-line reason}, {plan items from the pattern table that are not in the stage table}
-| Stage | Skill | Output | Input | Pass criteria |
+| Stage | Skill | Output | Input | Completion criteria |
 |---|---|---|---|---|
 | 1 | {skill name} | {this stage's output} | User-submitted material | {judging condition} |
 | 2a | {skill name} | {subtask output} | Stage 1 output | {judging condition} |
@@ -344,14 +344,14 @@ A. Run   B. Revise plan (output the revised plan)   C. Redefine goal (ask about 
 
 ## Execution
 
-- (A Run) Apply always-on skills first, run the stages in plan order, show each stage's output and pass criteria result, and confirm before moving to the next stage (if the user chose to confirm only on failure, stop only at stages that fail the pass criteria)
+- (A Run) Apply always-on skills first, run the stages in plan order, show each stage's output and completion criteria result, and confirm before moving to the next stage (if the user chose to confirm only on failure, stop only at stages that fail the completion criteria)
 - (Applying skills) Use the environment's skill invocation feature, and if there is none, read that skill's SKILL.md and follow its instructions
-- (Stop conditions) When a stage fails its pass criteria, hits an error, reaches a limit or stop condition, or needs a stage the plan does not have, do not move to the next stage, and state the cause with options (rerun, swap in an alternative skill, skip, revise the plan, stop) (the next stage takes as input an output that met its pass criteria)
+- (Stop conditions) When a stage fails its completion criteria, hits an error, reaches a limit or stop condition, or needs a stage the plan does not have, do not move to the next stage, and state the cause with options (rerun, swap in an alternative skill, skip, revise the plan, stop) (the next stage takes as input an output that met its completion criteria)
 - (Instruction conflicts) If a stage skill and an always-on skill give conflicting instructions, show the conflict and apply the priority the user sets to the remaining stages
 
 The run mode defaults to a same-conversation run, which handles the stages one by one in the current conversation. Run the subtasks of a split or dynamic split, and the review step of a review loop, as independent runs only when all of the conditions below hold.
 - The environment has a means for independent runs, and the user chose independent runs when approving the plan (explain the benefit of keeping the author's intent out together with the added time and cost)
-- Give each independent run unit the task goal, input material, skill to apply, output format, and pass criteria in full, and write its instructions mainly as target states in the positive form (an independent run unit cannot see the current conversation history, so it learns the target state in the positive form only from the text it receives)
+- Give each independent run unit the task goal, input material, skill to apply, output format, and completion criteria in full, and write its instructions mainly as target states in the positive form (an independent run unit cannot see the current conversation history, so it learns the target state in the positive form only from the text it receives)
 - After merging the results, check for term mismatches, overlaps, gaps, and conflicts before moving to the next stage (the check after merging brings the results that each unit judged separately to the same terms and criteria)
 - If an independent run fails, switch that stage to a same-conversation run and tell the user
 
@@ -493,7 +493,7 @@ Explain how to use a specific skill and write a request prompt the user can copy
 - (Build) Were SKILL.md and every bundled file delivered along with the package?
 - (Build) Are instructions provided in a code block free of nested code blocks?
 - (Build) Were the target states in the positive form approved in the design before the fix, was the user asked whether to run tests and how to run them, were the results of the tests run shown to the user, and did the reviews and fixes use the approved target states in the positive form as written?
-- (Combine) Is every skill in the plan on the collected list, and does every stage state its input source and pass criteria?
+- (Combine) Is every skill in the plan on the collected list, and does every stage state its input source and completion criteria?
 - (Combine) Does the plan state the pattern, the reason for it, and that pattern's plan items, were independent run results checked after merging, do the independent run instructions state target states in the positive form, and did every round of a review loop use the target states in the positive form approved in the plan?
 - (Manage) Does SKILL.md sit directly inside the skill folder in each package?
 - (Manage) In the import comparison verdict table, is every submitted skill marked as duplicate, update, update (layout difference), new, or unreadable?
