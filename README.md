@@ -79,6 +79,28 @@ A skill whose name ends in `-lite` is a lite edition: the same function with sho
 
 ## Installation
 
+A category plugin is a zip file that installs the skills of one category together. It works in agents that follow the [Agent Plugins](https://agent-plugins.org/specification) standard and in Claude. Install individual skills when you need only some of them or when your agent does not support plugins.
+
+### Category plugins
+
+| Category | Full | Lite | Full and lite |
+|---|---|---|---|
+| Research | [Download](plugins/research/biz-agent-skills-research-en-plugin.zip?raw=true) | [Download](plugins/research/biz-agent-skills-research-lite-en-plugin.zip?raw=true) | [Download](plugins/research/biz-agent-skills-research-all-en-plugin.zip?raw=true) |
+| Analysis and visualization | [Download](plugins/analysis-and-visualization/biz-agent-skills-analysis-and-visualization-en-plugin.zip?raw=true) | [Download](plugins/analysis-and-visualization/biz-agent-skills-analysis-and-visualization-lite-en-plugin.zip?raw=true) | [Download](plugins/analysis-and-visualization/biz-agent-skills-analysis-and-visualization-all-en-plugin.zip?raw=true) |
+| Planning | [Download](plugins/planning/biz-agent-skills-planning-en-plugin.zip?raw=true) | [Download](plugins/planning/biz-agent-skills-planning-lite-en-plugin.zip?raw=true) | [Download](plugins/planning/biz-agent-skills-planning-all-en-plugin.zip?raw=true) |
+| Writing | [Download](plugins/writing/biz-agent-skills-writing-en-plugin.zip?raw=true) | [Download](plugins/writing/biz-agent-skills-writing-lite-en-plugin.zip?raw=true) | [Download](plugins/writing/biz-agent-skills-writing-all-en-plugin.zip?raw=true) |
+| Working setup | [Download](plugins/working-setup/biz-agent-skills-working-setup-en-plugin.zip?raw=true) | None | None |
+
+- The full plugin holds the skills without `-lite` in their names. Choose it to work with the detailed instructions.
+- The lite plugin holds the `-lite` skills and the skills that have no lite edition. Choose it to lower token use.
+- The "Full and lite" plugin holds every skill in the category. An agent can run either edition for the same request, so state in your request which skill you want.
+- "None" marks a category without `-lite` skills. The full plugin of that category holds every skill in the category.
+- Choose one plugin for each category you need. The plugin installs all of its skills, so skip individual installation.
+- The links in the table download the English editions. The same table in the Korean section of this page links to the Korean editions.
+- The SHA-256 checksums are in `SHA256SUMS.txt` in each category folder of [`plugins/`](plugins/).
+
+### Individual skills
+
 Each skill folder holds the install packages, a checksum file and the plugin folders.
 
 ```
@@ -93,10 +115,13 @@ skills/<skill-name>/
 ```
 
 - A `.skill` file is a zip archive of the skill folder. Where only `.zip` uploads are accepted, rename the extension to `.zip`.
-- A `-plugin.zip` file installs the skill in agents that support plugins. It works in agents that follow the [Agent Plugins](https://agent-plugins.org/specification) standard and in Claude.
+- A `-plugin.zip` file installs the skill in agents that support plugins.
 - The `.skill` file and the `-plugin.zip` file hold the same skill, so install only one of them.
 - To install from a folder, download this repository and copy `en/skills/<skill-name>/` into your agent's skills folder. For the Korean edition, copy `ko/skills/<skill-name>/`.
-- The Korean and English editions share one skill name, so only one of them can be installed at a time.
+
+### Before you install
+
+- The Korean and English editions of a skill share one skill name, so install only one of them.
 - On claude.ai, skills that run code cannot install their dependencies at run time when access to outside addresses such as GitHub is blocked or the organization account does not allow network access in the code execution container. In that case, use [`offline-deps-builder`](skills/offline-deps-builder/) in an environment with network access to build a dependency skill that holds the required files. Then load the dependency skill together with the original skill.
 
 ## Updates
@@ -196,6 +221,28 @@ Each skill carries its own `LICENSE` and `NOTICE.md`. Under the output exception
 
 ## 설치
 
+카테고리 플러그인은 한 카테고리의 스킬을 함께 설치하는 zip 파일입니다. [Agent Plugins](https://agent-plugins.org/specification) 표준을 따르는 에이전트와 Claude에서 사용할 수 있습니다. 일부 스킬만 필요하거나 에이전트가 플러그인을 지원하지 않으면 개별 스킬을 설치합니다.
+
+### 카테고리 플러그인
+
+| 카테고리 | 본판 | 경량판 | 본판과 경량판 |
+|---|---|---|---|
+| 조사 | [내려받기](plugins/research/biz-agent-skills-research-ko-plugin.zip?raw=true) | [내려받기](plugins/research/biz-agent-skills-research-lite-ko-plugin.zip?raw=true) | [내려받기](plugins/research/biz-agent-skills-research-all-ko-plugin.zip?raw=true) |
+| 분석 및 시각화 | [내려받기](plugins/analysis-and-visualization/biz-agent-skills-analysis-and-visualization-ko-plugin.zip?raw=true) | [내려받기](plugins/analysis-and-visualization/biz-agent-skills-analysis-and-visualization-lite-ko-plugin.zip?raw=true) | [내려받기](plugins/analysis-and-visualization/biz-agent-skills-analysis-and-visualization-all-ko-plugin.zip?raw=true) |
+| 기획 | [내려받기](plugins/planning/biz-agent-skills-planning-ko-plugin.zip?raw=true) | [내려받기](plugins/planning/biz-agent-skills-planning-lite-ko-plugin.zip?raw=true) | [내려받기](plugins/planning/biz-agent-skills-planning-all-ko-plugin.zip?raw=true) |
+| 글쓰기 | [내려받기](plugins/writing/biz-agent-skills-writing-ko-plugin.zip?raw=true) | [내려받기](plugins/writing/biz-agent-skills-writing-lite-ko-plugin.zip?raw=true) | [내려받기](plugins/writing/biz-agent-skills-writing-all-ko-plugin.zip?raw=true) |
+| 작업 환경 | [내려받기](plugins/working-setup/biz-agent-skills-working-setup-ko-plugin.zip?raw=true) | 없음 | 없음 |
+
+- 본판 플러그인에는 이름에 `-lite`가 없는 스킬이 들어 있습니다. 상세한 지침으로 작업하려면 이 플러그인을 선택합니다.
+- 경량판 플러그인에는 `-lite` 스킬과 경량판이 없는 스킬이 들어 있습니다. 토큰 사용량을 낮추려면 이 플러그인을 선택합니다.
+- "본판과 경량판" 플러그인에는 카테고리의 모든 스킬이 들어 있습니다. 에이전트가 같은 요청에 본판과 경량판 중 어느 쪽이든 실행할 수 있으므로 요청할 때 원하는 스킬의 이름을 기재합니다.
+- "없음"은 `-lite` 스킬이 없는 카테고리를 나타냅니다. 해당 카테고리의 모든 스킬은 본판 플러그인에 들어 있습니다.
+- 필요한 카테고리마다 플러그인을 하나씩 선택합니다. 플러그인 하나로 그 안의 스킬이 모두 설치되므로 개별 설치는 생략합니다.
+- 표의 링크는 한국어판 파일로 연결됩니다. 영어판 링크는 이 페이지 영어 부분의 같은 표에 있습니다.
+- SHA-256 체크섬은 [`plugins/`](plugins/)의 카테고리 폴더별 `SHA256SUMS.txt`에 있습니다.
+
+### 개별 스킬
+
 스킬 폴더마다 설치용 패키지, 체크섬 파일, 플러그인 폴더가 포함되어 있습니다.
 
 ```
@@ -210,11 +257,14 @@ skills/스킬명/
 ```
 
 - `.skill` 파일은 스킬 폴더를 묶은 zip 파일입니다. `.zip` 파일만 올릴 수 있는 환경에서는 확장자를 `.zip`으로 변경해 업로드합니다.
-- `-plugin.zip` 파일은 플러그인을 지원하는 에이전트에 스킬을 설치할 때 사용합니다. [Agent Plugins](https://agent-plugins.org/specification) 표준을 따르는 에이전트와 Claude에서 사용할 수 있습니다.
+- `-plugin.zip` 파일은 플러그인을 지원하는 에이전트에 스킬을 설치할 때 사용합니다.
 - `.skill` 파일과 `-plugin.zip` 파일에는 같은 스킬이 들어 있으므로 하나만 설치해야 합니다.
 - 폴더로 설치하려면 이 저장소를 내려받아 `ko/skills/스킬명/` 폴더를 에이전트의 스킬 폴더에 복사합니다. 영어판은 `en/skills/스킬명/` 폴더를 복사합니다.
-- 한국어판과 영어판은 스킬 이름이 같아서 둘 중 하나만 설치할 수 있습니다.
-- claude.ai에서 GitHub 등 외부 주소의 접근이 차단되거나 조직 계정이 코드 실행 컨테이너의 네트워크 접근을 허용하지 않으면 코드를 실행하는 스킬이 실행 중에 의존성을 설치할 수 없습니다. 이 경우 네트워크를 사용할 수 있는 환경에서 [`offline-deps-builder`](skills/offline-deps-builder/)로 필요한 파일을 포함한 의존성 스킬을 사전에 생성합니다. 생성한 의존성 스킬은 원래 스킬과 함께 로드합니다.
+
+### 설치 전 확인 사항
+
+- 한국어판과 영어판은 스킬 이름이 같으므로 둘 중 하나만 설치합니다.
+- claude.ai에서 GitHub 등 외부 주소에 대한 접근이 차단되거나 조직 계정이 코드 실행 컨테이너의 네트워크 접근을 허용하지 않으면 코드를 실행하는 스킬이 실행 중에 의존성을 설치할 수 없습니다. 이 경우 네트워크를 사용할 수 있는 환경에서 [`offline-deps-builder`](skills/offline-deps-builder/)로 필요한 파일을 포함한 의존성 스킬을 사전에 생성합니다. 생성한 의존성 스킬은 원래 스킬과 함께 로드합니다.
 
 ## 업데이트
 
