@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "long-task-ledger",
+  "description": "대화가 잘리거나 세션이 바뀌어도 긴 다단계 작업을 이어 갈 수 있도록 기록합니다.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/long-task-ledger",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

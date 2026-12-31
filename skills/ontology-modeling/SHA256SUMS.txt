@@ -1,2 +1,4 @@
+ed8e3b0a539db3d9d5c45f30d17aa6bc9c94f333028a682343c1054cf3c32aca  ontology-modeling-en-plugin.zip
 b1cedfcdd8df2de44e0431563adcc39fbcb8a7eae242f40ea0ae6997c89f6a0d  ontology-modeling-en.skill
+cf088b5e1896d549751826b58b82ae8d2fad75b9af5cd458133b3e0d40739c4b  ontology-modeling-ko-plugin.zip
 3cf36787c8a52eb621717c45dc54211ed5063224d1f54d67f499042486d74462  ontology-modeling-ko.skill

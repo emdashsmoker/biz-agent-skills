@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "no-meta-commentary",
+  "description": "Removes meta-commentary about the text, the writing process, the writer or the user's request, and unrequested reverse statements such as counterexamples and reverse logic.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/no-meta-commentary",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

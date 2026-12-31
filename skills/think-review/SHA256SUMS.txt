@@ -1,2 +1,4 @@
+f54bfa64e79b12f2a2a218219039e9815b0abc0fb17a37f1ec7ff4afcb09e3cc  think-review-en-plugin.zip
 29c41b7bc2c3922ac11797156c310491c4a9d1ffad8d3feca63304b190649b91  think-review-en.skill
+4c877e7e095dfabed732038e411ea55bec9283c48220f19b90cb6bcfcacefc88  think-review-ko-plugin.zip
 6071b06f272ac222be7a9acf661da59fee04fa4c6e7bacc045d6c639a859a5dc  think-review-ko.skill

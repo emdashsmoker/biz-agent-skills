@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "network-analysis-lite",
+  "description": "Lite edition of network-analysis. Computes social network analysis (SNA) metrics from relationship data and reports them as tables and figures.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/network-analysis-lite",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

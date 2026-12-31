@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "biz-news-brief",
+  "description": "국내외 최신 뉴스와 비즈니스 동향을 일간, 주간, 월간 브리핑으로 정리하고 원문 링크, 시사점, 전망을 함께 제시합니다.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-news-brief",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

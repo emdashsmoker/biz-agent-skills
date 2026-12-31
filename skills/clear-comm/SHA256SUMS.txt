@@ -1,2 +1,4 @@
+6d626e47c5bd411c16fa2bc65154ce6e0cb61234789e793340ec015299dc06c6  clear-comm-en-plugin.zip
 79f50fdc42e27b1bd065e0b405d270fcfc0ce2671c379768c72a04daf0767807  clear-comm-en.skill
+34b4e939de8f56236cf0334a9ee71b503814a512cbcd5e6212f37d94f4954818  clear-comm-ko-plugin.zip
 ac6e8374c8dca6dc8fca3107e05193501cd9dcdb03a7c906dc25cf5f97b50a5d  clear-comm-ko.skill

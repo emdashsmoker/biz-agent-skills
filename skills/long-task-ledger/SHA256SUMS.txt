@@ -1,2 +1,4 @@
+fe1a7b0f9f153517e78bfe5a8051b812c8f3775830ab110ad871599cf33447a3  long-task-ledger-en-plugin.zip
 ff17d3e0824618680729860dc93fd42e6475d9e8c10329a12e43d1ba6692646e  long-task-ledger-en.skill
+6b0a6b64fc3d4b3027db3b4be6aede82fa6bebdbd08aa7c6ff93072d1909bdfe  long-task-ledger-ko-plugin.zip
 384f00c353b68d24ee484872b8d1827121ce67e460ef2b3a7b653ae2fb351829  long-task-ledger-ko.skill

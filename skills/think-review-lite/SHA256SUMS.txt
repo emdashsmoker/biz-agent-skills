@@ -1,2 +1,4 @@
+fd84a80d905daacddf1b875f37b5193ca8dc8dda6b8e4620dcfe9a02723ab8d9  think-review-lite-en-plugin.zip
 1c23619ef8f2ffad47e4d9fe61b6afc6144c82c874902b0d649c02c3dd090938  think-review-lite-en.skill
+a1ed92953c64d0890acc0349aa369b36c0111c4a1881a532835dd3c510705b6d  think-review-lite-ko-plugin.zip
 8ff8360c2d63f27e4b89406cdd69401c57c340f93555b30a4dcad05c9214f7a9  think-review-lite-ko.skill

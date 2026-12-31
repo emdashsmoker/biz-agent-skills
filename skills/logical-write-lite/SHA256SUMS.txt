@@ -1,2 +1,4 @@
+858f865fccc67c85c1c213a23e2ec7a0cf8bf61a2bb4dcd8ef43d87e2dbe6be9  logical-write-lite-en-plugin.zip
 ed995b75c37769cec85c0487b27ad365f45f4bdbf71e07b83c14976d55642838  logical-write-lite-en.skill
+e3819ed1ab20fde50ea88d094eb367e7a74375cd90ebb7ca526bc016083ff8d7  logical-write-lite-ko-plugin.zip
 140f5534127ca23cff88fdeff343922f2687708670965cc310f7f580d0791ee9  logical-write-lite-ko.skill

@@ -1,2 +1,4 @@
+bfb9d1148c69f3cced7a65397d32eea52e3694b0b714d158b335bae43046345d  md-parser-en-plugin.zip
 0e7a88ef6a8a0ac73fd332fa005967ff06944904c0b035e0eb975ab7c5ce37b0  md-parser-en.skill
+ccc22081aa42ce2da8a3f658bb880ffd2384bc3748482d3e9166f16fb9a91e47  md-parser-ko-plugin.zip
 0c4e6a3272e35eee8d920b09a3822e4a1f6decb58c79b95b4d45d33de053431e  md-parser-ko.skill

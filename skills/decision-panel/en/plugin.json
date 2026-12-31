@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "decision-panel",
+  "description": "Adapts the analytic hierarchy process (AHP) to decisions during LLM automation and is not meant for academic research or theoretical validation. AI evaluators compare alternatives in pairs, a script calculates the scores, and the adopted alternative is recorded with the reasons.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/decision-panel",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

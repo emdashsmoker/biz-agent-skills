@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ground-up-thinking",
+  "description": "전제, 통념, 권위를 근본부터 의심하고 사실에서 결론을 다시 구성합니다. 정의, 범위, 기준은 산출물 전체에서 같은 의미로 유지합니다.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/ground-up-thinking",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

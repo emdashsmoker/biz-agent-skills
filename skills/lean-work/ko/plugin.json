@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lean-work",
+  "description": "작업 절차를 최소 단계로 줄이고 슬라이드, 차트, 문단마다 메시지 1개를 전달하도록 제거, 결합, 재배열, 단순화(ECRS) 순서로 요소를 처리합니다.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/lean-work",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

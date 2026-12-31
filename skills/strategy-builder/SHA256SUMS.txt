@@ -1,2 +1,4 @@
+e486457700f1ceb96661261015d91216fac020234a887e8dabe73b32fc960f50  strategy-builder-en-plugin.zip
 42f4a2404459f6a12a31126165e95145b9d35e4656412c0edaf9b4128ccd3be2  strategy-builder-en.skill
+ed68e2a5e0f77b4ef8fde723270993fcac30e0d6d44b116a7192fcd94c8efaed  strategy-builder-ko-plugin.zip
 7e48e510bf882d7ef59b692d79780c33fe84d78d513d66ce61f5f638173f12d2  strategy-builder-ko.skill

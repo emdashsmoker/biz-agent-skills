@@ -1,2 +1,4 @@
+4e8e875b47e3bc86fad0fe154e679eab8309f602908fffab747c862017b4a926  network-analysis-lite-en-plugin.zip
 44c8e1040373af64c1a37ae0ac74345d6380d1a844b90d64e01d49dcb93b6afb  network-analysis-lite-en.skill
+f6a0be8aaf902b8b95c730f4339c93fc3bc6f3b0e650fc03f1ea6bbd2d29688a  network-analysis-lite-ko-plugin.zip
 f85a70ae88c96a52c711ba6d7b3354d66868826ab626bca576568ce7e01d056f  network-analysis-lite-ko.skill

@@ -1,2 +1,4 @@
+1bb8bc73b2760ffe9daa8540ad6ee21a9d3f08cb60c21ed0bf5f9c01f6cf1745  slop-proof-en-plugin.zip
 0c3306f7f23d61479bf27c92b25d32273952ee353ad18329a9e3efa5198accd8  slop-proof-en.skill
+eb35f23a1b47f52387459f8c6441222a7e7e0f96b4d1b2cea4d9f46fa5a6b3de  slop-proof-ko-plugin.zip
 ad523109e22880c9da0a38dfe8d4e77db68983731f191bc803eec5d7f87e8549  slop-proof-ko.skill

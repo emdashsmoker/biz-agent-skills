@@ -1,2 +1,4 @@
+aa4819931ac3114659cf69dafc5ca7439a4e7b398cf8674fb1949d83639cc97a  dataframe-ops-en-plugin.zip
 93666d4c15218c4b133f9871df1544a1878483faf0c597ca0d278d2befd44876  dataframe-ops-en.skill
+ebe1c7382c2957fcbdabdb14fd3945d8958e20daa5825d78a956125cd50129f1  dataframe-ops-ko-plugin.zip
 ecd6e87944e8bb5702be1ed96a038f2972899f8bfb234e84b07185f2afcc957a  dataframe-ops-ko.skill

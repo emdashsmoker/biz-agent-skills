@@ -1,2 +1,4 @@
+d8693f46b27da718cdb1146efa0c8cd7bd8bfbfe4d327ed897f797fa641b8c89  biz-code-style-lite-en-plugin.zip
 4a519144637a7d76d85298e64bdf3fdb5c18ff7b04046c44e2c1069daba59bf3  biz-code-style-lite-en.skill
+35db28a261bc400ee2811a40b11e59ee766e8ed52c46eabebbc0e6558484fbc8  biz-code-style-lite-ko-plugin.zip
 8b4cf9b29b7d3d188ad01146e2e134f90d7d916fed43ae44bdd7beb8d4e7cead  biz-code-style-lite-ko.skill

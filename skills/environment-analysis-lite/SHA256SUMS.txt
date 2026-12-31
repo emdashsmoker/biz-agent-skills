@@ -1,2 +1,4 @@
+814d32bf56f0b852515c9c8972f464ba101abedeba80c91323df03133114146f  environment-analysis-lite-en-plugin.zip
 0a5591c8167b134607306b4eaa5ff23363f871fedc8bc2e662eee73d25d39dbd  environment-analysis-lite-en.skill
+61a1af2fcefb745d25eb5f7b886e5ceb4ff39ddab181423440ee1b20f2ab527a  environment-analysis-lite-ko-plugin.zip
 dbd6cabafee171c780e1a32e8a9a98006e2e594d057af810b896b9422a43098d  environment-analysis-lite-ko.skill

@@ -1,2 +1,4 @@
+8ce1e30db182aec4c6c6cae43d39109a14828e1d16d9a69b86688c7d2e6bba47  methodical-work-en-plugin.zip
 8a6b9533abc3901623b9bac8ac77adf233917623638dab0aa1bfddbaabe00bc9  methodical-work-en.skill
+26b331f449ed58e4e35dc5245a391ecac05c32fe335987db32148d6a16377774  methodical-work-ko-plugin.zip
 5d4a4c514a12b080f7bd4a067da7ba84cb1f32c0700f53185296553a134ef223  methodical-work-ko.skill

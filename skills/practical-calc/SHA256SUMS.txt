@@ -1,2 +1,4 @@
+2defb630c2f8cc21d7ea8defd5151a664cb8953c238344153ee94172450a89fd  practical-calc-en-plugin.zip
 164c0a0d54716f428c0ab7f9b17434cef2b895519e33942b02941d878848833a  practical-calc-en.skill
+0b8e9c086db4562ede208bc174062aade8e7adbc51e95dabc81319ed33d6602e  practical-calc-ko-plugin.zip
 d91c057770baa9b6b52a213eab4efd11346f0aa6183cce8e3c7b9f18a6d4a571  practical-calc-ko.skill
