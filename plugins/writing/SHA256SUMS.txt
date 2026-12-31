@@ -1,0 +1,6 @@
+c9d5d1c13385eeedbcba76ccc1282f9ef98ebb65ca4f834f75878f4dad79fab9  biz-agent-skills-writing-all-en-plugin.zip
+596518adca67151a6fc0e41b12f47ca1a987322739c9308f399aadbacc2af6a6  biz-agent-skills-writing-all-ko-plugin.zip
+1e11ee41b7283527f9665d903b4fe95fc159a0b3ce4a435cab822c4a44b91308  biz-agent-skills-writing-en-plugin.zip
+210c7f315ad435a06c0b46a3fda848789db876a5df929f745b6109c0317bc637  biz-agent-skills-writing-ko-plugin.zip
+0092de799fc1e24c8fd97ede62599662f50d25b6766cc97e964ae0898e39f583  biz-agent-skills-writing-lite-en-plugin.zip
+439aee9fe00c78072e44a196676dc3cd50d861e5f2b977c0e68260e613e2dca5  biz-agent-skills-writing-lite-ko-plugin.zip
