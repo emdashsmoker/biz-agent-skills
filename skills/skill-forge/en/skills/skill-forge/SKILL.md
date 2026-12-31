@@ -1,6 +1,6 @@
 ---
 name: skill-forge
-description: "Build mode maps a real work process to steps, then writes, tests, and packages the skill or agent instructions. Combine mode plans which installed skill handles each stage, with completion criteria. Manage mode exports, compares on import, and packages skills, and exports, packages, or restructures user instructions. Guide mode explains how to use a specific skill and writes a copy-ready request prompt. Use it whenever the user mentions '/skill-forge', 'make a skill', 'turn this task into a skill', 'improve this skill', 'write agent instructions', 'design an agent', 'design a prompt', 'which skill should I use', 'recommend a skill combination', 'manage skills', 'export skills', 'import skills', 'migrate skills', 'compare skills', 'check duplicate skills', 'package a skill', 'turn my instructions into a skill', 'restructure my instructions', 'how to use a skill', 'skill usage guide', or 'recommend a skill prompt', or submits skill files (zip, .skill, SKILL.md) to compare, import, or improve."
+description: "Build mode maps a real work process to steps, then writes, tests, and packages the skill or agent instructions. Combine mode plans which installed skill handles each stage, with completion criteria. Manage mode exports, compares on import, and packages skills, and exports, packages, or restructures user instructions. Guide mode explains how to use a specific skill and writes a copy-ready request prompt. Use it whenever the user mentions '/skill-forge', 'make a skill', 'turn this task into a skill', 'improve this skill', 'write agent instructions', 'design an agent', 'design a prompt', 'which skill should I use', 'recommend a skill combination', 'manage skills', 'export skills', 'import skills', 'migrate skills', 'compare skills', 'check duplicate skills', 'package a skill as a plugin', 'turn my instructions into a skill', 'restructure my instructions', 'how to use a skill', 'skill usage guide', or 'recommend a skill prompt', or submits skill files (zip, .skill, SKILL.md) to compare, import, or improve."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
 ---
 
@@ -14,7 +14,7 @@ This skill handles the building, combining, and managing of skills and agent ins
 
 | Mode | Request purpose | Main output |
 |---|---|---|
-| Build | Create a new skill or agent instructions, or improve an existing skill | Skill package or agent instruction file |
+| Build | Create a new skill or agent instructions, or improve an existing skill | Skill package, plugin package, or agent instruction file |
 | Combine | Decide the pattern and order in which installed skills handle a task | Stage-by-stage execution plan |
 | Manage | Export, import, or compare skills and user instructions | Packages, verdict table, instruction files |
 | Guide | Learn how to use a specific skill and what prompt to send it | Usage table, copy-ready prompt |
@@ -36,6 +36,9 @@ This skill handles the building, combining, and managing of skills and agent ins
 | Agent instructions | Instruction text written in a format other than a skill to hand a given task to a model (system prompts, chatbot custom instructions, and similar) |
 | User instructions | Settings that a chat environment applies to every conversation (preferences, custom instructions, project instruction files, and similar) |
 | Package | A zip file with the skill folder at its top level (some environments also accept the same zip renamed with a .skill extension) |
+| Plugin | A distribution unit that holds components such as skills and a manifest in one folder (this folder is called the plugin root) |
+| Manifest | A JSON file that records the plugin's name, description, author, and similar |
+| Plugin package | A zip file with the plugin root at its top level |
 | Hash | A fixed-length string computed from file contents (it changes with any content change, which makes it useful for identity checks; the method is sha256) |
 | Harness | The program that attaches tools and an execution environment to a model so it can act as an agent (chat apps, coding agents, and similar) |
 | Independent run | A way of running work in a separate run unit that does not share the current conversation history (subagents, separate sessions, and similar) |
@@ -90,9 +93,33 @@ Skill locations differ by environment. Do not assume a fixed path, and treat mul
 - A .skill file is the same zip file with its extension changed to .skill
 - Keep the package file name the same as the skill folder name, and if the folder name has characters the file system rejects, such as a colon, replace them with hyphens in the file name and record the original folder name in the summary table
 - Keep the internal folder structure and the frontmatter name exactly as in the original
-- (Individual output) For each skill, produce one format the user picks: folder copy, .skill file, or zip file
+- (Individual output) For each skill, produce one format the user picks: folder copy, .skill file, or zip file, and add a plugin package when plugin distribution is needed
 - (Combined output) Bundle all individual outputs into one zip file
 - If the goal is moving many skills to another environment, propose combined output holding an individual format the target environment can read
+
+### Plugin Package
+
+When plugin distribution is needed, produce a plugin package in addition to the skill package. The skill upload and plugin upload features accept different folder structures, so providing both files lets the user pick the one that fits the environment.
+
+```
+{plugin-name}/
+├── plugin.json                    standard manifest
+├── {own location}/plugin.json     added when a target harness requires it
+└── skills/
+    └── {skill-name}/              skill folder, same as the original
+        └── SKILL.md
+```
+
+- (Specification check) Before writing a manifest, check its location, required fields, and supported schema versions in the Agent Plugins specification and the official documentation of each target harness (the specification and harness support change with revisions). If the official documentation cannot be read, ask the user for it and mark unchecked items as unverified
+- (Target harnesses) Target the harnesses the user named, and if none were named, propose a layout that holds both the standard manifest and the harness-specific manifests
+- (Standard manifest) Write plugin.json at the plugin root by default, and set `$schema` to a version every target harness supports (harnesses that follow the standard reject a plugin that declares an unsupported version)
+- (Harness-specific manifest) If a target harness reads a manifest at a location other than the standard one, add a manifest there too (`.claude-plugin/plugin.json` and similar) and keep the values of shared fields such as name and description the same as in the standard manifest (every harness then shows the same plugin)
+- (Manifest placement) Place manifests at the plugin root, outside the skill folder (the skill folder then stays the same in the skill package and the plugin package)
+- (Name and description) Give a plugin that holds one skill the same name as the skill, and confirm the name of a plugin that holds several skills with the user. Write the description in one or two sentences that tell a user what the plugin does before installing it
+- (Author, addresses, license) Record values the user provided or values confirmed in the original files, and omit optional fields that could not be confirmed
+- (Version) Record version when the user raises it with every release (some harnesses do not recognize changed content as an update while version stays the same)
+- (File name) Use a name that is distinct from the skill package (`{skill-name}-plugin.zip` and similar)
+- (Public repository) If the source is also published in a repository, propose arranging the source folders in the same plugin structure (harnesses that support installation from a repository path can then install the source directly). Move folders in an existing repository only after user approval
 
 # Build Mode
 
@@ -162,8 +189,8 @@ Organize the results of work capture and process design into a design, and write
 | Trigger | Requests to use it for, adjacent requests not to use it for |
 | Output | Format, completion criteria |
 | Input | Material, sources, sensitivity |
-| Target environment | Skill or agent instructions, run conditions |
-| File layout | SKILL.md, the list of bundled files, and the package format (.skill or zip) |
+| Target environment | Skill or agent instructions, run conditions, harnesses the plugin is distributed to |
+| File layout | SKILL.md, the list of bundled files, the package format (.skill or zip), and whether a plugin package is included |
 | Applied defaults | Values the model set because the user did not |
 
 ## Process
@@ -283,12 +310,14 @@ Before packaging, check the items below with code. In environments without code 
 - Is SKILL.md within 500 lines?
 - Does every bundled file the body mentions exist, with no bundled file left unmentioned by the body or the frontmatter?
 - If there are scripts, do they run on sample input?
+- If there is a plugin package, does the reopened archive hold the manifests at the locations the specification sets, do they parse as JSON, and does the skill folder sit directly inside the skills folder? (if the specification's JSON schema or a target harness's validation command is available, also confirm that validation passes)
+- If there is a plugin package, does the manifest name follow the rules, are the values of shared fields the same across manifests, and are the files in the skill folder the same as the originals?
 
 ## Packaging
 
 Bundle a skill that passed the check under the packaging rules and deliver it.
 - Produce the package in the format approved in the design, and if no format was set, follow the recommended output format in the Environment Check table
-- Deliver the package, SKILL.md, and every bundled file so the user can review the content before installing (deliver agent instructions as an md file)
+- Deliver the package, SKILL.md, every bundled file, and any manifests written so the user can review the content before installing (deliver agent instructions as an md file)
 - To install directly into a skill root, follow the direct install rules of Import Comparison (user approval, backup of the existing folder)
 - In environments without file delivery, output SKILL.md and each bundled file in its own code block and give manual install steps
 - Build the result summary table with columns for file path, line count, description character count, and check result
@@ -374,7 +403,7 @@ Identify where each skill came from to settle what gets managed. Storage roots, 
 ## Identity Check
 
 Determine whether a skill is the same even when its file set changed partly during a move. Comparing a whole folder with one hash marks a skill as different when a single extra file appears, so compare in stages. The changes below do not alter what a skill does, so they do not count as updates.
-- (Structure change) Added wrapper folder, renamed folder
+- (Structure change) Added wrapper folder, move into a plugin structure, renamed folder
 - (Extra file insertion) Manifests, operating system files, and similar
 - (Representation change) Line ending differences, BOM (an encoding marker at the start of a file), frontmatter re-serialization
 
@@ -434,7 +463,8 @@ When bringing a skill bundle exported from one environment into another, filter 
 - (Account-to-account move) The main use is moving between chat environments, and the final output is a list of individual packages the user applies one by one with the chat window's skill save feature (if there is no save feature, confirm the target environment's skill registration steps with the user)
 - (Environment-to-environment move) Moves between local agent environments that manage skills as file system folders are supported
 - If the target environment manages instructions with a single instruction file in place of skill folders, ask the user whether to convert to that format
-- (Accepted input) Accept anything that contains a SKILL.md, regardless of origin, and unpack nested archives recursively until reaching the deepest SKILL.md (folder, .skill file, zip file, standalone SKILL.md, multiple files at once, nested archives)
+- (Accepted input) Accept anything that contains a SKILL.md, regardless of origin, and unpack nested archives recursively until reaching the deepest SKILL.md (folder, .skill file, zip file, plugin package, standalone SKILL.md, multiple files at once, nested archives)
+- (Plugin input) Compare each skill inside a plugin as its own entry, and if the plugin has components other than skills (MCP server settings, hooks, and similar), present their names and roles with the verdict table and ask the user how to handle them (a skill's procedure may use the components distributed with it)
 - This skill's export formats round-trip, so recommend them as input, and process files made by other routes the same way
 - For submissions that cannot be read as a skill because SKILL.md is missing, mark them as unreadable in the verdict table and ask the user how to handle them
 - In environments where the owned skill list cannot be obtained, ask the user for the list of owned skill names and compare against it
@@ -491,12 +521,14 @@ Explain how to use a specific skill and write a request prompt the user can copy
 - (Build, Combine, Manage) Were the environment check results and recommended path reported before starting, and were tasks on unavailable paths left unattempted?
 - (Build) Did every final check item pass, were the sentences found by the search for checking terms and contrast wording confirmed, and does the result summary table record the check results?
 - (Build) Were SKILL.md and every bundled file delivered along with the package?
+- (Build, Manage) If a plugin package was produced, were the manifest location, required fields, and schema version checked against the official documentation at the time of the work, and were unchecked items marked as unverified?
 - (Build) Are instructions provided in a code block free of nested code blocks?
 - (Build) Were the target states in the positive form approved in the design before the fix, was the user asked whether to run tests and how to run them, were the results of the tests run shown to the user, and did the reviews and fixes use the approved target states in the positive form as written?
 - (Combine) Is every skill in the plan on the collected list, and does every stage state its input source and completion criteria?
 - (Combine) Does the plan state the pattern, the reason for it, and that pattern's plan items, were independent run results checked after merging, do the independent run instructions state target states in the positive form, and did every round of a review loop use the target states in the positive form approved in the plan?
 - (Manage) Does SKILL.md sit directly inside the skill folder in each package?
 - (Manage) In the import comparison verdict table, is every submitted skill marked as duplicate, update, update (layout difference), new, or unreadable?
+- (Manage) If an imported plugin has components other than skills, was their list presented and was the user asked how to handle them?
 - (Manage) Was no update verdict made on the basis of extra file insertion or an added wrapper folder alone?
 - (Manage) Did discovery cover every root, and was no skill excluded on the basis of its storage root alone?
 - (Guide) Can a person who does not know the task background tell from the prompt alone what output they will get, and does the prompt request only features the target skill has?

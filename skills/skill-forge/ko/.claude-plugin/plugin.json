@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "skill-forge",
+  "description": "스킬과 에이전트 지침을 생성하고 조합하고 관리합니다. 스킬별 사용 방법과 요청 프롬프트도 안내합니다.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/skill-forge",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}
