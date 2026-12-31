@@ -119,7 +119,6 @@ When plugin distribution is needed, produce a plugin package in addition to the 
 - (Author, addresses, license) Record values the user provided or values confirmed in the original files, and omit optional fields that could not be confirmed
 - (Version) Record version when the user raises it with every release (some harnesses do not recognize changed content as an update while version stays the same)
 - (File name) Use a name that is distinct from the skill package (`{skill-name}-plugin.zip` and similar)
-- (Public repository) If the source is also published in a repository, propose arranging the source folders in the same plugin structure (harnesses that support installation from a repository path can then install the source directly). Move folders in an existing repository only after user approval
 
 # Build Mode
 
