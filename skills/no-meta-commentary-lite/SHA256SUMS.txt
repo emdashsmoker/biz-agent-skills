@@ -1,2 +1,4 @@
+a11d3c0de5c64e26f3dfaefef55206d6e13989daa4c36de1401454151c8ba486  no-meta-commentary-lite-en-plugin.zip
 b38e449c5173d548828a3c16c6b5fa72ba385bd57b356cd66b3b6053d0d9c995  no-meta-commentary-lite-en.skill
+807886a1a4189d90b8bdde4a508ddfddb1e8cbe1f9403c1cf62f460ad1e90f60  no-meta-commentary-lite-ko-plugin.zip
 dfd3d6f32463648100536b4b28a85e38d4c97020f0108f73c65b329002fb2c8c  no-meta-commentary-lite-ko.skill

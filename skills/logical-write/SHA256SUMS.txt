@@ -1,2 +1,4 @@
+d4323f7751fddb857cece4442c31ac7d7f8bb3da754e90ad5f90b51152307326  logical-write-en-plugin.zip
 f2dd9617110a6fa186fd43b33fcf2d56dabed0c400482d6654da4eacd187739a  logical-write-en.skill
+c2c2aa75e4d9dfc09c3cbbd126381cd3246ae3dfe5896835a736a9fdf6387a70  logical-write-ko-plugin.zip
 d357e873ccb34b06386b68162b6df629a3973b6b37acdccc1681eb12a70e2cdc  logical-write-ko.skill

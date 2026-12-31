@@ -1,2 +1,4 @@
+fb96c5e17744815bb211db741c159fc57fdc2f2a936aa60f718735ed11dd2b9d  no-meta-commentary-en-plugin.zip
 99c170bb81b50835efa820cd5759c5b9c2eef2ddf37973eb90ea931616dc2347  no-meta-commentary-en.skill
+2195bc82f20fb3ee9651db5446db14d18ba14f1290822323cf61cf0e893b32ed  no-meta-commentary-ko-plugin.zip
 d2ae92c069b166871b23940f17ed525ce5b74baa0cac127532851e5e45d39c03  no-meta-commentary-ko.skill

@@ -1,2 +1,4 @@
+894a418566410e1d1c77ab773de182d92d76f46f960f3ec624079dc78973ae6e  biz-news-brief-en-plugin.zip
 ee310c55def85a60a8f45ab984f58e08c6620cc8bcf96b88a75961ca97c5d15a  biz-news-brief-en.skill
+3c34fd26942183c2045b8b905f3679d60c5e92a89ae024b7e68fdec31d33567e  biz-news-brief-ko-plugin.zip
 2f2dbd961167f24e1621ddf6293b223f10a763cc7956ee62fd42c860939933d6  biz-news-brief-ko.skill

@@ -1,2 +1,4 @@
+6010306edad321c7d90b8966cc9ddaa4947d671b5d3e2c465c59bca2a95ee261  network-analysis-en-plugin.zip
 4d443083aa01294c3569e67f60dc0da1cc1e66a937cec050e561b5d2d4d24075  network-analysis-en.skill
+13ac978c25264a1392fe4b95ae6b69ef7a0df4496c2a23f0c712b35f3a781fc1  network-analysis-ko-plugin.zip
 29354e4f08b4f8512a79b059d2d8e3b007499056702da7f24de474ab2eaaa1dd  network-analysis-ko.skill

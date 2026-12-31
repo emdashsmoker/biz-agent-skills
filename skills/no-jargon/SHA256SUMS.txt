@@ -1,2 +1,4 @@
+b45e3892adbe4dece87d075b7254c0805c1ae8d6aaa7f51224848f1ebebc3e50  no-jargon-en-plugin.zip
 5ff5dbd4d247483930a41b37fa8564c077f77a987f387f16c5c313755f1d6590  no-jargon-en.skill
+74c45e209e081f3f1a549fb847c062a92c6d906819aebee00ed10b264131dd22  no-jargon-ko-plugin.zip
 eacce3413fe8bb71c7a25b1454bfcfe81640c316cfe14798d35675b0c435e9a3  no-jargon-ko.skill

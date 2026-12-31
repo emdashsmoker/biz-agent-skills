@@ -1,2 +1,4 @@
+817fa63a4ab78b783a117f13c6d8835c7beaf7a4f2bff6445d8726e452c12bfe  tidy-grammar-en-plugin.zip
 bfca00be8215802a6c6c9d718109af2a617253097f323e4c140a063b17ec3a4e  tidy-grammar-en.skill
+e26293bcf5e4b68e837b4201b72de1f66f74a9cefecdb09c5de0e7db43508f4c  tidy-grammar-ko-plugin.zip
 479e2f058d9d9f85029215301fbdd4e77da5c8080f86dcb5e86c2d2ff813ebb5  tidy-grammar-ko.skill

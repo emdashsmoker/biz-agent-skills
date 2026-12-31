@@ -1,2 +1,4 @@
+f5612bbb216e79533f16b3793f7b4c8b33fb4242cf559f48af235849646d9d02  ground-up-thinking-en-plugin.zip
 09f9df78e7951dce957ea2ad9be959dab6b4a6de2c699c565e98b4cd6339d0f1  ground-up-thinking-en.skill
+8b443bc9fe89bfb68bd9ce99a98a52efdc4ea74e6fa4d43a7e1905601842a685  ground-up-thinking-ko-plugin.zip
 2d2670ea4dffd211f7c080f6e00cff88cfa99351f80a7517a71a5b03395bf523  ground-up-thinking-ko.skill

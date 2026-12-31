@@ -1,2 +1,4 @@
+cffc6c09d84ea963ec752bcf5aa52b5be0abc6a21eb0acee667b08854c10514b  project-plan-en-plugin.zip
 c0a6545c60c8a0bfe9554d3590656a83dd12ecb84361181e8a009a82eb45d47c  project-plan-en.skill
+4e6b5b6b0e1f935b7ffc397921a572d952f4f42aa4e6505fe9331eba19a46c46  project-plan-ko-plugin.zip
 f66d39e2195f8983709a9b4d972b1fda052f5c045709e6bb9b8c3040a30c91f7  project-plan-ko.skill

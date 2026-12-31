@@ -1,2 +1,4 @@
+9914b66b81a78daac2df9450d20afc8a53a06ed4e42b2218e6ee5267f71403c9  lean-work-en-plugin.zip
 9d98dd05689cbe5069291e93d048bef23cc177f16f54864b9f40785c3d78b9c9  lean-work-en.skill
+c67bc55b51a13f8d33c0d6f099609a82fd6e65b18896227aaeea4f3fae1cff9e  lean-work-ko-plugin.zip
 5990510e3b032dc6fa1e112dff0658462e780e75a8fd50b43c7815edda15e45f  lean-work-ko.skill

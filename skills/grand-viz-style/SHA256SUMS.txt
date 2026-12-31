@@ -1,2 +1,4 @@
+7cf069857dc7e647810e83fe94ff37252a381606e2f16e88c7eecabb2c2fbdf0  grand-viz-style-en-plugin.zip
 447c164338576f92496cecfa9388197e38fb295ee81bd98581f8d4f4735d6cc9  grand-viz-style-en.skill
+71679bf2deb36aa8e9ec4df7dddb6d6d926dfe665dbbc5816a5fb66885efadd6  grand-viz-style-ko-plugin.zip
 1b59354dcd4dbdd8a13106c232d16b10ed1ee8a95575711fd15b32f649d56803  grand-viz-style-ko.skill

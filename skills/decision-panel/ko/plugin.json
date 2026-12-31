@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "decision-panel",
+  "description": "AHP(계층화 분석법)를 LLM 자동화 작업의 의사결정에 맞게 준용한 스킬이며 학술 연구나 이론 검증 용도는 아닙니다. AI 평가자가 대안을 두 개씩 비교하고 스크립트가 점수를 계산하며 채택 사유를 기록합니다.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/decision-panel",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

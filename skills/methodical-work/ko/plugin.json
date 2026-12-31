@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "methodical-work",
+  "description": "작업의 목적, 범위, 완료 기준을 먼저 확정합니다. 단계별 산출물은 실행 결과나 원문 같은 확인 자료와 대조하고 최종 산출물은 전달 전에 검토합니다.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/methodical-work",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

@@ -1,2 +1,4 @@
+ba993ac8c7c668dcd1354401988fb900d9412fe234a3682e5b11c8010b655bc6  pre-delivery-check-en-plugin.zip
 1c4b2dcfe48d82179ae799f9b74d0c1ceb8810b99cbb014bacfcd5301031b08d  pre-delivery-check-en.skill
+e791e209c1c6abdd8e5ed9c6c71623794c8afc369d946708516d5a43527c00b7  pre-delivery-check-ko-plugin.zip
 58c08d1b53f6e63428eedd7268187d9e235ff5f6e1d2bb887cc96157fd403023  pre-delivery-check-ko.skill

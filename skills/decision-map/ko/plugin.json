@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "decision-map",
+  "description": "LLM 자동화 작업 중의 의사결정을 지원하는 스킬이며 학술 연구나 이론 검증 용도는 아닙니다. 기준과 중요도 순서를 먼저 확정한 뒤 기준을 하나씩 적용하여 대안을 비교하고 채택 사유를 기록합니다.",
+  "author": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/decision-map",
+  "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+  "license": "GPL-3.0-or-later"
+}

@@ -1,2 +1,4 @@
+42c68cbbacb5777506307365ab664632ea4aafd2ab7f42e71f71c1af4d481cb9  five-forces-en-plugin.zip
 9f6bdf22bb0047d9497fe1c4921817d9966757744acd4e45b1fc5d644dff2fc5  five-forces-en.skill
+bb61798bf32a7ecdf4235ac1b70a38feee7ef7a86eb8dffa715f2c5785bb226e  five-forces-ko-plugin.zip
 297697dd56c9148f9dcb003051b592886e18c2e0d19762b10444a178e7fb686a  five-forces-ko.skill

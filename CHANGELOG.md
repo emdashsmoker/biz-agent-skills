@@ -27,6 +27,26 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2026-12-31
+
+### Common
+- Added a plugin package (`-plugin.zip`) for the Korean and English editions of every skill, with a manifest for the Agent Plugins standard (`plugin.json`) and one for Claude (`.claude-plugin/plugin.json`) (#198)
+- Changed the source location of every skill from `ko/<skill name>/` to `ko/skills/<skill name>/` so that `ko/` and `en/` can be installed as plugin folders (same for `en/`) (#198)
+- Action needed: replace links to the old source folders with the new path (#198)
+
+* 모든 스킬의 한국어판과 영어판에 플러그인 패키지(`-plugin.zip`) 추가 (Agent Plugins 표준용 `plugin.json`과 Claude용 `.claude-plugin/plugin.json` 포함) (#198)
+* `ko/`와 `en/`의 플러그인 폴더 설치를 위해 모든 스킬의 소스 위치를 `ko/스킬 이름/`에서 `ko/skills/스킬 이름/`으로 변경 (`en/`도 동일) (#198)
+* 기존 소스 폴더 링크의 새 경로 교체 필요 (#198)
+
+### skill-forge
+- Added plugin packaging rules (the standard manifest by default, a harness-specific manifest where a target harness needs one, the official specification checked at the time of the work) (#198)
+- Added a check of the reopened plugin package to the final check (#198)
+- Added a separate comparison of each skill inside a plugin to import comparison, with a question to the user about components other than skills (#198)
+
+* 플러그인 패키징 규칙 추가 (표준 매니페스트 기본 작성, 대상 하네스가 요구하는 전용 매니페스트 병행, 작업 시점의 공식 규격 확인) (#198)
+* 최종 검사에 플러그인 패키지의 재확인 항목 추가 (#198)
+* 임포트 대조에 플러그인 안의 스킬별 대조와 스킬 외 구성 요소의 처리 방법 질의 추가 (#198)
+
 ## 2026-12-30
 
 ### decision-map

@@ -1,2 +1,4 @@
+f3e899b857b160a25eab48b5c6ecde5cb7d135dac7ca66d14a8cf8f43f4e01f9  fx-krw-en-plugin.zip
 3e06b45e37512d3c1eeb2fee12765e178d5c3e33f971b6131a3c9783fe2415ec  fx-krw-en.skill
+cc2025d42c80afe8d27678e2dbf16230151cee9a17706bed857f23ca6be4d542  fx-krw-ko-plugin.zip
 521eea3615acf954407a6a074e59248aa30bbd473c9aea8c7de2ef89a80ed72b  fx-krw-ko.skill

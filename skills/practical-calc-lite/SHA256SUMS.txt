@@ -1,2 +1,4 @@
+2883de7c28140dbb65799eeafed42de4ad3242bb94e71ba5bf60d66c1bb37e33  practical-calc-lite-en-plugin.zip
 dcc85e1045cd18e12a9e69c3d4f7a21e74e27ba6bd71da2d05c5ebf50e02381e  practical-calc-lite-en.skill
+23ae26f5b79b3e9a49793804670aa4d988ca6d385f15cbd31b1d2d5c333bc68e  practical-calc-lite-ko-plugin.zip
 2780de2ad2e984bfffb106935add57c3dc57e529ab071b0b0abb3fa0be59897c  practical-calc-lite-ko.skill

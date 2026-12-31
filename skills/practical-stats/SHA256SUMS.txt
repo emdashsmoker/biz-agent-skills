@@ -1,2 +1,4 @@
+0d06f4cfb5d899965dd340b7907c021dd8fe385d57028f4e6e809331897b0b95  practical-stats-en-plugin.zip
 6f96ad6921e62b4dc61a1160ee6cff940e610db7730c9d942204e68c38d2c834  practical-stats-en.skill
+4abe2214bbe7457ca4dd328d877902f8b1fbbe79b4150c6def946035158cee45  practical-stats-ko-plugin.zip
 1d0b7708498417e162819224aa9bb2c2d484a42d2ba0a45bec433f242fdccbe9  practical-stats-ko.skill

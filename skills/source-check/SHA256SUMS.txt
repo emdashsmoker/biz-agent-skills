@@ -1,2 +1,4 @@
+986a01665805a2cb0199c798f7c16a69d2a99b78c0aff12447635f5004aa1911  source-check-en-plugin.zip
 b66e73e17e82025f503fcbf602d39dfd572609b99e15be52bd96b28d55392210  source-check-en.skill
+e5d83ff6a208144855d4902393083610bf9e6148c51e6ce3e157cb4f6b2af1d7  source-check-ko-plugin.zip
 f3b6ad62d385e134a7a0ce7b5be1f5b7f974ddc0e63fb34d2d72a86dc685d137  source-check-ko.skill
