@@ -63,7 +63,7 @@ If only one standard module is installed, delete the "requests that span both" l
 |---|---|---|---|
 | claude.ai (web, desktop, mobile) | The user preferences field in settings | Upload a .skill or zip in the skills menu of settings | Preferences apply to every conversation in the account |
 | Claude Code | `~/.claude/CLAUDE.md` for all projects, `CLAUDE.md` in the project root for one project | `~/.claude/skills/module-name/` for all projects, `.claude/skills/module-name/` for one project | CLAUDE.md is recommended to stay under 200 lines |
-| Tools that read AGENTS.md (Codex, Cursor, and others) | `AGENTS.md` in the repository root | For Codex and Cursor, `~/.agents/skills/module-name/` or `.agents/skills/module-name/` in the repository | Each tool has extra paths, so check its documentation |
+| Tools that read AGENTS.md (Codex, GitHub Copilot, and others) | `AGENTS.md` in the repository root | For Codex and GitHub Copilot, `~/.agents/skills/module-name/` or `.agents/skills/module-name/` in the repository | Each tool has extra paths, so check its documentation |
 
 The paths in this table are the values in each tool's official documentation as of 2026. Paths can change when tools change, so when giving directions, add one line telling the user to check the tool's latest documentation. Install off-switch skills in the same location as modules.
 

@@ -19,7 +19,7 @@ license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.
 - (상시 지침) 매 대화 시작 시 항상 모델에게 전달되는 지침이다. claude.ai의 유저 프리퍼런스, Claude Code의 CLAUDE.md, 여러 코딩 에이전트가 읽는 AGENTS.md가 여기에 해당한다.
 - (모듈) 특정 작업에서만 불러오는 스킬이다. 폴더 하나에 SKILL.md 하나가 들어 있는 형태를 따른다.
 - (동봉 모듈) 이 스킬이 원본을 가지고 있는 모듈이다. write-standard(글쓰기 표준), code-standard(코딩 표준), staged-work(단계 작업), token-lean(토큰 절약)이다.
-- (대상 환경) 사용자가 상시 지침을 둘 곳이다. claude.ai, Claude Code, AGENTS.md를 읽는 도구(Codex, Cursor 등)가 있다.
+- (대상 환경) 사용자가 상시 지침을 둘 곳이다. claude.ai, Claude Code, AGENTS.md를 읽는 도구(Codex, GitHub Copilot 등)가 있다.
 - (해제 스킬) 사용자가 호출한 대화에서 지정한 모듈을 불러오지 않게 하는 스킬이다. 이 스킬이 원본(assets/modules/module-off.md)을 가지고 있으며 인터뷰에서 사용자가 고른 경우에 만든다.
 - (기존 자산) 사용자가 이미 쓰고 있는 상시 지침과 스킬이다.
 

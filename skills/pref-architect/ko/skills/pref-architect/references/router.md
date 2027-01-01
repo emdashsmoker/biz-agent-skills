@@ -63,7 +63,7 @@
 |---|---|---|---|
 | claude.ai (웹, 데스크톱, 모바일) | 설정의 유저 프리퍼런스 입력 칸 | 설정의 스킬 메뉴에서 .skill이나 zip 업로드 | 프리퍼런스는 계정 전체 대화에 적용된다 |
 | Claude Code | 모든 프로젝트용은 `~/.claude/CLAUDE.md`, 한 프로젝트용은 프로젝트 루트의 `CLAUDE.md` | 모든 프로젝트용은 `~/.claude/skills/모듈이름/`, 한 프로젝트용은 `.claude/skills/모듈이름/` | CLAUDE.md는 200줄 이하가 권장된다 |
-| AGENTS.md를 읽는 도구(Codex, Cursor 등) | 저장소 루트의 `AGENTS.md` | Codex와 Cursor는 `~/.agents/skills/모듈이름/`이나 저장소의 `.agents/skills/모듈이름/` | 도구마다 추가 경로가 있으므로 해당 도구 문서를 확인한다 |
+| AGENTS.md를 읽는 도구(Codex, GitHub Copilot 등) | 저장소 루트의 `AGENTS.md` | Codex와 GitHub Copilot은 `~/.agents/skills/모듈이름/`이나 저장소의 `.agents/skills/모듈이름/` | 도구마다 추가 경로가 있으므로 해당 도구 문서를 확인한다 |
 
 이 표의 경로는 2026년 기준 각 도구의 공식 문서에 적힌 값이다. 도구가 바뀌면 경로도 바뀔 수 있으므로 사용자에게 안내할 때 해당 도구의 최신 문서를 확인하라고 한 줄로 덧붙인다. 해제 스킬은 모듈과 같은 위치에 설치한다.
 

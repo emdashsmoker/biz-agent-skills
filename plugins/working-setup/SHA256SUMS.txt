@@ -1,2 +1,2 @@
-713d4f51223e4a68c8a5fe58de2aeab1b2a1e90a28e82ba1b8013ad053560ea0  biz-agent-skills-working-setup-en-plugin.zip
-06173fa020ec593b24a8787ef28066d3ae2c785b7e5c17d45e8a7f8d1d8a0f1e  biz-agent-skills-working-setup-ko-plugin.zip
+73f9dc9d62b9cf5777b792c6f7a712abd84f367842dd12a26e60fe5aa65dca89  biz-agent-skills-working-setup-en-plugin.zip
+2c90523fffb61d572d0ef039994ee82b3f4dfa5ac281284f0128128d57ed6e74  biz-agent-skills-working-setup-ko-plugin.zip
