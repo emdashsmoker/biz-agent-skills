@@ -249,6 +249,15 @@ def describe_ratio(first, second, ratio):
     return f"{second} 우세 {1.0 / ratio:.3g}"
 
 
+def unmet_comparisons(comparisons, evaluator_count):
+    """일관성 허용치를 충족한 평가자가 과반에 미달한 비교를 구한다.
+
+    소수 평가자의 판단이나 어긋난 판단으로 계산한 결과를 채택 전에 구분할 때 사용한다.
+    """
+    return [{"comparison": label, "consistent_evaluators": consistent}
+            for label, consistent in comparisons if consistent * 2 <= evaluator_count]
+
+
 # ---------------------------------------------------------------------------
 # 종합과 견고성
 # ---------------------------------------------------------------------------
@@ -343,6 +352,7 @@ def evaluate(data, cr_limit):
         raise InputError(f"평가자 id가 중복됨: {evaluator_ids}")
 
     notices = []
+    comparisons = []
     checks = []
     individual = []
     criteria_matrices = {}
@@ -384,6 +394,7 @@ def evaluate(data, cr_limit):
     def aggregate(matrices, analyses, ids, label):
         """일관성 허용치를 충족한 평가자의 행렬만 종합한다. 충족한 평가자가 없으면 모든 행렬을 종합한다."""
         included = [name for name in evaluator_ids if analyses[name]["cr"] <= cr_limit]
+        comparisons.append((label, len(included)))
         for name in evaluator_ids:
             if analyses[name]["cr"] > cr_limit:
                 pairs = inconsistent_pairs(matrices[name], analyses[name]["weights"], ids)
@@ -414,6 +425,8 @@ def evaluate(data, cr_limit):
             alternative_matrices[criterion],
             {entry["id"]: entry["alternatives"][criterion] for entry in individual},
             alternative_ids, f"기준 {criterion} 대안 비교")
+
+    unmet = unmet_comparisons(comparisons, len(individual))
 
     weights = group_criteria["weights"]
     local = [group_alternatives[criterion]["weights"] for criterion in criteria_ids]
@@ -494,6 +507,8 @@ def evaluate(data, cr_limit):
                        "evaluator_count": len(individual),
                        "weight_stability": stability,
                        "gray_zone": bool(reasons), "reasons": reasons},
+        "consistency": {"met": not unmet, "evaluator_count": len(individual),
+                        "unmet_comparisons": unmet},
         "checks": checks,
         "checks_passed": all(check["passed"] for check in checks),
         "notices": notices,
@@ -527,7 +542,16 @@ def render(result, decimals):
     for place, position in enumerate(group["ranking"], start=1):
         lines.append(f"| {place} | {label[alternatives[position]['id']]} | "
                      f"{number(group['scores'][position])} |")
-    lines += ["", f"- 1순위와 2순위의 종합 점수 차이: {number(group['gap'])}", ""]
+    lines += ["", f"- 1순위와 2순위의 종합 점수 차이: {number(group['gap'])}"]
+    consistency_result = result["consistency"]
+    if consistency_result["met"]:
+        lines += ["- 일관성: 충족", ""]
+    else:
+        detail = "; ".join(
+            f"{item['comparison']} 평가자 {consistency_result['evaluator_count']}명 중 "
+            f"{item['consistent_evaluators']}명 충족"
+            for item in consistency_result["unmet_comparisons"])
+        lines += [f"- 일관성: 미충족, 재평가 필요 ({detail})", ""]
 
     header = "| 기준 | 종합 가중치 | " + " | ".join(
         entry["id"] for entry in result["evaluators"]) + " |"
@@ -645,10 +669,16 @@ def selftest():
         except InputError:
             pass
 
+    # 5. 허용치를 충족한 평가자가 과반이면 충족, 절반 이하이면 미충족이다.
+    found = unmet_comparisons([("3명", 3), ("2명", 2), ("1명", 1), ("0명", 0)], 3)
+    if [item["comparison"] for item in found] != ["1명", "0명"] \
+            or not unmet_comparisons([("2명", 2)], 4):
+        failures.append("일관성 충족 여부")
+
     if failures:
         print("자체 시험 불일치: " + ", ".join(failures), file=sys.stderr)
         return EXIT_CHECK_FAILED
-    print("자체 시험 통과 (4개 항목)")
+    print("자체 시험 통과 (5개 항목)")
     return EXIT_OK
 
 

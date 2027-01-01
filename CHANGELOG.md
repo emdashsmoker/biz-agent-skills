@@ -27,6 +27,36 @@ Changelog rules
 - (Push) Commit on top of the latest main and push directly to main.
 -->
 
+## 2027-01-01
+
+### decision-map
+- Added a question to the user before the evaluation on whether to use a subagent for the reverse-order comparison (once per task) (#201)
+- Changed the default for automatic runs to a subagent where one can be created (the current conversation when prior approval is required and none is stated) (#201)
+- Added a request to the parent session to create the subagent when the skill runs in a subagent that cannot create one (#201)
+- Added the method of the reverse-order comparison and the reason for it to the result notice (#201)
+
+* 평가 전 역순 비교의 서브 에이전트 사용 여부 질의 추가 (작업당 한 번) (#201)
+* 자동 실행의 기본값을 서브 에이전트 사용으로 변경 (생성 가능한 환경에 적용, 사전 승인이 필요하나 기재된 승인이 없으면 현재 대화에서 수행) (#201)
+* 서브 에이전트를 직접 생성할 수 없는 하위 세션에 상위 세션 생성 요청 절차 추가 (#201)
+* 결과 안내에 역순 비교의 수행 방법과 사유 추가 (#201)
+
+### decision-panel
+- Added a question to the user before the evaluation on whether to use subagents as evaluators (once per task) (#201)
+- Added subagents as the default for automatic runs where they can be created (single-session evaluation when prior approval is required and none is stated) (#201)
+- Added a request to the parent session to create the evaluators when the skill runs in a subagent that cannot create them (#201)
+- Added the evaluation method and the reason for it to the result report (#201)
+- Added one re-evaluation with improved criteria definitions and facts when half or fewer of the evaluators are within the consistency limit in any comparison after the feedback round (#201)
+- Added the user's choice of the alternative when consistency is still not met after the re-evaluation (the standing on each criterion decides when the user cannot respond) (#201)
+- Added the consistency result and the need for a re-evaluation to the script output (the calculated figures stay the same) (#201)
+
+* 평가 전 평가자의 서브 에이전트 사용 여부 질의 추가 (작업당 한 번) (#201)
+* 자동 실행의 기본값으로 서브 에이전트 평가 추가 (생성 가능한 환경에 적용, 사전 승인이 필요하나 기재된 승인이 없으면 단일 세션 평가) (#201)
+* 평가자를 직접 생성할 수 없는 하위 세션에 상위 세션 생성 요청 절차 추가 (#201)
+* 결과 보고에 평가 방식과 확정 사유 추가 (#201)
+* 일관성 미충족 결과의 재평가 절차 추가 (환류 후 한 비교라도 일관성 비율 허용치를 충족한 평가자가 과반에 미달하면 기준의 정의와 사실을 보완하여 한 번 수행) (#201)
+* 재평가 후에도 일관성 미충족인 의사결정에 사용자의 대안 선택 추가 (사용자가 응답할 수 없으면 기준별 우열에 따라 채택) (#201)
+* 스크립트 출력에 일관성 충족 여부와 재평가 필요 표시 추가 (계산 수치는 동일) (#201)
+
 ## 2026-12-31
 
 ### Common
