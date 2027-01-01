@@ -1,6 +1,6 @@
-9da7510a5096498cdab6cdd6edec022a353d89158ad22bde61f717fcc6073e21  biz-agent-skills-planning-all-en-plugin.zip
-a698000b4312f36bde64697ca5d33dcb04d88fda87687dcfa98ccb4755755497  biz-agent-skills-planning-all-ko-plugin.zip
-0087e8e38e92357e0546e6394c65716bfb5da7f3142671835f64532ffb79f2ef  biz-agent-skills-planning-en-plugin.zip
-b839f0f1768a52a40e41d8dca7f5115959d40ecd0cb7ee8942f28b4c780c0345  biz-agent-skills-planning-ko-plugin.zip
-dc5533f601091c08513360cba3e5b80e108063f8d7db533735475f0eb515fc09  biz-agent-skills-planning-lite-en-plugin.zip
-6c51424c62646d2c077c506f6cc2cd7cced18cbbf4065e414ea354484ff4d363  biz-agent-skills-planning-lite-ko-plugin.zip
+4bcf1684fb736418de45cdcb63e600c4a35371c964b8e5cae2c8c981ac130558  biz-agent-skills-planning-all-en-plugin.zip
+1c1d1c04d9a2d6927dabdfc017af1eaad935a4d30fac9775415c9daa5070e4f2  biz-agent-skills-planning-all-ko-plugin.zip
+626930cf12e5b3b2750554ee49310748638b668ee6f451fc7f8a2cca73ea23ca  biz-agent-skills-planning-en-plugin.zip
+b8a4a67c963710bfea6c801dc79be19001d7ac2b792a26879c7100b0df63a11a  biz-agent-skills-planning-ko-plugin.zip
+5e1f0c4a1112ab3db1e71d2f731ebfbd17c799fa9f4b32f0373a71a7b6c438fb  biz-agent-skills-planning-lite-en-plugin.zip
+326eaf4fcc194ecfc1bfb5e11872137a073473525310cd430847c60054da0c9f  biz-agent-skills-planning-lite-ko-plugin.zip
