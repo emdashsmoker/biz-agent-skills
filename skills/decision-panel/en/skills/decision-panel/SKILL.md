@@ -68,7 +68,7 @@ Switch the mode at the user's request and keep it until the user asks again. Exa
 - When the user asks to include the decision process in the output, include the scope requested.
 - In the result report, enter the decision question, the adopted alternative, and the location of the decision record on one line for each decision. For a decision in which a gray zone remains, enter the runner-up as well. Enter the evaluation method together with the reason it was set, so that the user can see in the result report whether subagents were used. Enter the scores in the decision record. For a decision in which the user also asked for the alternatives to be drafted, enter the names of the evaluated alternatives as well. When an unconfirmed fact could change the adopted alternative, enter the fact together with the changed result. Write the result report in the result report format for decision mode.
 - In the result report, for each interpreted condition in the decision record that affects the alternatives under evaluation or the adopted alternative, enter the content of the condition, the alternatives whose compliance with it is in doubt, and the result if the condition changes. For a condition with no alternative in doubt, state that all alternatives meet it. When a change in the condition excludes an alternative, enter the result obtained by running the script on an input file that removes that alternative from the existing judgments. When one alternative remains, state that this alternative is adopted. When a new alternative or a new judgment is needed, state that the evaluation must be repeated. When there is a point that could change the compliance of an alternative excluded from evaluation, enter that point as well.
-- (Switch to user confirmation) For a decision in which a gray zone remains after the feedback round and the adopted outcome is hard to reverse (external sending, spending, deletion of material, etc.), ask the user to choose in the presentation format for review mode. For a decision in which consistency is still not met after the re-evaluation, ask the user to choose in the same format even when the adopted outcome can be reversed. In an environment where the user cannot respond, work as far as the work can be reversed and enter the decision in the result report. Treat a decision as reversible when, after the adopted outcome is applied, the user can restore the previous state without additional cost or the cooperation of a third party.
+- (Switch to user confirmation) For a decision in which a gray zone remains after the feedback round and the adopted outcome is hard to reverse (external sending, spending, deletion of material, etc.), ask the user to choose in the presentation format for review mode. For a decision in which consistency is still not met after the re-evaluations end, ask the user to choose in the same format even when the adopted outcome can be reversed. In an environment where the user cannot respond, work as far as the work can be reversed and enter the decision in the result report. Treat a decision as reversible when, after the adopted outcome is applied, the user can restore the previous state without additional cost or the cooperation of a third party.
 
 ### Review mode
 
@@ -106,7 +106,7 @@ At the first decision of a task, set the evaluation method in the order below, a
 
 ```
 Please choose whether to use subagents to evaluate the alternatives
-- (Use) For each decision, {number of evaluators} subagents evaluate separately from the session that drafted the alternatives. Time and cost increase, and more runs can follow in a feedback round or a re-evaluation
+- (Use) For each decision, {number of evaluators} subagents evaluate separately from the session that drafted the alternatives. Time and cost increase, and more runs can follow in feedback rounds or re-evaluations until consistency is met. You can set an upper limit on the number of feedback rounds and re-evaluations
 - (Do not use) The current session takes on the perspectives one at a time in order
 ```
 
@@ -173,26 +173,29 @@ python scripts/ahp_decision.py --input <input file> --out <result file> --report
 
 ### Step 6 Feedback round
 
-When the script output meets a condition below, run one feedback round. When an evaluator revises a judgment, preserve the input file and result file from before the feedback round and repeat Step 5 with the revised judgments. When all evaluators keep their existing judgments, use the existing calculated results as the final results. The feedback requests are in references/evaluators.md. Handle evaluator comments before the feedback round. When handling the comments changes the set of alternatives or criteria, repeat from Step 4 and apply the feedback conditions to the output of the repeated evaluation.
+When the script output meets a condition below, run a feedback round. When an evaluator revises a judgment, preserve the input file and result file from before the feedback round and repeat Step 5 with the revised judgments. When all evaluators keep their existing judgments, use the existing calculated results as the result of the feedback round. When both conditions apply, finish the feedback on consistency ratios that exceed the limit first, and check for a gray zone in a result in which consistency is met. The feedback requests are in references/evaluators.md. Handle evaluator comments before the feedback round. When handling the comments changes the set of alternatives or criteria, repeat from Step 4 and apply the feedback conditions to the output of the repeated evaluation.
 
-| Condition | Who receives feedback | Content of the feedback |
-|---|---|---|
-| Notices shows a consistency ratio that exceeds the limit | The evaluator concerned | Present the pairs to re-examine and the existing judgments, and request the judgments again |
-| Robustness shows "Gray zone: applies" | All evaluators | Present the top rank by evaluator and a summary of the reasons without identifying the evaluators, and ask them to keep or revise their judgments |
+| Condition | Who receives feedback | Content of the feedback | Number of rounds |
+|---|---|---|---|
+| Notices shows a consistency ratio that exceeds the limit | The evaluator concerned | Present the pairs to re-examine and the existing judgments, and request the judgments again | Repeat until consistency is met |
+| Robustness shows "Gray zone: applies" | All evaluators | Present the top rank by evaluator and a summary of the reasons without identifying the evaluators, and ask them to keep or revise their judgments | One in each evaluation |
 
 - A feedback round is a procedure that checks judgments again. Present the subject of re-examination and the summary of reasons in the feedback request, and let the evaluator decide the direction of the judgment. An evaluator may keep an existing judgment after re-examination.
-- The script excludes judgments whose consistency ratio still exceeds the limit after the feedback round from the aggregation and shows this in Notices. When Overall result still shows that consistency is not met after the feedback round, carry out the re-evaluation for consistency not met below.
-- When a gray zone remains after the feedback round, enter the reasons for the gray zone and the top rank by evaluator in the decision record and carry out Step 7.
-- The default number of feedback rounds is one. When the user sets a number, follow it.
+- (Repeating for consistency ratios that exceed the limit) When Overall result still shows that consistency is not met after a feedback round and Notices lists fewer consistency ratios that exceed the limit than before the round, run another feedback round. From the second round on, request re-examination of the comparisons that the evaluator revised in the previous round and that still exceed the limit. Use a judgment that the evaluator re-examined and kept on the same material as a settled judgment.
+- (Ending for consistency ratios that exceed the limit) When Overall result shows that consistency is met after a feedback round, end the feedback rounds. When the number of listed consistency ratios is the same or higher, or when no comparison remains to be re-examined, end the feedback rounds and carry out the re-evaluation for consistency not met below.
+- The script excludes judgments whose consistency ratio still exceeds the limit after the feedback rounds end from the aggregation and shows this in Notices.
+- When a gray zone remains after the feedback round, enter the reasons for the gray zone and the top rank by evaluator in the decision record and carry out Step 7. With one feedback round for a gray zone, an evaluator can check the reasons of the other evaluators and still keep the judgment that follows from its own perspective.
+- When the user sets a number of feedback rounds or re-evaluations, apply it as the upper limit, and end the procedure concerned when the limit is reached.
 
 #### Re-evaluation for consistency not met
 
-A result in which consistency is not met comes from the judgments of a minority of evaluators or from judgments that conflict with one another, so run one re-evaluation before adoption. When the judgments of several evaluators conflict in the same comparison, the cause can lie in the definition of a criterion or in the facts of the alternatives, so improve the evaluation material first.
+A result in which consistency is not met comes from the judgments of a minority of evaluators or from judgments that conflict with one another, so repeat the re-evaluation until consistency is met. When the judgments of several evaluators conflict in the same comparison, the cause can lie in the definition of a criterion or in the facts of the alternatives, so improve the evaluation material first in each re-evaluation. A result obtained by replacing only the evaluators on the same material can come within the limit by chance, so apply the improvement of the material as the condition for a re-evaluation.
 
-1. (Find the cause) Compare the reasons for the judgments in the comparison concerned and the evaluator comments with the definitions of the criteria and the facts of the alternatives. Look for a definition with two or more measured quantities, criteria whose measured quantities overlap, an unconfirmed fact, facts that differ in type or unit, etc.
-2. (Improve the material) Revise the definitions and facts that are the cause according to the instructions in Step 2 and Step 3. When no cause is found, keep the existing material.
-3. (Re-evaluate) Preserve the attached files of the previous evaluation and repeat from Step 4 with newly created evaluators. The new evaluators judge from the improved material without receiving the previous judgments. In a single-session evaluation, reread the improved evaluation requests and judge every pair anew. When the output of the re-evaluation meets a feedback condition, run one feedback round.
-4. (Consistency still not met after the re-evaluation) Exclude the overall scores from the basis for adoption, set the recommended alternative according to the standing confirmed in the facts by criterion, and receive the user's choice in the presentation format for review mode. When the user cannot respond, decide the adopted alternative according to the standing on each criterion, work as far as the work can be reversed, and enter in the result report that consistency is not met.
+1. (Find the cause) Compare the reasons for the judgments in the comparison concerned and the evaluator comments with the definitions of the criteria and the facts of the alternatives. Look for a definition with two or more measured quantities, criteria whose measured quantities overlap, an unconfirmed fact, facts that differ in type or unit, etc. From the second re-evaluation on, also compare what the earlier re-evaluations improved, and look for the causes that remain.
+2. (Improve the material) Revise the definitions and facts that are the cause according to the instructions in Step 2 and Step 3. When no cause remains to be improved, end the re-evaluations.
+3. (Re-evaluate) Preserve the attached files of the previous evaluation and repeat from Step 4 with newly created evaluators. The new evaluators judge from the improved material without receiving the previous judgments. In a single-session evaluation, reread the improved evaluation requests and judge every pair anew. Apply the feedback conditions in Step 6 to the output of the re-evaluation as well.
+4. (Repeat) When consistency is not met in the result after the feedback rounds end and Notices lists fewer consistency ratios that exceed the limit than in the final result of the previous evaluation, repeat from item 1. When the number is the same or higher, end the re-evaluations.
+5. (Consistency still not met after the re-evaluations end) Exclude the overall scores from the basis for adoption, set the recommended alternative according to the standing confirmed in the facts by criterion, present the progress of each evaluation as well in the presentation format for review mode, and receive the user's choice between adopting an alternative and a further re-evaluation. When the user chooses a further re-evaluation, reflect what the user provided in the material and repeat from item 3. When the user cannot respond, decide the adopted alternative according to the standing on each criterion, work as far as the work can be reversed, and enter in the result report that consistency is not met.
 
 ### Step 7 Adoption
 
@@ -210,11 +213,11 @@ Write one decision record file for each decision. The default location is the `d
 | Attached file | Suffix |
 |---|---|
 | Final input file, result file, output file | `.input.json`, `.result.json`, `.result.md` |
-| Input file and result file from before the feedback round | `.round1.input.json`, `.round1.result.json` |
+| Input file and result file from before each feedback round | In order of the rounds, `.round1.input.json`, `.round1.result.json`, `.round2.input.json`, etc. |
 | Evaluation request and original response of each evaluator | `.request-E1.md`, `.response-E1.json`, etc. |
-| Creation request to the parent session, request to call the evaluators again in a feedback round | `.spawn-request.md`, `.feedback-spawn-request.md` |
-| Feedback request and original responses | `.feedback-request.md`, `.feedback-response-E1.json`, etc. |
-| Attached files of the evaluation before a re-evaluation | `.eval1` added before the suffixes above (`.eval1.input.json`, `.eval1.response-E1.json`, etc.) |
+| Creation request to the parent session, request to call the evaluators again in a feedback round | `.spawn-request.md`, `.round1.feedback-spawn-request.md`, etc. |
+| Feedback request and original responses | `.round1.feedback-request.md`, `.round1.feedback-response-E1.json`, etc. |
+| Attached files of previous evaluations | In order of the evaluations, `.eval1`, `.eval2`, etc. added before the suffixes above (`.eval1.input.json`, `.eval1.response-E1.json`, etc.) |
 
 ```
 # Decision record {decision question}
@@ -280,8 +283,9 @@ Write one decision record file for each decision. The default location is the `d
     + {reasons, top rank by evaluator, and whether the switch to user confirmation took place, one item for each. In review mode, state that the user chooses}
 - (Runner-up) {symbol and name of the alternative with the overall second rank}
 - (Feedback round)
-    + {in a decision with a feedback round, who received feedback, the response of each evaluator, and what changed after the feedback round, one item for each}
-- (Previous evaluation) {reason for the re-evaluation, what was supplemented or revised, and the overall top rank of the previous evaluation}
+    + {in a decision with a feedback round, for each round, who received feedback, the response of each evaluator, and what changed after the round, one item for each}
+- (Previous evaluations)
+    + {for each previous evaluation, one item with the reason for the re-evaluation, what was supplemented or revised, the number of consistency ratios that exceed the limit, and the overall top rank}
 - (User choice) {alternative the user chose and the reason}
 
 ## Evaluator comments
@@ -312,7 +316,8 @@ Keep the result report separate from the sentences that announce the result of t
 ```
 - (Decision) {decision question}, adopted alternative {alternative name}, decision record {file location}
     + (Evaluation method) {independent evaluation with subagents or single-session evaluation}, {number} evaluators, {reason for the method}
-    + (Consistency not met) {the comparisons concerned and the basis for adoption in a decision where consistency is still not met after the re-evaluation}
+    + (Re-evaluation) {number of re-evaluations and what was improved in a decision with a re-evaluation}
+    + (Consistency not met) {the comparisons concerned and the basis for adoption in a decision where consistency is still not met after the re-evaluations end}
     + (Runner-up) {name of the alternative with the overall second rank in a decision where a gray zone remains}
     + (Evaluated alternatives) {names of the evaluated alternatives in a decision where the user also asked for the alternatives to be drafted}
 - (Interpreted condition) {one condition that affects the alternatives under evaluation or the adopted alternative}
@@ -343,6 +348,7 @@ Omit the whole item when it has no content.
 ## Evaluation summary
 - (Evaluation method) {independent evaluation with subagents or single-session evaluation}, {number} evaluators, {reason for the method}
 - (Consistency) {met or not met. When not met, enter the comparisons concerned and mark the overall scores as reference figures}
+- (Re-evaluation) {in a decision with a re-evaluation, what was improved and the number of consistency ratios that exceed the limit for each evaluation}
 - (Criterion weights) {overall weight of each criterion}
 - (Top rank by evaluator) {alternative with the top rank for each perspective}
 - (Gray zone) {does not apply, or the reasons}
@@ -364,7 +370,7 @@ Omit the whole item when it has no content.
 {sentence that asks the user to choose an alternative}
 ```
 
-Place the sentence that asks the user to choose an alternative on the last line of the presentation.
+Place the sentence that asks the user to choose an alternative on the last line of the presentation. For a decision in which consistency is still not met after the re-evaluations end, present a further re-evaluation as an option as well.
 
 ## Points to note
 
@@ -383,7 +389,8 @@ The user decides the matters below. For matters the user has not decided, apply 
 - Whether to use subagents, and the number of evaluators
 - Direct assignment of required conditions and criterion weights
 - Final confirmation of a decision whose adopted outcome is hard to reverse
-- Changes to the consistency ratio limit (default 0.1), the number of feedback rounds (default one), and the number of re-evaluations for consistency not met (default one)
+- Changes to the consistency ratio limit (default 0.1)
+- Upper limits on the number of feedback rounds and re-evaluations (by default, repeat until consistency is met or an end condition applies, with one feedback round for a gray zone in each evaluation)
 
 ## Checks before delivery
 
@@ -397,7 +404,7 @@ The user decides the matters below. For matters the user has not decided, apply 
 - Are the decision question, alternative names, and all figures in the decision record the same as in the result file of that decision, and does every item in the cross-check table read "match"?
 - When the interpreted conditions in the decision record are checked one by one, does the content presented to the user include every condition that affects the alternatives under evaluation or the adopted alternative?
 - When a consistency ratio exceeded the limit or a gray zone applied, was a feedback round run and its result recorded?
-- For a result in which consistency is not met, was a re-evaluation run, and when consistency was still not met, was the alternative adopted by the user's choice or by the standing on each criterion?
+- For a result in which consistency is not met, were re-evaluations with improved material repeated until an end condition applied, and when consistency was still not met, was the alternative adopted by the user's choice or by the standing on each criterion?
 - For a decision in which a gray zone remains, are the reasons and the runner-up entered?
 - (Decision mode) Does the task output consist of the result of applying the adopted alternative, and does the result report include the adopted alternative and the location of the decision record?
 - (Review mode) Were the strengths and drawbacks of each alternative, the evaluation results, and the recommended alternative presented, and is the alternative the user chose recorded as the adopted alternative?
