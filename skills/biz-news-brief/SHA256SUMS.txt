@@ -1,4 +1,4 @@
-894a418566410e1d1c77ab773de182d92d76f46f960f3ec624079dc78973ae6e  biz-news-brief-en-plugin.zip
-ee310c55def85a60a8f45ab984f58e08c6620cc8bcf96b88a75961ca97c5d15a  biz-news-brief-en.skill
-3c34fd26942183c2045b8b905f3679d60c5e92a89ae024b7e68fdec31d33567e  biz-news-brief-ko-plugin.zip
-2f2dbd961167f24e1621ddf6293b223f10a763cc7956ee62fd42c860939933d6  biz-news-brief-ko.skill
+ccea79f1043bba81ca026fb8569fbf61e10d051de52d29b2c5c6ea5a30949701  biz-news-brief-en-plugin.zip
+7bb7903d35661174148adeebd2419fb2f0f7b1b70c47502c1aa6b0621feaec23  biz-news-brief-en.skill
+8cb6e50c4a4a5b5363fbe4dc85e0bb3c4eaba5f2adb1a46e64345b2aa7af1b3a  biz-news-brief-ko-plugin.zip
+2daeb692e1557fe6ed8b27227fedd72b79b5c2b0f460a683097e81267ce0bcf9  biz-news-brief-ko.skill
