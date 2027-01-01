@@ -1,0 +1,1205 @@
+{
+  "name": "biz-agent-skills",
+  "owner": {
+    "name": "Em Dash Smoker",
+    "url": "https://github.com/emdashsmoker"
+  },
+  "plugins": [
+    {
+      "name": "environment-analysis-ko",
+      "source": "./skills/environment-analysis/ko/skills/environment-analysis",
+      "strict": false,
+      "description": "거시환경, 산업, 내부 역량, 벤치마킹 사례를 조사해 출처가 있는 팩트와 시사점으로 정리합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/environment-analysis",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "environment-analysis-en",
+      "source": "./skills/environment-analysis/en/skills/environment-analysis",
+      "strict": false,
+      "description": "Researches the macro environment, industry, internal capability and benchmarks, then turns them into sourced facts and implications.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/environment-analysis",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "environment-analysis-lite-ko",
+      "source": "./skills/environment-analysis-lite/ko/skills/environment-analysis-lite",
+      "strict": false,
+      "description": "environment-analysis의 경량판입니다. 대외 환경, 내부 역량, 벤치마킹 사례를 조사해 출처가 있는 팩트와 시사점으로 정리합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/environment-analysis-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "environment-analysis-lite-en",
+      "source": "./skills/environment-analysis-lite/en/skills/environment-analysis-lite",
+      "strict": false,
+      "description": "Lite edition of environment-analysis. Researches the external environment, internal capability and benchmark cases, then turns them into sourced facts and implications.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/environment-analysis-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "five-forces-ko",
+      "source": "./skills/five-forces/ko/skills/five-forces",
+      "strict": false,
+      "description": "마이클 포터의 5-Forces 프레임워크로 산업의 경쟁환경을 분석합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/five-forces",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "five-forces-en",
+      "source": "./skills/five-forces/en/skills/five-forces",
+      "strict": false,
+      "description": "Analyzes the competition in an industry with Michael Porter's Five Forces framework.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/five-forces",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "biz-news-brief-ko",
+      "source": "./skills/biz-news-brief/ko/skills/biz-news-brief",
+      "strict": false,
+      "description": "국내외 최신 뉴스와 비즈니스 동향을 일간, 주간, 월간 브리핑으로 정리하고 원문 링크, 시사점, 전망을 함께 제시합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-news-brief",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "biz-news-brief-en",
+      "source": "./skills/biz-news-brief/en/skills/biz-news-brief",
+      "strict": false,
+      "description": "Turns the latest domestic and international business news into a daily, weekly or monthly briefing with a link to each original, implications and an outlook.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-news-brief",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "source-check-ko",
+      "source": "./skills/source-check/ko/skills/source-check",
+      "strict": false,
+      "description": "사용자가 제공한 파일과 품질 기준을 통과한 검색 출처만으로 답합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/source-check",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "source-check-en",
+      "source": "./skills/source-check/en/skills/source-check",
+      "strict": false,
+      "description": "Answers only from the files you provide and from searched sources that pass a quality filter.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/source-check",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "digest-ko",
+      "source": "./skills/digest/ko/skills/digest",
+      "strict": false,
+      "description": "웹 페이지, 문서, 음성, 영상을 회의록, 브리핑, 보고서, 번역문으로 정리합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/digest",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "digest-en",
+      "source": "./skills/digest/en/skills/digest",
+      "strict": false,
+      "description": "Turns web pages, documents, audio and video into minutes, briefings, reports or translations.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/digest",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "md-parser-ko",
+      "source": "./skills/md-parser/ko/skills/md-parser",
+      "strict": false,
+      "description": "PDF, HWP, HWPX, 오피스 파일, 웹 페이지, 자막 등을 마크다운으로 변환합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/md-parser",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "md-parser-en",
+      "source": "./skills/md-parser/en/skills/md-parser",
+      "strict": false,
+      "description": "Converts PDF, HWP, HWPX, Office files, web pages, captions and more into Markdown.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/md-parser",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "practical-calc-ko",
+      "source": "./skills/practical-calc/ko/skills/practical-calc",
+      "strict": false,
+      "description": "CAGR, NPV, B/C, IRR, AHP, 재무비율 같은 실무 계산을 재현 가능한 파이썬 스크립트로 수행합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/practical-calc",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "practical-calc-en",
+      "source": "./skills/practical-calc/en/skills/practical-calc",
+      "strict": false,
+      "description": "Runs practical calculations such as CAGR, NPV, B/C, IRR, AHP and financial ratios as reproducible Python scripts.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/practical-calc",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "practical-calc-lite-ko",
+      "source": "./skills/practical-calc-lite/ko/skills/practical-calc-lite",
+      "strict": false,
+      "description": "practical-calc의 경량판입니다. 기획, 정책연구, 컨설팅 보고서에 들어가는 수치를 파이썬 스크립트로 계산합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/practical-calc-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "practical-calc-lite-en",
+      "source": "./skills/practical-calc-lite/en/skills/practical-calc-lite",
+      "strict": false,
+      "description": "Lite edition of practical-calc. Computes the figures used in planning, policy research and consulting reports with Python scripts.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/practical-calc-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "cagr-ko",
+      "source": "./skills/cagr/ko/skills/cagr",
+      "strict": false,
+      "description": "두 시점의 값으로 연평균 성장률을 계산합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/cagr",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "cagr-en",
+      "source": "./skills/cagr/en/skills/cagr",
+      "strict": false,
+      "description": "Calculates a compound annual growth rate from two points in time.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/cagr",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "practical-stats-ko",
+      "source": "./skills/practical-stats/ko/skills/practical-stats",
+      "strict": false,
+      "description": "설문조사와 2차 자료를 다루는 실무 통계 분석을 의사결정 목적에 맞춰 설계하고 수행합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/practical-stats",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "practical-stats-en",
+      "source": "./skills/practical-stats/en/skills/practical-stats",
+      "strict": false,
+      "description": "Designs and runs practical statistical analysis of surveys and secondary data around the decision it must inform.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/practical-stats",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "network-analysis-ko",
+      "source": "./skills/network-analysis/ko/skills/network-analysis",
+      "strict": false,
+      "description": "NetworkX 코드와 그림으로 소셜 네트워크 분석을 수행합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/network-analysis",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "network-analysis-en",
+      "source": "./skills/network-analysis/en/skills/network-analysis",
+      "strict": false,
+      "description": "Runs social network analysis with NetworkX code and charts.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/network-analysis",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "network-analysis-lite-ko",
+      "source": "./skills/network-analysis-lite/ko/skills/network-analysis-lite",
+      "strict": false,
+      "description": "network-analysis의 경량판입니다. 관계 데이터로 소셜 네트워크 분석(SNA) 지표를 계산해 표와 그림으로 보고합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/network-analysis-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "network-analysis-lite-en",
+      "source": "./skills/network-analysis-lite/en/skills/network-analysis-lite",
+      "strict": false,
+      "description": "Lite edition of network-analysis. Computes social network analysis (SNA) metrics from relationship data and reports them as tables and figures.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/network-analysis-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "ontology-modeling-ko",
+      "source": "./skills/ontology-modeling/ko/skills/ontology-modeling",
+      "strict": false,
+      "description": "개념 정의, 분류, 관계를 중복과 누락 없이 설계하고 필요한 경우 OWL 온톨로지를 구축합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/ontology-modeling",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "ontology-modeling-en",
+      "source": "./skills/ontology-modeling/en/skills/ontology-modeling",
+      "strict": false,
+      "description": "Designs definitions, classes and relations without overlaps or gaps, and builds an OWL ontology when needed.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/ontology-modeling",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "dataframe-ops-ko",
+      "source": "./skills/dataframe-ops/ko/skills/dataframe-ops",
+      "strict": false,
+      "description": "자연어나 엑셀식 좌표로 받은 표 데이터 요청을 pandas 코드로 변환해 실행합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/dataframe-ops",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "dataframe-ops-en",
+      "source": "./skills/dataframe-ops/en/skills/dataframe-ops",
+      "strict": false,
+      "description": "Turns plain-language or cell-reference requests about tables into pandas code and runs it.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/dataframe-ops",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "chart-ko",
+      "source": "./skills/chart/ko/skills/chart",
+      "strict": false,
+      "description": "전달할 메시지를 먼저 확정한 뒤 matplotlib으로 보고서용 정적 차트를 작성합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/chart",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "chart-en",
+      "source": "./skills/chart/en/skills/chart",
+      "strict": false,
+      "description": "Settles the message first, then builds static report charts with matplotlib.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/chart",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "biz-code-style-ko",
+      "source": "./skills/biz-code-style/ko/skills/biz-code-style",
+      "strict": false,
+      "description": "코딩, 데이터 분석, 차트 작업의 진행 방식과 산출물 스타일을 정합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-code-style",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "biz-code-style-en",
+      "source": "./skills/biz-code-style/en/skills/biz-code-style",
+      "strict": false,
+      "description": "Sets how coding, analysis and chart work runs and how the outputs look.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-code-style",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "biz-code-style-lite-ko",
+      "source": "./skills/biz-code-style-lite/ko/skills/biz-code-style-lite",
+      "strict": false,
+      "description": "biz-code-style의 경량판입니다. 코드로 수치를 계산하고 차트마다 메시지 1개를 전달하도록 코딩, 데이터 분석, 시각화의 작업 기준을 제공합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-code-style-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "biz-code-style-lite-en",
+      "source": "./skills/biz-code-style-lite/en/skills/biz-code-style-lite",
+      "strict": false,
+      "description": "Lite edition of biz-code-style. Sets working standards for coding, data analysis and visualization, with numbers computed by code and one message per chart.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-code-style-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "biz-code-explainer-ko",
+      "source": "./skills/biz-code-explainer/ko/skills/biz-code-explainer",
+      "strict": false,
+      "description": "소스 코드를 업무 관점에서 프로세스 도식과 아키텍처 도식으로 해설하고 도식의 모든 요소를 코드 위치와 대조합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-code-explainer",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "biz-code-explainer-en",
+      "source": "./skills/biz-code-explainer/en/skills/biz-code-explainer",
+      "strict": false,
+      "description": "Explains source code from a business point of view with process and architecture diagrams, and checks every element against the lines of code it stands for.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/biz-code-explainer",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "grand-viz-style-ko",
+      "source": "./skills/grand-viz-style/ko/skills/grand-viz-style",
+      "strict": false,
+      "description": "국내 공공기관과 대기업의 대형 사업 설명회, 정책 발표, 비전 선포식에 맞는 풍부하고 격식 있는 장표의 시각화 방향을 정합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/grand-viz-style",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "grand-viz-style-en",
+      "source": "./skills/grand-viz-style/en/skills/grand-viz-style",
+      "strict": false,
+      "description": "Sets the visual direction for rich, formal slides at large project briefings, policy announcements and vision ceremonies of Korean public institutions and large corporations.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/grand-viz-style",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "strategy-builder-ko",
+      "source": "./skills/strategy-builder/ko/skills/strategy-builder",
+      "strict": false,
+      "description": "환경분석부터 성과지표까지 조직의 전략체계를 단계별로 수립합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/strategy-builder",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "strategy-builder-en",
+      "source": "./skills/strategy-builder/en/skills/strategy-builder",
+      "strict": false,
+      "description": "Builds an organization's strategy framework step by step, from environment analysis to performance indicators.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/strategy-builder",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "rfp-strategy-ko",
+      "source": "./skills/rfp-strategy/ko/skills/rfp-strategy",
+      "strict": false,
+      "description": "제안요청서(RFP)를 분석해 입찰 전략을 수립합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/rfp-strategy",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "rfp-strategy-en",
+      "source": "./skills/rfp-strategy/en/skills/rfp-strategy",
+      "strict": false,
+      "description": "Analyzes a request for proposal and builds a bid strategy.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/rfp-strategy",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "project-plan-ko",
+      "source": "./skills/project-plan/ko/skills/project-plan",
+      "strict": false,
+      "description": "계약을 마친 과업의 사업 개요와 WBS를 작성합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/project-plan",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "project-plan-en",
+      "source": "./skills/project-plan/en/skills/project-plan",
+      "strict": false,
+      "description": "Writes a project overview and a WBS for a project under contract.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/project-plan",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "think-review-ko",
+      "source": "./skills/think-review/ko/skills/think-review",
+      "strict": false,
+      "description": "기획, 주장, 문서의 허점을 내용에 맞는 사고 렌즈(제1원칙, 근본 원인, 논증 등)로 점검하고 개선 방향을 제시합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/think-review",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "think-review-en",
+      "source": "./skills/think-review/en/skills/think-review",
+      "strict": false,
+      "description": "Finds the holes in plans, arguments and documents through thinking lenses picked to match the content, such as first principles, root cause and logic, and gives a direction for improvement.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/think-review",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "think-review-lite-ko",
+      "source": "./skills/think-review-lite/ko/skills/think-review-lite",
+      "strict": false,
+      "description": "think-review의 경량판입니다. 기획, 주장, 문서의 허점을 점검하고 개선 방향을 제시합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/think-review-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "think-review-lite-en",
+      "source": "./skills/think-review-lite/en/skills/think-review-lite",
+      "strict": false,
+      "description": "Lite edition of think-review. Checks plans, arguments and documents for gaps and suggests improvements.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/think-review-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "ground-up-thinking-ko",
+      "source": "./skills/ground-up-thinking/ko/skills/ground-up-thinking",
+      "strict": false,
+      "description": "전제, 통념, 권위를 근본부터 의심하고 사실에서 결론을 다시 구성합니다. 정의, 범위, 기준은 산출물 전체에서 같은 의미로 유지합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/ground-up-thinking",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "ground-up-thinking-en",
+      "source": "./skills/ground-up-thinking/en/skills/ground-up-thinking",
+      "strict": false,
+      "description": "Doubts premises, conventions and authorities down to their base and rebuilds the conclusion from facts. Keeps each definition, scope and criterion to one meaning throughout the output.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/ground-up-thinking",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "decision-map-ko",
+      "source": "./skills/decision-map/ko/skills/decision-map",
+      "strict": false,
+      "description": "LLM 자동화 작업 중의 의사결정을 지원하는 스킬이며 학술 연구나 이론 검증 용도는 아닙니다. 기준과 중요도 순서를 먼저 확정한 뒤 기준을 하나씩 적용하여 대안을 비교하고 채택 사유를 기록합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/decision-map",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "decision-map-en",
+      "source": "./skills/decision-map/en/skills/decision-map",
+      "strict": false,
+      "description": "Supports decisions during LLM automation and is not meant for academic research or theoretical validation. Fixes the criteria and their order of importance first, compares alternatives one criterion at a time, and records the adopted alternative with the reasons.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/decision-map",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "decision-panel-ko",
+      "source": "./skills/decision-panel/ko/skills/decision-panel",
+      "strict": false,
+      "description": "AHP(계층화 분석법)를 LLM 자동화 작업의 의사결정에 맞게 준용한 스킬이며 학술 연구나 이론 검증 용도는 아닙니다. AI 평가자가 대안을 두 개씩 비교하고 스크립트가 점수를 계산하며 채택 사유를 기록합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/decision-panel",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "decision-panel-en",
+      "source": "./skills/decision-panel/en/skills/decision-panel",
+      "strict": false,
+      "description": "Adapts the analytic hierarchy process (AHP) to decisions during LLM automation and is not meant for academic research or theoretical validation. AI evaluators compare alternatives in pairs, a script calculates the scores, and the adopted alternative is recorded with the reasons.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/decision-panel",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "logical-write-ko",
+      "source": "./skills/logical-write/ko/skills/logical-write",
+      "strict": false,
+      "description": "마크다운 계위 구조의 논리적 개조식 문장으로 보고서를 작성하고 수정합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/logical-write",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "logical-write-en",
+      "source": "./skills/logical-write/en/skills/logical-write",
+      "strict": false,
+      "description": "Writes and revises Korean outline-style (gaejosik) reports in a Markdown hierarchy.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/logical-write",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "logical-write-lite-ko",
+      "source": "./skills/logical-write-lite/ko/skills/logical-write-lite",
+      "strict": false,
+      "description": "logical-write의 경량판입니다. 보고서, 기획서, 제안서를 마크다운 계위 구조의 한국어 개조식으로 작성하고 교정합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/logical-write-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "logical-write-lite-en",
+      "source": "./skills/logical-write-lite/en/skills/logical-write-lite",
+      "strict": false,
+      "description": "Lite edition of logical-write. Writes and revises Korean outline-style (gaejosik) reports in a Markdown hierarchy.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/logical-write-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "clear-comm-ko",
+      "source": "./skills/clear-comm/ko/skills/clear-comm",
+      "strict": false,
+      "description": "이메일, 답장, 피드백, 공지를 요점부터 전달하는 존댓말 산문으로 작성합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/clear-comm",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "clear-comm-en",
+      "source": "./skills/clear-comm/en/skills/clear-comm",
+      "strict": false,
+      "description": "Writes emails, replies, feedback and announcements that put the point first.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/clear-comm",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "pre-delivery-check-ko",
+      "source": "./skills/pre-delivery-check/ko/skills/pre-delivery-check",
+      "strict": false,
+      "description": "제출을 앞둔 원고를 구성, 논리, 근거, 표현, 공개 적합성 순서로 점검하여 수정합니다. 검토 결과를 요청하면 결함 목록을 보고합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/pre-delivery-check",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "pre-delivery-check-en",
+      "source": "./skills/pre-delivery-check/en/skills/pre-delivery-check",
+      "strict": false,
+      "description": "Checks and fixes a draft before delivery in the order of structure, logic, evidence, expression and disclosure suitability. Reports a defect list when asked for review results.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/pre-delivery-check",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "tidy-grammar-ko",
+      "source": "./skills/tidy-grammar/ko/skills/tidy-grammar",
+      "strict": false,
+      "description": "한국어와 영어 글의 문법 오류를 찾아 고칩니다. 한국어 개조식 문장의 종결 형태와 조사 생략도 점검합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/tidy-grammar",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "tidy-grammar-en",
+      "source": "./skills/tidy-grammar/en/skills/tidy-grammar",
+      "strict": false,
+      "description": "Checks and corrects grammar in Korean and English text, including the endings and particle omission of Korean outline-style (gaejosik) items.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/tidy-grammar",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "tidy-grammar-lite-ko",
+      "source": "./skills/tidy-grammar-lite/ko/skills/tidy-grammar-lite",
+      "strict": false,
+      "description": "tidy-grammar의 경량판입니다. 한국어와 영어 글의 문법을 점검하고 교정합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/tidy-grammar-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "tidy-grammar-lite-en",
+      "source": "./skills/tidy-grammar-lite/en/skills/tidy-grammar-lite",
+      "strict": false,
+      "description": "Lite edition of tidy-grammar. Checks and corrects grammar in Korean and English text.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/tidy-grammar-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "slop-proof-ko",
+      "source": "./skills/slop-proof/ko/skills/slop-proof",
+      "strict": false,
+      "description": "언어 모델이 자주 만드는 상투 표현을 찾아 수정합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/slop-proof",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "slop-proof-en",
+      "source": "./skills/slop-proof/en/skills/slop-proof",
+      "strict": false,
+      "description": "Finds and fixes the stock phrasing of language models.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/slop-proof",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "no-meta-commentary-ko",
+      "source": "./skills/no-meta-commentary/ko/skills/no-meta-commentary",
+      "strict": false,
+      "description": "글 자체, 작성 과정, 작성자, 사용자 요청을 다루는 메타적 서술과 요청하지 않은 역방향 서술(반례, 역논리 등)을 찾아 지웁니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/no-meta-commentary",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "no-meta-commentary-en",
+      "source": "./skills/no-meta-commentary/en/skills/no-meta-commentary",
+      "strict": false,
+      "description": "Removes meta-commentary about the text, the writing process, the writer or the user's request, and unrequested reverse statements such as counterexamples and reverse logic.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/no-meta-commentary",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "no-meta-commentary-lite-ko",
+      "source": "./skills/no-meta-commentary-lite/ko/skills/no-meta-commentary-lite",
+      "strict": false,
+      "description": "no-meta-commentary의 경량판입니다. LLM이 쓴 글에서 메타적 서술을 찾아 지우고 새 글도 메타적 서술 없이 작성합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/no-meta-commentary-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "no-meta-commentary-lite-en",
+      "source": "./skills/no-meta-commentary-lite/en/skills/no-meta-commentary-lite",
+      "strict": false,
+      "description": "Lite edition of no-meta-commentary. Finds and deletes meta-commentary in LLM-written text and keeps new text free of it.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/no-meta-commentary-lite",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "no-jargon-ko",
+      "source": "./skills/no-jargon/ko/skills/no-jargon",
+      "strict": false,
+      "description": "분야 밖의 독자도 읽을 수 있도록 전문용어를 쉬운 표현으로 바꾸어 작성합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/no-jargon",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "no-jargon-en",
+      "source": "./skills/no-jargon/en/skills/no-jargon",
+      "strict": false,
+      "description": "Rewrites jargon so that readers outside the field can follow.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/no-jargon",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "onto-mece-ko",
+      "source": "./skills/onto-mece/ko/skills/onto-mece",
+      "strict": false,
+      "description": "글 속 분류, 상하 구조, 정의에 중복이나 누락이 있는지 점검합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/onto-mece",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "onto-mece-en",
+      "source": "./skills/onto-mece/en/skills/onto-mece",
+      "strict": false,
+      "description": "Checks classifications, hierarchies and definitions in a text for overlaps and gaps.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/onto-mece",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "fx-krw-ko",
+      "source": "./skills/fx-krw/ko/skills/fx-krw",
+      "strict": false,
+      "description": "외화 금액 옆에 원화 환산액을 함께 표기합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/fx-krw",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "fx-krw-en",
+      "source": "./skills/fx-krw/en/skills/fx-krw",
+      "strict": false,
+      "description": "Adds a Korean won equivalent next to each foreign currency amount.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/fx-krw",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "lean-work-ko",
+      "source": "./skills/lean-work/ko/skills/lean-work",
+      "strict": false,
+      "description": "작업 절차를 최소 단계로 줄이고 슬라이드, 차트, 문단마다 메시지 1개를 전달하도록 제거, 결합, 재배열, 단순화(ECRS) 순서로 요소를 처리합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/lean-work",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "lean-work-en",
+      "source": "./skills/lean-work/en/skills/lean-work",
+      "strict": false,
+      "description": "Cuts a work process to the minimum steps and focuses each slide, chart and paragraph on one message, handling elements in the order of eliminate, combine, rearrange and simplify (ECRS).",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/lean-work",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "methodical-work-ko",
+      "source": "./skills/methodical-work/ko/skills/methodical-work",
+      "strict": false,
+      "description": "작업의 목적, 범위, 완료 기준을 먼저 확정합니다. 단계별 산출물은 실행 결과나 원문 같은 확인 자료와 대조하고 최종 산출물은 전달 전에 검토합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/methodical-work",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "methodical-work-en",
+      "source": "./skills/methodical-work/en/skills/methodical-work",
+      "strict": false,
+      "description": "Settles the purpose, scope and completion criteria of a task first. Checks the output of each stage against evidence such as execution results or source text, and reviews the final output before delivery.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/methodical-work",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "long-task-ledger-ko",
+      "source": "./skills/long-task-ledger/ko/skills/long-task-ledger",
+      "strict": false,
+      "description": "대화가 잘리거나 세션이 바뀌어도 긴 다단계 작업을 이어 갈 수 있도록 기록합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/long-task-ledger",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "long-task-ledger-en",
+      "source": "./skills/long-task-ledger/en/skills/long-task-ledger",
+      "strict": false,
+      "description": "Records long multi-step agent work so it can resume after a truncated conversation or a new session.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/long-task-ledger",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "pref-architect-ko",
+      "source": "./skills/pref-architect/ko/skills/pref-architect",
+      "strict": false,
+      "description": "인터뷰로 짧은 상시 지침과 필요할 때만 불러오는 모듈 스킬을 설계합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/pref-architect",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "pref-architect-en",
+      "source": "./skills/pref-architect/en/skills/pref-architect",
+      "strict": false,
+      "description": "Designs short always-on instructions and on-demand modular skills through an interview.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/pref-architect",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "skill-forge-ko",
+      "source": "./skills/skill-forge/ko/skills/skill-forge",
+      "strict": false,
+      "description": "스킬과 에이전트 지침을 생성하고 조합하고 관리합니다. 스킬별 사용 방법과 요청 프롬프트도 안내합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/skill-forge",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "skill-forge-en",
+      "source": "./skills/skill-forge/en/skills/skill-forge",
+      "strict": false,
+      "description": "Builds, combines and manages skills and agent instructions, and guides how to use each skill.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/skill-forge",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "offline-deps-builder-ko",
+      "source": "./skills/offline-deps-builder/ko/skills/offline-deps-builder",
+      "strict": false,
+      "description": "다른 스킬이 실행 중에 내려받는 라이브러리, 글꼴, 모델을 미리 포함한 의존성 스킬을 생성합니다.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/offline-deps-builder",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "offline-deps-builder-en",
+      "source": "./skills/offline-deps-builder/en/skills/offline-deps-builder",
+      "strict": false,
+      "description": "Builds dependency skills that carry the libraries, fonts and models another skill would download at run time.",
+      "author": {
+        "name": "Em Dash Smoker",
+        "url": "https://github.com/emdashsmoker"
+      },
+      "homepage": "https://github.com/emdashsmoker/biz-agent-skills/tree/main/skills/offline-deps-builder",
+      "repository": "https://github.com/emdashsmoker/biz-agent-skills",
+      "license": "GPL-3.0-or-later"
+    }
+  ]
+}
