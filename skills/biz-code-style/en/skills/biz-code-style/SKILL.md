@@ -75,7 +75,7 @@ Apply this to work that spans several files, several sources, or several session
 
 ### Integration
 
-- When writing prompts, code, skills, or agents that connect to an LLM, write them so they are not tied to a specific environment such as Claude Code, Cursor, or ChatGPT.
+- When writing prompts, code, skills, or agents that connect to an LLM, write them so they are not tied to a specific environment such as Claude Code, GitHub Copilot, or ChatGPT.
 - In that work, write what the model can handle on its own as flexible behavioral guidance. Deterministic scripts and fixed logic can add edge cases, bugs, and maintenance burden, so review whether they are needed before adding them. In prompts and instructions, mark each list of examples as open with "such as", "and so on", or '등' in Korean so the model applies the same criteria to cases outside the list.
 - Newly added code and instructions can lead to new bugs, maintenance work, and dependence on a specific execution environment, so check whether they are needed before adding them. For stability and ease of maintenance, flexible model instructions are better than fixing behavior in code. Instructions that fix procedures and values in detail are only slightly more neutral across environments than code and can carry the same edge cases and maintenance burden.
 - Write prompts, instructions, and code so that they are not limited to one operating system. Do not fix observations and measurements that can be reproduced only in a specific environment at a specific time (version-specific behavior, addresses, file names, error text, measured figures, and so on). Write them as steps that check the current state at run time.

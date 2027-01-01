@@ -1,17 +1,21 @@
 # 플랫폼별 제약
 
-이 파일의 수치와 설정 이름은 2026년 9월 기준이다. 플랫폼 정책은 자주 바뀌므로 웹 검색을 쓸 수 있으면 각 항목의 공식 문서에서 현재 값을 확인한다.
+업로드 한도와 첨부 한도는 2027년 1월 기준이고 네트워크 설정은 2026년 9월 기준이다. 플랫폼 정책은 자주 바뀌므로 웹 검색을 쓸 수 있으면 각 항목의 공식 문서에서 현재 값을 확인한다.
 
 ## 스킬 업로드 한도
 
-| 플랫폼 | 한도 | 공식 문서 |
-|---|---|---|
-| Claude API | 모든 파일의 압축 해제 합계 30MB | https://platform.claude.com/docs/en/build-with-claude/skills-guide |
-| claude.ai | 공식 문서에 용량 수치 없음. description 1,024자 이하, 폴더 이름과 name 일치 | https://claude.com/docs/skills/how-to |
-| OpenAI API | 압축 해제 합계 25MB, zip 50MB, 파일 500개 | https://developers.openai.com/api/docs/guides/tools-skills |
-| ChatGPT | 공식 도움말에 용량 수치 없음 | https://help.openai.com/en/articles/20001066-skills-in-chatgpt |
+한도는 플랫폼과 업로드 형식에 따라 다르다. 플러그인은 스킬을 담아 배포하는 묶음이다.
 
-claude.ai에서는 파일이 200개를 넘는 zip의 설치가 거부되었다는 사용자 보고가 있다(https://github.com/Imbad0202/academic-research-skills/discussions/21). 공식 수치가 없는 플랫폼은 가장 작은 공식 수치인 25MB와 보고된 파일 수 200개를 기준으로 삼는다.
+| 플랫폼 | 형식 | 한도 | 출처 |
+|---|---|---|---|
+| Claude API | 스킬 | 모든 파일의 압축 해제 합계 30MB 미만 | https://platform.claude.com/docs/en/build-with-claude/skills-guide |
+| claude.ai | 스킬 | 공식 문서에 용량 수치 없음. description 1,024자 이하, 폴더 이름과 name 일치 | https://claude.com/docs/skills/how-to |
+| claude.ai | 플러그인 | 압축 해제 합계 200MB, 업로드 파일 200MB, 파일 5,000개 | https://claude.com/docs/plugins/platform-support |
+| OpenAI API | 스킬 | zip 50MB, 파일당 압축 해제 크기 25MB, 파일 500개 | https://developers.openai.com/api/docs/guides/tools-skills |
+| ChatGPT | 스킬 | 파일당 780MiB (.zip, .skill, SKILL.md) | ChatGPT 스킬 업로드 화면 |
+| ChatGPT | 플러그인 | 780MB (.zip, .tar.gz, .tgz) | ChatGPT 플러그인 업로드 화면 |
+
+ChatGPT에 큰 파일을 올리면 업로드 속도가 크게 느려질 수 있으므로 가능하면 20-30MB 이하를 권장한다. 담을 내용이 많으면 50-100MB로 구성하고 업로드가 느려질 수 있음을 사용자에게 알린다. 사용자가 업로드 화면의 표기나 업로드 오류 메시지를 알려 주면 그 수치를 표의 한도보다 우선한다. 용량 수치가 없는 플랫폼은 표의 수치 가운데 가장 작은 값을 목표로 둔다. 파일 수를 제한하는 플랫폼도 있으므로 파일이 많은 폴더는 아카이브 하나로 묶는다.
 
 ## 네트워크 설정
 
@@ -38,7 +42,7 @@ ChatGPT와 OpenAI API는 공식 문서에 컨테이너 네트워크의 상세 �
 
 | 플랫폼 | 한도 | 공식 문서 |
 |---|---|---|
-| claude.ai 채팅 | 파일당 500MB, 채팅당 20개 | https://support.claude.com/en/articles/8241126-upload-files-to-claude |
+| claude.ai 채팅 | 파일당 500MB, 채팅당 20개. 파일 업로드를 검사하는 Enterprise 조직은 30MB 이하일 수 있음 | https://support.claude.com/en/articles/8241126-upload-files-to-claude |
 | claude.ai 프로젝트 파일 | 파일당 30MB | 위와 같음 |
 | ChatGPT | 파일당 512MB | https://help.openai.com/en/articles/8555545-file-uploads-faq |
 

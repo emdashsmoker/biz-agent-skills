@@ -21,7 +21,7 @@ This skill and its supporting files use the terms below with these meanings only
 - (Always-on instructions) Instructions passed to the model at the start of every conversation. Examples are claude.ai user preferences, Claude Code's CLAUDE.md, and AGENTS.md, which many coding agents read.
 - (Module) A skill loaded only for specific tasks. It follows the form of one SKILL.md inside one folder.
 - (Bundled modules) The modules whose sources ship with this skill: write-standard (writing standard), code-standard (coding standard), staged-work (staged work), and token-lean (token saving).
-- (Target environment) Where the user will place the always-on instructions: claude.ai, Claude Code, or a tool that reads AGENTS.md (Codex, Cursor, and others).
+- (Target environment) Where the user will place the always-on instructions: claude.ai, Claude Code, or a tool that reads AGENTS.md (Codex, GitHub Copilot, and others).
 - (Off-switch skill) A skill that keeps chosen modules from loading in the conversation where the user calls it. Its source (assets/modules/module-off.md) ships with this skill, and it is created when the user chooses it in the interview.
 - (Existing assets) The always-on instructions and skills the user already uses.
 

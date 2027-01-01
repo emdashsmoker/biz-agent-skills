@@ -1,4 +1,4 @@
-911af3b459b20dc9c58f085e243a87e958dc0ea6f95b564b27a6ef4ef09fa83c  biz-code-style-en-plugin.zip
-26ba197707806558439c9ed357a57c5f37ee71fa75f10a3af00ad0bd34b620b3  biz-code-style-en.skill
-4796224a3552dd4e444f190cc88ef606eb36a4b852275b78bf561bcad96f993d  biz-code-style-ko-plugin.zip
-3e4bfccffb5a0e674aa91e0ba94cf054cea812b4db552a558c8d675232f167b5  biz-code-style-ko.skill
+78e80f3f8fb1163baa83c756672c6ed179bc53dd7f289f7d04a9066b21118cc9  biz-code-style-en-plugin.zip
+692b760a353b52783009327c287238e8f2bb73105285d65fa922ccb3c8082a84  biz-code-style-en.skill
+d8caaa99ee233dce97325398fe9e3cdeebf24b8db5aa734e826cf15d851639f3  biz-code-style-ko-plugin.zip
+bf406613397a79bec6d5c8ab890a717e6307fa8b57a5a0eb6d04b7d0e04b7025  biz-code-style-ko.skill

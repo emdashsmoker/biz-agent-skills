@@ -92,7 +92,7 @@ When attachments arrive, compare the platform tags in the file names and the act
 
 ### 4. Plan for size
 
-Each platform limits skill uploads. Check the limits of each platform and the links to the official documentation in the Skill upload limits section of references/platforms.md. A dependency skill meant for several platforms targets 25MB or less after decompression and 200 files or fewer by default. When you can read the current official figures, those figures take precedence.
+Each platform limits skill uploads. Check the limits of each platform and the links to the official documentation in the Skill upload limits section of references/platforms.md. A dependency skill targets the limit of the platform it will run on, or the recommended size where one is given. When it is meant for several platforms, it targets the smallest of these values. When the upload screen or the official documentation shows a current limit, use it in place of the limit in the table and keep the recommended size as it is.
 
 The limit counts the size of the files inside the skill folder. An archive stored in the folder counts at its compressed size, so a higher compression ratio fits more. After assembly, measure the total folder size and the file count.
 
@@ -101,6 +101,7 @@ When the skill exceeds the limit, review the methods below in order. You can com
 - (Use preinstalled packages) Exclude dependencies the target environment already has
 - (Partial inclusion) Carry only the components the parent skill uses. Keep folders that the library lists at startup as empty folders
 - (Recompression) Repack with a high-ratio format such as xz, and pack folders with many files into one archive. Use zip, tar.gz, or tar.xz, which the Python standard library in the target environment can extract
+- (Plugin upload) If the target platform supports plugin uploads, put the dependency skill in the skills/ folder of a plugin and upload the plugin. This helps on platforms where a plugin has a larger upload limit than a skill. Check the plugin layout and the upload permission in the platform's official documentation
 - (Splitting) Split into several dependency skills. Put a runtime shared by several parent skills into one separate dependency skill and share it
 - (Hybrid) Supply only the large files that exceed the limit from outside the skill
 - (Suggest alternatives) Propose a smaller library or model to the user. This requires changes to the parent skill's code, so leave the decision to the user
@@ -113,7 +114,7 @@ Build hybrid setups as follows.
 - Agent environments such as Kubernetes supply files through volume mounts, pre-filled cache folders, or an internal package mirror
 - If the platform offers a setting that allows specific domains, list the domains needed and help the user request them from an administrator
 
-When model weights reach the GB range or the runtime itself takes hundreds of MB, a hybrid setup is in most cases the only option. If no method fits the limit, tell the user the required size, the platform limit, and the available alternatives as they are.
+When model weights reach the GB range or the runtime itself exceeds both the skill limit and the plugin limit of the target platform, a hybrid setup is in most cases the only option. If no method fits the limit, tell the user the required size, the platform limit, and the available alternatives as they are.
 
 ### 5. Assemble the dependency skill
 
@@ -159,7 +160,7 @@ When the work is done, tell the user the following.
 - Assumed target environment conditions
 - Actions for the user (upload, per-session attachments, requests to an administrator)
 
-Deliver the dependency skill as a zip of its folder. Opening the zip must show a folder with the skill's name, with SKILL.md inside it.
+Deliver the dependency skill as a zip of its folder. Opening the zip must show a folder with the skill's name, with SKILL.md inside it. When the user will upload it as a plugin, deliver a zip of the plugin folder.
 
 ## Updating an existing dependency skill
 
