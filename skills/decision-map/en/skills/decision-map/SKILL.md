@@ -38,6 +38,9 @@ Finalize the criteria and the order of importance in advance, check the facts, m
 | Conclusion | Drawback response | The expected impact, mitigation method, and reason for acceptance for each criterion on which the adopted alternative is trailing |
 | Conclusion | Conclusion change condition | The condition that changes the adopted alternative, the adopted alternative after the change, and the confirmation method. In the change condition, state the change factor, the basis for the size of the change, and the change threshold (the figure or condition at which the adopted alternative starts to change) |
 | Conclusion | Decision strength | The degree to which the adopted alternative is kept when conditions change. Mark it as clear, conditional, or close |
+| Execution | Sub-agent | A separate run that is isolated from the current conversation history. It is created with a sub-agent feature, a separate session, or similar |
+| Execution | Parent session | The session that created the current sub-agent |
+| Execution | Reverse-order comparison | Deriving the standings again with the alternatives and the criteria placed in reverse order. Carry it out in Step 6 |
 | Record | Comparison table | The summary table of evaluation results by criterion and by alternative. Include it in the decision record |
 | Record | Evidence table | The detailed content, confirmation status, and evidence for each fact in the comparison table. Place it below the comparison table |
 | Record | Completion state | The state that the decision record and the result notice have reached at the end of a step. Apply it as the higher-level standard over the detailed instructions of each step |
@@ -73,7 +76,7 @@ At each step, move to the next step when the decision record matches the complet
 
 ### Step 1 Finalizing the decision question
 
-(Completion state) The decision question contains the target of application, the purpose, and the object of choice. The terms, the scope, and the premises each have one interpretation.
+(Completion state) The decision question contains the target of application, the purpose, and the object of choice. The terms, the scope, and the premises each have one interpretation. The method of the reverse-order comparison and the reason for it are stated in the decision record.
 
 - (Sentence format) Write it as "For {target of application}, what should be selected as {object of choice} to {purpose}?".
 - (Purpose) Identify the problem to solve and the beneficiaries from the request, the conversation history, and the provided material, and state them.
@@ -81,6 +84,30 @@ At each step, move to the next step when the decision record matches the complet
 - (Scope) State the target of application, the period of application, the finalized items, and the adjustable elements. Form the differences between alternatives within the adjustable elements.
 - (Separation) State one object of choice in one decision question. Include the detailed composition of the implementation method in the adjustable elements. If there are two or more objects of choice and they can be changed independently, separate the decision records and process the preceding decision first.
 - (Asking) If the evidence for the purpose or the scope is insufficient and the adopted alternative is expected to change depending on that content, combine the items to ask and ask the user once. If asking is impossible, finalize the content on the basis of its fit with the request and state it in the premises.
+
+#### Finalizing the method of the reverse-order comparison
+
+At the first decision of a task, finalize the method in the order below and apply it to the later decisions of the same task as well. When a sub-agent carries out the reverse-order comparison, the result can be checked independently of the existing standings.
+
+1. (Checking for a creation tool) Check the current tool list for a tool that creates sub-agents or separate sessions. Whether creation is possible, and whether a sub-agent may create further sub-agents, varies with the environment settings, so decide from the tool list and the actual result of creation.
+2. (Selecting the method) Apply the row of the table below that matches the current situation.
+
+| Situation | A creation tool exists | No creation tool, or creation failed |
+|---|---|---|
+| A conversation in which the user can respond | Ask the user and finalize the method according to the answer | Carry it out in the current conversation |
+| An automatic run in which the user cannot respond (scheduled run, non-interactive run, and so on) | Carry it out with a sub-agent | Carry it out in the current conversation |
+| Running as a sub-agent that another session created | Carry it out with a further sub-agent | Carry it out by asking the parent session to create a sub-agent |
+
+3. (Asking the user) In a conversation in which the user can respond, ask in the format below and start Step 2 after confirming the answer. If the user has already stated whether to use sub-agents, apply that statement. If there are items to ask about the purpose or the scope, combine them and ask once.
+
+```
+Please choose whether to use a sub-agent to check the standings again
+- (Use) For each decision, 1 sub-agent checks the standings again, separately from the existing evaluation. Time and cost increase
+- (Do not use) Check the standings again in the current conversation
+```
+
+4. (Instructions that require prior approval) If the user's instructions or the environment require prior approval to run sub-agents, create them after approval. In an automatic run, apply the approval stated in the request or in the user's instructions, and carry out the comparison in the current conversation if no approval is stated. When running as a sub-agent, ask the parent session to confirm the approval and create the sub-agent in one request.
+5. (Stating the reason) State the finalized method and the reason in the re-examination section of the decision record.
 
 ### Step 2 Finalizing the criteria
 
@@ -199,7 +226,9 @@ Apply the assumed status to planned figures of the implementation method, such a
 (Completion state) If a condition change changes the adopted alternative, the conclusion change condition contains the change factor, the change threshold, the adopted alternative after the change, and the confirmation method. The same result is derived when a third party recalculates. The decision strength matches the applicable condition in the decision strength table.
 
 1. (Reverse-order comparison) Write a new comparison table with the alternative columns and the criterion rows in reverse order, and derive the standings again from the same facts. Keep the order of importance as finalized in Step 2.
-   - If a sub-agent, a separate session, or similar is available and the user permits it, pass on the decision question, the criteria, and the facts and carry out the comparison separately. In any other case, carry it out in the current conversation. State the method actually used in the decision record.
+   - Carry it out with the method finalized in Step 1. If creation fails, switch to the method that the table in Step 1 gives for failed creation. State the method actually used and the reason in the decision record.
+   - Give the sub-agent a request that contains the decision question, the criteria, the comparison rules, and the facts in reverse order, and receive the standings by criterion and by alternative with the evidence. When the request consists of these items only, the standings can be derived again independently of the existing standings. The sub-agent that received the request derives the standings directly.
+   - To ask the parent session to create the sub-agent, save the request and the decision record as files and deliver the creation request as the final response of the current run, in the format of the creation request to the parent session. After the response arrives, continue from the comparison with the existing comparison table.
    - If the standings do not match the existing comparison table, check the evidence for the facts again and unify the standings into one. If the evidence cannot settle them, mark all alternatives as tied for that criterion. If the standings are corrected, apply the adoption rule again and state how this was handled in the re-examination.
 2. (Condition change) Change the items below one at a time to the disadvantage of the adopted alternative, re-mark the compliance and the standings, and apply the adoption rule again. Reflect each change in all related alternatives. Apply a change in a common condition, such as the budget, the recruitment scale, or the schedule, to all alternatives.
    - Order of importance: Swap the order of the first comparison criterion and the second comparison criterion.
@@ -220,7 +249,7 @@ Apply the assumed status to planned figures of the implementation method, such a
 
 #### Common items
 
-- Include the adopted alternative, the main reasons for adoption, the drawback response, the conclusion change conditions, the main assumptions, the items to be confirmed, and the location of the decision record in the result notice. If there is an additional proposal, a reason for a tie, or a reason for a close decision, include it as well. If there are no conclusion change conditions or no items to be confirmed, state "none" and the reason.
+- Include the adopted alternative, the main reasons for adoption, the drawback response, the conclusion change conditions, the main assumptions, the items to be confirmed, the method of the reverse-order comparison and the reason for it, and the location of the decision record in the result notice. In the method of the reverse-order comparison, state whether a sub-agent was used. If there is an additional proposal, a reason for a tie, or a reason for a close decision, include it as well. If there are no conclusion change conditions or no items to be confirmed, state "none" and the reason.
 - If the adopted alternative is changed, rewrite all of the reasons for adoption on the basis of the final adopted alternative.
 - If a conclusion change condition actually occurs, reflect that fact in the comparison table and the evidence table, carry out the procedure again from Step 5, and inform the user of the result. If the adopted alternative changes, state it in the change history, and in review mode confirm the user's choice again.
 
@@ -308,7 +337,8 @@ Name the file `decision-{YYYY-MM-DD}-{topic}.md` and use the date of writing for
 | {Change factor, basis for the size of the change, change threshold} | {Name of the alternative} | {Confirmation method} |
 
 ## Re-examination
-- (Reverse-order comparison) {Method used, whether the results match, how a mismatch was handled}
+- (Reverse-order comparison) {Carried out with a sub-agent or carried out in the current conversation, whether the results match, how a mismatch was handled}
+- (Reason for the method) {User's choice, default for automatic runs, sub-agent created by the parent session, no creation tool, creation failed, no prior approval, and so on}
 - (Condition change) {Names of the items that keep the adopted alternative. State the items that change the adopted alternative in the conclusion change conditions table}
 - (Expert confirmation) {Item to confirm and who confirms it}
 
@@ -364,6 +394,7 @@ Quote the leading facts from the comparison table as strengths and the trailing 
 - (Main assumptions)
   - {Content of the assumption and reason for setting it}
 - (Additional information) {Additional proposal and reason for the tie}
+- (Reverse-order comparison) {Carried out with a sub-agent or carried out in the current conversation, reason for the method, whether the results match}
 - (Decision record) {Location of the decision record}
 
 ## Items to check before choosing
@@ -371,6 +402,29 @@ Quote the leading facts from the comparison table as strengths and the trailing 
 
 ## Request for a choice
 Choose one of {names of the alternatives}, or request a change to the criteria, the order of importance, or the alternatives
+```
+
+## Creation request to the parent session
+
+State all necessary content in the format below, so that the parent session can handle the request without having read this procedure. If files cannot be shared, state the whole content of the request in place of the file path.
+
+```
+[Sub-agent creation request]
+This run asks the parent session to create 1 sub-agent to check the standings for "{decision question}" again.
+The current state is waiting for the reverse-order comparison, and the decision and the remaining work continue after the response arrives.
+
+- (Request) {full path of the request file}
+- (Location for saving the response) {full path of the response file}
+
+[How to handle this request]
+1. If the user's instructions require prior approval to run sub-agents, tell the user the number and the purpose of the sub-agents and receive approval.
+2. Create a new sub-agent and give it the whole content of the request or the file path. Give it the request and the location for saving the response.
+3. Save the original response as it is in the location for saving the response.
+4. Call the sub-agent that sent this request again and report that the response is saved. If it cannot be called again, the parent session reads {full path of SKILL.md} and {full path of the decision record} and continues from the comparison in the reverse-order comparison of Step 6.
+5. If the sub-agent cannot be created or approval is not given, call the sub-agent that sent this request again, report the reason, and ask it to carry out the reverse-order comparison in its own conversation. If the parent session has a parent session of its own, pass this request on to that session first.
+
+[Remaining work]
+- {work to carry out after the response arrives}
 ```
 
 ## Explanation for third parties
@@ -425,6 +479,8 @@ Read the decision record and the result notice, check the completion states from
 
 - Does every comparison criterion have a comparison rule, a tie range, a reason for the order, and a difference in outcome?
 - Does every criterion on which the adopted alternative is trailing have a reason for acceptance?
+- In a conversation in which the user can respond, was the user asked before the evaluation started whether to use sub-agents, or was the user's earlier statement applied?
+- Does the method of the reverse-order comparison stated in the decision record and the result notice match the method actually used?
 - Do the contents of the decision record and the result notice match?
 - Is every subheading used once in one section?
 - Is every sentence written in concise bullet style with noun phrases or compact statements, and does it conform to the sentence writing criteria?

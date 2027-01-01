@@ -274,6 +274,16 @@ def describe_ratio(first, second, ratio):
     return f"{second} favored by {1.0 / ratio:.3g}"
 
 
+def unmet_comparisons(comparisons, evaluator_count):
+    """Find the comparisons in which half or fewer of the evaluators are within the limit.
+
+    Used to identify, before adoption, results calculated from the judgments of a minority of
+    evaluators or from conflicting judgments.
+    """
+    return [{"comparison": label, "consistent_evaluators": consistent}
+            for label, consistent in comparisons if consistent * 2 <= evaluator_count]
+
+
 # ---------------------------------------------------------------------------
 # Synthesis and robustness
 # ---------------------------------------------------------------------------
@@ -376,6 +386,7 @@ def evaluate(data, cr_limit):
         raise InputError(f"duplicate evaluator id: {evaluator_ids}")
 
     notices = []
+    comparisons = []
     checks = []
     individual = []
     criteria_matrices = {}
@@ -421,6 +432,7 @@ def evaluate(data, cr_limit):
         When no evaluator is within the limit, aggregate all matrices.
         """
         included = [name for name in evaluator_ids if analyses[name]["cr"] <= cr_limit]
+        comparisons.append((label, len(included)))
         for name in evaluator_ids:
             if analyses[name]["cr"] > cr_limit:
                 pairs = inconsistent_pairs(matrices[name], analyses[name]["weights"], ids)
@@ -454,6 +466,8 @@ def evaluate(data, cr_limit):
             alternative_matrices[criterion],
             {entry["id"]: entry["alternatives"][criterion] for entry in individual},
             alternative_ids, f"Alternative comparison for criterion {criterion}")
+
+    unmet = unmet_comparisons(comparisons, len(individual))
 
     weights = group_criteria["weights"]
     local = [group_alternatives[criterion]["weights"] for criterion in criteria_ids]
@@ -540,6 +554,8 @@ def evaluate(data, cr_limit):
                        "evaluator_count": len(individual),
                        "weight_stability": stability,
                        "gray_zone": bool(reasons), "reasons": reasons},
+        "consistency": {"met": not unmet, "evaluator_count": len(individual),
+                        "unmet_comparisons": unmet},
         "checks": checks,
         "checks_passed": all(check["passed"] for check in checks),
         "notices": notices,
@@ -578,7 +594,16 @@ def render(result, decimals):
         lines.append(f"| {place} | {label[alternatives[position]['id']]} | "
                      f"{number(group['scores'][position])} |")
     lines += ["", f"- Overall score difference between the top rank and the second rank: "
-                  f"{number(group['gap'])}", ""]
+                  f"{number(group['gap'])}"]
+    consistency_result = result["consistency"]
+    if consistency_result["met"]:
+        lines += ["- Consistency: met", ""]
+    else:
+        detail = "; ".join(
+            f"{item['comparison']}, {item['consistent_evaluators']} of "
+            f"{consistency_result['evaluator_count']} evaluators within the limit"
+            for item in consistency_result["unmet_comparisons"])
+        lines += [f"- Consistency: not met, re-evaluation needed ({detail})", ""]
 
     header = "| Criterion | Overall weight | " + " | ".join(
         entry["id"] for entry in result["evaluators"]) + " |"
@@ -701,10 +726,17 @@ def selftest():
         except InputError:
             pass
 
+    # 5. Consistency is met with more than half of the evaluators within the limit and not met
+    #    with half or fewer.
+    found = unmet_comparisons([("three", 3), ("two", 2), ("one", 1), ("zero", 0)], 3)
+    if [item["comparison"] for item in found] != ["one", "zero"] \
+            or not unmet_comparisons([("two", 2)], 4):
+        failures.append("whether consistency is met")
+
     if failures:
         print("self-test mismatch: " + ", ".join(failures), file=sys.stderr)
         return EXIT_CHECK_FAILED
-    print("self-test passed (4 items)")
+    print("self-test passed (5 items)")
     return EXIT_OK
 
 

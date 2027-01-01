@@ -1,8 +1,8 @@
 ---
 name: decision-panel
-description: "Decision support skill. At each decision point, records alternatives in an MD file, evaluates them in the pairwise comparison format of AHP (Analytic Hierarchy Process), and keeps the adopted alternative and reasons. Drafts new alternatives or evaluates existing ones. Decision mode (default) adopts the overall top rank and continues the task. Review mode, on request, presents strengths, drawbacks, results, and a recommendation, and the user chooses. Recommends independent evaluators (subagents, etc.) and supports single-session evaluation. scripts/ahp_decision.py calculates and cross-checks the figures. See references/evaluators.md for evaluator setup and references/method.md for formulas and input format. Use when the user says '/decision-panel', 'choose with AHP', 'pick by pairwise comparison', 'have several evaluators compare these', 'have subagents judge options', or asks directly for a choice by AHP, pairwise comparison, or several evaluators. Excludes requests that supply a matrix for weights only."
+description: "Decision support skill. At each decision point, records alternatives in an MD file, evaluates them in the pairwise comparison format of AHP (Analytic Hierarchy Process), and keeps the adopted alternative and reasons. Drafts new alternatives or evaluates existing ones. Decision mode (default) adopts the overall top rank and continues the task. Review mode, on request, presents strengths, drawbacks, results, and a recommendation, and the user chooses. Recommends subagents as evaluators, asks the user first, and supports single-session evaluation. scripts/ahp_decision.py calculates and cross-checks the figures. See references/evaluators.md for evaluator setup and references/method.md for formulas and input format. Use when the user says '/decision-panel', 'choose with AHP', 'pick by pairwise comparison', 'have several evaluators compare these', 'have subagents judge options', or asks directly for a choice by AHP, pairwise comparison, or several evaluators. Excludes requests that supply a matrix for weights only."
 license: GPL-3.0-or-later with an output exception. Terms in LICENSE and NOTICE.md
-compatibility: "scripts/ahp_decision.py runs on Python 3.8 or later with the standard library only. Independent evaluation uses a means of independent runs such as subagents or separate sessions. Environments without one use single-session evaluation."
+compatibility: "scripts/ahp_decision.py runs on Python 3.8 or later with the standard library only. Independent evaluation uses subagents or separate sessions. Environments that cannot create them use single-session evaluation."
 ---
 
 # decision-panel
@@ -28,16 +28,19 @@ The terms below carry the same meaning in all files of this skill.
 | Unconfirmed | A fact with no basis for setting it |
 | Representative value | The value marked for use in comparison in a fact given as a range or as two or more values |
 | Criterion | An item on which the alternatives are compared to decide which is better |
-| Evaluator | The party that submits pairwise comparison judgments. In an independent evaluation, one independent run. In a single-session evaluation, one perspective that the current session takes on |
+| Evaluator | The party that submits pairwise comparison judgments. In an independent evaluation, one subagent. In a single-session evaluation, one perspective that the current session takes on |
 | Perspective | The standpoint an evaluator represents. It is set according to the relation to the decision outcome |
 | Pairwise comparison | A judgment that decides the favored item of two and the intensity (from 1 to 9) with which it is favored |
 | Weight | The relative importance of a criterion. The weights of all criteria sum to 1 |
 | Consistency ratio (CR) | The degree to which one evaluator's pairwise comparison judgments conflict with one another. The closer to 0, the more consistent the judgments |
+| Consistency met | A state in which, in every comparison, more than half of the evaluators have a consistency ratio at or below the limit. When even one comparison falls short, consistency is not met. The script prints which applies |
 | Overall score | The sum of the criterion weights multiplied by the alternative priorities on each criterion. The scores of all alternatives sum to 1 |
 | Feedback round | A procedure that informs the evaluators of the calculated results and checks their judgments again |
+| Re-evaluation | A procedure that runs the evaluation again after the alternatives, criteria, or facts are supplemented or revised |
 | Gray zone | A state in which the lead of the alternative with the overall top rank changes with the evaluator or the weights. The script prints whether it applies and the reasons |
 | Decision record | An MD file that holds the alternatives, evaluation results, and reasons for adoption of one decision |
-| Independent run | A way of performing work in a separate run that does not share the current conversation history (a subagent, a separate session, etc.) |
+| Subagent | A separate run that does not share the current conversation history. It is created with a subagent feature, a separate session, etc. |
+| Parent session | The session that created the current subagent |
 
 ## When to apply
 
@@ -63,9 +66,9 @@ Switch the mode at the user's request and keep it until the user asks again. Exa
 - Adopt the alternative with the overall top rank, complete the decision record, and continue the task according to the adopted alternative.
 - Include only the result of applying the adopted alternative in the task output. Put the evaluation method, scores, and alternatives not adopted in the decision record. The reader of the output needs the result of the task, and the decision process can be checked in the decision record.
 - When the user asks to include the decision process in the output, include the scope requested.
-- In the result report, enter the decision question, the adopted alternative, and the location of the decision record on one line for each decision. For a decision in which a gray zone remains, enter the runner-up as well. Enter the evaluation method and scores in the decision record. For a decision in which the user also asked for the alternatives to be drafted, enter the names of the evaluated alternatives as well. When an unconfirmed fact could change the adopted alternative, enter the fact together with the changed result. Write the result report in the result report format for decision mode.
+- In the result report, enter the decision question, the adopted alternative, and the location of the decision record on one line for each decision. For a decision in which a gray zone remains, enter the runner-up as well. Enter the evaluation method together with the reason it was set, so that the user can see in the result report whether subagents were used. Enter the scores in the decision record. For a decision in which the user also asked for the alternatives to be drafted, enter the names of the evaluated alternatives as well. When an unconfirmed fact could change the adopted alternative, enter the fact together with the changed result. Write the result report in the result report format for decision mode.
 - In the result report, for each interpreted condition in the decision record that affects the alternatives under evaluation or the adopted alternative, enter the content of the condition, the alternatives whose compliance with it is in doubt, and the result if the condition changes. For a condition with no alternative in doubt, state that all alternatives meet it. When a change in the condition excludes an alternative, enter the result obtained by running the script on an input file that removes that alternative from the existing judgments. When one alternative remains, state that this alternative is adopted. When a new alternative or a new judgment is needed, state that the evaluation must be repeated. When there is a point that could change the compliance of an alternative excluded from evaluation, enter that point as well.
-- (Switch to user confirmation) For a decision in which a gray zone remains after the feedback round and the adopted outcome is hard to reverse (external sending, spending, deletion of material, etc.), ask the user to choose in the presentation format for review mode. In an environment where the user cannot respond, work as far as the work can be reversed and enter the decision in the result report. Treat a decision as reversible when, after the adopted outcome is applied, the user can restore the previous state without additional cost or the cooperation of a third party.
+- (Switch to user confirmation) For a decision in which a gray zone remains after the feedback round and the adopted outcome is hard to reverse (external sending, spending, deletion of material, etc.), ask the user to choose in the presentation format for review mode. For a decision in which consistency is still not met after the re-evaluation, ask the user to choose in the same format even when the adopted outcome can be reversed. In an environment where the user cannot respond, work as far as the work can be reversed and enter the decision in the result report. Treat a decision as reversible when, after the adopted outcome is applied, the user can restore the previous state without additional cost or the cooperation of a third party.
 
 ### Review mode
 
@@ -85,6 +88,30 @@ Fixing the decision question first makes the criteria and the alternatives answe
 - Find the purpose, required conditions, and scope of impact in the conversation history and the material provided, and write them down. The purpose is the state to reach through the decision. The scope of impact is the people, outputs, and follow-up work affected by the adopted outcome.
 - Write each required condition as a sentence whose compliance can be checked ("Carry out with existing tools at no additional cost", etc.). Register conditions that the user stated or that the material provided confirms as required conditions. Enter conditions interpreted from the wording of the request under the interpreted conditions, separate from the required conditions. Under the interpreted conditions, enter the content that affects the alternatives under evaluation or the adopted alternative, out of the conditions interpreted from the wording of the request and the matters this document leaves open that the model set and applied. When a condition that is absent from the request and was not applied (a deadline, etc.) could change whether an alternative can be adopted, enter the condition and its result under the premises and risks of that alternative.
 - When a purpose or required condition that affects the adopted alternative is unclear, in review mode gather the unclear items and ask the user about them at one time. In decision mode and in environments where the user cannot respond, apply the content that best fits the wording of the request and the material provided, and enter the applied content in the decision record. In review mode, enter the applied content and the results that change with it in the presentation as well.
+
+#### Set the evaluation method
+
+At the first decision of a task, set the evaluation method in the order below, and apply it to the later decisions of the same task as well. When subagents evaluate, the preferences of the session that drafted the alternatives stay separate from the judgments.
+
+1. (Check for a creation tool) Look in the current tool list for a tool that creates subagents or separate sessions. Whether creation is possible, and whether a subagent may create further subagents, varies with the environment settings, so decide from the tool list and the actual result of creation.
+2. (Choose the evaluation method) Apply the row of the table below that matches the current situation.
+
+| Situation | A creation tool exists | No creation tool, or creation failed |
+|---|---|---|
+| A conversation in which the user can respond | Ask the user and set the method according to the answer | Single-session evaluation |
+| An automatic run in which the user cannot respond (scheduled run, non-interactive run, etc.) | Independent evaluation with subagents | Single-session evaluation |
+| Running as a subagent that another session created | Independent evaluation with further subagents | Independent evaluation by asking the parent session to create the evaluators |
+
+3. (Ask the user) In a conversation in which the user can respond, ask in the format below and start Step 2 after you receive the answer. When the user has already stated whether to use subagents, apply that statement. When you also need to ask about the purpose or the required conditions, gather the questions and ask at one time.
+
+```
+Please choose whether to use subagents to evaluate the alternatives
+- (Use) For each decision, {number of evaluators} subagents evaluate separately from the session that drafted the alternatives. Time and cost increase, and more runs can follow in a feedback round or a re-evaluation
+- (Do not use) The current session takes on the perspectives one at a time in order
+```
+
+4. (Instructions that require prior approval) When the user's instructions or the environment require prior approval to run subagents, create them after you receive approval. In an automatic run, apply the approval written in the request or in the user's instructions, and set single-session evaluation when no approval is written. When you are running as a subagent, ask the parent session to confirm the approval and create the evaluators in one request.
+5. (Enter the reason) Enter the evaluation method you set and the reason under the evaluation method in the decision record.
 
 ### Step 2 Set the criteria
 
@@ -112,15 +139,15 @@ Derive the criteria from the purpose before you draft or organize the alternativ
 
 ### Step 4 Evaluation
 
-Read references/evaluators.md when you start Step 4. The file contains the method for deriving perspectives, the evaluation request, the response format, the feedback requests, and the single-session evaluation procedure.
+Read references/evaluators.md when you start Step 4. The file contains the method for deriving perspectives, the evaluation request, the response format, the creation request to the parent session, the feedback requests, and the single-session evaluation procedure.
 
 | Evaluation method | When it applies | How to carry it out |
 |---|---|---|
-| Independent evaluation (recommended) | A means of independent runs exists and its use is allowed | Assign one independent run to each evaluator |
-| Single-session evaluation | There is no means of independent runs, or the user does not want independent runs | The current session takes on the perspectives one at a time in order |
+| Independent evaluation (recommended) | Step 1 set independent evaluation | Assign one subagent to each evaluator |
+| Single-session evaluation | Step 1 set single-session evaluation | The current session takes on the perspectives one at a time in order |
 
 - A session that drafted the alternatives tends to prefer a particular alternative when it evaluates its own drafts, so independent evaluation is recommended. An independent evaluator judges without receiving the drafting process or the preferences of the drafting session.
-- When the user's instructions or the environment require user approval for independent runs, run them after you receive approval. When approval is not given, proceed with single-session evaluation.
+- (Create the evaluators) Create one subagent for each evaluator and hand over the evaluation request of that evaluator. When you set the method of asking the parent session, follow the creation request to the parent session in references/evaluators.md. When creation fails, switch to the method that the table in Step 1 gives for failed creation, and enter the reason for the switch in the decision record.
 - The default is 3 evaluators, and each evaluator is assigned a different perspective. Set the perspectives according to the relation to the decision outcome (user of the adopted outcome, person in charge of executing the alternative, person who bears the cost and risk, etc.).
 - Add the evaluation method and the evaluator setup to the decision record before the evaluation starts. Check that each perspective description contains all of the effects, the costs and risks it bears, and what it wants to confirm, and that each fact in the alternative descriptions except the facts the user provided carries the applicable mark among basis, estimate, and unconfirmed. Then write the evaluation requests.
 - Give the evaluators the decision question, perspective, criteria, alternative descriptions, comparison method, and response format.
@@ -154,14 +181,23 @@ When the script output meets a condition below, run one feedback round. When an 
 | Robustness shows "Gray zone: applies" | All evaluators | Present the top rank by evaluator and a summary of the reasons without identifying the evaluators, and ask them to keep or revise their judgments |
 
 - A feedback round is a procedure that checks judgments again. Present the subject of re-examination and the summary of reasons in the feedback request, and let the evaluator decide the direction of the judgment. An evaluator may keep an existing judgment after re-examination.
-- The script excludes judgments whose consistency ratio still exceeds the limit after the feedback round from the aggregation and shows this in Notices. In a comparison where no evaluator is within the limit, the script aggregates the judgments of all evaluators and shows this in Notices.
+- The script excludes judgments whose consistency ratio still exceeds the limit after the feedback round from the aggregation and shows this in Notices. When Overall result still shows that consistency is not met after the feedback round, carry out the re-evaluation for consistency not met below.
 - When a gray zone remains after the feedback round, enter the reasons for the gray zone and the top rank by evaluator in the decision record and carry out Step 7.
 - The default number of feedback rounds is one. When the user sets a number, follow it.
 
+#### Re-evaluation for consistency not met
+
+A result in which consistency is not met comes from the judgments of a minority of evaluators or from judgments that conflict with one another, so run one re-evaluation before adoption. When the judgments of several evaluators conflict in the same comparison, the cause can lie in the definition of a criterion or in the facts of the alternatives, so improve the evaluation material first.
+
+1. (Find the cause) Compare the reasons for the judgments in the comparison concerned and the evaluator comments with the definitions of the criteria and the facts of the alternatives. Look for a definition with two or more measured quantities, criteria whose measured quantities overlap, an unconfirmed fact, facts that differ in type or unit, etc.
+2. (Improve the material) Revise the definitions and facts that are the cause according to the instructions in Step 2 and Step 3. When no cause is found, keep the existing material.
+3. (Re-evaluate) Preserve the attached files of the previous evaluation and repeat from Step 4 with newly created evaluators. The new evaluators judge from the improved material without receiving the previous judgments. In a single-session evaluation, reread the improved evaluation requests and judge every pair anew. When the output of the re-evaluation meets a feedback condition, run one feedback round.
+4. (Consistency still not met after the re-evaluation) Exclude the overall scores from the basis for adoption, set the recommended alternative according to the standing confirmed in the facts by criterion, and receive the user's choice in the presentation format for review mode. When the user cannot respond, decide the adopted alternative according to the standing on each criterion, work as far as the work can be reversed, and enter in the result report that consistency is not met.
+
 ### Step 7 Adoption
 
-- (Decision mode) Adopt the alternative with the overall top rank. When the conditions for the switch to user confirmation apply, receive the user's choice in the presentation format for review mode.
-- (Review mode) Present the alternative with the overall top rank as the recommended alternative, and adopt the alternative the user chooses.
+- (Decision mode) Adopt the alternative with the overall top rank in a result in which consistency is met. When the conditions for the switch to user confirmation apply, receive the user's choice in the presentation format for review mode.
+- (Review mode) Present the alternative with the overall top rank in a result in which consistency is met as the recommended alternative, and adopt the alternative the user chooses.
 - Copy the entire content of the output file saved with `--report` into the Evaluation results section of the decision record exactly as it is. After copying, check that the decision question, alternative names, and overall scores in the decision record are the same as in the result file. Write the reasons for adoption on the basis of the standing on each criterion and the figures in the script output.
 - When a gray zone applies, enter the reasons and the runner-up in the decision record. When a premise of the adopted alternative changes in later work, examine the runner-up again.
 - When an alternative is added or revised after the evaluation, repeat from Step 3. When a criterion is added, also repeat from Step 3 to write the facts by criterion for the new criterion. When an alternative or a criterion is deleted, repeat from Step 4. Overall scores are the result of a relative comparison of all alternatives, so the ranking can change when the set of alternatives changes.
@@ -176,6 +212,7 @@ Write one decision record file for each decision. The default location is the `d
 | Final input file, result file, output file | `.input.json`, `.result.json`, `.result.md` |
 | Input file and result file from before the feedback round | `.round1.input.json`, `.round1.result.json` |
 | Evaluation request and original response of each evaluator | `.request-E1.md`, `.response-E1.json`, etc. |
+| Creation request to the parent session, request to call the evaluators again in a feedback round | `.spawn-request.md`, `.feedback-spawn-request.md` |
 | Feedback request and original responses | `.feedback-request.md`, `.feedback-response-E1.json`, etc. |
 | Attached files of the evaluation before a re-evaluation | `.eval1` added before the suffixes above (`.eval1.input.json`, `.eval1.response-E1.json`, etc.) |
 
@@ -185,6 +222,7 @@ Write one decision record file for each decision. The default location is the `d
 - (Recorded at) {date and time confirmed in the environment when the pre-evaluation record is saved}
 - (Mode) {decision mode or review mode}
 - (Evaluation method) {independent evaluation or single-session evaluation}, {number} evaluators
+    + (Reason for the method) {user's choice, default for automatic runs, evaluators created by the parent session, no creation tool, creation failed, no prior approval, etc.}
 - (Status) {one of before evaluation, adopted, awaiting user choice}
 
 ## Decision question
@@ -237,12 +275,13 @@ Write one decision record file for each decision. The default location is the `d
 - (Adopted alternative) {symbol and name}
 - (Reasons for adoption)
     + {one reason based on the standing on a criterion or on a figure in the script output}
+- (Consistency) {met or not met. When not met, the comparisons concerned and the basis for adoption}
 - (Gray zone) {does not apply or applies}
     + {reasons, top rank by evaluator, and whether the switch to user confirmation took place, one item for each. In review mode, state that the user chooses}
 - (Runner-up) {symbol and name of the alternative with the overall second rank}
 - (Feedback round)
     + {in a decision with a feedback round, who received feedback, the response of each evaluator, and what changed after the feedback round, one item for each}
-- (Previous evaluation) {reason for the re-evaluation and the overall top rank of the previous evaluation}
+- (Previous evaluation) {reason for the re-evaluation, what was supplemented or revised, and the overall top rank of the previous evaluation}
 - (User choice) {alternative the user chose and the reason}
 
 ## Evaluator comments
@@ -272,6 +311,8 @@ Keep the result report separate from the sentences that announce the result of t
 
 ```
 - (Decision) {decision question}, adopted alternative {alternative name}, decision record {file location}
+    + (Evaluation method) {independent evaluation with subagents or single-session evaluation}, {number} evaluators, {reason for the method}
+    + (Consistency not met) {the comparisons concerned and the basis for adoption in a decision where consistency is still not met after the re-evaluation}
     + (Runner-up) {name of the alternative with the overall second rank in a decision where a gray zone remains}
     + (Evaluated alternatives) {names of the evaluated alternatives in a decision where the user also asked for the alternatives to be drafted}
 - (Interpreted condition) {one condition that affects the alternatives under evaluation or the adopted alternative}
@@ -300,7 +341,8 @@ Omit the whole item when it has no content.
     + (Point that could change) {point that could change compliance}
 
 ## Evaluation summary
-- (Evaluation method) {independent evaluation or single-session evaluation}, {number} evaluators
+- (Evaluation method) {independent evaluation with subagents or single-session evaluation}, {number} evaluators, {reason for the method}
+- (Consistency) {met or not met. When not met, enter the comparisons concerned and mark the overall scores as reference figures}
 - (Criterion weights) {overall weight of each criterion}
 - (Top rank by evaluator) {alternative with the top rank for each perspective}
 - (Gray zone) {does not apply, or the reasons}
@@ -338,21 +380,24 @@ Place the sentence that asks the user to choose an alternative on the last line 
 The user decides the matters below. For matters the user has not decided, apply the defaults in this document.
 
 - Whether to use review mode, and the final choice in review mode
-- Approval of independent runs and the number of evaluators
+- Whether to use subagents, and the number of evaluators
 - Direct assignment of required conditions and criterion weights
 - Final confirmation of a decision whose adopted outcome is hard to reverse
-- Changes to the consistency ratio limit (default 0.1) and the number of feedback rounds (default one)
+- Changes to the consistency ratio limit (default 0.1), the number of feedback rounds (default one), and the number of re-evaluations for consistency not met (default one)
 
 ## Checks before delivery
 
 - Are the decision question, purpose, and required conditions entered in the decision record?
 - Were the criteria set before the alternatives were organized, and do their definitions share the same direction?
 - Are the alternatives that did not meet a required condition recorded with the reason for exclusion?
-- Were the evaluation method and the perspective of each evaluator entered in the decision record before the evaluation started?
+- In a conversation in which the user can respond, was the user asked before the evaluation started whether to use subagents, or was the user's earlier statement applied?
+- Were the evaluation method, the reason for the method, and the perspective of each evaluator entered in the decision record before the evaluation started?
+- Is the evaluation method in the result report or the review mode presentation the same as the method actually carried out?
 - Are the judgments in the input file the same as the evaluators' responses?
 - Are the decision question, alternative names, and all figures in the decision record the same as in the result file of that decision, and does every item in the cross-check table read "match"?
 - When the interpreted conditions in the decision record are checked one by one, does the content presented to the user include every condition that affects the alternatives under evaluation or the adopted alternative?
 - When a consistency ratio exceeded the limit or a gray zone applied, was a feedback round run and its result recorded?
+- For a result in which consistency is not met, was a re-evaluation run, and when consistency was still not met, was the alternative adopted by the user's choice or by the standing on each criterion?
 - For a decision in which a gray zone remains, are the reasons and the runner-up entered?
 - (Decision mode) Does the task output consist of the result of applying the adopted alternative, and does the result report include the adopted alternative and the location of the decision record?
 - (Review mode) Were the strengths and drawbacks of each alternative, the evaluation results, and the recommended alternative presented, and is the alternative the user chose recorded as the adopted alternative?

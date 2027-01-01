@@ -57,8 +57,9 @@ The script calculates in the order below.
 3. (Consistency index) CI = (λmax - n) / (n - 1)
 4. (Consistency ratio) CR = CI / RI. RI is the random index below, and CR is 0 when n is 2 or less.
 5. (Aggregation of judgments) The matrices of the evaluators whose consistency ratio is at or below the limit are aggregated with the element-wise geometric mean, and the weights and the consistency ratio are found again from the aggregated matrix. When no evaluator is at or below the limit, the matrices of all evaluators are aggregated and Notices shows this.
-6. (Overall score) The overall score of an alternative is the sum, over all criteria, of the criterion weight multiplied by the priority of the alternative on that criterion.
-7. (Results by evaluator) The same calculation runs for each evaluator with that evaluator's judgments alone and gives the top rank by evaluator.
+6. (Consistency met) For each comparison, the script counts the evaluators whose consistency ratio is at or below the limit. Consistency is met when they are more than half of the evaluators in every comparison, and it is not met when even one comparison falls short. The criteria comparison is excluded from this check when the user assigned the weights or when there is one criterion.
+7. (Overall score) The overall score of an alternative is the sum, over all criteria, of the criterion weight multiplied by the priority of the alternative on that criterion.
+8. (Results by evaluator) The same calculation runs for each evaluator with that evaluator's judgments alone and gives the top rank by evaluator.
 
 | n | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -103,7 +104,7 @@ The script checks the calculated results again with the methods below and prints
 
 | Output section | Content |
 |---|---|
-| Overall result | Rank and overall score of each alternative, and the overall score difference between the top rank and the second rank |
+| Overall result | Rank and overall score of each alternative, the overall score difference between the top rank and the second rank, and whether consistency is met with the comparisons concerned when it is not |
 | Criterion weights | Overall weight of each criterion and the weights by evaluator |
 | Alternative priorities by criterion | Priorities of the alternatives on each criterion, found from the aggregated matrices |
 | Results by evaluator | Perspective, top rank, and consistency ratios of each evaluator |
@@ -114,7 +115,7 @@ The script checks the calculated results again with the methods below and prints
 - The result file set with `--out` stores all figures before they are formatted for the tables.
 - The output file set with `--report` stores the same content as standard output. The first item of Overall result shows the decision question from the input file.
 - `--decimals` sets the number of decimal places shown in the tables. The default is 3.
-- The exit codes are 0 (calculation and cross-check completed), 2 (input error), and 3 (cross-check mismatch).
+- The exit codes are 0 (calculation and cross-check completed), 2 (input error), and 3 (cross-check mismatch). When consistency is not met, the calculation is still complete, so Overall result shows it together with exit code 0.
 - Pairs to re-examine are up to 3 pairs among the judgments of one evaluator, in descending order of difference from the ratio implied by the other judgments. Present them to that evaluator in the feedback round.
 
 ## Methodology
@@ -123,6 +124,7 @@ The script checks the calculated results again with the methods below and prints
 |---|---|
 | Pairwise comparison of criteria and alternatives, 9-point scale, eigenvector weights | AHP divides the elements of an evaluation into a hierarchy and uses pairwise comparison to measure relative importance and preference among alternatives on a ratio scale |
 | Consistency ratio limit of 0.1 | This limit is in common use in AHP and can be changed with `cr_limit` in the input file or `--cr-limit` |
+| Consistency met by more than half of the evaluators in each comparison, re-evaluation of a result in which it is not met | This prevents the judgments of a minority of evaluators, or judgments that conflict with one another, from deciding the adopted alternative. The threshold of more than half is set by this skill |
 | Aggregation with the element-wise geometric mean | A matrix aggregated with the geometric mean keeps the reciprocal relation of a pairwise comparison matrix |
 | Choice of aggregating judgments | The evaluators make one decision together, so their judgments are aggregated first and the weights are calculated afterward |
 | Merging of similar alternatives, re-evaluation after a change in the alternatives | Overall scores are the result of a relative comparison of all alternatives, so adding an alternative identical to an existing one can change the ranking among the other alternatives |

@@ -1,6 +1,6 @@
 # Evaluator setup and evaluation requests
 
-This document provides the evaluator setup, handover material, requests, and response handling used in the Step 4 evaluation and the Step 6 feedback round. Terms carry the same meaning as in the terms table of SKILL.md.
+This document provides the evaluator setup, handover material, requests, creation request to the parent session, and response handling used in the Step 4 evaluation and the Step 6 feedback round. Terms carry the same meaning as in the terms table of SKILL.md.
 
 ## Setup principles
 
@@ -48,7 +48,7 @@ The material given to an evaluator consists of the decision question, perspectiv
 - Label the alternatives with a symbol (A1, A2, etc.) and a name, and use the same description items for every alternative.
 - Exclude the conversation history, the preferences of the session that drafted the alternatives, and the responses of other evaluators from the handover material, because they can steer an evaluator's judgment toward a particular alternative.
 - Rotate the order of the criteria and alternatives by one position for each evaluator. If evaluator 1 received A1, A2, A3, present A2, A3, A1 to evaluator 2. The list of pairs to compare follows the same order.
-- When the environment can set the model of an independent run and the user allows it, assign the evaluators a model different from the one that drafted the alternatives. The better a model is at recognizing its own text, the more strongly it prefers that text.
+- When the environment can set the model of a subagent and the user allows it, assign the evaluators a model different from the one that drafted the alternatives. The better a model is at recognizing its own text, the more strongly it prefers that text.
 - An evaluator judges on the basis of the material received. When a fact needed for a judgment is missing from the material, the evaluator submits the matter as a comment.
 
 ## Evaluation request
@@ -58,7 +58,7 @@ Fill the braces in the form below with the content of the decision at hand, and 
 ```
 [Role]
 As an evaluator who represents the standpoint of {perspective name} in the decision below, compare the criteria and the alternatives two at a time.
-Base your judgments on the standpoint in [Perspective description] and the facts stated in this request.
+Base your judgments on the standpoint in [Perspective description] and the facts stated in this request. The evaluator who received this request writes every judgment directly.
 
 [Decision question]
 {the question in one sentence}
@@ -124,6 +124,40 @@ In comments, enter alternatives whose compliance with a required condition or an
 - In a decision where the user assigned the criterion weights, omit the content on criteria comparisons from [Role], [Comparison method], [Pairs to compare], and [Response format] in the request and write it for alternative comparisons.
 - Omit the criteria comparison in a decision with one criterion as well.
 
+## Creation request to the parent session
+
+When you are running as a subagent and it is difficult to create evaluators directly, ask the parent session to create them. The session that drafted the alternatives and the evaluators stay separate, so the condition for an independent evaluation holds.
+
+1. Write one evaluation request for each evaluator, save each as a request file, and save the decision record.
+2. Write the request below, save it, and deliver it to the parent session as the final response of the current run. The parent session creates the evaluators after it receives the final response, so keep the decision in a waiting state until the evaluation responses arrive.
+3. When the parent session reports that the evaluation responses are saved, read the response files and continue from response handling.
+4. When the parent session reports that it cannot create the evaluators, switch the evaluation method to single-session evaluation, enter the reason for the switch in the decision record, and continue Step 4.
+
+```
+[Evaluator creation request]
+This run asks the parent session to create {number} subagents to evaluate the alternatives for "{decision question}".
+The current state is waiting for evaluation, and the decision and the remaining work continue after the evaluation responses arrive.
+
+[Evaluators to create]
+- {evaluator symbol}
+    + (Evaluation request) {full path of the request file}
+    + (Where to save the response) {full path of the response file}
+
+[How to handle this request]
+1. When the user's instructions require prior approval to run subagents, tell the user the number and the purpose of the subagents and receive approval.
+2. Create one new subagent for each evaluator. Hand over the whole content of the evaluation request as it is, or hand over the path of the evaluation request file and have the evaluator read that file only. Hand over the evaluation request and the location for saving the response.
+3. Save the original response of each evaluator as it is in the location for saving the response.
+4. Call the subagent that sent this request again and report that the evaluation responses are saved. When it cannot be called again, the parent session reads {full path of SKILL.md} and {full path of the decision record} and continues from response handling.
+5. When the evaluators cannot be created or approval is not given, call the subagent that sent this request again, report the reason, and ask it to continue with single-session evaluation. When the parent session has a parent session of its own, pass this request on to that session first.
+
+[Remaining work]
+- {work to carry out after the evaluation responses arrive}
+```
+
+- In an environment that cannot share files, write the whole content of the evaluation request in place of the file path and receive the original responses in the reply.
+- Ask the parent session in the same way in a re-evaluation.
+- In a feedback round, ask the parent session to call the existing evaluators again, and enter the paths of the feedback request and the feedback response files under [Evaluators to create]. Enter the paths of the initial evaluation request and the existing response of each evaluator as well, so that they can be handed over to a new subagent when an existing evaluator cannot be called again.
+
 ## Response handling
 
 - Save the evaluator's original response as a response file first. Add the evaluator symbol (`id`) and the perspective (`perspective`) to the evaluator's response and copy it into the `evaluators` list of the input file. `comments` is not used in the calculation, so the input file may include it.
@@ -143,7 +177,7 @@ In comments, enter alternatives whose compliance with a required condition or an
 
 ## Feedback requests
 
-In a feedback round, the evaluator must be able to see the original material and that evaluator's existing response. When the same independent run can be called again, send only the request below. When it cannot be called again, send a new independent run the initial evaluation request, the existing response of that evaluator, and the request below together.
+In a feedback round, the evaluator must be able to see the original material and that evaluator's existing response. When the same subagent can be called again, send only the request below. When it cannot be called again, send a new subagent the initial evaluation request, the existing response of that evaluator, and the request below together.
 
 Send the request below to an evaluator whose consistency ratio exceeds the limit.
 
@@ -211,7 +245,7 @@ If you revise a judgment, respond in the format below. When you revise a judgmen
 
 ## Single-session evaluation
 
-When there is no means of independent runs or the user does not want independent runs, the current session performs the role of the evaluators. The session that drafted the alternatives also performs the evaluation, so follow the order below to keep the judgments of each perspective separate.
+For a decision in which Step 1 of SKILL.md set single-session evaluation, the current session performs the role of the evaluators. The session that drafted the alternatives also performs the evaluation, so follow the order below to keep the judgments of each perspective separate.
 
 1. Set the perspectives and perspective descriptions in the same way as for an independent evaluation, and enter them in the decision record.
 2. Write an evaluation request for each perspective. Apply the rotation of the order of presentation in the same way.
@@ -219,6 +253,6 @@ When there is no means of independent runs or the user does not want independent
 4. Save the response of that perspective as a response file, and only then start reading the request of the next perspective. Save a separate response file for each perspective, and include the response of one perspective only in each save operation. Reading the request, judging, and saving as one unit for each perspective separates the judgments of the previous perspective from those of the next.
 5. After you save the responses of all perspectives, run the script. See the weights and overall scores for the first time in the script output. After you see the calculated results, revise judgments only when a feedback condition applies and only through the procedure of the feedback request.
 6. In the feedback round as well, for each perspective reread the whole initial request, the existing response, and the feedback request before you write the response, save it separately, and then move to the next perspective. Save the response in the response format of the feedback request.
-7. Enter single-session evaluation as the evaluation method in the decision record.
+7. Enter single-session evaluation and the reason for the method under the evaluation method in the decision record.
 
-In a single-session evaluation, apply the conditions for the switch to user confirmation and the handling of a gray zone in the same way as in an independent evaluation.
+In a single-session evaluation, apply the conditions for the switch to user confirmation, the re-evaluation for consistency not met, and the handling of a gray zone in the same way as in an independent evaluation.
