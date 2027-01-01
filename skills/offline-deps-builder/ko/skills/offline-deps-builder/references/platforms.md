@@ -4,20 +4,18 @@
 
 ## 스킬 업로드 한도
 
-한도는 업로드 형식에 따라 다르다. 플러그인은 스킬을 담아 배포하는 묶음이며 공식 수치로는 한도가 스킬보다 크다.
+한도는 플랫폼과 업로드 형식에 따라 다르다. 플러그인은 스킬을 담아 배포하는 묶음이다.
 
-| 플랫폼 | 형식 | 한도 | 공식 문서 |
+| 플랫폼 | 형식 | 한도 | 출처 |
 |---|---|---|---|
 | Claude API | 스킬 | 모든 파일의 압축 해제 합계 30MB 미만 | https://platform.claude.com/docs/en/build-with-claude/skills-guide |
 | claude.ai | 스킬 | 공식 문서에 용량 수치 없음. description 1,024자 이하, 폴더 이름과 name 일치 | https://claude.com/docs/skills/how-to |
 | claude.ai | 플러그인 | 압축 해제 합계 200MB, 업로드 파일 200MB, 파일 5,000개 | https://claude.com/docs/plugins/platform-support |
 | OpenAI API | 스킬 | zip 50MB, 파일당 압축 해제 크기 25MB, 파일 500개 | https://developers.openai.com/api/docs/guides/tools-skills |
-| ChatGPT | 스킬 | 공식 도움말에 용량 수치 없음 | https://help.openai.com/en/articles/20001066-skills-in-chatgpt |
-| ChatGPT | 플러그인 | zip 100MB, 압축 해제 합계 512MiB, 파일당 100MiB, 항목 5,000개 | https://developers.openai.com/plugins/deploy/submission-errors |
+| ChatGPT | 스킬 | 파일당 780MiB (.zip, .skill, SKILL.md) | ChatGPT 스킬 업로드 화면 |
+| ChatGPT | 플러그인 | 780MB (.zip, .tar.gz, .tgz) | ChatGPT 플러그인 업로드 화면 |
 
-ChatGPT의 플러그인 한도는 공개 디렉터리에 제출할 때 적용되는 수치이다. 개인 업로드와 워크스페이스 업로드의 한도는 공식 문서에 없으므로 이 수치를 참고값으로 쓰고 실제 업로드 결과로 판단한다.
-
-claude.ai에서는 파일이 200개를 넘는 zip의 설치가 거부되었다는 사용자 보고가 있다(https://github.com/Imbad0202/academic-research-skills/discussions/21). 스킬 한도의 공식 수치가 없는 플랫폼은 다른 플랫폼의 공식 수치 가운데 가장 작은 압축 해제 합계 30MB 미만과 파일당 25MB, 보고된 파일 수 200개를 기준으로 삼는다.
+공식 문서보다 업로드 화면에 현재 한도가 먼저 표시되기도 한다. 사용자가 업로드 화면의 표기나 업로드 오류 메시지를 알려 주면 그 수치를 우선한다. 용량 수치가 없는 플랫폼은 표의 수치 가운데 가장 작은 값을 목표로 둔다. 파일 수를 제한하는 플랫폼도 있으므로 파일이 많은 폴더는 아카이브 하나로 묶는다.
 
 ## 네트워크 설정
 
