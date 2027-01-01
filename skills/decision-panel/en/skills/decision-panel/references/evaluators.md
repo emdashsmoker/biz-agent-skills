@@ -156,7 +156,7 @@ The current state is waiting for evaluation, and the decision and the remaining 
 
 - In an environment that cannot share files, write the whole content of the evaluation request in place of the file path and receive the original responses in the reply.
 - Ask the parent session in the same way in a re-evaluation.
-- In a feedback round, ask the parent session to call the existing evaluators again, and enter the paths of the feedback request and the feedback response files under [Evaluators to create]. Enter the paths of the initial evaluation request and the existing response of each evaluator as well, so that they can be handed over to a new subagent when an existing evaluator cannot be called again.
+- In a feedback round, ask the parent session to call the existing evaluators again, and enter the paths of the feedback request and the feedback response files under [Evaluators to create]. Enter the paths of the initial evaluation request, the existing response, and the responses from earlier feedback rounds of each evaluator as well, so that they can be handed over to a new subagent when an existing evaluator cannot be called again.
 
 ## Response handling
 
@@ -177,7 +177,7 @@ The current state is waiting for evaluation, and the decision and the remaining 
 
 ## Feedback requests
 
-In a feedback round, the evaluator must be able to see the original material and that evaluator's existing response. When the same subagent can be called again, send only the request below. When it cannot be called again, send a new subagent the initial evaluation request, the existing response of that evaluator, and the request below together.
+In a feedback round, the evaluator must be able to see the original material and that evaluator's existing response. When the same subagent can be called again, send only the request below. When it cannot be called again, send a new subagent the initial evaluation request, the existing response and the responses from earlier feedback rounds of that evaluator, and the request below together.
 
 Send the request below to an evaluator whose consistency ratio exceeds the limit.
 
@@ -185,6 +185,7 @@ Send the request below to an evaluator whose consistency ratio exceeds the limit
 [Re-examination request]
 The judgments you submitted in {criteria comparison, or alternative comparison for criterion (symbol)} are inconsistent with one another.
 Re-examine the judgments on the pairs below. If an existing judgment remains valid after re-examination, keep it.
+Base each revised judgment on the facts stated in the initial request and in this request, and state the reason for the revision in reason.
 
 [Pairs to re-examine]
 - ({symbol}, {symbol}): existing judgment {favored item and intensity}. Relation implied by the other judgments {favored item and ratio}
@@ -252,7 +253,7 @@ For a decision in which Step 1 of SKILL.md set single-session evaluation, the cu
 3. Reread the whole request of one perspective from beginning to end, and judge every pair on the basis of the content stated in that request alone.
 4. Save the response of that perspective as a response file, and only then start reading the request of the next perspective. Save a separate response file for each perspective, and include the response of one perspective only in each save operation. Reading the request, judging, and saving as one unit for each perspective separates the judgments of the previous perspective from those of the next.
 5. After you save the responses of all perspectives, run the script. See the weights and overall scores for the first time in the script output. After you see the calculated results, revise judgments only when a feedback condition applies and only through the procedure of the feedback request.
-6. In the feedback round as well, for each perspective reread the whole initial request, the existing response, and the feedback request before you write the response, save it separately, and then move to the next perspective. Save the response in the response format of the feedback request.
+6. In the feedback round as well, for each perspective reread the whole initial request, the existing response and the responses from earlier feedback rounds, and the feedback request before you write the response, save it separately, and then move to the next perspective. Save the response in the response format of the feedback request.
 7. Enter single-session evaluation and the reason for the method under the evaluation method in the decision record.
 
 In a single-session evaluation, apply the conditions for the switch to user confirmation, the re-evaluation for consistency not met, and the handling of a gray zone in the same way as in an independent evaluation.
