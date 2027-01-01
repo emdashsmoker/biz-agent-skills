@@ -1,6 +1,6 @@
-ff54b789bfc9d339a2a32dc8ba210aa2a4e5329636630aba16c79abce8a440c1  biz-agent-skills-research-all-en-plugin.zip
-de0a33428fe6a40e62e46c929eb468e05a9a45b59e0809a83f450a5f17608af8  biz-agent-skills-research-all-ko-plugin.zip
-6ee5a63238cb89a5893b0b1de09b1eb71c3a3524bab02c996c95a6e5459b19a2  biz-agent-skills-research-en-plugin.zip
-8abcde8ed18b966e5c350492f5b25ff191c62393fafc7a2b9f5a122ec6dc886c  biz-agent-skills-research-ko-plugin.zip
-461cd77db3b55cb9874f564b9cab87da1a91e9e6794e7fe8ce6833d6a2eff126  biz-agent-skills-research-lite-en-plugin.zip
-3e61ebde495021bfeb7dd6805c9f0fbfc59d8303bcde819dd3c9e8760f1541ea  biz-agent-skills-research-lite-ko-plugin.zip
+27c48b1265386f0fd7745c11d106abacb8dfc45f795b7a5352d1105e6f1a8ed8  biz-agent-skills-research-all-en-plugin.zip
+99c2872b17c212da79e7ed937d4bae0d86675c57e4e5fe3ab1a61f2a90f748f9  biz-agent-skills-research-all-ko-plugin.zip
+afe47c6ea4a76dbace0b193660c27eed1abd3c276d34fd65c5b12a2e542531a8  biz-agent-skills-research-en-plugin.zip
+cc08483ba04ffd1255612b6950773e7ef53814fbdb69c113b5ff09f6a8a3357d  biz-agent-skills-research-ko-plugin.zip
+79f51578b36db90a4770054e0aff68c5c40ee99fa19086a7cdb2948189c8fc98  biz-agent-skills-research-lite-en-plugin.zip
+4ecf587288372ba4e8e79339e5641adb60b9bb41b2e826cd868184ad8a84a6c9  biz-agent-skills-research-lite-ko-plugin.zip
