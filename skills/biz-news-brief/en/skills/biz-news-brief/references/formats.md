@@ -162,7 +162,7 @@ If the execution environment cannot create files, output the same content in the
 
 A dashboard is an HTML file that provides visuals that help readers understand the implications, together with all the news, on one screen.
 
-1. Settle in one sentence the message that the visual for each implication conveys, and use that message as the title of the visual (for example, "Mortgage rates fell after the policy rate cut").
+1. Settle in one sentence the message that the visual for each implication conveys, and use that message as the title of the visual (for example, "Domestic travel rose during the summer holidays").
 2. Confirm the figures that support the message in press reports and official releases, and record their sources and reference dates.
 3. Choose the form that fits the message. Use a line chart for change over time, a horizontal bar chart for size comparison between subjects, a timeline for a sequence of events, and a relationship diagram for relations between parties. For implications with too few figures, use a timeline or a relationship diagram.
 4. Arrange the content in the order of overview, visuals, implications and outlook, and news by topic. For the headings on the screen, use the headings in the format for the frequency (the briefing title, topic names, "Implications and Outlook", and so on) and the message of each visual, so that readers learn what the news is about from the headings alone. For the news, provide a way to filter by domain and by domestic or international, and link every item to its original.
