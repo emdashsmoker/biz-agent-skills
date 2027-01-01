@@ -92,7 +92,7 @@ When attachments arrive, compare the platform tags in the file names and the act
 
 ### 4. Plan for size
 
-Each platform limits skill uploads. Check the limits of each platform and the links to the official documentation in the Skill upload limits section of references/platforms.md. A dependency skill targets the limit of the platform it will run on, or the smallest of the limits when it is meant for several platforms. When the upload screen or the official documentation shows current figures, those figures take precedence.
+Each platform limits skill uploads. Check the limits of each platform and the links to the official documentation in the Skill upload limits section of references/platforms.md. A dependency skill targets the limit of the platform it will run on, or the recommended size where one is given. When it is meant for several platforms, it targets the smallest of these values. When the upload screen or the official documentation shows current figures, those figures take precedence.
 
 The limit counts the size of the files inside the skill folder. An archive stored in the folder counts at its compressed size, so a higher compression ratio fits more. After assembly, measure the total folder size and the file count.
 

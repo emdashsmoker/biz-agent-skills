@@ -17,7 +17,7 @@ The limit depends on the platform and the upload format. A plugin is a package t
 | ChatGPT | Skill | 780MiB per file (.zip, .skill, SKILL.md) | Skill upload screen in ChatGPT |
 | ChatGPT | Plugin | 780MB (.zip, .tar.gz, .tgz) | Plugin upload screen in ChatGPT |
 
-The upload screen sometimes shows the current limit before the official documentation does. When the user shares the figure on the upload screen or an upload error message, that figure takes precedence. For platforms without a size figure, target the smallest figure in the table. Some platforms also limit the number of files, so pack folders with many files into one archive.
+Files close to the limit can slow ChatGPT down considerably, so 100MB or less is recommended there. When the user shares the figure on the upload screen or an upload error message, that figure takes precedence over the limit in the table. For platforms without a size figure, target the smallest figure in the table. Some platforms also limit the number of files, so pack folders with many files into one archive.
 
 ## Network settings
 
