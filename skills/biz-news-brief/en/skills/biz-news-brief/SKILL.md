@@ -138,7 +138,7 @@ Choose the sequence by what the article conveys. If an article fits two or more 
 
 ## Summary check
 
-Apply the item check and then the sentence check to each item. Apply the sentence check to the bullets of the implications and outlook as well.
+Apply the item check and then the sentence check to each item. Apply the sentence check to the bullets of the implications and outlook and to the titles of the visuals in a dashboard as well.
 
 - When a sentence differs from the writing standard, revise it with facts in the body text and check it again.
 - When the body text has no basis for a revision, delete the sentence. When the sentence to delete is the main bullet, drop the item.
@@ -213,6 +213,7 @@ For a briefing that covers several domains, write this section domain by domain.
 - Are the implications and outlook free of the names of structures and stages, with figures only where the story needs them?
 - Does the overview consist of a first bullet that states the reference time, the covered period, the domains or subject the briefing contains, and the home country, plus the bullets for the notes set out for it?
 - Is the content under every heading written in bullets, with the details indented as sub-bullets?
+- Is every heading in a dashboard either a heading in the format for the frequency or the message of a visual?
 - Do the briefing, including the overview, and the chat reply omit information about the collection process?
 - Does a briefing in the chat, whether daily, weekly, or monthly, place the implications and outlook as its last section and end with the last bullet of that section?
 - Do the summaries consist of newly written sentences?

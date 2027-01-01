@@ -29,6 +29,17 @@ Changelog rules
 
 ## 2027-01-01
 
+### biz-news-brief
+- Changed the titles of visuals in the HTML dashboard to the messages that the visuals convey (#203)
+- Changed the other headings of the HTML dashboard to the headings in the briefing format (internal names such as "Visuals" and "News by topic" could appear before) (#203)
+- Added the titles of visuals to the sentence check (#203)
+- Added the dashboard headings to the check before output (#203)
+
+* HTML 대시보드의 시각 자료 제목을 시각 자료가 전달하는 메시지로 변경 (#203)
+* HTML 대시보드의 나머지 제목을 브리핑 형식에 정해진 제목으로 변경 (이전에는 "시각 자료", "세부 주제별 소식" 등 내부 명칭의 표기 가능성 있음) (#203)
+* 문장 점검 대상에 시각 자료 제목 추가 (#203)
+* 산출 전 점검에 대시보드 제목 항목 추가 (#203)
+
 ### decision-map
 - Added a question to the user before the evaluation on whether to use a subagent for the reverse-order comparison (once per task) (#201)
 - Changed the default for automatic runs to a subagent where one can be created (the current conversation when prior approval is required and none is stated) (#201)
