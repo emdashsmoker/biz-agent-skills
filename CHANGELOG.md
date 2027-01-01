@@ -29,6 +29,13 @@ Changelog rules
 
 ## 2027-01-01
 
+### Common
+- Added plugin marketplaces that install each skill with a command (`.claude-plugin/marketplace.json` for Claude Code and Codex, `.github/plugin/marketplace.json` for GitHub Copilot) (#204)
+- Added install commands for Claude Code, Codex, GitHub Copilot and Antigravity to the README (#204)
+
+* 스킬별 명령어 설치를 지원하는 플러그인 마켓플레이스 추가 (Claude Code와 Codex용 `.claude-plugin/marketplace.json`, GitHub Copilot용 `.github/plugin/marketplace.json`) (#204)
+* README에 Claude Code, Codex, GitHub Copilot, Antigravity용 설치 명령어 추가 (#204)
+
 ### biz-news-brief
 - Changed the titles of visuals in the HTML dashboard to the messages that the visuals convey (#203)
 - Changed the other headings of the HTML dashboard to the headings in the briefing format (internal names such as "Visuals" and "News by topic" could appear before) (#203)
@@ -77,6 +84,26 @@ Changelog rules
 * 평가 전 질의에 추가 실행 가능성과 사용자가 지정할 수 있는 횟수 상한의 안내 추가 (#202)
 * 사용자가 응답할 수 없을 때 되돌리기 어려운 실행의 처리 방식을 실행 준비, 나머지 작업의 계속, 결과 보고 마지막의 사용자 질의로 변경 (#202)
 * 의사결정 기록에 환류별 내용과 이전 평가별 내용, 결과 보고에 재평가 횟수 추가 (#202)
+
+### offline-deps-builder
+- Added the skill upload limit of ChatGPT and the plugin upload limits of ChatGPT and claude.ai (#204)
+- Added a recommended size for ChatGPT uploads (20-30MB or less when possible, 50-100MB when there is more to carry) (#204)
+- Added plugin upload to the methods for dependencies that exceed the skill limit (#204)
+- Added the lower attachment limit that claude.ai Enterprise organizations can have (#204)
+- Changed the default target size to the limit or recommended size of the target platform (previously 25MB and 200 files) (#204)
+- Fixed the 25MB limit of the OpenAI API to apply to each file (previously listed as the total) (#204)
+
+* ChatGPT의 스킬 업로드 한도와 ChatGPT 및 claude.ai의 플러그인 업로드 한도 추가 (#204)
+* ChatGPT 업로드 권장 크기 추가 (가능하면 20-30MB 이하, 담을 내용이 많으면 50-100MB) (#204)
+* 스킬 한도를 초과하는 의존성의 처리 방법에 플러그인 업로드 추가 (#204)
+* claude.ai Enterprise 조직에 적용될 수 있는 더 낮은 첨부 한도 추가 (#204)
+* 기본 목표 크기를 사용할 플랫폼의 한도나 권장 크기로 변경 (이전에는 25MB와 파일 200개) (#204)
+* OpenAI API의 25MB 한도를 파일당 기준으로 수정 (이전에는 전체 합계로 표기) (#204)
+
+### pref-architect
+- Changed the example tools that read AGENTS.md to Codex and GitHub Copilot (previously Codex and Cursor) (#204)
+
+* AGENTS.md를 읽는 도구의 예시를 Codex와 GitHub Copilot으로 변경 (이전에는 Codex와 Cursor) (#204)
 
 ## 2026-12-31
 
